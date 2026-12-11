@@ -1,0 +1,36 @@
+name: Veriyi Wikidata'dan güncelle
+
+on:
+  workflow_dispatch:          # Actions sekmesinden "Run workflow" ile elle çalıştır
+  schedule:
+    - cron: '17 2 * * 1'      # her pazartesi 05:17 (Türkiye saati)
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Wikidata'dan veriyi çek
+        run: node update-data.js
+
+      - name: Değişiklikleri pull request olarak aç
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: otomatik-veri-guncelleme
+          delete-branch: true
+          commit-message: "Veri güncellemesi (Wikidata)"
+          title: "Veri güncellemesi (Wikidata)"
+          body-path: GUNCELLEME_OZET.md
+          add-paths: |
+            *.csv
+            GUNCELLEME_RAPORU.md
