@@ -1,283 +1,283 @@
-﻿id,name,aliases,country,tier,big_four,logo
-galatasaray,Galatasaray,cimbom|galatasaray sk|gs,türkiye,1,1,https://upload.wikimedia.org/wikipedia/commons/f/f6/Galatasaray_Sports_Club_Logo.png
-fenerbahce,Fenerbahçe,fb|fener|fenerbahce sk,türkiye,1,1,https://upload.wikimedia.org/wikipedia/tr/8/86/Fenerbah%C3%A7e_SK.png
-besiktas,Beşiktaş,besiktas jk|bjk|kartal,türkiye,1,1,https://tmssl.akamaized.net//images/wappen/head/114.png?lm=1741019298
-trabzonspor,Trabzonspor,trabzon|ts,türkiye,2,1,https://tmssl.akamaized.net//images/wappen/head/449.png?lm=1759324895
-basaksehir,Başakşehir,ibfk|istanbul basaksehir,türkiye,2,0,
-kasimpasa,Kasımpaşa,,türkiye,3,0,
-konyaspor,Konyaspor,,türkiye,3,0,
-antalyaspor,Antalyaspor,antalya,türkiye,3,0,
-goztepe,Göztepe,,türkiye,3,0,
-rizespor,Çaykur Rizespor,rize|rizespor,türkiye,3,0,
-kayserispor,Kayserispor,,türkiye,3,0,
-kayseri-erciyesspor,Kayseri Erciyesspor,,türkiye,3,0,
-sivasspor,Sivasspor,,türkiye,3,0,
-adana-demirspor,Adana Demirspor,,türkiye,3,0,
-adanaspor,Adanaspor,,türkiye,3,0,
-karagumruk,Karagümrük,fatih karagumruk,türkiye,3,0,
-ankaragucu,Ankaragücü,mke ankaragucu,türkiye,3,0,
-ankaraspor,Ankaraspor,,türkiye,3,0,
-kecioerengucu,Keçiörengücü,ankara keciorengucu,türkiye,3,0,
-samsunspor,Samsunspor,,türkiye,3,0,
-alanyaspor,Alanyaspor,alanya,türkiye,3,0,
-bursaspor,Bursaspor,,türkiye,3,0,
-genclerbirligi,Gençlerbirliği,,türkiye,3,0,
-eskisehirspor,Eskişehirspor,,türkiye,3,0,
-gaziantepspor,Gaziantepspor,,türkiye,3,0,
-gaziantep-fk,Gaziantep FK,gaziantep,türkiye,3,0,
-eyupspor,Eyüpspor,,türkiye,3,0,
-akhisarspor,Akhisarspor,,türkiye,3,0,
-manisaspor,Manisaspor,,türkiye,3,0,
-kocaelispor,Kocaelispor,,türkiye,3,0,
-istanbulspor,İstanbulspor,,türkiye,3,0,
-pendikspor,Pendikspor,,türkiye,3,0,
-bodrum-fk,Bodrum FK,bodrumspor,türkiye,3,0,
-erzurumspor,Erzurumspor,,türkiye,3,0,
-karabukspor,Karabükspor,,türkiye,3,0,
-yeni-malatyaspor,Yeni Malatyaspor,,türkiye,3,0,
-osmanlispor,Osmanlıspor,,türkiye,3,0,
-bucaspor,Bucaspor,,türkiye,3,0,
-karsiyaka,Karşıyaka,,türkiye,3,0,
-izmirspor,İzmirspor,,türkiye,3,0,
-mersin-idmanyurdu,Mersin İdmanyurdu,,türkiye,3,0,
-balikesirspor,Balıkesirspor,,türkiye,3,0,
-siirtspor,Siirtspor,,türkiye,3,0,
-zeytinburnuspor,Zeytinburnuspor,,türkiye,3,0,
-arsenal,Arsenal,gunners,ingiltere,1,0,https://tmssl.akamaized.net//images/wappen/head/11.png?lm=1489787850
-manchester-city,Manchester City,city|man city,ingiltere,1,0,https://upload.wikimedia.org/wikipedia/en/e/eb/Manchester_City_FC_badge.svg
-manchester-united,Manchester United,man united|man utd|manu,ingiltere,1,0,https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg
-chelsea,Chelsea,chealsea,ingiltere,1,0,https://upload.wikimedia.org/wikipedia/en/c/cc/Chelsea_FC.svg
-liverpool,Liverpool,,ingiltere,1,0,https://upload.wikimedia.org/wikipedia/en/0/0c/Liverpool_FC.svg
-tottenham,Tottenham,spurs|tottenham hotspur|totthenam,ingiltere,2,0,https://upload.wikimedia.org/wikipedia/en/b/b4/Tottenham_Hotspur.svg
-aston-villa,Aston Villa,villa,ingiltere,2,0,https://tmssl.akamaized.net//images/wappen/head/405.png?lm=1717155982
-newcastle,Newcastle United,newcastle,ingiltere,2,0,https://tmssl.akamaized.net//images/wappen/head/762.png?lm=1472921161
-west-ham,West Ham,west ham united,ingiltere,2,0,
-everton,Everton,,ingiltere,2,0,
-leicester,Leicester City,leicester,ingiltere,2,0,
-brighton,Brighton,,ingiltere,3,0,
-crystal-palace,Crystal Palace,,ingiltere,3,0,
-fulham,Fulham,,ingiltere,3,0,
-nottingham-forest,Nottingham Forest,,ingiltere,3,0,
-wolves,Wolverhampton,wolverhampton wanderers|wolves,ingiltere,3,0,
-leeds,Leeds United,leeds,ingiltere,3,0,
-bournemouth,Bournemouth,,ingiltere,3,0,
-brentford,Brentford,,ingiltere,3,0,
-southampton,Southampton,,ingiltere,3,0,
-sheffield-united,Sheffield United,,ingiltere,3,0,
-hull-city,Hull City,,ingiltere,3,0,
-sunderland,Sunderland,,ingiltere,3,0,
-blackburn,Blackburn Rovers,blackburn,ingiltere,3,0,
-reading,Reading,,ingiltere,3,0,
-derby,Derby County,derby,ingiltere,3,0,
-preston,Preston,,ingiltere,3,0,
-middlesbrough,Middlesbrough,,ingiltere,3,0,
-birmingham,Birmingham City,birmingham,ingiltere,3,0,
-bolton,Bolton,,ingiltere,3,0,
-burnley,Burnley,,ingiltere,3,0,
-norwich,Norwich City,norwich,ingiltere,3,0,
-watford,Watford,,ingiltere,3,0,
-west-brom,West Brom,west bromwich,ingiltere,3,0,
-wigan,Wigan,,ingiltere,3,0,
-swansea,Swansea,,galler,3,0,
-cardiff,Cardiff City,,galler,3,0,
-stoke,Stoke City,,ingiltere,3,0,
-qpr,QPR,queens park rangers,ingiltere,3,0,
-coventry,Coventry City,coventry,ingiltere,3,0,
-real-madrid,Real Madrid,real|rm,ispanya,1,0,https://upload.wikimedia.org/wikipedia/en/5/56/Real_Madrid_CF.svg
-barcelona,Barcelona,barca|fc barcelona,ispanya,1,0,https://upload.wikimedia.org/wikipedia/en/4/47/FC_Barcelona_%28crest%29.svg
-atletico-madrid,Atlético Madrid,athletico madrid|atletico|atm,ispanya,1,0,https://tmssl.akamaized.net//images/wappen/head/13.png?lm=1719915566
-sevilla,Sevilla,,ispanya,2,0,https://tmssl.akamaized.net//images/wappen/head/368.png?lm=1730896593
-villarreal,Villarreal,,ispanya,2,0,
-valencia,Valencia,,ispanya,2,0,
-real-betis,Real Betis,betis,ispanya,2,0,
-athletic-bilbao,Athletic Bilbao,athletic|bilbao,ispanya,2,0,https://tmssl.akamaized.net//images/wappen/head/621.png?lm=1695069038
-real-sociedad,Real Sociedad,sociedad,ispanya,2,0,
-celta-vigo,Celta Vigo,celta,ispanya,3,0,
-getafe,Getafe,,ispanya,3,0,
-girona,Girona,,ispanya,3,0,
-osasuna,Osasuna,,ispanya,3,0,
-mallorca,Mallorca,,ispanya,3,0,
-malaga,Málaga,,ispanya,3,0,
-espanyol,Espanyol,,ispanya,3,0,
-alaves,Alavés,,ispanya,3,0,
-deportivo,Deportivo La Coruña,deportivo,ispanya,3,0,
-granada,Granada,,ispanya,3,0,
-levante,Levante,,ispanya,3,0,
-cadiz,Cádiz,,ispanya,3,0,
-leganes,Leganés,,ispanya,3,0,
-rayo-vallecano,Rayo Vallecano,,ispanya,3,0,
-inter,Inter,inter milan|internazionale,italya,1,0,https://upload.wikimedia.org/wikipedia/commons/0/05/FC_Internazionale_Milano_2021.svg
-ac-milan,AC Milan,milan,italya,1,0,https://upload.wikimedia.org/wikipedia/commons/d/d0/Logo_of_AC_Milan.svg
-juventus,Juventus,juve,italya,1,0,https://tmssl.akamaized.net//images/wappen/head/506.png?lm=1626441487
-roma,Roma,as roma,italya,2,0,https://upload.wikimedia.org/wikipedia/en/f/f7/AS_Roma_logo_%282017%29.svg
-napoli,Napoli,,italya,2,0,https://tmssl.akamaized.net//images/wappen/head/6195.png?lm=1753167643
-lazio,Lazio,,italya,2,0,https://tmssl.akamaized.net//images/wappen/head/398.png?lm=1601537785
-atalanta,Atalanta,,italya,2,0,https://upload.wikimedia.org/wikipedia/en/6/66/AtalantaBC.svg
-fiorentina,Fiorentina,,italya,2,0,https://tmssl.akamaized.net//images/wappen/head/430.png?lm=1722844765
-torino,Torino,,italya,3,0,
-bologna,Bologna,,italya,3,0,
-genoa,Genoa,,italya,3,0,
-parma,Parma,,italya,3,0,
-sampdoria,Sampdoria,,italya,3,0,
-cagliari,Cagliari,,italya,3,0,
-empoli,Empoli,,italya,3,0,
-udinese,Udinese,,italya,3,0,
-sassuolo,Sassuolo,,italya,3,0,
-venezia,Venezia,,italya,3,0,
-como,Como,,italya,3,0,
-hellas-verona,Hellas Verona,verona,italya,3,0,
-reggina,Reggina,,italya,3,0,
-palermo,Palermo,,italya,3,0,
-bari,Bari,,italya,3,0,
-vicenza,Vicenza,,italya,3,0,
-bayern,Bayern Münih,bayen munih|bayern|fc bayern,almanya,1,0,https://upload.wikimedia.org/wikipedia/commons/1/1b/FC_Bayern_M%C3%BCnchen_logo_%282017%29.svg
-dortmund,Borussia Dortmund,bvb|dortmund,almanya,1,0,https://upload.wikimedia.org/wikipedia/commons/6/67/Borussia_Dortmund_logo.svg
-leverkusen,Bayer Leverkusen,leverkusen,almanya,2,0,https://upload.wikimedia.org/wikipedia/en/5/59/Bayer_04_Leverkusen_logo.svg
-rb-leipzig,RB Leipzig,leipzig,almanya,2,0,https://upload.wikimedia.org/wikipedia/en/0/04/RB_Leipzig_2014_logo.svg
-stuttgart,Stuttgart,,almanya,2,0,https://upload.wikimedia.org/wikipedia/commons/e/eb/VfB_Stuttgart_1893_Logo.svg
-frankfurt,Eintracht Frankfurt,frankfurt,almanya,2,0,https://tmssl.akamaized.net//images/wappen/head/24.png?lm=1700074979
-wolfsburg,Wolfsburg,,almanya,2,0,https://upload.wikimedia.org/wikipedia/commons/c/ce/VfL_Wolfsburg_Logo.svg
-schalke,Schalke 04,schalke|schealke,almanya,2,0,https://upload.wikimedia.org/wikipedia/commons/6/6d/FC_Schalke_04_Logo.svg
-werder-bremen,Werder Bremen,bremen,almanya,2,0,
-gladbach,Mönchengladbach,borussia monchengladbach|gladbach,almanya,3,0,
-freiburg,Freiburg,,almanya,3,0,
-union-berlin,Union Berlin,,almanya,3,0,
-koln,Köln,,almanya,3,0,
-hoffenheim,Hoffenheim,,almanya,3,0,
-hamburg,Hamburg,hsv,almanya,3,0,
-mainz,Mainz,,almanya,3,0,
-hannover,Hannover,,almanya,3,0,
-augsburg,Augsburg,,almanya,3,0,
-1860-munich,1860 Münih,1860 munich,almanya,3,0,
-bochum,Bochum,,almanya,3,0,
-hertha,Hertha Berlin,,almanya,3,0,
-st-pauli,St. Pauli,,almanya,3,0,
-fortuna-dusseldorf,Fortuna Düsseldorf,,almanya,3,0,
-karlsruher,Karlsruher,,almanya,3,0,
-psg,PSG,paris|paris saint-germain,fransa,1,0,https://upload.wikimedia.org/wikipedia/en/a/a7/Paris_Saint-Germain_F.C..svg
-marseille,Marseille,marsilla|om,fransa,2,0,https://tmssl.akamaized.net//images/wappen/head/244.png?lm=1775675175
-lyon,Lyon,olympique lyon,fransa,2,0,https://tmssl.akamaized.net//images/wappen/head/1041.png?lm=1656668172
-monaco,Monaco,,fransa,2,0,https://tmssl.akamaized.net//images/wappen/head/162.png?lm=1654781919
-lille,Lille,,fransa,2,0,https://tmssl.akamaized.net//images/wappen/head/1082.png?lm=1529521041
-rennes,Rennes,,fransa,3,0,
-nice,Nice,,fransa,3,0,
-lens,Lens,,fransa,3,0,
-bordeaux,Bordeaux,,fransa,3,0,
-toulouse,Toulouse,,fransa,3,0,
-strasbourg,Strasbourg,,fransa,3,0,
-nantes,Nantes,,fransa,3,0,
-angers,Angers,,fransa,3,0,
-clermont,Clermont,,fransa,3,0,
-metz,Metz,,fransa,3,0,
-saint-etienne,Saint-Étienne,,fransa,3,0,
-amiens,Amiens,,fransa,3,0,
-bastia,Bastia,,fransa,3,0,
-le-havre,Le Havre,,fransa,3,0,
-troyes,Troyes,,fransa,3,0,
-guingamp,Guingamp,,fransa,3,0,
-dijon,Dijon,,fransa,3,0,
-le-mans,Le Mans,,fransa,3,0,
-lorient,Lorient,,fransa,3,0,
-sochaux,Sochaux,,fransa,3,0,
-valenciennes,Valenciennes,,fransa,3,0,
-ajax,Ajax,,hollanda,2,0,https://tmssl.akamaized.net//images/wappen/head/610.png?lm=1750408025
-psv,PSV,psv eindhoven,hollanda,2,0,
-feyenoord,Feyenoord,feyenord,hollanda,2,0,https://upload.wikimedia.org/wikipedia/en/e/e3/Feyenoord_logo.svg
-az,AZ Alkmaar,az,hollanda,3,0,
-twente,Twente,,hollanda,3,0,
-heerenveen,Heerenveen,,hollanda,3,0,
-nec,NEC Nijmegen,,hollanda,3,0,
-sparta-rotterdam,Sparta Rotterdam,,hollanda,3,0,
-vitesse,Vitesse,,hollanda,3,0,
-groningen,Groningen,,hollanda,3,0,
-porto,Porto,fc porto,portekiz,2,0,https://upload.wikimedia.org/wikipedia/en/f/f1/FC_Porto.svg
-benfica,Benfica,,portekiz,2,0,https://upload.wikimedia.org/wikipedia/en/a/a2/SL_Benfica_logo.svg
-sporting,Sporting CP,sporting|sporting lizbon,portekiz,1,0,https://tmssl.akamaized.net//images/wappen/head/336.png?lm=1782916828
-braga,Braga,,portekiz,3,0,
-vitoria-guimaraes,Vitória Guimarães,,portekiz,3,0,
-gil-vicente,Gil Vicente,,portekiz,3,0,
-famalicao,Famalicão,,portekiz,3,0,
-rio-ave,Rio Ave,,portekiz,3,0,
-boavista,Boavista,,portekiz,3,0,
-feirense,Feirense,,portekiz,3,0,
-club-brugge,Club Brugge,brugge,belçika,3,0,
-anderlecht,Anderlecht,,belçika,3,0,
-genk,Genk,,belçika,3,0,
-standard-liege,Standard Liège,,belçika,3,0,
-union-sg,Union SG,union saint-gilloise,belçika,3,0,
-antwerp,Antwerp,,belçika,3,0,
-charleroi,Charleroi,,belçika,3,0,
-celtic,Celtic,,iskoçya,2,0,
-rangers,Rangers,,iskoçya,2,0,
-dundee-united,Dundee United,,iskoçya,3,0,
-shakhtar,Shakhtar Donetsk,,ukrayna,3,0,
-dynamo-kyiv,Dinamo Kiev,dynamo kyiv,ukrayna,3,0,
-dinamo-zagreb,Dinamo Zagreb,,hırvatistan,3,0,
-osijek,Osijek,,hırvatistan,3,0,
-olympiacos,Olympiakos,olympiacos,yunanistan,3,0,
-panathinaikos,Panathinaikos,,yunanistan,3,0,
-paok,PAOK,,yunanistan,3,0,
-aek,AEK Atina,aek,yunanistan,3,0,
-omonia,Omonia,,kıbrıs,3,0,
-salzburg,Salzburg,red bull salzburg,avusturya,3,0,
-rapid-wien,Rapid Wien,,avusturya,3,0,
-austria-wien,Austria Wien,,avusturya,3,0,
-lask,LASK,,avusturya,3,0,
-zenit,Zenit,,rusya,3,0,
-cska-moscow,CSKA Moskova,cska moscow,rusya,3,0,
-spartak-moscow,Spartak Moskova,spartak moscow,rusya,3,0,
-lokomotiv-moscow,Lokomotiv Moskova,lokomotiv moscow,rusya,3,0,
-dynamo-moscow,Dinamo Moskova,dynamo moscow,rusya,3,0,
-anzhi,Anzhi,,rusya,3,0,
-basel,Basel,,isviçre,3,0,
-partizan,Partizan,,sırbistan,3,0,
-copenhagen,Kopenhag,copenhagen|fc kopenhagen,danimarka,3,0,
-nordsjaelland,Nordsjælland,nordsjaelland,danimarka,3,0,
-midtjylland,Midtjylland,midtylland,danimarka,3,0,
-bodo-glimt,Bodø/Glimt,bodo/glimt,norveç,3,0,
-rosenborg,Rosenborg,,norveç,3,0,
-molde,Molde,,norveç,3,0,
-lyn,Lyn,,norveç,3,0,
-sparta-prague,Sparta Prag,sparta prague,çekya,3,0,
-kosice,Košice,,slovakya,3,0,
-zeljeznicar,Željezničar,,bosna hersek,3,0,
-qarabag,Karabağ,qarabag,azerbaycan,3,0,
-hapoel-beer-sheva,Hapoel Beer Sheva,,israil,3,0,
-inter-miami,Inter Miami,,abd,3,0,
-la-galaxy,LA Galaxy,,abd,3,0,
-lafc,LAFC,,abd,3,0,
-boca-juniors,Boca Juniors,boca,arjantin,3,0,
-river-plate,River Plate,river,arjantin,3,0,
-tigre,Tigre,,arjantin,3,0,
-belgrano,Belgrano,,arjantin,3,0,
-flamengo,Flamengo,,brezilya,3,0,
-palmeiras,Palmeiras,,brezilya,3,0,
-sao-paulo,São Paulo,,brezilya,3,0,
-santos,Santos,,brezilya,3,0,
-corinthians,Corinthians,,brezilya,3,0,
-atletico-mineiro,Atlético Mineiro,,brezilya,3,0,
-atletico-paranaense,Athletico Paranaense,atletico paranaense,brezilya,3,0,
-bahia,Bahia,,brezilya,3,0,
-cruzeiro,Cruzeiro,,brezilya,3,0,
-gremio,Grêmio,,brezilya,3,0,
-vasco,Vasco da Gama,,brezilya,3,0,
-fluminense,Fluminense,,brezilya,3,0,
-atletico-nacional,Atlético Nacional,,kolombiya,3,0,
-danubio,Danubio,,uruguay,3,0,
-defensor,Defensor,,uruguay,3,0,
-al-nassr,Al Nassr,,suudi arabistan,3,0,
-al-hilal,Al Hilal,,suudi arabistan,3,0,
-al-ittihad,Al Ittihad,,suudi arabistan,3,0,
-al-ahli,Al Ahli,,suudi arabistan,3,0,
-al-shabab,Al Shabab,,suudi arabistan,3,0,
-al-fayha,Al Fayha,,suudi arabistan,3,0,
-al-tai,Al Tai,,suudi arabistan,3,0,
-al-qadsiah,Al Qadsiah,,suudi arabistan,3,0,
-al-sadd,Al Sadd,,katar,3,0,
-al-duhail,Al Duhail,al-duhail,katar,3,0,
-al-jazira,Al Jazira,el cezire,bae,3,0,
-vissel-kobe,Vissel Kobe,,japonya,3,0,
-kawasaki-frontale,Kawasaki Frontale,,japonya,3,0,
-shanghai-port,Shanghai Port,,çin,3,0,
-hebei,Hebei China Fortune,,çin,3,0,
-jiangsu-suning,Jiangsu Suning,,çin,3,0,
+﻿id,name,aliases,country,tier,big_four,logo,wikidata
+galatasaray,Galatasaray,cimbom|galatasaray sk|gs,türkiye,1,1,https://upload.wikimedia.org/wikipedia/commons/f/f6/Galatasaray_Sports_Club_Logo.png,Q495299
+fenerbahce,Fenerbahçe,fb|fener|fenerbahce sk,türkiye,1,1,https://upload.wikimedia.org/wikipedia/tr/8/86/Fenerbah%C3%A7e_SK.png,Q6601875
+besiktas,Beşiktaş,besiktas jk|bjk|kartal,türkiye,1,1,https://tmssl.akamaized.net//images/wappen/head/114.png?lm=1741019298,Q172567
+trabzonspor,Trabzonspor,trabzon|ts,türkiye,2,1,https://tmssl.akamaized.net//images/wappen/head/449.png?lm=1759324895,Q192641
+basaksehir,Başakşehir,ibfk|istanbul basaksehir,türkiye,2,0,,Q857938
+kasimpasa,Kasımpaşa,,türkiye,3,0,,Q138230
+konyaspor,Konyaspor,,türkiye,3,0,,Q513840
+antalyaspor,Antalyaspor,antalya,türkiye,3,0,,Q43710
+goztepe,Göztepe,,türkiye,3,0,,Q1423118
+rizespor,Çaykur Rizespor,rize|rizespor,türkiye,3,0,,Q272712
+kayserispor,Kayserispor,,türkiye,3,0,,Q608122
+kayseri-erciyesspor,Kayseri Erciyesspor,,türkiye,3,0,,Q291297
+sivasspor,Sivasspor,,türkiye,3,0,,Q372599
+adana-demirspor,Adana Demirspor,,türkiye,3,0,,Q352251
+adanaspor,Adanaspor,,türkiye,3,0,,Q352270
+karagumruk,Karagümrük,fatih karagumruk,türkiye,3,0,,Q1398111
+ankaragucu,Ankaragücü,mke ankaragucu,türkiye,3,0,,Q492826
+ankaraspor,Ankaraspor,,türkiye,3,0,,Q556570
+kecioerengucu,Keçiörengücü,ankara keciorengucu,türkiye,3,0,,Q1536956
+samsunspor,Samsunspor,,türkiye,3,0,,Q430107
+alanyaspor,Alanyaspor,alanya,türkiye,3,0,,Q1636019
+bursaspor,Bursaspor,,türkiye,3,0,,Q203573
+genclerbirligi,Gençlerbirliği,,türkiye,3,0,,Q641373
+eskisehirspor,Eskişehirspor,,türkiye,3,0,,Q748445
+gaziantepspor,Gaziantepspor,,türkiye,3,0,,Q285722
+gaziantep-fk,Gaziantep FK,gaziantep,türkiye,3,0,,Q824850
+eyupspor,Eyüpspor,,türkiye,3,0,,Q118919
+akhisarspor,Akhisarspor,,türkiye,3,0,,Q417685
+manisaspor,Manisaspor,,türkiye,3,0,,Q128148
+kocaelispor,Kocaelispor,,türkiye,3,0,,Q513237
+istanbulspor,İstanbulspor,,türkiye,3,0,,Q344328
+pendikspor,Pendikspor,,türkiye,3,0,,Q1347349
+bodrum-fk,Bodrum FK,bodrumspor,türkiye,3,0,,Q20472948
+erzurumspor,Erzurumspor,,türkiye,3,0,,Q1366316
+karabukspor,Karabükspor,,türkiye,3,0,,Q301332
+yeni-malatyaspor,Yeni Malatyaspor,,türkiye,3,0,,Q303121
+osmanlispor,Osmanlıspor,,türkiye,3,0,,Q556570
+bucaspor,Bucaspor,,türkiye,3,0,,Q630348
+karsiyaka,Karşıyaka,,türkiye,3,0,,
+izmirspor,İzmirspor,,türkiye,3,0,,Q1676156
+mersin-idmanyurdu,Mersin İdmanyurdu,,türkiye,3,0,,Q929360
+balikesirspor,Balıkesirspor,,türkiye,3,0,,Q805909
+siirtspor,Siirtspor,,türkiye,3,0,,Q1584904
+zeytinburnuspor,Zeytinburnuspor,,türkiye,3,0,,Q197093
+arsenal,Arsenal,gunners,ingiltere,1,0,https://tmssl.akamaized.net//images/wappen/head/11.png?lm=1489787850,Q9617
+manchester-city,Manchester City,city|man city,ingiltere,1,0,https://upload.wikimedia.org/wikipedia/en/e/eb/Manchester_City_FC_badge.svg,Q50602
+manchester-united,Manchester United,man united|man utd|manu,ingiltere,1,0,https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg,Q18656
+chelsea,Chelsea,chealsea,ingiltere,1,0,https://upload.wikimedia.org/wikipedia/en/c/cc/Chelsea_FC.svg,Q9616
+liverpool,Liverpool,,ingiltere,1,0,https://upload.wikimedia.org/wikipedia/en/0/0c/Liverpool_FC.svg,Q1130849
+tottenham,Tottenham,spurs|tottenham hotspur|totthenam,ingiltere,2,0,https://upload.wikimedia.org/wikipedia/en/b/b4/Tottenham_Hotspur.svg,Q18741
+aston-villa,Aston Villa,villa,ingiltere,2,0,https://tmssl.akamaized.net//images/wappen/head/405.png?lm=1717155982,Q18711
+newcastle,Newcastle United,newcastle,ingiltere,2,0,https://tmssl.akamaized.net//images/wappen/head/762.png?lm=1472921161,Q18716
+west-ham,West Ham,west ham united,ingiltere,2,0,,Q18747
+everton,Everton,,ingiltere,2,0,,Q5794
+leicester,Leicester City,leicester,ingiltere,2,0,,Q19481
+brighton,Brighton,,ingiltere,3,0,,Q19453
+crystal-palace,Crystal Palace,,ingiltere,3,0,,Q19467
+fulham,Fulham,,ingiltere,3,0,,Q18708
+nottingham-forest,Nottingham Forest,,ingiltere,3,0,,Q19490
+wolves,Wolverhampton,wolverhampton wanderers|wolves,ingiltere,3,0,,Q19500
+leeds,Leeds United,leeds,ingiltere,3,0,,Q1128631
+bournemouth,Bournemouth,,ingiltere,3,0,,Q19568
+brentford,Brentford,,ingiltere,3,0,,Q19571
+southampton,Southampton,,ingiltere,3,0,,Q18732
+sheffield-united,Sheffield United,,ingiltere,3,0,,Q19607
+hull-city,Hull City,,ingiltere,3,0,,Q19477
+sunderland,Sunderland,,ingiltere,3,0,,Q18739
+blackburn,Blackburn Rovers,blackburn,ingiltere,3,0,,Q19446
+reading,Reading,,ingiltere,3,0,,Q18729
+derby,Derby County,derby,ingiltere,3,0,,Q19470
+preston,Preston,,ingiltere,3,0,,Q19612
+middlesbrough,Middlesbrough,,ingiltere,3,0,,Q18661
+birmingham,Birmingham City,birmingham,ingiltere,3,0,,Q19444
+bolton,Bolton,,ingiltere,3,0,,Q19451
+burnley,Burnley,,ingiltere,3,0,,Q19458
+norwich,Norwich City,norwich,ingiltere,3,0,,Q18721
+watford,Watford,,ingiltere,3,0,,Q2714
+west-brom,West Brom,west bromwich,ingiltere,3,0,,Q18744
+wigan,Wigan,,ingiltere,3,0,,Q18750
+swansea,Swansea,,galler,3,0,,Q18659
+cardiff,Cardiff City,,galler,3,0,,Q18662
+stoke,Stoke City,,ingiltere,3,0,,Q18736
+qpr,QPR,queens park rangers,ingiltere,3,0,,Q18723
+coventry,Coventry City,coventry,ingiltere,3,0,,Q19580
+real-madrid,Real Madrid,real|rm,ispanya,1,0,https://upload.wikimedia.org/wikipedia/en/5/56/Real_Madrid_CF.svg,Q8682
+barcelona,Barcelona,barca|fc barcelona,ispanya,1,0,https://upload.wikimedia.org/wikipedia/en/4/47/FC_Barcelona_%28crest%29.svg,Q7156
+atletico-madrid,Atlético Madrid,athletico madrid|atletico|atm,ispanya,1,0,https://tmssl.akamaized.net//images/wappen/head/13.png?lm=1719915566,Q8701
+sevilla,Sevilla,,ispanya,2,0,https://tmssl.akamaized.net//images/wappen/head/368.png?lm=1730896593,Q10329
+villarreal,Villarreal,,ispanya,2,0,,Q12297
+valencia,Valencia,,ispanya,2,0,,Q10333
+real-betis,Real Betis,betis,ispanya,2,0,,Q8723
+athletic-bilbao,Athletic Bilbao,athletic|bilbao,ispanya,2,0,https://tmssl.akamaized.net//images/wappen/head/621.png?lm=1695069038,Q8687
+real-sociedad,Real Sociedad,sociedad,ispanya,2,0,,Q10315
+celta-vigo,Celta Vigo,celta,ispanya,3,0,,Q8749
+getafe,Getafe,,ispanya,3,0,,Q8806
+girona,Girona,,ispanya,3,0,,Q11945
+osasuna,Osasuna,,ispanya,3,0,,Q10286
+mallorca,Mallorca,,ispanya,3,0,,Q8835
+malaga,Málaga,,ispanya,3,0,,Q8857
+espanyol,Espanyol,,ispanya,3,0,,Q8780
+alaves,Alavés,,ispanya,3,0,,Q223620
+deportivo,Deportivo La Coruña,deportivo,ispanya,3,0,,Q8760
+granada,Granada,,ispanya,3,0,,Q8812
+levante,Levante,,ispanya,3,0,,Q8823
+cadiz,Cádiz,,ispanya,3,0,,Q460448
+leganes,Leganés,,ispanya,3,0,,Q856119
+rayo-vallecano,Rayo Vallecano,,ispanya,3,0,,Q10300
+inter,Inter,inter milan|internazionale,italya,1,0,https://upload.wikimedia.org/wikipedia/commons/0/05/FC_Internazionale_Milano_2021.svg,Q631
+ac-milan,AC Milan,milan,italya,1,0,https://upload.wikimedia.org/wikipedia/commons/d/d0/Logo_of_AC_Milan.svg,Q1543
+juventus,Juventus,juve,italya,1,0,https://tmssl.akamaized.net//images/wappen/head/506.png?lm=1626441487,Q1422
+roma,Roma,as roma,italya,2,0,https://upload.wikimedia.org/wikipedia/en/f/f7/AS_Roma_logo_%282017%29.svg,Q2739
+napoli,Napoli,,italya,2,0,https://tmssl.akamaized.net//images/wappen/head/6195.png?lm=1753167643,Q2641
+lazio,Lazio,,italya,2,0,https://tmssl.akamaized.net//images/wappen/head/398.png?lm=1601537785,Q2609
+atalanta,Atalanta,,italya,2,0,https://upload.wikimedia.org/wikipedia/en/6/66/AtalantaBC.svg,Q1886
+fiorentina,Fiorentina,,italya,2,0,https://tmssl.akamaized.net//images/wappen/head/430.png?lm=1722844765,Q2052
+torino,Torino,,italya,3,0,,Q2768
+bologna,Bologna,,italya,3,0,,Q1893
+genoa,Genoa,,italya,3,0,,Q2074
+parma,Parma,,italya,3,0,,Q2693
+sampdoria,Sampdoria,,italya,3,0,,Q1457
+cagliari,Cagliari,,italya,3,0,,Q1900
+empoli,Empoli,,italya,3,0,,Q6703
+udinese,Udinese,,italya,3,0,,Q2798
+sassuolo,Sassuolo,,italya,3,0,,Q8603
+venezia,Venezia,,italya,3,0,,Q501245
+como,Como,,italya,3,0,,Q1120838
+hellas-verona,Hellas Verona,verona,italya,3,0,,Q8639
+reggina,Reggina,,italya,3,0,,Q8476
+palermo,Palermo,,italya,3,0,,Q2674
+bari,Bari,,italya,3,0,,Q6641
+vicenza,Vicenza,,italya,3,0,,Q8643
+bayern,Bayern Münih,bayen munih|bayern|fc bayern,almanya,1,0,https://upload.wikimedia.org/wikipedia/commons/1/1b/FC_Bayern_M%C3%BCnchen_logo_%282017%29.svg,Q15789
+dortmund,Borussia Dortmund,bvb|dortmund,almanya,1,0,https://upload.wikimedia.org/wikipedia/commons/6/67/Borussia_Dortmund_logo.svg,Q41420
+leverkusen,Bayer Leverkusen,leverkusen,almanya,2,0,https://upload.wikimedia.org/wikipedia/en/5/59/Bayer_04_Leverkusen_logo.svg,Q104761
+rb-leipzig,RB Leipzig,leipzig,almanya,2,0,https://upload.wikimedia.org/wikipedia/en/0/04/RB_Leipzig_2014_logo.svg,Q702455
+stuttgart,Stuttgart,,almanya,2,0,https://upload.wikimedia.org/wikipedia/commons/e/eb/VfB_Stuttgart_1893_Logo.svg,Q4512
+frankfurt,Eintracht Frankfurt,frankfurt,almanya,2,0,https://tmssl.akamaized.net//images/wappen/head/24.png?lm=1700074979,Q38245
+wolfsburg,Wolfsburg,,almanya,2,0,https://upload.wikimedia.org/wikipedia/commons/c/ce/VfL_Wolfsburg_Logo.svg,Q101859
+schalke,Schalke 04,schalke|schealke,almanya,2,0,https://upload.wikimedia.org/wikipedia/commons/6/6d/FC_Schalke_04_Logo.svg,Q32494
+werder-bremen,Werder Bremen,bremen,almanya,2,0,,Q51976
+gladbach,Mönchengladbach,borussia monchengladbach|gladbach,almanya,3,0,,Q101959
+freiburg,Freiburg,,almanya,3,0,,Q106394
+union-berlin,Union Berlin,,almanya,3,0,,Q141971
+koln,Köln,,almanya,3,0,,Q104770
+hoffenheim,Hoffenheim,,almanya,3,0,,Q22707
+hamburg,Hamburg,hsv,almanya,3,0,,Q51974
+mainz,Mainz,,almanya,3,0,,Q105254
+hannover,Hannover,,almanya,3,0,,Q33748
+augsburg,Augsburg,,almanya,3,0,,Q15755
+1860-munich,1860 Münih,1860 munich,almanya,3,0,,Q131603
+bochum,Bochum,,almanya,3,0,,Q105861
+hertha,Hertha Berlin,,almanya,3,0,,Q102720
+st-pauli,St. Pauli,,almanya,3,0,,Q6463
+fortuna-dusseldorf,Fortuna Düsseldorf,,almanya,3,0,,Q151747
+karlsruher,Karlsruher,,almanya,3,0,,Q105853
+psg,PSG,paris|paris saint-germain,fransa,1,0,https://upload.wikimedia.org/wikipedia/en/a/a7/Paris_Saint-Germain_F.C..svg,Q483020
+marseille,Marseille,marsilla|om,fransa,2,0,https://tmssl.akamaized.net//images/wappen/head/244.png?lm=1775675175,Q132885
+lyon,Lyon,olympique lyon,fransa,2,0,https://tmssl.akamaized.net//images/wappen/head/1041.png?lm=1656668172,Q704
+monaco,Monaco,,fransa,2,0,https://tmssl.akamaized.net//images/wappen/head/162.png?lm=1654781919,Q180305
+lille,Lille,,fransa,2,0,https://tmssl.akamaized.net//images/wappen/head/1082.png?lm=1529521041,Q19516
+rennes,Rennes,,fransa,3,0,,Q19509
+nice,Nice,,fransa,3,0,,Q185163
+lens,Lens,,fransa,3,0,,Q191843
+bordeaux,Bordeaux,,fransa,3,0,,Q172476
+toulouse,Toulouse,,fransa,3,0,,Q19518
+strasbourg,Strasbourg,,fransa,3,0,,Q126334
+nantes,Nantes,,fransa,3,0,,Q192071
+angers,Angers,,fransa,3,0,,Q845137
+clermont,Clermont,,fransa,3,0,,Q870182
+metz,Metz,,fransa,3,0,,Q221525
+saint-etienne,Saint-Étienne,,fransa,3,0,,Q19521
+amiens,Amiens,,fransa,3,0,,Q866884
+bastia,Bastia,,fransa,3,0,,Q208399
+le-havre,Le Havre,,fransa,3,0,,Q328658
+troyes,Troyes,,fransa,3,0,,Q501693
+guingamp,Guingamp,,fransa,3,0,,Q459148
+dijon,Dijon,,fransa,3,0,,Q503317
+le-mans,Le Mans,,fransa,3,0,,Q210864
+lorient,Lorient,,fransa,3,0,,Q48911
+sochaux,Sochaux,,fransa,3,0,,Q19512
+valenciennes,Valenciennes,,fransa,3,0,,Q212269
+ajax,Ajax,,hollanda,2,0,https://tmssl.akamaized.net//images/wappen/head/610.png?lm=1750408025,Q81888
+psv,PSV,psv eindhoven,hollanda,2,0,,Q11938
+feyenoord,Feyenoord,feyenord,hollanda,2,0,https://upload.wikimedia.org/wikipedia/en/e/e3/Feyenoord_logo.svg,Q134241
+az,AZ Alkmaar,az,hollanda,3,0,,Q191264
+twente,Twente,,hollanda,3,0,,Q19603
+heerenveen,Heerenveen,,hollanda,3,0,,Q200321
+nec,NEC Nijmegen,,hollanda,3,0,,Q318348
+sparta-rotterdam,Sparta Rotterdam,,hollanda,3,0,,Q209895
+vitesse,Vitesse,,hollanda,3,0,,Q219233
+groningen,Groningen,,hollanda,3,0,,Q24711
+porto,Porto,fc porto,portekiz,2,0,https://upload.wikimedia.org/wikipedia/en/f/f1/FC_Porto.svg,Q128446
+benfica,Benfica,,portekiz,2,0,https://upload.wikimedia.org/wikipedia/en/a/a2/SL_Benfica_logo.svg,Q131499
+sporting,Sporting CP,sporting|sporting lizbon,portekiz,1,0,https://tmssl.akamaized.net//images/wappen/head/336.png?lm=1782916828,Q75729
+braga,Braga,,portekiz,3,0,,Q75684
+vitoria-guimaraes,Vitória Guimarães,,portekiz,3,0,,Q223450
+gil-vicente,Gil Vicente,,portekiz,3,0,,Q926438
+famalicao,Famalicão,,portekiz,3,0,,Q1387105
+rio-ave,Rio Ave,,portekiz,3,0,,Q622432
+boavista,Boavista,,portekiz,3,0,,Q219703
+feirense,Feirense,,portekiz,3,0,,Q671042
+club-brugge,Club Brugge,brugge,belçika,3,0,,Q190916
+anderlecht,Anderlecht,,belçika,3,0,,Q187528
+genk,Genk,,belçika,3,0,,Q216032
+standard-liege,Standard Liège,,belçika,3,0,,Q190561
+union-sg,Union SG,union saint-gilloise,belçika,3,0,,Q196160
+antwerp,Antwerp,,belçika,3,0,,Q732002
+charleroi,Charleroi,,belçika,3,0,,Q19585
+celtic,Celtic,,iskoçya,2,0,,Q19593
+rangers,Rangers,,iskoçya,2,0,,Q19597
+dundee-united,Dundee United,,iskoçya,3,0,,Q192873
+shakhtar,Shakhtar Donetsk,,ukrayna,3,0,,Q172969
+dynamo-kyiv,Dinamo Kiev,dynamo kyiv,ukrayna,3,0,,Q179075
+dinamo-zagreb,Dinamo Zagreb,,hırvatistan,3,0,,Q172803
+osijek,Osijek,,hırvatistan,3,0,,Q738876
+olympiacos,Olympiakos,olympiacos,yunanistan,3,0,,Q19628
+panathinaikos,Panathinaikos,,yunanistan,3,0,,Q4122219
+paok,PAOK,,yunanistan,3,0,,Q204888
+aek,AEK Atina,aek,yunanistan,3,0,,Q201584
+omonia,Omonia,,kıbrıs,3,0,,Q240783
+salzburg,Salzburg,red bull salzburg,avusturya,3,0,,Q994811
+rapid-wien,Rapid Wien,,avusturya,3,0,,Q131215
+austria-wien,Austria Wien,,avusturya,3,0,,Q131209
+lask,LASK,,avusturya,3,0,,Q392310
+zenit,Zenit,,rusya,3,0,,Q29108
+cska-moscow,CSKA Moskova,cska moscow,rusya,3,0,,Q176371
+spartak-moscow,Spartak Moskova,spartak moscow,rusya,3,0,,Q29112
+lokomotiv-moscow,Lokomotiv Moskova,lokomotiv moscow,rusya,3,0,,Q29115
+dynamo-moscow,Dinamo Moskova,dynamo moscow,rusya,3,0,,Q17497
+anzhi,Anzhi,,rusya,3,0,,Q19353
+basel,Basel,,isviçre,3,0,,Q189671
+partizan,Partizan,,sırbistan,3,0,,Q188656
+copenhagen,Kopenhag,copenhagen|fc kopenhagen,danimarka,3,0,,Q188430
+nordsjaelland,Nordsjælland,nordsjaelland,danimarka,3,0,,Q210025
+midtjylland,Midtjylland,midtylland,danimarka,3,0,,Q618520
+bodo-glimt,Bodø/Glimt,bodo/glimt,norveç,3,0,,Q478167
+rosenborg,Rosenborg,,norveç,3,0,,Q186785
+molde,Molde,,norveç,3,0,,Q208552
+lyn,Lyn,,norveç,3,0,,Q737937
+sparta-prague,Sparta Prag,sparta prague,çekya,3,0,,Q193481
+kosice,Košice,,slovakya,3,0,,Q693909
+zeljeznicar,Željezničar,,bosna hersek,3,0,,Q219929
+qarabag,Karabağ,qarabag,azerbaycan,3,0,,Q723476
+hapoel-beer-sheva,Hapoel Beer Sheva,,israil,3,0,,Q986529
+inter-miami,Inter Miami,,abd,3,0,,Q16844931
+la-galaxy,LA Galaxy,,abd,3,0,,Q204357
+lafc,LAFC,,abd,3,0,,Q18380286
+boca-juniors,Boca Juniors,boca,arjantin,3,0,,Q170703
+river-plate,River Plate,river,arjantin,3,0,,Q15799
+tigre,Tigre,,arjantin,3,0,,Q80886
+belgrano,Belgrano,,arjantin,3,0,,Q59962
+flamengo,Flamengo,,brezilya,3,0,,Q17479
+palmeiras,Palmeiras,,brezilya,3,0,,Q80964
+sao-paulo,São Paulo,,brezilya,3,0,,Q38568
+santos,Santos,,brezilya,3,0,,Q80955
+corinthians,Corinthians,,brezilya,3,0,,Q35933
+atletico-mineiro,Atlético Mineiro,,brezilya,3,0,,Q270995
+atletico-paranaense,Athletico Paranaense,atletico paranaense,brezilya,3,0,,Q506832
+bahia,Bahia,,brezilya,3,0,,Q198032
+cruzeiro,Cruzeiro,,brezilya,3,0,,Q188277
+gremio,Grêmio,,brezilya,3,0,,Q221695
+vasco,Vasco da Gama,,brezilya,3,0,,Q5014111
+fluminense,Fluminense,,brezilya,3,0,,Q80987
+atletico-nacional,Atlético Nacional,,kolombiya,3,0,,Q332605
+danubio,Danubio,,uruguay,3,0,,Q584316
+defensor,Defensor,,uruguay,3,0,,Q844238
+al-nassr,Al Nassr,,suudi arabistan,3,0,,Q482764
+al-hilal,Al Hilal,,suudi arabistan,3,0,,Q73965
+al-ittihad,Al Ittihad,,suudi arabistan,3,0,,Q309480
+al-ahli,Al Ahli,,suudi arabistan,3,0,,Q44441
+al-shabab,Al Shabab,,suudi arabistan,3,0,,Q2636005
+al-fayha,Al Fayha,,suudi arabistan,3,0,,Q20081435
+al-tai,Al Tai,,suudi arabistan,3,0,,Q2470164
+al-qadsiah,Al Qadsiah,,suudi arabistan,3,0,,Q286191
+al-sadd,Al Sadd,,katar,3,0,,Q283545
+al-duhail,Al Duhail,al-duhail,katar,3,0,,Q1056948
+al-jazira,Al Jazira,el cezire,bae,3,0,,Q429630
+vissel-kobe,Vissel Kobe,,japonya,3,0,,Q844271
+kawasaki-frontale,Kawasaki Frontale,,japonya,3,0,,Q874016
+shanghai-port,Shanghai Port,,çin,3,0,,Q564216
+hebei,Hebei China Fortune,,çin,3,0,,Q402038
+jiangsu-suning,Jiangsu Suning,,çin,3,0,,Q925648

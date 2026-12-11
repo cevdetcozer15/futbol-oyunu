@@ -222,11 +222,18 @@ async function main() {
 
     // ---- 2) kulüp başına oyuncular ----
     log('\n[2/4] Kulüplerin oyuncuları çekiliyor');
-    const teamByQid = new Map(teamsT.rows.filter(t => t.wikidata).map(t => [t.wikidata, t]));
+    // Aynı Wikidata kaydına birden fazla takım bağlı olabilir (ör. Ankaraspor/Osmanlıspor). "yok" yazılan takımlar atlanır.
+    const teamByQid = new Map();
+    for (const t of teamsT.rows) {
+        if (!/^Q\d+$/.test(t.wikidata || '')) continue;
+        if (!teamByQid.has(t.wikidata)) teamByQid.set(t.wikidata, []);
+        teamByQid.get(t.wikidata).push(t);
+    }
     const cand = new Map(); // qid -> {qid,name,links,teams:Set}
     let i = 0;
-    for (const [qid, team] of teamByQid) {
+    for (const [qid, teamList] of teamByQid) {
         i++;
+        const team = teamList[0];
         const rows = await sparql(`SELECT ?p ?pLabel ?links ?birth WHERE {
             ?p p:P54 ?st . ?st ps:P54 wd:${qid} . ?st wikibase:rank ?rank .
             FILTER(?rank != wikibase:DeprecatedRank)
@@ -244,9 +251,10 @@ async function main() {
             const name = val(r, 'pLabel');
             if (!name || /^Q\d+$/.test(name)) continue;
             if (!cand.has(pq)) cand.set(pq, { qid: pq, name, links: Number(val(r, 'links')), teams: new Set() });
-            cand.get(pq).teams.add(team.id); n++;
+            for (const t of teamList) cand.get(pq).teams.add(t.id);
+            n++;
         }
-        log(`  (${i}/${teamByQid.size}) ${team.name}: ${n} oyuncu`);
+        log(`  (${i}/${teamByQid.size}) ${teamList.map(t => t.name).join(' / ')}: ${n} oyuncu`);
     }
 
     // ---- 3) birleştirme ----
@@ -255,40 +263,56 @@ async function main() {
     const memOf = new Map(playersT.rows.map(p => [p.id, new Set()]));
     for (const m of memT.rows) if (memOf.has(m.player_id)) memOf.get(m.player_id).add(m.team_id);
     const byQid = new Map(playersT.rows.filter(p => p.wikidata).map(p => [p.wikidata, p]));
-    const byName = new Map();
+    const PARTICLES = new Set(['de', 'da', 'do', 'dos', 'das', 'van', 'von', 'der', 'den', 'di', 'del', 'la', 'le', 'el', 'al', 'jr', 'junior']);
+    const toks = n => cleanText(n).split(' ').filter(w => w && !PARTICLES.has(w));
+    const byToken = new Map();
     for (const p of playersT.rows) {
-        for (const k of [cleanText(p.name), ...(p.aliases || '').split('|').map(cleanText)]) {
-            if (!k || k.length < 4) continue;
-            if (!byName.has(k)) byName.set(k, []);
-            byName.get(k).push(p);
+        for (const k of new Set([...toks(p.name), ...(p.aliases || '').split('|').flatMap(toks)])) {
+            if (k.length < 3) continue;
+            if (!byToken.has(k)) byToken.set(k, []);
+            byToken.get(k).push(p);
         }
     }
-    const lastTok = n => cleanText(n).split(' ').filter(Boolean).pop() || '';
-    const byLast = new Map();
-    for (const p of playersT.rows) { const k = lastTok(p.name); if (!byLast.has(k)) byLast.set(k, []); byLast.get(k).push(p); }
     const usedIds = new Set(playersT.rows.map(p => p.id));
     const toAdd = [];
 
+    // Eşleştirme: önce Wikidata kimliği, sonra isim + ortak takım sayısına göre en iyi eşleşme.
+    // Aynı isimli iki farklı futbolcu varsa, bizdeki oyuncuyla en çok ortak takımı olan seçilir.
+    const assigned = new Map(); // cand qid -> player row
+    const taken = new Set();
+    for (const c of cand.values()) { const p = byQid.get(c.qid); if (p) { assigned.set(c.qid, p); taken.add(p.id); } }
+    const scored = [];
     for (const c of cand.values()) {
-        let p = byQid.get(c.qid);
-        if (!p) {
-            const options = byName.get(cleanText(c.name)) || [];
-            // isim aynıysa en az bir ortak takım şartı (aynı isimli iki farklı oyuncuyu karıştırmamak için)
-            p = options.find(o => !o.wikidata && ([...memOf.get(o.id)].some(t => c.teams.has(t)) || memOf.get(o.id).size === 0));
-            // isim farklı yazılmışsa: aynı soyad + en az iki ortak takım (tek takımlıysa o takım)
-            if (!p) p = (byLast.get(lastTok(c.name)) || []).find(o => {
-                if (o.wikidata) return false;
-                const mine = memOf.get(o.id), shared = [...mine].filter(t => c.teams.has(t)).length;
-                return mine.size > 0 && shared >= Math.min(2, mine.size);
-            });
-            if (p) { p.wikidata = c.qid; byQid.set(c.qid, p); }
+        if (assigned.has(c.qid)) continue;
+        const ct = toks(c.name), cClean = cleanText(c.name);
+        const options = new Set(ct.flatMap(t => byToken.get(t) || []));
+        for (const p of options) {
+            if (p.wikidata || taken.has(p.id)) continue;
+            const mine = memOf.get(p.id);
+            const shared = [...mine].filter(t => c.teams.has(t)).length;
+            const pt = toks(p.name);
+            const exact = cleanText(p.name) === cClean || (p.aliases || '').split('|').some(a => cleanText(a) === cClean);
+            const subset = pt.length > 0 && (pt.every(t => ct.includes(t)) || ct.every(t => pt.includes(t)));
+            const lastEq = pt.length > 0 && ct.length > 0 && pt[pt.length - 1] === ct[ct.length - 1];
+            const ok = exact ? (shared >= 1 || mine.size === 0)
+                : ((subset || lastEq) && mine.size > 0 && shared >= Math.min(2, mine.size));
+            if (ok) scored.push({ score: shared * 10 + (exact ? 5 : 0) + (subset ? 2 : 0), c, p });
         }
+    }
+    scored.sort((a, b) => b.score - a.score);
+    for (const { c, p } of scored) {
+        if (assigned.has(c.qid) || taken.has(p.id)) continue;
+        assigned.set(c.qid, p); taken.add(p.id); p.wikidata = c.qid;
+    }
+
+    for (const c of cand.values()) {
+        const p = assigned.get(c.qid);
         if (p) {
             const have = memOf.get(p.id);
             const add = [...c.teams].filter(t => !have.has(t));
             for (const t of add) { memT.rows.push({ player_id: p.id, team_id: t, source: 'wikidata' }); have.add(t); }
             if (add.length) report.added.push({ name: p.name, teams: add });
-            const missing = [...have].filter(t => !c.teams.has(t) && teamInfo.get(t) && teamInfo.get(t).wikidata);
+            const missing = [...have].filter(t => !c.teams.has(t) && teamInfo.get(t) && /^Q\d+$/.test(teamInfo.get(t).wikidata || ''));
             if (missing.length) report.notOnWikidata.push({ name: p.name, teams: missing });
             continue;
         }
