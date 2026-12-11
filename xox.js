@@ -210,8 +210,11 @@ module.exports = function attachXox(io, DATA) {
             if (!matched) {
                 const usedMatch = DATA.matchAnswer(cell.answers.filter(id => room.used.has(id)), text);
                 const why = usedMatch ? `${usedMatch.name} bu oyunda zaten kullanıldı` : `"${text}" yanlış`;
+                // Yanlış cevapta sıra geçmez, süre de sıfırlanmaz: oyuncu süre bitene kadar denemeye devam eder
                 socket.emit('xox:wrong');
-                startTurn(room, 1 - idx, `${name}: ${where} için ${why}. Sıra geçti.`);
+                socket.emit('xox:toast', `${why.charAt(0).toUpperCase() + why.slice(1)}, tekrar dene.`);
+                room.message = `${name}: ${where} için ${why}.`;
+                broadcast(room);
                 return;
             }
             cell.owner = idx; cell.player = matched.name;

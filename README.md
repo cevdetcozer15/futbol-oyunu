@@ -32,7 +32,8 @@ Ayarlar `update-data.js` başındaki `CFG` bölümünde (ör. yeni oyuncu için 
 Giriş ekranında **XOX** kutusu `xox.html` sayfasını açar. İki kişilik, oda kodu ile oynanır.
 - Mod: **Takım × Takım** ya da **Takım × Ülke** (satırlar takım, sütunlar uyruk).
 - Sırası gelen bir kare seçer ve iki tarafa da uyan bir futbolcu yazar. Doğruysa kare onun olur
-  (1. oyuncu yeşil/X, 2. oyuncu kırmızı/O), yanlışsa sıra rakibe geçer. Hamle süresi 30 sn.
+  (1. oyuncu yeşil/X, 2. oyuncu kırmızı/O). Yanlış cevapta sıra geçmez; oyuncu 30 sn'lik süresi bitene
+  kadar istediği kadar deneyebilir. Sıra yalnızca süre dolunca ya da pas geçilince rakibe geçer.
 - Bir futbolcu aynı oyunda yalnızca bir kez kullanılabilir.
 - Yatay, dikey ya da çapraz 3 kare alan kazanır. Tablo dolarsa berabere. Pas sınırı yoktur; oyuncular istediğinde "Oyunu Bitir" ile teklif eder, rakip kabul ederse oyun berabere biter.
 - Tablolar elit/büyük takımlardan, her karede en az 2 doğru cevap olacak şekilde üretilir (`xox.js`).
