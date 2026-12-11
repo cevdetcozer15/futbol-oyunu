@@ -8335,3 +8335,23 @@ teams.csv içinde bu satırların `wikidata` sütununa Q kodunu elle yazabilirsi
 - Mateus Galiano da Costa
 - Gelson Dala
 
+
+## Elle silinen hatalı kayıtlar
+
+- alejandro-grimaldo: barcelona
+- antony: real-sociedad
+- arda-guler: genclerbirligi
+- cengiz-under: hoffenheim
+- derrick-kohn: bayern
+- fabio-cannavaro: al-ahli
+- fikayo-tomori: newcastle
+- florian-wirtz: koln
+- holger-badstuber: fenerbahce
+- jadon-sancho: manchester-city
+- jamie-gittens: manchester-city
+- julian-draxler: al-ahli
+- mike-maignan: psg
+- moussa-sow: al-ahli
+- quinten-timber: ajax
+- romeo-lavia: anderlecht
+- warren-zaire-emery: manchester-united
