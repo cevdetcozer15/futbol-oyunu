@@ -3,12 +3,14 @@ const http = require('http');
 const path = require('path');
 const fs = require('fs');
 const { Server } = require('socket.io');
-const { loadData } = require('./lib/game-data');
+// Hem klasörlü (lib/, public/) hem düz (her şey kökte) yapıda çalışır
+const { loadData } = require(fs.existsSync(path.join(__dirname, 'lib', 'game-data.js')) ? './lib/game-data' : './game-data');
+const PUBLIC_DIR = fs.existsSync(path.join(__dirname, 'public', 'index.html')) ? path.join(__dirname, 'public') : __dirname;
 
 const app = express();
 const server = http.createServer(app);
 const io = new Server(server);
-app.use(express.static(path.join(__dirname, 'public')));
+app.use(express.static(PUBLIC_DIR));
 
 // ---------- veri ----------
 const DATA = loadData();

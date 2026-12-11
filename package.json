@@ -5,7 +5,8 @@
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "check-data": "node scripts/check-data.js"
+    "check-data": "node check-data.js",
+    "update-data": "node update-data.js"
   },
   "engines": { "node": ">=18" },
   "dependencies": {

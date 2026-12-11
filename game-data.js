@@ -65,7 +65,15 @@ const splitList = s => (s ? s.split('|').map(x => cleanText(x)).filter(Boolean) 
 const NAME_PARTICLES = new Set(['de', 'da', 'do', 'dos', 'das', 'van', 'von', 'der', 'den', 'di', 'del', 'la', 'le', 'el', 'al', 'jr', 'junior']);
 
 // ---------- yükleme ----------
-function loadData(dir = path.join(__dirname, '..', 'data')) {
+// CSV'lerin yerini bul: data/ klasörü (klasörlü yapı) ya da dosyanın yanı (düz yapı)
+function findDataDir() {
+    for (const d of [path.join(__dirname, '..', 'data'), path.join(__dirname, 'data'), __dirname, process.cwd()]) {
+        if (fs.existsSync(path.join(d, 'teams.csv'))) return d;
+    }
+    throw new Error('teams.csv bulunamadı. CSV dosyaları server.js ile aynı yerde ya da data/ klasöründe olmalı.');
+}
+
+function loadData(dir = findDataDir()) {
     const read = f => parseCSV(fs.readFileSync(path.join(dir, f), 'utf8'));
     const errors = [];
 
@@ -295,4 +303,4 @@ class GameData {
     }
 }
 
-module.exports = { loadData, cleanText, similarity, parseCSV };
+module.exports = { loadData, findDataDir, cleanText, similarity, parseCSV };

@@ -1,6 +1,10 @@
-// Veri dosyalarını kontrol eder: npm run check-data
+// Veri dosyalarını kontrol eder: npm run check-data  (ya da: node check-data.js)
 // Bilinmeyen takım/oyuncu/ülke, tekrar eden id ve çakışan aliasları listeler.
-const { loadData } = require('../lib/game-data');
+const fs = require('fs');
+const path = require('path');
+const libCandidates = ['../lib/game-data.js', '../game-data.js', './lib/game-data.js', './game-data.js'];
+const libPath = libCandidates.map(c => path.join(__dirname, c)).find(p => fs.existsSync(p));
+const { loadData } = require(libPath);
 const d = loadData();
 const s = d.stats();
 console.log(`Oyuncu: ${s.players}  Takım: ${s.teams}  Oyuncu-takım bağı: ${s.memberships}`);
