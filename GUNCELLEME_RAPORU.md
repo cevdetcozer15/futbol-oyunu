@@ -1,0 +1,8337 @@
+# Veri güncelleme raporu (2026-12-11)
+
+- Oyuncu: **8521**, takım: **282**, oyuncu-takım bağı: **33408**
+- Yeni oyuncu: **7545**
+- Mevcut oyunculara eklenen takım: **1128** (580 oyuncu)
+- Bu çalıştırmada kimliği bulunan takım: **0**, bulunamayan: **1**
+- Soru havuzları: easy 153, medium 649, hard 3421, very_hard 12884, superlig 943, country 2568
+- Süre: 868 sn
+
+## Wikidata kimliği bulunamayan takımlar
+teams.csv içinde bu satırların `wikidata` sütununa Q kodunu elle yazabilirsiniz.
+
+- Karşıyaka (`karsiyaka`)
+
+## Yeni oyuncular
+
+- Jem Karacan (türkiye): galatasaray, bursaspor, bournemouth, reading
+- Volkan Arslan (türkiye): galatasaray, antalyaspor, adanaspor, ankaragucu, ankaraspor, osmanlispor, gaziantepspor, eyupspor, kocaelispor, hannover
+- Suat Usta (türkiye): galatasaray, konyaspor, antalyaspor, rizespor
+- Yekta Kurtuluş (türkiye): galatasaray, kasimpasa, antalyaspor, sivasspor, izmirspor
+- Murat Erdoğan (türkiye): galatasaray, kasimpasa, sivasspor, ankaragucu, ankaraspor, osmanlispor, gaziantepspor, manisaspor, istanbulspor, erzurumspor, mersin-idmanyurdu
+- Mustafa Yücedağ (türkiye): galatasaray, fenerbahce, gaziantepspor, ajax
+- Christian Corrêa Dionisio (brezilya): galatasaray, psg, bordeaux, palmeiras, sao-paulo, corinthians, gremio
+- Raşit Çetiner (türkiye): galatasaray, fenerbahce, goztepe, kocaelispor, istanbulspor
+- Sinan Gümüş (almanya): galatasaray, genoa, stuttgart
+- Sébastien Pérez (fransa): galatasaray, blackburn, marseille, saint-etienne, bastia
+- Jersson González (kolombiya): galatasaray, river-plate
+- Guillermo Burdisso (arjantin): galatasaray, boca-juniors
+- Umut Gündoğan (belçika): galatasaray, adana-demirspor, genclerbirligi, bucaspor
+- Gustavo Victoria (kolombiya): galatasaray, rizespor, gaziantepspor
+- Uğur Akdemir (türkiye): galatasaray, konyaspor, rizespor, sivasspor, adana-demirspor, gaziantep-fk, balikesirspor
+- Yusuf Altıntaş (türkiye): galatasaray, kocaelispor
+- Felipe Jorge Loureiro (brezilya): galatasaray, flamengo, palmeiras, atletico-mineiro, vasco, fluminense, al-sadd
+- Cihat Arslan (türkiye): galatasaray, basaksehir, kasimpasa, kayserispor, eskisehirspor, gaziantepspor, kocaelispor, zeytinburnuspor
+- Stevica Kuzmanovski (kuzey makedonya): galatasaray, antalyaspor, eskisehirspor, kocaelispor, partizan
+- Bülent Akın (belçika): galatasaray, genclerbirligi, istanbulspor, yeni-malatyaspor, bolton
+- İlyas Kahraman (türkiye): galatasaray, basaksehir, antalyaspor, adanaspor, bursaspor, gaziantepspor, eyupspor
+- Lionel Carole (fransa): galatasaray, sevilla, nantes, troyes, benfica
+- Mersad Kovačević (yugoslavya): galatasaray, besiktas, goztepe
+- Mustafa Kocabey (türkiye): galatasaray, konyaspor, kayserispor, kayseri-erciyesspor, samsunspor, manisaspor, kocaelispor, balikesirspor, zeytinburnuspor
+- Martin Linnes (norveç): galatasaray, molde
+- Mehmet Polat (türkiye): galatasaray, rizespor, samsunspor, genclerbirligi, gaziantepspor, gaziantep-fk, karabukspor, bucaspor, mersin-idmanyurdu
+- Ufuk Talay (avustralya): galatasaray, antalyaspor, bursaspor, gaziantepspor, karabukspor, mersin-idmanyurdu
+- Altan Aksoy (türkiye): galatasaray, konyaspor, goztepe, rizespor, adanaspor, eyupspor, kocaelispor, istanbulspor, mersin-idmanyurdu
+- Fevzi Elmas (türkiye): galatasaray, antalyaspor, adana-demirspor
+- Flávio Conceição (brezilya): galatasaray, real-madrid, deportivo, dortmund, panathinaikos, palmeiras
+- Mülâyim Erdem (türkiye): galatasaray, basaksehir, gaziantep-fk
+- Emiliano Insúa (arjantin): galatasaray, liverpool, atletico-madrid, rayo-vallecano, stuttgart, sporting, la-galaxy, boca-juniors
+- Fırat Kocaoğlu (türkiye): galatasaray, kasimpasa, rizespor, adanaspor
+- Mert Korkmaz (türkiye): galatasaray, basaksehir, gaziantepspor, kocaelispor
+- Kubilay Türkyılmaz (isviçre): galatasaray, bologna
+- Nordin Amrabat (fas): galatasaray, kayserispor, hull-city, watford, malaga, leganes, psv, aek, al-nassr
+- Ahmed Barusso (gana): galatasaray, roma, torino, genoa
+- Ahmet Görkem Görk (türkiye): galatasaray, konyaspor, rizespor, sivasspor, adanaspor, ankaraspor, osmanlispor, eyupspor
+- Mustafa Sarp (türkiye): galatasaray, basaksehir, kayseri-erciyesspor, ankaraspor, osmanlispor, samsunspor, bursaspor, manisaspor, karabukspor, mersin-idmanyurdu
+- Radu Niculescu (romanya): galatasaray, ankaragucu
+- Erhan Şentürk (türkiye): galatasaray, rizespor, gaziantep-fk
+- Frank Berghuis (hollanda): galatasaray, psv
+- Mohamed Sarr (senegal): galatasaray, ac-milan, atalanta, genk, standard-liege
+- Emre Güngör (türkiye): galatasaray, antalyaspor, ankaragucu, eskisehirspor, gaziantepspor, karabukspor
+- Emre Güral (türkiye): galatasaray, trabzonspor, eskisehirspor, bucaspor
+- Serdar Eylik (türkiye): galatasaray, kayseri-erciyesspor, ankaraspor, osmanlispor, samsunspor
+- Emre Aşık (türkiye): galatasaray, fenerbahce, besiktas, ankaraspor, osmanlispor, istanbulspor, balikesirspor
+- Emmanuel Culio (arjantin): galatasaray, mersin-idmanyurdu, mallorca, deportivo
+- Erdal Keser (türkiye): galatasaray, dortmund
+- Mbo Mpenza (belçika): galatasaray, sporting, anderlecht, standard-liege
+- Alparslan Erdem (almanya): galatasaray, basaksehir, kayserispor, genclerbirligi, bucaspor
+- Ceyhun Eriş (türkiye): galatasaray, fenerbahce, trabzonspor, konyaspor, goztepe, rizespor, sivasspor, ankaragucu, samsunspor, genclerbirligi, siirtspor
+- Haim Revivo (israil): galatasaray, fenerbahce, celta-vigo
+- Anıl Dilaver (türkiye): galatasaray, samsunspor, bucaspor
+- Murat Akça (almanya): galatasaray, sivasspor, adana-demirspor, karabukspor
+- Yiğit Gökoğlan (türkiye): galatasaray, kayseri-erciyesspor, gaziantepspor, akhisarspor, manisaspor, balikesirspor
+- Andrés Fleurquin (uruguay): galatasaray, cadiz, rennes, defensor
+- Tanju Çolak (türkiye): galatasaray, fenerbahce, samsunspor, istanbulspor
+- Dean Saunders (galler): galatasaray, liverpool, aston-villa, brighton, nottingham-forest, sheffield-united, derby, swansea, cardiff, benfica
+- Reinhard Stumpf (almanya): galatasaray, koln, hannover, karlsruher
+- José Rodríguez Martínez (ispanya): galatasaray, real-madrid, deportivo
+- Cafercan Aksu (türkiye): galatasaray, basaksehir, rizespor, gaziantep-fk
+- Kerem İnan (türkiye): galatasaray, rizespor, samsunspor, mersin-idmanyurdu
+- Florin Bratu (romanya): galatasaray, nantes, valenciennes
+- Klodian Duro (arnavutluk): galatasaray, rizespor, samsunspor, omonia, lask
+- Carlos Alberto de Oliveira (brezilya): galatasaray, kocaelispor, sao-paulo, corinthians, atletico-paranaense, gremio
+- Sinan Bolat (türkiye): galatasaray, kayserispor, porto, club-brugge, genk, standard-liege, antwerp
+- Serkan Çalık (almanya): galatasaray, kayseri-erciyesspor, samsunspor, genclerbirligi, yeni-malatyaspor
+- Ceyhun Gülselam (türkiye): galatasaray, trabzonspor, kayserispor, hannover
+- Serdar Özkan (türkiye): galatasaray, besiktas, antalyaspor, sivasspor, ankaragucu, samsunspor, eskisehirspor, istanbulspor
+- Uğur Tütüneker (türkiye): galatasaray, bayern
+- César Prates (brezilya): galatasaray, real-madrid, sporting, corinthians, atletico-mineiro, vasco
+- Cihan Can (türkiye): galatasaray, gaziantep-fk, mersin-idmanyurdu, siirtspor
+- Ferdi Elmas (türkiye): galatasaray, rizespor, ankaraspor, osmanlispor, gaziantep-fk, karabukspor
+- Róbinson Zapata (kolombiya): galatasaray, belgrano
+- Musa Çağıran (türkiye): galatasaray, konyaspor, goztepe, ankaraspor, osmanlispor, bursaspor, karabukspor
+- Fatih Akyel (türkiye): galatasaray, fenerbahce, trabzonspor, kasimpasa, ankaragucu, genclerbirligi, kocaelispor, mallorca, bochum, paok
+- Anıl Karaer (türkiye): galatasaray, rizespor, kayseri-erciyesspor, adanaspor, ankaragucu, eskisehirspor, manisaspor, karabukspor, mersin-idmanyurdu
+- Erman Kılıç (türkiye): galatasaray, basaksehir, antalyaspor, goztepe, sivasspor, eskisehirspor
+- Berkant Göktan (türkiye): galatasaray, besiktas, bayern, gladbach, 1860-munich
+- Torsten Gütschow (almanya): galatasaray, hannover
+- Volkan Yaman (almanya): galatasaray, kasimpasa, antalyaspor, eskisehirspor
+- Endogan Adili (türkiye): galatasaray, basel
+- Ahmet Yıldırım (türkiye): galatasaray, fenerbahce, besiktas, adanaspor, ankaragucu, ankaraspor, osmanlispor, samsunspor, istanbulspor, izmirspor
+- Bogdan Stancu (romanya): galatasaray, bursaspor, genclerbirligi, eyupspor
+- Engin Verel (türkiye): galatasaray, fenerbahce, hertha, lille, anderlecht
+- Falko Götz (almanya): galatasaray, leverkusen, koln, hertha
+- Rüdiger Abramczik (almanya): galatasaray, dortmund, schalke
+- Hasan Kabze (türkiye): galatasaray, konyaspor, sivasspor, akhisarspor, bucaspor
+- Adrian Knup (isviçre): galatasaray, stuttgart, karlsruher, basel
+- Hakan Yakın (isviçre): galatasaray, stuttgart, psg, basel
+- Kolbeinn Sigþórsson (izlanda): galatasaray, nantes, ajax, az
+- Kevin Großkreutz (almanya): galatasaray, dortmund, stuttgart
+- Vedat İnceefe (türkiye): galatasaray, manisaspor, istanbulspor, karabukspor
+- Bruno Quadros (brezilya): galatasaray, istanbulspor, flamengo, cruzeiro
+- Omar Elabdellaoui (norveç): galatasaray, manchester-city, hull-city, feyenoord, olympiacos, bodo-glimt
+- Lucas Neill (avustralya): galatasaray, west-ham, everton, blackburn, watford, al-jazira
+- Eren Derdiyok (isviçre): galatasaray, kasimpasa, goztepe, ankaragucu, leverkusen, hoffenheim, basel
+- Richard Kingson (gana): galatasaray, antalyaspor, goztepe, ankaraspor, osmanlispor, balikesirspor, birmingham, wigan
+- Morgan De Sanctis (italya): galatasaray, sevilla, juventus, roma, napoli, udinese, monaco
+- Frank de Boer (hollanda): galatasaray, barcelona, ajax, rangers
+- Brad Friedel (abd): galatasaray, liverpool, tottenham, aston-villa, newcastle, blackburn
+- Dániel Tőzsér (macaristan): galatasaray, watford, qpr, genoa, parma, genk, aek
+- Gökhan Zan (türkiye): galatasaray, besiktas, gaziantepspor
+- Mehmet Batdal (türkiye): galatasaray, basaksehir, konyaspor, karabukspor, bucaspor
+- Çağlar Birinci (türkiye): galatasaray, trabzonspor, kayserispor, akhisarspor, istanbulspor
+- Çetin Güngör (türkiye): galatasaray, rizespor, adanaspor, gaziantepspor
+- Barry Venison (ingiltere): galatasaray, liverpool, newcastle, southampton, sunderland
+- Yūto Nagatomo (japonya): galatasaray, inter, marseille
+- Ömer Erdoğan (almanya): galatasaray, bursaspor, erzurumspor, st-pauli
+- Cris (brezilya): galatasaray, leverkusen, lyon, corinthians, cruzeiro, gremio, vasco
+- Özgür Öcal (türkiye): galatasaray, kasimpasa, adana-demirspor, adanaspor, ankaragucu, alanyaspor, eskisehirspor, gaziantep-fk
+- Özgürcan Özcan (türkiye): galatasaray, rizespor, kayserispor, adana-demirspor, adanaspor, gaziantepspor, akhisarspor
+- Fernando Meira (portekiz): galatasaray, stuttgart, benfica, vitoria-guimaraes, zenit
+- Junichi Inamoto (japonya): galatasaray, arsenal, fulham, west-brom, cardiff, frankfurt, rennes, kawasaki-frontale
+- Marek Heinz (çekya): galatasaray, gladbach, hamburg, nantes, saint-etienne
+- Jô (brezilya): galatasaray, manchester-city, everton, cska-moscow, corinthians, atletico-mineiro, jiangsu-suning
+- Saša Ilić (sırbistan): galatasaray, celta-vigo, salzburg, partizan
+- Abdullah Ercan (türkiye): galatasaray, fenerbahce, trabzonspor, istanbulspor
+- Furkan Özçal (türkiye): galatasaray, kayserispor, karabukspor
+- Gabriel Tamaș (romanya): galatasaray, watford, west-brom, cardiff, celta-vigo, spartak-moscow
+- Shabani Nonda (demokratik kongo cumhuriyeti): galatasaray, blackburn, roma, monaco, rennes
+- İbrahim Yavuz (türkiye): galatasaray, kayserispor, kayseri-erciyesspor, adanaspor, ankaragucu
+- İlyas Tüfekçi (türkiye): galatasaray, fenerbahce, zeytinburnuspor, stuttgart, schalke
+- İrfan Başaran (türkiye): galatasaray, adana-demirspor, yeni-malatyaspor, bucaspor
+- Cihan Haspolatlı (türkiye): galatasaray, basaksehir, konyaspor, ankaragucu, bursaspor, kocaelispor
+- Ulrich van Gobbel (hollanda): galatasaray, southampton, feyenoord
+- Yalçın Ayhan (türkiye): galatasaray, basaksehir, kasimpasa, antalyaspor, kayseri-erciyesspor, gaziantepspor, manisaspor, istanbulspor
+- Aykut Erçetin (almanya): galatasaray, rizespor, stuttgart
+- Gintaras Staučė (litvanya): galatasaray, spartak-moscow
+- Roman Kosecki (polonya): galatasaray, atletico-madrid, osasuna, nantes
+- Aydın Yılmaz (türkiye): galatasaray, basaksehir, kasimpasa, eskisehirspor, manisaspor
+- Berk Neziroğluları (türkiye): galatasaray, sivasspor, adanaspor, manisaspor
+- Cenk İşler (türkiye): galatasaray, kasimpasa, konyaspor, antalyaspor, kayseri-erciyesspor, adanaspor, ankaragucu, samsunspor, manisaspor, istanbulspor, bucaspor
+- Tarık Çamdal (almanya): galatasaray, eskisehirspor, 1860-munich
+- Erhan Önal (türkiye): galatasaray, fenerbahce, bayern, standard-liege
+- Bilal Kısa (türkiye): galatasaray, fenerbahce, ankaragucu, ankaraspor, osmanlispor, akhisarspor, karabukspor, izmirspor
+- Hamza Hamzaoğlu (türkiye): galatasaray, konyaspor, alanyaspor, bursaspor, istanbulspor, izmirspor, siirtspor
+- Mehmet Güven (türkiye): galatasaray, konyaspor, ankaraspor, osmanlispor, eskisehirspor, manisaspor
+- Orkun Uşak (türkiye): galatasaray, basaksehir, konyaspor, antalyaspor, kayseri-erciyesspor, adana-demirspor, ankaragucu, manisaspor, karabukspor, mersin-idmanyurdu
+- Dominic Iorfa (nijerya): galatasaray, qpr, antwerp
+- Ovidiu Petre (romanya): galatasaray, al-nassr
+- Orhan Ak (türkiye): galatasaray, basaksehir, antalyaspor, ankaraspor, osmanlispor, kocaelispor, bucaspor
+- Ali Lukunku (fransa): galatasaray, monaco, lille, standard-liege
+- Ali Turan (türkiye): galatasaray, konyaspor, antalyaspor, kayserispor, kayseri-erciyesspor
+- Serkan Aykut (türkiye): galatasaray, samsunspor
+- Cem Sultan (türkiye): galatasaray, kayserispor, manisaspor, mersin-idmanyurdu
+- Cenk Ahmet Alkılıç (türkiye): galatasaray, basaksehir, rizespor, kayseri-erciyesspor
+- Cenk Gönen (türkiye): galatasaray, besiktas
+- Efecan Karaca (türkiye): galatasaray, adana-demirspor, adanaspor, gaziantep-fk
+- Selçuk Yula (türkiye): galatasaray, fenerbahce
+- Uğur Demirok (türkiye): galatasaray, trabzonspor, ankaraspor, osmanlispor, gaziantepspor, akhisarspor, istanbulspor
+- Ismaël Bouzid (fransa): galatasaray, ankaragucu, union-berlin, metz, troyes
+- Murat Akyüz (türkiye): galatasaray, kayseri-erciyesspor, adana-demirspor, ankaraspor, osmanlispor, samsunspor
+- Mike Marsh (ingiltere): galatasaray, liverpool, west-ham, coventry
+- Emrah Eren (türkiye): galatasaray, trabzonspor, konyaspor, rizespor, adanaspor, gaziantepspor, akhisarspor, kocaelispor, istanbulspor
+- Suat Kaya (türkiye): galatasaray, konyaspor
+- Tolunay Kafkas (türkiye): galatasaray, trabzonspor, konyaspor, kecioerengucu, bursaspor, erzurumspor, lask
+- Veysel Sarı (türkiye): galatasaray, fenerbahce, kasimpasa, eskisehirspor
+- Yaser Yıldız (türkiye): galatasaray, besiktas, adanaspor, manisaspor, pendikspor, mersin-idmanyurdu
+- Saffet Sancaklı (türkiye): galatasaray, fenerbahce, besiktas, konyaspor, eskisehirspor, kocaelispor
+- Tolga Seyhan (türkiye): galatasaray, trabzonspor, gaziantepspor, kocaelispor, shakhtar
+- Serkan Kurtuluş (türkiye): galatasaray, goztepe, kayserispor, bursaspor, genclerbirligi
+- Xhevat Prekazi (türkiye): galatasaray, partizan
+- Tamer Tuna (türkiye): galatasaray, besiktas, trabzonspor, samsunspor, bursaspor, gaziantepspor, istanbulspor
+- Salih Dursun (türkiye): galatasaray, trabzonspor, kayserispor
+- Alioum Saidou (kamerun): galatasaray, kayserispor, sivasspor, istanbulspor, nantes
+- Gökhan Öztürk (türkiye): galatasaray, rizespor, gaziantepspor
+- Mehmet Aksu (türkiye): galatasaray, besiktas, antalyaspor, adanaspor, eyupspor, istanbulspor
+- Marcelo Saracchi (uruguay): galatasaray, rb-leipzig, danubio
+- Carlos Cuesta (kolombiya): galatasaray, genk, vasco, atletico-nacional
+- Ufuk Ceylan (türkiye): galatasaray, basaksehir, manisaspor
+- Ferhat Öztorun (türkiye): galatasaray, trabzonspor, basaksehir, manisaspor
+- Uğur Uçar (türkiye): galatasaray, basaksehir, kayserispor, ankaragucu, karabukspor
+- Robert Špehar (hırvatistan): galatasaray, hellas-verona, monaco, sporting, club-brugge, standard-liege, osijek, omonia
+- Jimmy Durmaz (isveç): galatasaray, karagumruk, genclerbirligi, toulouse, olympiacos
+- Mertan Caner Öztürk (türkiye): galatasaray, manisaspor
+- Uğur Erdoğan (türkiye): galatasaray, gaziantep-fk, istanbulspor, yeni-malatyaspor
+- Zafer Şakar (türkiye): galatasaray, samsunspor, gaziantep-fk, manisaspor
+- Przemysław Frankowski (polonya): galatasaray, rennes, lens
+- Oğuzhan Kayar (türkiye): galatasaray, gaziantep-fk, manisaspor
+- Kemal Yıldırım (türkiye): galatasaray, adana-demirspor, ankaragucu, genclerbirligi, zeytinburnuspor
+- Emre Can Coşkun (türkiye): galatasaray, alanyaspor
+- Oğulcan Çağlayan (türkiye): galatasaray, kayserispor, kayseri-erciyesspor, gaziantepspor
+- Alperen Uysal (türkiye): galatasaray, gaziantepspor
+- İsmail Çipe (türkiye): galatasaray, karagumruk
+- Zijad Švrakić (bosna hersek): galatasaray, adana-demirspor, ankaragucu
+- Hakan Canbazoğlu (türkiye): galatasaray, basaksehir, sivasspor, ankaraspor, osmanlispor
+- Fahrettin Durak (türkiye): galatasaray, bursaspor
+- Horace Armitage (ingiltere): galatasaray, fenerbahce
+- Lucas Ontivero (arjantin): galatasaray, gaziantepspor, real-madrid
+- Sadık Çiftpınar (türkiye): galatasaray, yeni-malatyaspor
+- Berk İsmail Ünsal (türkiye): galatasaray, antalyaspor
+- Galip Güzel (türkiye): galatasaray, karagumruk, ankaraspor, osmanlispor, alanyaspor
+- Okan Derici (almanya): galatasaray, konyaspor
+- Hayrettin Demirbaş (türkiye): galatasaray, zeytinburnuspor
+- Cédric Carrasso (fransa): galatasaray, crystal-palace, marseille, bordeaux, toulouse, guingamp
+- Abel Xavier (portekiz): galatasaray, liverpool, everton, middlesbrough, roma, bari, hannover, psv, benfica, la-galaxy
+- Iulian Filipescu (romanya): galatasaray, real-betis
+- Pavel Horváth (çekya): galatasaray, sporting, sparta-prague, vissel-kobe
+- Koray Günter (almanya): galatasaray, goztepe, karagumruk, genoa, sampdoria, hellas-verona, dortmund
+- Iasmin Latovlevici (romanya): galatasaray, bursaspor, genclerbirligi, karabukspor
+- Leo Franco (arjantin): galatasaray, atletico-madrid, mallorca
+- Valentine Ozornwafor (nijerya): galatasaray, sochaux, charleroi
+- El Chadaille Bitshiabu (fransa): galatasaray, rb-leipzig, psg
+- Deniz Gül (isveç): galatasaray, porto
+- Juan Pablo Pino (kolombiya): galatasaray, mersin-idmanyurdu, monaco, bastia, charleroi, olympiacos, al-nassr
+- Erhan Albayrak (almanya): fenerbahce, konyaspor, rizespor, ankaragucu, ankaraspor, osmanlispor, gaziantepspor, kocaelispor, werder-bremen
+- Robert Enke (almanya): fenerbahce, barcelona, gladbach, hannover, benfica
+- Murat Yakin (isviçre): fenerbahce, stuttgart, basel
+- Josico (ispanya): fenerbahce, villarreal
+- Zafer Biryol (türkiye): fenerbahce, besiktas, konyaspor, goztepe, rizespor, bursaspor, mersin-idmanyurdu
+- Zafer Çevik (türkiye): fenerbahce, kayseri-erciyesspor, adana-demirspor, bucaspor
+- Ilgar Gurbanov (azerbaycan): fenerbahce, sivasspor, mersin-idmanyurdu, qarabag
+- Özgür Çek (türkiye): fenerbahce, ankaragucu, ankaraspor, osmanlispor, alanyaspor, eskisehirspor
+- Mahmut Hanefi Erdoğdu (türkiye): fenerbahce, sivasspor, gaziantepspor
+- Fahri Tatan (türkiye): fenerbahce, besiktas, konyaspor, rizespor, adanaspor, eskisehirspor
+- Simon Kjær (danimarka): fenerbahce, sevilla, ac-milan, roma, atalanta, palermo, wolfsburg, lille, midtjylland
+- Volkan Demirel (türkiye): fenerbahce
+- Mathias Jørgensen (danimarka): fenerbahce, brentford, fortuna-dusseldorf, psv, anderlecht, copenhagen, la-galaxy
+- Ertuğrul Sağlam (türkiye): fenerbahce, besiktas, samsunspor, gaziantepspor
+- Vladimir Beschastnykh (rusya): fenerbahce, werder-bremen, spartak-moscow, dynamo-moscow
+- Éder Aleixo (brezilya): fenerbahce, palmeiras, santos, atletico-mineiro, atletico-paranaense, cruzeiro, gremio
+- Erdem Özgenç (türkiye): fenerbahce, bursaspor, karabukspor
+- Serhii Rebrov (ukrayna): fenerbahce, tottenham, west-ham, shakhtar, dynamo-kyiv
+- Önder Turacı (belçika): fenerbahce, antalyaspor, goztepe, kayserispor, standard-liege
+- Özcan Kızıltan (türkiye): fenerbahce, mersin-idmanyurdu
+- Özkan Koçtürk (almanya): fenerbahce, leverkusen
+- Abdülkadir Kayalı (türkiye): fenerbahce, basaksehir, ankaragucu, gaziantepspor
+- Samuel Holmén (isveç): fenerbahce, basaksehir, konyaspor, bursaspor
+- Hakan Bayraktar (belçika): fenerbahce, sivasspor, samsunspor, gaziantepspor, mersin-idmanyurdu
+- Viorel Moldovan (romanya): fenerbahce, coventry, nantes
+- Emil Kostadinov (bulgaristan): fenerbahce, deportivo, bayern, mainz, porto
+- Mamadou Niang Babacar Ndiaye (senegal): fenerbahce, besiktas, marseille, strasbourg, metz, troyes, al-sadd
+- İlhan Eker (türkiye): fenerbahce, kasimpasa, kayserispor, genclerbirligi, balikesirspor
+- İlhan Parlak (türkiye): fenerbahce, kayserispor, kayseri-erciyesspor, ankaragucu, ankaraspor, osmanlispor, gaziantepspor, karabukspor
+- İlker Yağcıoğlu (türkiye): fenerbahce, kocaelispor, istanbulspor
+- İskender Alın (türkiye): fenerbahce, basaksehir, gaziantep-fk, yeni-malatyaspor, bucaspor
+- İsmail Güldüren (türkiye): fenerbahce, konyaspor, ankaraspor, osmanlispor, bursaspor, genclerbirligi
+- Milan Rapaić (hırvatistan): fenerbahce, standard-liege
+- Serkan Kırıntılı (türkiye): fenerbahce, konyaspor, rizespor, adanaspor, ankaragucu
+- Murat Hacıoğlu (türkiye): fenerbahce, konyaspor, rizespor, ankaragucu, ankaraspor, osmanlispor, bursaspor, kocaelispor
+- Tümer Metin (türkiye): fenerbahce, besiktas, samsunspor
+- Engin İpekoğlu (türkiye): fenerbahce, besiktas
+- Recep Niyaz (türkiye): fenerbahce, samsunspor, bucaspor
+- Reinaldo Vicente Simão (brezilya): fenerbahce, ankaragucu, corinthians
+- Fabiano Lima Rodrigues (brezilya): fenerbahce, celta-vigo, genoa, reggina, vicenza, palmeiras, sao-paulo, atletico-paranaense
+- Serkan Özsoy (türkiye): fenerbahce, trabzonspor, adana-demirspor, gaziantepspor, manisaspor
+- Zoran Mirković (yugoslavya): fenerbahce, juventus, atalanta, partizan
+- Džoni Novak (slovenya): fenerbahce, le-havre, olympiacos, partizan
+- Taha Yalçıner (türkiye): fenerbahce, adana-demirspor, samsunspor
+- Ivaylo Petkov (bulgaristan): fenerbahce, ankaragucu, istanbulspor
+- Uğur Boral (türkiye): fenerbahce, besiktas, ankaraspor, osmanlispor, samsunspor, genclerbirligi, kocaelispor
+- Ümit Birol (türkiye): fenerbahce, antalyaspor, adana-demirspor, adanaspor, samsunspor, eskisehirspor, kocaelispor
+- Abdoulaye Ba (senegal): fenerbahce, alanyaspor, deportivo, rayo-vallecano, 1860-munich, porto, vitoria-guimaraes
+- Nikola Lazetić (yugoslavya): fenerbahce, lazio, torino, genoa, como
+- Ivan Vyshnevskyi (ukrayna): fenerbahce, spartak-moscow
+- Gérson Caçapa (brezilya): fenerbahce, istanbulspor, bari, palmeiras, atletico-paranaense
+- Henrik Nielsen (danimarka): fenerbahce, lille, aek
+- Sabin Ilie (romanya): fenerbahce, kocaelispor, valencia, jiangsu-suning
+- Turan Sofuoğlu (türkiye): fenerbahce, bursaspor
+- Sérgio Ricardo Messias Neves (brezilya): fenerbahce, corinthians, vasco, al-hilal, al-ittihad, al-ahli, al-sadd
+- Beykan Şimşek (türkiye): fenerbahce, sivasspor, adana-demirspor, karabukspor
+- Erten Ersu (türkiye): fenerbahce, gaziantepspor
+- Fabiano Ribeiro de Freitas (brezilya): fenerbahce, porto, sao-paulo
+- Gustavo Henrique (brezilya): fenerbahce, flamengo, santos, corinthians
+- Luís Neto (portekiz): fenerbahce, sporting, zenit
+- Recep Biler (türkiye): fenerbahce, gaziantepspor, manisaspor, balikesirspor
+- Alpay Özalan (türkiye): fenerbahce, besiktas, aston-villa, koln
+- Orhan Şam (türkiye): fenerbahce, kasimpasa, genclerbirligi
+- Furkan Aydın (türkiye): fenerbahce, eyupspor
+- Washington Stecanela Cerqueira (brezilya): fenerbahce, sao-paulo, atletico-paranaense, gremio, fluminense
+- Dalian Atkinson (ingiltere): fenerbahce, manchester-city, aston-villa, real-sociedad, metz, al-ittihad
+- Deivid de Souza (brezilya): fenerbahce, bordeaux, sporting, flamengo, santos, corinthians, cruzeiro
+- Serkan Balcı (türkiye): fenerbahce, trabzonspor, antalyaspor, genclerbirligi, mersin-idmanyurdu
+- Alper Balaban (almanya): fenerbahce, eskisehirspor, kocaelispor, bucaspor
+- Edu Dracena (brezilya): fenerbahce, olympiacos, palmeiras, santos, corinthians, cruzeiro
+- Erol Bulut (türkiye): fenerbahce, trabzonspor, adanaspor, bursaspor, frankfurt, 1860-munich, olympiacos
+- Frank Pingel (danimarka): fenerbahce, bursaspor, newcastle, 1860-munich, lille
+- Mustafa Doğan (almanya): fenerbahce, besiktas, koln
+- Miroslav Stević (yugoslavya): fenerbahce, dortmund, 1860-munich, bochum, partizan
+- Ali Bilgin (almanya): fenerbahce, kasimpasa, antalyaspor, goztepe, kayserispor
+- Kemalettin Şentürk (türkiye): fenerbahce, antalyaspor, rizespor, ankaragucu, genclerbirligi
+- John Moshoeu (güney afrika): fenerbahce, bursaspor, genclerbirligi, kocaelispor
+- Gökçek Vederson (brezilya): fenerbahce, antalyaspor, ankaraspor, osmanlispor, bursaspor, mersin-idmanyurdu, vasco
+- Atilla Koca (türkiye): fenerbahce, rizespor, kayseri-erciyesspor, sivasspor, adanaspor, eskisehirspor
+- Fábio Bilica (brezilya): fenerbahce, sivasspor, venezia, palermo, koln, flamengo, santos, bahia, gremio
+- Murat Şahin (türkiye): fenerbahce, besiktas, kasimpasa, konyaspor, rizespor, adanaspor, gaziantepspor, eyupspor
+- Diego Reyes (meksika): fenerbahce, real-sociedad, espanyol, leganes, porto
+- Jes Høgh (danimarka): fenerbahce, chelsea
+- Yaw Preko (gana): fenerbahce, gaziantepspor, anderlecht
+- Tayfun Korkut (almanya): fenerbahce, besiktas, genclerbirligi, real-sociedad, espanyol
+- Kerim Zengin (türkiye): fenerbahce, basaksehir, antalyaspor, sivasspor, genclerbirligi, gaziantepspor, akhisarspor, karabukspor, mersin-idmanyurdu
+- Kemal Aslan (türkiye): fenerbahce, rizespor, adanaspor, bursaspor, gaziantepspor, gaziantep-fk, kocaelispor
+- Issiar Dia (fransa): fenerbahce, amiens, al-duhail
+- Claudio Maldonado (brezilya): fenerbahce, flamengo, sao-paulo, santos, corinthians, cruzeiro
+- Dimas Teixeira (portekiz): fenerbahce, juventus, marseille, benfica, sporting, vitoria-guimaraes, standard-liege
+- Uche Okechukwu (nijerya): fenerbahce, istanbulspor
+- Gökhan Ünal (türkiye): fenerbahce, trabzonspor, basaksehir, kayserispor, ankaraspor, osmanlispor, genclerbirligi, karabukspor, balikesirspor
+- Serdar Özbayraktar (türkiye): fenerbahce, goztepe, genclerbirligi, eskisehirspor, gaziantepspor, gaziantep-fk
+- Miroslav Tanjga (sırbistan): fenerbahce, mainz, hertha
+- Feyyaz Uçar (türkiye): fenerbahce, besiktas, antalyaspor
+- Aykut Yiğit (türkiye): fenerbahce, eskisehirspor, balikesirspor
+- Aykut Kocaman (türkiye): fenerbahce, istanbulspor
+- Bahtiyar Yorulmaz (türkiye): fenerbahce, bursaspor, eskisehirspor
+- Berkay Can Değirmencioğlu (türkiye): fenerbahce, kayserispor, ankaraspor, osmanlispor, bursaspor
+- Cem Karaca (türkiye): fenerbahce, konyaspor, kayserispor, sivasspor, istanbulspor, st-pauli
+- Fadil Vokrri (yugoslavya): fenerbahce, partizan
+- Ertuğrul Taşkıran (türkiye): fenerbahce, kayserispor, sivasspor, samsunspor
+- Lazar Marković (sırbistan): fenerbahce, trabzonspor, gaziantep-fk, liverpool, fulham, hull-city, benfica, sporting, anderlecht, partizan
+- Mateus Paraná (brezilya): fenerbahce, ankaraspor, osmanlispor, bursaspor, fluminense
+- Gökay Iravul (türkiye): fenerbahce, adana-demirspor, alanyaspor, gaziantep-fk, manisaspor
+- Bülent Uygun (türkiye): fenerbahce, trabzonspor, goztepe, sivasspor, kocaelispor
+- Can Arat (türkiye): fenerbahce, basaksehir, antalyaspor, sivasspor
+- Cristian Baroni (brezilya): fenerbahce, flamengo, corinthians, atletico-paranaense
+- Samuel Johnson (gana): fenerbahce, kayserispor, gaziantepspor, anderlecht
+- Gökhan Emreciksin (türkiye): fenerbahce, konyaspor, goztepe, kayserispor, ankaragucu, manisaspor
+- Efe İnanç (türkiye): fenerbahce, basaksehir, adana-demirspor, izmirspor
+- Metin Diyadin (türkiye): fenerbahce, goztepe, kayserispor, genclerbirligi
+- Erhan Altın (türkiye): fenerbahce, goztepe, kocaelispor
+- Ogün Temizkanoğlu (türkiye): fenerbahce, trabzonspor, konyaspor
+- Stanimir Stoilov (bulgaristan): fenerbahce, vitoria-guimaraes
+- Yasin Çakmak (türkiye): fenerbahce, rizespor, sivasspor
+- Gürhan Gürsoy (türkiye): fenerbahce, antalyaspor, goztepe, sivasspor, adanaspor
+- Oğuz Çetin (türkiye): fenerbahce, adanaspor, istanbulspor
+- Onur Tuncer (türkiye): fenerbahce, antalyaspor, sivasspor, adana-demirspor, gaziantep-fk, istanbulspor, yeni-malatyaspor, bucaspor
+- Halil Zeybek (türkiye): fenerbahce, goztepe, rizespor, bursaspor, erzurumspor, yeni-malatyaspor
+- Harun Tekin (türkiye): fenerbahce, bursaspor, kocaelispor
+- Souleymane Oularé (gine): fenerbahce, stoke, genk
+- Miško Mirković (yugoslavya): fenerbahce, kocaelispor
+- Serdar Kulbilge (türkiye): fenerbahce, kayserispor, adana-demirspor, ankaragucu, bursaspor, genclerbirligi, gaziantepspor, kocaelispor
+- Yusuf Şimşek (türkiye): fenerbahce, besiktas, kayseri-erciyesspor, ankaraspor, osmanlispor, bursaspor, gaziantepspor
+- Oğuz Dağlaroğlu (türkiye): fenerbahce, sivasspor, adana-demirspor, gaziantepspor, akhisarspor, istanbulspor
+- Faruk Yiğit (türkiye): fenerbahce, kocaelispor
+- Brian Steen Nielsen (danimarka): fenerbahce
+- Steven Caulker (ingiltere): fenerbahce, karagumruk, kecioerengucu, alanyaspor, gaziantep-fk, liverpool, tottenham, southampton, wigan, swansea, cardiff, qpr
+- Roman Neustädter (rusya): fenerbahce, schalke, gladbach, mainz, dynamo-moscow
+- Oleksandr Karavayev (ukrayna): fenerbahce, shakhtar, dynamo-kyiv
+- Yusuf Akçiçek (türkiye): fenerbahce, al-hilal
+- Sidiki Cherif (gine): fenerbahce, coventry, angers
+- Ognjen Mimović (sırbistan): fenerbahce, zenit
+- José Fernando Viana de Santana (brezilya): fenerbahce, bursaspor, flamengo, palmeiras, atletico-paranaense, bahia
+- Max Meyer (almanya): fenerbahce, crystal-palace, schalke, koln, midtjylland
+- Mecnur Çolak (türkiye): fenerbahce, adana-demirspor
+- Tarık Daşgün (türkiye): fenerbahce, ankaragucu, genclerbirligi, kocaelispor, karabukspor
+- Uğur Arslan Kuru (türkiye): fenerbahce, balikesirspor
+- İsmail Kartal (türkiye): fenerbahce, adanaspor, gaziantepspor
+- Şenol Çorlu (türkiye): fenerbahce, antalyaspor
+- Vincent Janssen (hollanda): fenerbahce, tottenham
+- Hakan Çinemre (türkiye): fenerbahce, adana-demirspor, gaziantepspor, bucaspor
+- Diego Carlos (brezilya): fenerbahce, aston-villa, sevilla, parma, como, nantes, sao-paulo
+- İbrahim Serdar Aydın (türkiye): fenerbahce, bursaspor, karabukspor
+- Lincoln Henrique (brezilya): fenerbahce, rizespor, bursaspor, hull-city, gremio
+- Jailson (brezilya): fenerbahce, celta-vigo, lafc, palmeiras, gremio
+- Kim Min-jae (güney kore): fenerbahce, napoli, bayern
+- Tarık Çetin (türkiye): fenerbahce, rizespor, karagumruk
+- Dorgeles Nene (mali): fenerbahce, salzburg
+- Archie Brown (ingiltere): fenerbahce, derby
+- Alexander Milošević (isveç): besiktas, hannover
+- Ramazan Kurşunlu (türkiye): besiktas, rizespor, adana-demirspor, ankaraspor, osmanlispor
+- Serdar Topraktepe (türkiye): besiktas, sivasspor, bursaspor, kocaelispor
+- Mitar Mrkela (yugoslavya): besiktas, twente
+- Fuat Usta (türkiye): besiktas, sparta-rotterdam
+- Dmitri Khlestov (rusya): besiktas, spartak-moscow
+- Denys Boyko (ukrayna): besiktas, malaga, dynamo-kyiv
+- Ronaldo Guiaro (brezilya): besiktas, benfica, santos, atletico-mineiro
+- Marjan Mrmić (hırvatistan): besiktas, charleroi
+- Rob McDonald (ingiltere): besiktas, newcastle, hull-city, psv, groningen, sporting
+- Fatih Sonkaya (türkiye): besiktas, kayseri-erciyesspor, porto
+- Alan Walsh (ingiltere): besiktas, middlesbrough, cardiff
+- Erkut Şentürk (türkiye): besiktas, antalyaspor, eskisehirspor
+- Ramon Motta (brezilya): besiktas, antalyaspor, flamengo, corinthians, vasco
+- Rhodolfo (brezilya): besiktas, flamengo, sao-paulo, atletico-paranaense, gremio
+- Mário Custódio Nazaré (brezilya): besiktas, corinthians, atletico-paranaense, gremio
+- Bülent Ataman (türkiye): besiktas, trabzonspor, goztepe, manisaspor, erzurumspor, karabukspor
+- Ömer Arslan (türkiye): besiktas, antalyaspor
+- Sinan Engin (türkiye): besiktas, adana-demirspor
+- Bayram Bektaş (türkiye): besiktas, trabzonspor, konyaspor, antalyaspor, kocaelispor
+- Ali Günçar (türkiye): besiktas, adanaspor, samsunspor, genclerbirligi
+- Matteo Ferrari (italya): besiktas, everton, inter, roma, genoa, parma, bari
+- Miroslav Karhan (slovakya): besiktas, real-betis, wolfsburg, mainz
+- Thomas Myhre (norveç): besiktas, everton, crystal-palace, sunderland, birmingham, rangers, copenhagen
+- Adem Büyük (türkiye): besiktas, kasimpasa, manisaspor, mersin-idmanyurdu, zeytinburnuspor
+- Rodrigo Tello (şili): besiktas, eskisehirspor, sporting
+- Hasan Türk (türkiye): besiktas, goztepe
+- Juanfran (ispanya): besiktas, valencia, celta-vigo, levante, ajax, aek
+- Daniel Amokachi (nijerya): besiktas, everton, club-brugge
+- Anthony Šerić (hırvatistan): besiktas, karabukspor, lazio, parma, hellas-verona, panathinaikos
+- Vedran Runje (hırvatistan): besiktas, marseille, lens, standard-liege
+- Raimond Aumann (almanya): besiktas, bayern
+- Ronny Johnsen (norveç): besiktas, manchester-united, aston-villa, newcastle, lyn
+- Stefan Kuntz (almanya): besiktas, bochum
+- Erhan Güven (türkiye): besiktas, antalyaspor, kayseri-erciyesspor, sivasspor, ankaragucu, ankaraspor, osmanlispor, genclerbirligi, mersin-idmanyurdu
+- Rıdvan Şimşek (türkiye): besiktas, antalyaspor, gaziantepspor, karabukspor
+- Eduardo Gonçalves de Oliveira (brezilya): besiktas, schalke, mainz, bochum, sao-paulo, hebei
+- Korcan Çelikay (türkiye): besiktas, sivasspor
+- Veysel Cihan (türkiye): besiktas, konyaspor, antalyaspor, genclerbirligi, gaziantepspor
+- Lamine Diatta (senegal): besiktas, newcastle, marseille, lyon, rennes, toulouse, saint-etienne
+- Orhan Kaynak (türkiye): besiktas, trabzonspor, basaksehir, kayseri-erciyesspor, adanaspor, samsunspor, kocaelispor
+- Veli Kavlak (avusturya): besiktas, rapid-wien
+- Dentinho (brezilya): besiktas, shakhtar, corinthians
+- Mattias Asper (isveç): besiktas, real-sociedad
+- Kürşat Duymuş (türkiye): besiktas, trabzonspor, rizespor, kayseri-erciyesspor, ankaraspor, osmanlispor, akhisarspor
+- Christopher Ohen (nijerya): besiktas, leganes
+- Yordan Letchkov (bulgaristan): besiktas, hamburg, marseille
+- Aras Özbiliz (ermenistan): besiktas, rayo-vallecano, ajax, spartak-moscow
+- Muhammed Demirci (türkiye): besiktas, gaziantepspor, gaziantep-fk, istanbulspor
+- Cumali Bişi (türkiye): besiktas, rizespor, adana-demirspor
+- Gökhan Keskin (türkiye): besiktas, istanbulspor
+- Michael Eneramo (nijerya): besiktas, basaksehir, sivasspor, manisaspor, karabukspor, al-shabab
+- Fatih Tekke (türkiye): besiktas, trabzonspor, ankaragucu, gaziantepspor, zenit
+- Oliver Schäfer (almanya): besiktas, freiburg, hannover
+- Rahim Zafer (türkiye): besiktas, adanaspor, genclerbirligi
+- Eyjólfur Sverrisson (izlanda): besiktas, stuttgart, hertha
+- Hakan Arıkan (türkiye): besiktas, trabzonspor, antalyaspor, kayserispor, ankaraspor, osmanlispor, kocaelispor, mersin-idmanyurdu
+- Tanju Kayhan (avusturya): besiktas, eskisehirspor, karabukspor, mersin-idmanyurdu, rapid-wien
+- Mehmet Akgün (almanya): besiktas, kasimpasa, kayseri-erciyesspor, genclerbirligi, dortmund
+- Erkan Kaş (türkiye): besiktas, rizespor, sivasspor, karabukspor
+- Arild Stavrum (norveç): besiktas, mainz, molde
+- Michael Fink (almanya): besiktas, samsunspor, stuttgart, frankfurt, gladbach
+- Ekrem Dağ (avusturya): besiktas, gaziantepspor
+- Zlatko Yankov (bulgaristan): besiktas, sivasspor, adanaspor, genclerbirligi
+- Souleymane Youla (gine): besiktas, genclerbirligi, eskisehirspor, lille, metz, amiens, anderlecht
+- Allan McGregor (iskoçya): besiktas, hull-city, cardiff, rangers
+- Tomáš Zápotočný (çekya): besiktas, bursaspor, udinese, sparta-prague
+- José del Solar (peru): besiktas, valencia, celta-vigo
+- Atilla Birlik (almanya): besiktas, antalyaspor, sivasspor, genclerbirligi, genoa
+- Atınç Nukan (türkiye): besiktas, rb-leipzig
+- Osvaldo Nartallo (arjantin): besiktas, granada
+- Tuna Üzümcü (türkiye): besiktas, antalyaspor, adanaspor, samsunspor, bursaspor, genclerbirligi
+- Baki Mercimek (türkiye): besiktas, ankaragucu, ankaraspor, osmanlispor, genclerbirligi, sunderland
+- Mustafa Özkan (almanya): besiktas, antalyaspor, goztepe, rizespor, ankaragucu, genclerbirligi, kocaelispor, istanbulspor
+- Batuhan Karadeniz (türkiye): besiktas, trabzonspor, sivasspor, eskisehirspor
+- Ersen Martin (almanya): besiktas, trabzonspor, kasimpasa, goztepe, sivasspor, ankaraspor, osmanlispor, genclerbirligi, eyupspor, manisaspor, siirtspor
+- Eser Yağmur (türkiye): besiktas, konyaspor, kayseri-erciyesspor, bursaspor
+- Bora Öztürk (türkiye): besiktas, antalyaspor, goztepe, adanaspor
+- Recep Çetin (türkiye): besiktas, trabzonspor, istanbulspor
+- Daniel Opare (gana): besiktas, real-madrid, augsburg, porto, standard-liege
+- Roman Dąbrowski (polonya): besiktas, antalyaspor, kocaelispor
+- Burak Kaplan (türkiye): besiktas, leverkusen
+- Tomáš Jun (çekya): besiktas, trabzonspor, austria-wien, sparta-prague
+- Can Erdem (türkiye): besiktas, ankaraspor, osmanlispor, kocaelispor, mersin-idmanyurdu, siirtspor
+- Samet Bülbül (türkiye): besiktas, bucaspor
+- Sezer Özmen (türkiye): besiktas, rizespor, samsunspor, alanyaspor, metz
+- Federico Higuaín (arjantin): besiktas, inter-miami, river-plate
+- Fabricio Agosto (ispanya): besiktas, fulham, real-betis, mallorca, deportivo
+- Alexandre da Silva Mariano (brezilya): besiktas, fiorentina, parma, benfica, palmeiras, corinthians, atletico-mineiro, gremio, vasco, al-ittihad
+- Fevzi Tuncay (türkiye): besiktas, samsunspor, gaziantepspor, manisaspor, kocaelispor
+- Erkan Zengin (isveç): besiktas, trabzonspor, eskisehirspor
+- Mehmet Sedef (türkiye): besiktas, konyaspor, antalyaspor, rizespor, adanaspor, genclerbirligi, gaziantepspor
+- Sidnei (brezilya): besiktas, real-betis, espanyol, deportivo, benfica
+- Ali Tandoğan (türkiye): besiktas, antalyaspor, adana-demirspor, bursaspor, genclerbirligi, gaziantep-fk, mersin-idmanyurdu
+- Federico Giunti (italya): besiktas, ac-milan, bologna, parma
+- Sinan Kaloğlu (türkiye): besiktas, antalyaspor, goztepe, kayseri-erciyesspor, bursaspor, manisaspor, karabukspor, mersin-idmanyurdu, bochum, vitesse
+- Gökhan Güleç (türkiye): besiktas, kasimpasa, bursaspor, gaziantepspor
+- Yasin Sülün (türkiye): besiktas, kasimpasa, adana-demirspor, bursaspor, kocaelispor
+- Gökhan Süzen (türkiye): besiktas, basaksehir, sivasspor, gaziantepspor
+- Güvenç Kurtar (türkiye): besiktas, bursaspor, kocaelispor, mersin-idmanyurdu
+- Mehmet Akyüz (türkiye): besiktas, rizespor, genclerbirligi, akhisarspor
+- Júlio Regufe Alves (portekiz): besiktas, atletico-madrid, rio-ave
+- Kenan Özer (türkiye): besiktas, konyaspor, antalyaspor, rizespor, kayseri-erciyesspor, adana-demirspor, akhisarspor, istanbulspor
+- Koray Şanlı (türkiye): besiktas, adanaspor, yeni-malatyaspor
+- Mustafa Aşan (türkiye): besiktas, eskisehirspor, akhisarspor, manisaspor
+- Douglas (brezilya): besiktas, sivasspor, barcelona, benfica, sao-paulo
+- Okan Koç (türkiye): besiktas, konyaspor, adanaspor, ankaragucu, genclerbirligi, manisaspor
+- Antônio Carlos Zago (brezilya): besiktas, roma, palmeiras, sao-paulo, santos, corinthians
+- Ahmed Hassan (mısır): besiktas, genclerbirligi, kocaelispor, anderlecht
+- Roberto Hilbert (almanya): besiktas, leverkusen, stuttgart
+- Sertan Eser (türkiye): besiktas, basaksehir, kasimpasa, konyaspor, adanaspor, bursaspor, genclerbirligi, istanbulspor
+- Mutlu Topçu (türkiye): besiktas, adanaspor
+- Oh Hyeon-gyu (güney kore): besiktas, genk, celtic
+- Fabio Miretti (italya): besiktas, juventus, genoa
+- Jota Silva (portekiz): besiktas, nottingham-forest, vitoria-guimaraes, olympiacos
+- Emirhan İlkhan (türkiye): besiktas, basaksehir, torino, sampdoria
+- Uğur İnceman (türkiye): besiktas, konyaspor, antalyaspor, manisaspor, st-pauli
+- Ricardinho (brezilya): besiktas, middlesbrough, bordeaux, sao-paulo, santos, corinthians, atletico-mineiro, bahia
+- Serdar Kurtuluş (türkiye): besiktas, bursaspor, gaziantepspor
+- Ike Shorunmu (nijerya): besiktas, samsunspor, basel
+- Matías Emilio Delgado (arjantin): besiktas, basel, river-plate, al-jazira
+- Andreas Beck (almanya): besiktas, stuttgart, hoffenheim
+- Ziya Doğan (türkiye): besiktas, ankaragucu, kocaelispor, zeytinburnuspor
+- Zoubeir Baya (tunus): besiktas, freiburg
+- Rodrigo Tabata (katar): besiktas, gaziantepspor, santos, al-sadd
+- Çağdaş Atan (türkiye): besiktas, trabzonspor, gaziantep-fk, akhisarspor, manisaspor, mersin-idmanyurdu, basel
+- Édouard Cissé (fransa): besiktas, west-ham, psg, marseille, monaco, rennes
+- Jermaine Jones (abd): besiktas, blackburn, leverkusen, frankfurt, schalke, la-galaxy
+- Ramazan Özcan (avusturya): besiktas, leverkusen, hoffenheim, salzburg
+- Óscar Córdoba (kolombiya): besiktas, antalyaspor, boca-juniors, atletico-nacional
+- Ömer Şişmanoğlu (türkiye): besiktas, konyaspor, antalyaspor, kayserispor, eskisehirspor, st-pauli
+- Gökhan İnler (isviçre): besiktas, basaksehir, adana-demirspor, leicester, napoli, udinese
+- Bebé (portekiz): besiktas, manchester-united, rayo-vallecano, benfica, vitoria-guimaraes, rio-ave
+- Özgür Özkaya (türkiye): besiktas, konyaspor, karagumruk, zeytinburnuspor
+- Les Ferdinand (ingiltere): besiktas, tottenham, newcastle, west-ham, leicester, brentford, reading, bolton, watford, qpr
+- Alexis Ruano Delgado (ispanya): besiktas, sevilla, valencia, getafe, malaga, alaves, al-ahli
+- Julien Escudé (fransa): besiktas, sevilla, rennes, ajax
+- Gordon Schildenfeld (hırvatistan): besiktas, frankfurt, dinamo-zagreb, panathinaikos, paok, dynamo-moscow
+- Thomas Hengen (almanya): besiktas, dortmund, wolfsburg, karlsruher
+- Volkan Ünlü (almanya): besiktas, trabzonspor, rizespor, sivasspor, schalke
+- Necat Aygün (almanya): besiktas, 1860-munich
+- Sixten Veit (almanya): besiktas, union-berlin, hertha
+- Koray Avcı (türkiye): besiktas, kasimpasa, rizespor, genclerbirligi, manisaspor
+- Aydın Karabulut (türkiye): besiktas, goztepe, sivasspor, ankaragucu, ankaraspor, osmanlispor, bursaspor, genclerbirligi, karabukspor
+- Nathan Redmond (ingiltere): besiktas, southampton, blackburn, birmingham, burnley, norwich
+- Markus Münch (almanya): besiktas, genoa, bayern, leverkusen, gladbach, koln, panathinaikos
+- İbrahim Akın (türkiye): besiktas, basaksehir, sivasspor, gaziantepspor
+- İbrahim Kaş (türkiye): besiktas, bursaspor, gaziantep-fk, kocaelispor, mersin-idmanyurdu, getafe
+- Deniz Yılmaz (almanya): trabzonspor, bursaspor, mainz
+- Dilâver Satılmış (isviçre): trabzonspor, antalyaspor
+- Marko Marin (almanya): trabzonspor, chelsea, sevilla, fiorentina, werder-bremen, gladbach, anderlecht, olympiacos, al-ahli
+- Esteban Alvarado (kosta rika): trabzonspor, az
+- Halil Altıntop (türkiye): trabzonspor, frankfurt, schalke, augsburg
+- Alexander Löbe (almanya): trabzonspor, erzurumspor
+- Zeki Ayvaz (türkiye): trabzonspor, akhisarspor, balikesirspor
+- Zeki Yavru (türkiye): trabzonspor, kayserispor
+- Yakup Bugun (türkiye): trabzonspor, alanyaspor, pendikspor
+- Róbert Vittek (slovakya): trabzonspor, basaksehir, ankaragucu, lille
+- Suk Hyun-jun (güney kore): trabzonspor, troyes, ajax, groningen, porto, al-ahli
+- Marcelinho Paraíba (brezilya): trabzonspor, wolfsburg, hertha, marseille, flamengo, sao-paulo, santos, gremio
+- Maksim Romaschenko (belarus): trabzonspor, bursaspor, gaziantepspor, dynamo-moscow
+- Benik Afobe (ingiltere): trabzonspor, arsenal, wolves, bournemouth, reading, bolton, stoke
+- Sedat Bayrak (türkiye): trabzonspor, sivasspor, ankaragucu, genclerbirligi, erzurumspor
+- Avraam Papadopoulos (yunanistan): trabzonspor, olympiacos
+- Ömer Aysan Barış (türkiye): trabzonspor, ankaraspor, osmanlispor, bursaspor, manisaspor, kocaelispor, mersin-idmanyurdu
+- Ömer Rıza (türkiye): trabzonspor, arsenal, west-ham
+- Özgür Bayer (türkiye): trabzonspor, kayseri-erciyesspor, adanaspor, ankaragucu, ankaraspor, osmanlispor, gaziantepspor, kocaelispor
+- Marek Čech (slovakya): trabzonspor, west-brom, bologna, como, porto, boavista, sparta-prague
+- Paweł Brożek (polonya): trabzonspor, celtic
+- Stéphane Mbia (kamerun): trabzonspor, qpr, sevilla, marseille, rennes, toulouse, hebei
+- Abdul Majeed Waris (gana): trabzonspor, strasbourg, nantes, lorient, valenciennes, porto, spartak-moscow
+- Abdülaziz Solmaz (türkiye): trabzonspor, basaksehir, ankaragucu, samsunspor, eskisehirspor
+- Abdulkadir Özdemir (türkiye): trabzonspor, akhisarspor
+- Abdullah Karmil (türkiye): trabzonspor, adanaspor, ankaraspor, osmanlispor, alanyaspor
+- Ján Ďurica (slovakya): trabzonspor, hannover, lokomotiv-moscow
+- Murat Tosun (almanya): trabzonspor, konyaspor, ankaraspor, osmanlispor, manisaspor
+- Celaleddin Koçak (türkiye): trabzonspor, konyaspor, manisaspor
+- Christopher Samba (kongo): trabzonspor, aston-villa, blackburn, qpr, hertha, panathinaikos, dynamo-moscow, anzhi
+- Ünal Karaman (türkiye): trabzonspor, konyaspor, ankaragucu, gaziantepspor
+- İshak Doğan (almanya): trabzonspor, ankaragucu, eskisehirspor, karabukspor
+- Marc Janko (avusturya): trabzonspor, twente, porto, salzburg, basel, sparta-prague
+- Mehmet Yılmaz (türkiye): trabzonspor, antalyaspor, ankaragucu, ankaraspor, osmanlispor, samsunspor, eskisehirspor, gaziantepspor, akhisarspor
+- Marek Sapara (slovakya): trabzonspor, ankaragucu, ankaraspor, osmanlispor, gaziantepspor, rosenborg, kosice
+- Sol Bamba (fildişi sahili): trabzonspor, leicester, leeds, middlesbrough, cardiff, palermo, psg
+- Tayfun Cora (türkiye): trabzonspor, kayserispor, manisaspor
+- Adem Koçak (türkiye): trabzonspor, sivasspor, ankaragucu, ankaraspor, osmanlispor, bursaspor
+- Ardian Đokaj (karadağ): trabzonspor, ankaraspor, osmanlispor, mallorca, 1860-munich
+- Adnan Güngör (türkiye): trabzonspor, konyaspor, adanaspor, samsunspor
+- Teófilo Gutiérrez (kolombiya): trabzonspor, sporting, river-plate
+- Michael Petkovic (avustralya): trabzonspor, sivasspor, strasbourg
+- Ragıp Başdağ (türkiye): trabzonspor, kayserispor, kayseri-erciyesspor, ankaraspor, osmanlispor, eskisehirspor, bucaspor, mersin-idmanyurdu, balikesirspor
+- Lars Olsen (danimarka): trabzonspor, basel
+- Ondřej Čelůstka (çekya): trabzonspor, antalyaspor, sunderland, palermo
+- Şahin Aygüneş (almanya): trabzonspor, kasimpasa, antalyaspor, karlsruher
+- Serge Akakpo (fransa): trabzonspor, gaziantep-fk
+- Davor Vugrinec (hırvatistan): trabzonspor, atalanta, dinamo-zagreb
+- Vyacheslav Lychkin (rusya): trabzonspor, anzhi
+- Cem Demir (türkiye): trabzonspor, pendikspor
+- Hami Mandıralı (türkiye): trabzonspor, ankaragucu, schalke
+- Oumar Dieng (fransa): trabzonspor, konyaspor, rizespor, sampdoria, psg, lille
+- Daouda Jabi (gine): trabzonspor, kayseri-erciyesspor, lens
+- Metin Aktaş (türkiye): trabzonspor, rizespor, kayserispor, adana-demirspor
+- Emre Toraman (türkiye): trabzonspor, kasimpasa, konyaspor, rizespor, kayseri-erciyesspor, adanaspor, genclerbirligi, eskisehirspor, eyupspor, yeni-malatyaspor
+- Erdinç Yavuz (türkiye): trabzonspor, konyaspor, kayserispor, kayseri-erciyesspor
+- Ergin Keleş (türkiye): trabzonspor, goztepe, adanaspor, ankaragucu, gaziantep-fk, manisaspor, karabukspor, mersin-idmanyurdu
+- Mustapha Yatabaré (mali): trabzonspor, clermont, guingamp
+- Hüseyin Çimşir (türkiye): trabzonspor, antalyaspor, adana-demirspor, bursaspor
+- Alper Uludağ (türkiye): trabzonspor, kayserispor, akhisarspor
+- Gökhan Alsan (türkiye): trabzonspor, karabukspor
+- Güray Vural (türkiye): trabzonspor, akhisarspor
+- Hüsnü Özkara (türkiye): trabzonspor, ankaragucu
+- Kadir Keleş (türkiye): trabzonspor, adana-demirspor, gaziantep-fk, akhisarspor
+- Christian Brüls (belçika): trabzonspor, rennes, nice, standard-liege
+- Paulo Henrique Carneiro Filho (brezilya): trabzonspor, heerenveen, palmeiras, atletico-mineiro
+- Musa Nizam (türkiye): trabzonspor, antalyaspor
+- Mustafa Akbaş (türkiye): trabzonspor, kayserispor
+- Mustafa Keçeli (türkiye): trabzonspor, ankaraspor, osmanlispor, bursaspor, mersin-idmanyurdu
+- Zargo Touré (senegal): trabzonspor, genclerbirligi, le-havre, lorient
+- Essaïd Belkalem (cezayir): trabzonspor, watford, granada, udinese
+- Georgi Nemsadze (gürcistan): trabzonspor, reggina
+- Augustine Ahinful (gana): trabzonspor, ankaragucu, venezia, dortmund, boavista
+- Karel D'Haene (belçika): trabzonspor, manisaspor, antwerp
+- Rune Lange (norveç): trabzonspor, club-brugge
+- Turgut Doğan Şahin (türkiye): trabzonspor, kayserispor, ankaragucu, samsunspor, genclerbirligi, gaziantepspor
+- Yusuf Kurtuluş (türkiye): trabzonspor, konyaspor, kayseri-erciyesspor, adana-demirspor, ankaraspor, osmanlispor
+- Erman Özgür (türkiye): trabzonspor, konyaspor, adana-demirspor, ankaraspor, osmanlispor, gaziantepspor, mersin-idmanyurdu
+- Yuriy Kalitvintsev (ukrayna): trabzonspor, dynamo-kyiv, dynamo-moscow
+- Serhii Husiev (ukrayna): trabzonspor, hapoel-beer-sheva
+- Miodrag Ješić (sırbistan): trabzonspor, partizan
+- Ayman Abdelaziz (mısır): trabzonspor, konyaspor, rizespor, genclerbirligi, kocaelispor
+- Fatih Atik (türkiye): trabzonspor, sivasspor, guingamp
+- Igor Nikolovski (kuzey makedonya): trabzonspor, antwerp
+- Ahmet Şahin (türkiye): trabzonspor, basaksehir, adanaspor, ankaraspor, osmanlispor, samsunspor, kocaelispor, mersin-idmanyurdu, balikesirspor
+- Kévin Constant (fransa): trabzonspor, ac-milan, bologna, genoa, toulouse
+- Sefa Yılmaz (almanya): trabzonspor, kayserispor, wolfsburg
+- Kiki Musampa (hollanda): trabzonspor, manchester-city, atletico-madrid, malaga, bordeaux, ajax, az
+- Milan Stepanov (sırbistan): trabzonspor, bursaspor, mersin-idmanyurdu, malaga, porto, omonia
+- Serdar Gürler (türkiye): trabzonspor, kayseri-erciyesspor, genclerbirligi, sochaux
+- Sezer Badur (almanya): trabzonspor, antalyaspor, sivasspor, gaziantepspor, manisaspor
+- Fabiano Eller (brezilya): trabzonspor, atletico-madrid, flamengo, palmeiras, santos, vasco, fluminense
+- Tony Sylva (senegal): trabzonspor, monaco, lille
+- Mustafa Yumlu (türkiye): trabzonspor, eskisehirspor
+- Barış Ataş (türkiye): trabzonspor, adanaspor, mersin-idmanyurdu
+- Jefferson (brezilya): trabzonspor, konyaspor, cruzeiro
+- Manuel da Costa (portekiz): trabzonspor, basaksehir, sivasspor, west-ham, fiorentina, sampdoria, psv, olympiacos, lokomotiv-moscow, al-ittihad
+- Aykut Akgün (almanya): trabzonspor, rizespor, adana-demirspor, karabukspor, zeytinburnuspor, karlsruher
+- Torric Jebrin (gana): trabzonspor, bucaspor
+- Sercan Kaya (türkiye): trabzonspor, rizespor, bucaspor
+- Emerson da Conceição (brezilya): trabzonspor, lille, rennes, benfica, atletico-mineiro
+- Jajá Coelho (brezilya): trabzonspor, kayserispor, getafe, feyenoord, genk, flamengo
+- Jürgen Groh (almanya): trabzonspor, hamburg
+- Archil Arveladze (gürcistan): trabzonspor, koln
+- Caner Osmanpaşa (türkiye): trabzonspor, kayseri-erciyesspor, akhisarspor
+- Tomáš Hubočan (slovakya): trabzonspor, marseille, omonia, zenit, dynamo-moscow
+- Osman Özköylü (türkiye): trabzonspor, kayserispor, samsunspor, kocaelispor
+- Anıl Taşdemir (türkiye): trabzonspor, goztepe, kayserispor, adana-demirspor, ankaraspor, osmanlispor, samsunspor, akhisarspor
+- Jean-Jacques Missé-Missé (kamerun): trabzonspor, sporting, charleroi, dundee-united
+- Drago Gabrić (hırvatistan): trabzonspor, ankaragucu
+- Douglas Franco Teixeira (hollanda): trabzonspor, twente, dynamo-moscow
+- Lars Fredrik Risp (isveç): trabzonspor, ankaragucu, ankaraspor, osmanlispor, genclerbirligi
+- Alban Bushi (arnavutluk): trabzonspor, adanaspor, istanbulspor
+- Mehmet Çakır (türkiye): trabzonspor, ankaragucu, ankaraspor, osmanlispor, samsunspor, genclerbirligi, karabukspor
+- Barış Memiş (türkiye): trabzonspor, kayseri-erciyesspor
+- Aykut Demir (türkiye): trabzonspor, genclerbirligi
+- Aytaç Kara (türkiye): trabzonspor, eskisehirspor
+- Detlef Müller (almanya): trabzonspor, konyaspor, antalyaspor, kocaelispor, bochum
+- Bernd Thijs (belçika): trabzonspor, gladbach, genk, standard-liege
+- Volkan Kahraman (avusturya): trabzonspor, erzurumspor, feyenoord, salzburg, austria-wien, lask
+- Tomasz Iwan (polonya): trabzonspor, psv, feyenoord, austria-wien
+- Giray Kaçar (türkiye): trabzonspor, antalyaspor, goztepe, rizespor
+- Kevin Campbell (ingiltere): trabzonspor, arsenal, everton, leicester, nottingham-forest, west-brom, cardiff
+- Isaac Promise (nijerya): trabzonspor, antalyaspor, genclerbirligi, manisaspor, karabukspor, mersin-idmanyurdu, balikesirspor, al-ahli
+- Alanzinho (brezilya): trabzonspor, gaziantep-fk, balikesirspor, flamengo
+- Eren Albayrak (türkiye): trabzonspor, basaksehir, konyaspor, antalyaspor, rizespor, bursaspor, bodrum-fk
+- Orhan Çıkırıkçı (türkiye): trabzonspor, eskisehirspor
+- Muhammet Demir (türkiye): trabzonspor, bursaspor, gaziantepspor
+- Karel Rada (çekya): trabzonspor, frankfurt
+- Razundara Tjikuzu (namibya): trabzonspor, basaksehir, kasimpasa, rizespor, werder-bremen
+- Hrvoje Čale (hırvatistan): trabzonspor, wolfsburg, dinamo-zagreb
+- Murat Ocak (türkiye): trabzonspor, basaksehir, rizespor, ankaragucu
+- Emmanuel Tetteh (gana): trabzonspor, rizespor, bursaspor
+- Taxiarchis Fountas (yunanistan): trabzonspor, aek, salzburg, rapid-wien
+- Hasan Ahmet Sarı (türkiye): trabzonspor, manisaspor
+- Muhammet Reis (türkiye): trabzonspor, ankaraspor, osmanlispor, kocaelispor, erzurumspor, karabukspor, balikesirspor
+- Hasan Özer (türkiye): trabzonspor, antalyaspor, rizespor, gaziantepspor, siirtspor
+- Seyit Cem Ünsal (türkiye): trabzonspor, kayserispor, genclerbirligi, kocaelispor, erzurumspor, barcelona
+- Rogério Oliveira da Costa (brezilya): trabzonspor, antwerp
+- Ruslan Malinovskyi (ukrayna): trabzonspor, atalanta, genoa, marseille, genk
+- Fatih Öztürk (türkiye): trabzonspor, eyupspor, akhisarspor
+- Theo Bongonda (belçika): trabzonspor, celta-vigo, cadiz, genk, spartak-moscow
+- Adrian Mierzejewski (polonya): trabzonspor, al-nassr
+- Gökhan Karadeniz (türkiye): trabzonspor, antalyaspor, goztepe
+- Lewis Baker (ingiltere): trabzonspor, bursaspor, chelsea, leeds, blackburn, reading, middlesbrough, stoke, fortuna-dusseldorf, vitesse
+- Ferhat Yazgan (almanya): trabzonspor, wolfsburg
+- Majid Hosseini (iran): trabzonspor, kayserispor
+- Filip Benković (hırvatistan): trabzonspor, leicester, cardiff, udinese, celtic, dinamo-zagreb
+- Manolis Siopis (yunanistan): trabzonspor, karagumruk, alanyaspor, cardiff, olympiacos, panathinaikos
+- Oleksandr Zubkov (ukrayna): trabzonspor, shakhtar
+- Rahman Buğra Çağıran (türkiye): trabzonspor, yeni-malatyaspor
+- Naci Ünüvar (türkiye): trabzonspor, espanyol, ajax, twente
+- Cenk Özkacar (türkiye): trabzonspor, valencia, koln, lyon
+- Franculino Djú (gine-bissau): trabzonspor, midtjylland
+- Simon Zenke (nijerya): basaksehir, samsunspor, karabukspor, strasbourg
+- Márcio Mossoró (brezilya): basaksehir, braga, al-ahli
+- Jérémy Perbet (fransa): basaksehir, villarreal, strasbourg, angers, clermont, charleroi
+- Stéphane Badji (senegal): basaksehir, anderlecht
+- Fyodor Kudryashov (rusya): basaksehir, antalyaspor, spartak-moscow
+- Aziz Behich (avustralya): basaksehir, kayserispor, bursaspor, psv, dundee-united, al-nassr
+- Miloš Jojić (sırbistan): basaksehir, dortmund, koln, partizan
+- Sokol Cikalleshi (arnavutluk): basaksehir, konyaspor, goztepe, adanaspor, ankaraspor, osmanlispor, akhisarspor
+- Boli Bolingoli-Mbombo (belçika): basaksehir, club-brugge, standard-liege, celtic, rapid-wien
+- Adnan Januzaj (belçika): basaksehir, manchester-united, sunderland, sevilla, real-sociedad, dortmund
+- Davie Selke (almanya): basaksehir, rb-leipzig, werder-bremen, koln, hamburg, hertha
+- Enzo Crivelli (fransa): basaksehir, bordeaux, bastia
+- Joseph Larweh Attamah (gana): basaksehir, adana-demirspor
+- Léo Duarte (brezilya): basaksehir, ac-milan, flamengo
+- Abbosbek Fayzullaev (özbekistan): basaksehir, cska-moscow
+- Gaël Clichy (fransa): basaksehir, arsenal, manchester-city
+- Serdar Taşçı (almanya): basaksehir, bayern, stuttgart, spartak-moscow
+- Rafael Pereira da Silva (brezilya): basaksehir, manchester-united, lyon, fluminense
+- Eljero Elia (hollanda): basaksehir, southampton, juventus, werder-bremen, hamburg, ajax, feyenoord, twente
+- Eduardo Carvalho (portekiz): basaksehir, chelsea, genoa, vitesse, benfica, braga, dinamo-zagreb
+- Kamil Zayatte (gine): basaksehir, konyaspor, hull-city, lens
+- Hakan Özmert (türkiye): basaksehir, kasimpasa, antalyaspor, sivasspor, karabukspor
+- Pizzi (portekiz): basaksehir, atletico-madrid, espanyol, deportivo, udinese, benfica, braga
+- Taner Yalçın (almanya): basaksehir, kayserispor, kayseri-erciyesspor, koln
+- Mohamed Bangura (sierra leone): basaksehir, celtic
+- Nacer Chadli (belçika): basaksehir, tottenham, west-brom, monaco, twente, anderlecht
+- Hervé Tum (kamerun): basaksehir, goztepe, sivasspor, bursaspor, genclerbirligi, strasbourg, metz, basel
+- Kenan Hasagić (bosna hersek): basaksehir, gaziantepspor, balikesirspor, zeljeznicar
+- Danijel Aleksić (sırbistan): basaksehir, konyaspor, yeni-malatyaspor, genoa, saint-etienne, al-ahli
+- Mehdi Abeid (cezayir): basaksehir, newcastle, lens, nantes, dijon, panathinaikos
+- Alexandru Epureanu (rusya): basaksehir, dynamo-moscow, anzhi
+- Doka Madureira (brezilya): basaksehir, bahia
+- Danny Drinkwater (ingiltere): kasimpasa, manchester-united, chelsea, aston-villa, leicester, blackburn, reading, burnley, watford, cardiff
+- Pablo Pintos (uruguay): kasimpasa, getafe, lazio, tigre, defensor
+- Nourdin Boukhari (fas): kasimpasa, nantes, ajax, az, sparta-rotterdam, al-ittihad
+- Isaac Kiese Thelin (isveç): kasimpasa, leverkusen, bordeaux, anderlecht
+- Kévin Rodrigues (portekiz): kasimpasa, adana-demirspor, gaziantep-fk, real-sociedad, leganes, rayo-vallecano, toulouse, dijon, al-qadsiah
+- Uroš Spajić (sırbistan): kasimpasa, toulouse, feyenoord, anderlecht
+- Kubilay Aktaş (türkiye): kasimpasa, lyon
+- Simone Scuffet (italya): kasimpasa, napoli, cagliari, udinese, como
+- Derrick Luckassen (gana): kasimpasa, karagumruk, hertha, psv, az, anderlecht
+- Jhon Murillo (venezuela): kasimpasa, benfica
+- Tunay Torun (türkiye): kasimpasa, stuttgart, hamburg, hertha
+- Antonín Barák (çekya): kasimpasa, fiorentina, sampdoria, udinese, hellas-verona
+- Josip Brekalo (hırvatistan): kasimpasa, fiorentina, torino, stuttgart, wolfsburg, hertha, dinamo-zagreb
+- Kenneth Omeruo (nijerya): kasimpasa, alanyaspor, chelsea, middlesbrough, leganes
+- Andreas Isaksson (isveç): kasimpasa, manchester-city, juventus, rennes, psv
+- Tabaré Viudez (uruguay): kasimpasa, ac-milan, river-plate, defensor
+- André Castro (portekiz): kasimpasa, goztepe, porto
+- Khalid Sinouh (hollanda): kasimpasa, hamburg, psv, az, heerenveen, nec, sparta-rotterdam, omonia
+- Christian Keller (danimarka): kasimpasa, lazio, torino
+- Azar Karadaş (norveç): kasimpasa, benfica, rosenborg
+- Fernando Varela Ramos (ispanya): kasimpasa, real-betis, mallorca
+- Olivier Veigneau (fransa): kasimpasa, monaco, nice, nantes
+- Dimitar Rangelov (bulgaristan): konyaspor, dortmund, strasbourg
+- Aliaksandr Hleb (belarus): konyaspor, genclerbirligi, arsenal, birmingham, barcelona, stuttgart, wolfsburg
+- Álvaro Mejía Pérez (ispanya): konyaspor, real-madrid
+- Charles Itandje (fransa): konyaspor, rizespor, adanaspor, gaziantepspor, liverpool, lens, paok
+- Ciprian Marica (romanya): konyaspor, getafe, stuttgart, schalke, shakhtar
+- Nélson Oliveira (portekiz): konyaspor, nottingham-forest, reading, norwich, swansea, deportivo, rennes, benfica, vitoria-guimaraes, rio-ave, paok, aek
+- Cyril Domoraud (fildişi sahili): konyaspor, espanyol, inter, ac-milan, marseille, monaco, bordeaux, bastia
+- Ibrahim Sissoko (fildişi sahili): konyaspor, eskisehirspor, akhisarspor, deportivo, wolfsburg, saint-etienne, panathinaikos
+- Mame Biram Diouf (senegal): konyaspor, goztepe, kecioerengucu, manchester-united, blackburn, stoke, hannover, molde
+- Róbert Mak (slovakya): konyaspor, manchester-city, paok, zenit
+- Diogo Gonçalves (portekiz): konyaspor, nottingham-forest, benfica, famalicao, copenhagen
+- Adamo Nagalo (burkina faso): konyaspor, psv, nordsjaelland
+- Vid Belec (slovenya): konyaspor, inter, sampdoria
+- Jagoš Vuković (sırbistan): konyaspor, hellas-verona, psv, olympiacos
+- Morgan Schneiderlin (fransa): konyaspor, manchester-united, everton, southampton, nice, strasbourg
+- Paul-Jose M'Poku (demokratik kongo cumhuriyeti): konyaspor, tottenham, cagliari, standard-liege, panathinaikos
+- Delvin N'Dinga (kongo): antalyaspor, sivasspor, monaco, olympiacos, lokomotiv-moscow
+- Alexander Blessin (almanya): antalyaspor, stuttgart, hoffenheim
+- Sammy Ndjock (kamerun): antalyaspor, lille
+- Danilo Sousa Campos (belçika): antalyaspor, ajax, standard-liege
+- Ignacio Insa Bohigues (malezya): antalyaspor, villarreal, valencia, celta-vigo
+- Maurizio Gaudino (almanya): antalyaspor, manchester-city, stuttgart, frankfurt, bochum, basel
+- Luiz Adriano (brezilya): antalyaspor, ac-milan, shakhtar, spartak-moscow, palmeiras
+- Andrea Poli (italya): antalyaspor, inter, ac-milan, bologna, sampdoria, sassuolo
+- Jean Makoun (kamerun): antalyaspor, aston-villa, lyon, lille, rennes, olympiacos
+- Johan Djourou (isviçre): antalyaspor, arsenal, birmingham, hamburg, hannover, nordsjaelland
+- Anton Ferdinand (ingiltere): antalyaspor, bursaspor, west-ham, sunderland, reading, qpr
+- Mile Jedinak (avustralya): antalyaspor, genclerbirligi, aston-villa, crystal-palace
+- Raïs M'Bolhi (cezayir): antalyaspor, marseille, rennes, al-qadsiah
+- Eyong Enoh (kamerun): antalyaspor, fulham, ajax, standard-liege
+- Admir Mehmedi (isviçre): antalyaspor, leverkusen, wolfsburg, freiburg, dynamo-kyiv
+- Ismaïl Aissati (fas): antalyaspor, adana-demirspor, alanyaspor, balikesirspor, ajax, psv, twente, vitesse
+- Ruud Boffin (belçika): antalyaspor, eskisehirspor, west-ham, psv, genk
+- Abdelaziz Barrada (fransa): antalyaspor, getafe, psg, marseille, al-jazira
+- Aly Cissokho (fransa): antalyaspor, yeni-malatyaspor, liverpool, aston-villa, valencia, lyon, porto, olympiacos
+- Sidney Sam (almanya): antalyaspor, leverkusen, schalke, hamburg, bochum
+- Andros Townsend (ingiltere): antalyaspor, tottenham, newcastle, everton, crystal-palace, leeds, birmingham, watford, qpr
+- İlkay Durmuş (türkiye): antalyaspor, genclerbirligi, stuttgart
+- Shoya Nakajima (japonya): antalyaspor, porto, al-duhail
+- Helton Leite (brezilya): antalyaspor, deportivo, benfica
+- Nabil Ghilas (cezayir): goztepe, gaziantepspor, levante, porto
+- Lumor Agbenyenu (gana): goztepe, mallorca, malaga, 1860-munich, porto, sporting
+- Rômulo José Cardoso da Cruz (brezilya): goztepe, rb-leipzig, atletico-paranaense
+- Beto (portekiz): goztepe, sevilla, porto, sporting, braga
+- Franco Di Santo (arjantin): goztepe, chelsea, blackburn, wigan, rayo-vallecano, schalke, werder-bremen, atletico-mineiro
+- Jean-Jacques Gosso (fildişi sahili): goztepe, genclerbirligi, mersin-idmanyurdu, monaco
+- Léonard Kweuke (kamerun): rizespor, frankfurt, sparta-prague
+- David González (kolombiya): rizespor, manchester-city, brighton, leeds, atletico-nacional
+- Kyle Lafferty (kuzey irlanda): rizespor, sunderland, birmingham, burnley, norwich, reggina, palermo, rangers
+- Nicolas Alnoudji (kamerun): rizespor, psg, bastia
+- Ibrahim Said (mısır): rizespor, ankaragucu, everton
+- Valentin Mihăilă (romanya): rizespor, atalanta, parma
+- Davide Petrucci (italya): rizespor, manchester-united, antwerp
+- Yannick Bolasie (demokratik kongo cumhuriyeti): rizespor, aston-villa, everton, crystal-palace, middlesbrough, swansea, sporting, anderlecht, cruzeiro
+- Ali Adnan Kadhim (ırak): rizespor, atalanta, udinese
+- Cédric Makiadi (almanya): rizespor, wolfsburg, werder-bremen, freiburg
+- Robin Yalçın (almanya): rizespor, stuttgart
+- Loïc Rémy (fransa): rizespor, adana-demirspor, chelsea, newcastle, crystal-palace, qpr, getafe, marseille, lyon, lille, nice, lens
+- Joel Pohjanpalo (finlandiya): rizespor, venezia, palermo, leverkusen, union-berlin, hamburg, fortuna-dusseldorf
+- Armand Traoré (fransa): rizespor, arsenal, nottingham-forest, cardiff, qpr, juventus
+- Ludovic Obraniak (polonya): rizespor, werder-bremen, lille, bordeaux, metz
+- Freddy Adu (abd): rizespor, monaco, benfica, bahia
+- Jonjo Shelvey (ingiltere): rizespor, eyupspor, liverpool, newcastle, nottingham-forest, burnley, swansea
+- Lomana LuaLua (demokratik kongo cumhuriyeti): rizespor, akhisarspor, karabukspor, newcastle, olympiacos, omonia
+- Ümit Korkmaz (avusturya): rizespor, frankfurt, bochum, rapid-wien
+- Ibrahim Ba (fransa): rizespor, bolton, ac-milan, marseille, bordeaux, le-havre
+- Ahmed Salah Hosny (mısır): rizespor, stuttgart
+- Ludovic Sylvestre (fransa): rizespor, barcelona, strasbourg, guingamp, sparta-prague
+- Paul-Georges Ntep (fransa): kayserispor, wolfsburg, rennes, saint-etienne, guingamp, boavista
+- Vanderley Dias Marinho (brezilya): kayserispor, benfica
+- Wilfried Kanga (fransa): kayserispor, hertha, psg, angers
+- Milan Purović (karadağ): kayserispor, sporting
+- Diego Biseswar (surinam): kayserispor, ajax, feyenoord, paok
+- Larrys Mabiala (fransa): kayserispor, karabukspor, psg, nice
+- Ryan Mendes (yeşil burun adaları): kayserispor, karagumruk, kocaelispor, nottingham-forest, lille, le-havre
+- Andrea Bertolacci (italya): kayserispor, karagumruk, ac-milan, roma, genoa, sampdoria
+- Landry Nguémo (kamerun): kayserispor, akhisarspor, bordeaux, saint-etienne, celtic
+- Aymen Abdennour (tunus): kayserispor, valencia, werder-bremen, marseille, monaco, toulouse
+- Nicolás Navarro (arjantin): kayserispor, napoli, river-plate, tigre
+- Henrique Sereno (portekiz): kayserispor, koln, mainz, porto, vitoria-guimaraes, famalicao
+- Peter Pekarík (slovakya): kayserispor, wolfsburg, hertha
+- Aaron Lennon (ingiltere): kayserispor, tottenham, everton, leeds, burnley
+- Yakubu (nijerya): kayserispor, everton, leicester, blackburn, reading, middlesbrough, coventry, gil-vicente
+- Silvestre Varela (portekiz): kayserispor, west-brom, parma, porto, sporting
+- Karim Ziani (cezayir): kayserispor, wolfsburg, marseille, troyes, lorient, sochaux
+- Alexandros Tziolis (yunanistan): kayserispor, werder-bremen, monaco, panathinaikos, paok, al-fayha
+- Marcelo Zalayeta (uruguay): kayserispor, sevilla, juventus, napoli, bologna, empoli, danubio
+- Zurab Khizanishvili (gürcistan): kayserispor, newcastle, blackburn, reading, rangers
+- Jonathan Santana (paraguay): kayserispor, wolfsburg, river-plate, belgrano
+- Miguel Lopes (portekiz): kayserispor, akhisarspor, real-betis, granada, lyon, porto, sporting, braga, rio-ave
+- Salomon Olembé (kamerun): kayserispor, leeds, wigan, marseille, nantes
+- Cristian Săpunaru (romanya): kayserispor, porto
+- Alain Traoré (fransa): kayserispor, monaco, lorient
+- Mario Gavranović (isviçre): kayserispor, schalke, mainz, dinamo-zagreb
+- Denis Alibec (romanya): kayserispor, inter, bologna
+- Ariza Makukula (portekiz): kayserispor, manisaspor, bolton, sevilla, leganes, nantes, benfica, vitoria-guimaraes
+- James Troisi (avustralya): kayserispor, genclerbirligi, newcastle, juventus, atalanta, al-ittihad
+- Nadir Çiftçi (türkiye): kayserispor, eskisehirspor, celtic, dundee-united
+- Lucien Mettomo (kamerun): kayserispor, kayseri-erciyesspor, manchester-city, southampton, saint-etienne
+- Victor Agali (nijerya): kayseri-erciyesspor, ankaragucu, schalke, marseille, nice, jiangsu-suning
+- Yacouba Sylla (mali): kayseri-erciyesspor, aston-villa, rennes, clermont, bastia, panathinaikos
+- Alessandro Cambalhota (brezilya): kayseri-erciyesspor, porto, santos, corinthians, atletico-mineiro, cruzeiro, vasco, fluminense, al-ahli
+- Royston Drenthe (hollanda): kayseri-erciyesspor, everton, reading, real-madrid, feyenoord, sparta-rotterdam
+- Bakaye Traoré (mali): kayseri-erciyesspor, bursaspor, ac-milan, amiens
+- Georges Mandjeck (kamerun): kayseri-erciyesspor, stuttgart, rennes, metz, sparta-prague
+- Pape Diakhaté (senegal): kayseri-erciyesspor, granada, lyon, saint-etienne, dynamo-kyiv
+- Cicinho (brezilya): sivasspor, real-madrid, villarreal, roma, sao-paulo, atletico-mineiro
+- Hamed Namouchi (tunus): sivasspor, freiburg, lorient, rangers
+- Karim Saidi (tunus): sivasspor, feyenoord
+- Ahmed Musa (nijerya): sivasspor, karagumruk, leicester, cska-moscow, al-nassr
+- Yannick Kamanan (fransa): sivasspor, mersin-idmanyurdu, tottenham, strasbourg, dijon, le-mans
+- Roman Bednář (çekya): sivasspor, ankaragucu, leicester, west-brom, sparta-prague
+- Simon Colosimo (avustralya): sivasspor, manchester-city, antwerp
+- Sead Ramović (almanya): sivasspor, wolfsburg, gladbach
+- Max Gradel (fransa): sivasspor, gaziantep-fk, leicester, leeds, bournemouth, toulouse, saint-etienne
+- Morten Rasmussen (danimarka): sivasspor, mainz, celtic, midtjylland
+- Henri Saivet (fransa): sivasspor, bursaspor, newcastle, bordeaux, angers, clermont, saint-etienne
+- Clinton Njie (kamerun): sivasspor, tottenham, marseille, lyon, dynamo-moscow
+- Keita Balde (senegal): sivasspor, espanyol, inter, lazio, sampdoria, cagliari, monaco, spartak-moscow
+- Jacques Faty (fransa): sivasspor, marseille, rennes, bastia, sochaux
+- Hugo Vieira (portekiz): sivasspor, benfica, braga, gil-vicente
+- Ľuboš Kamenár (slovakya): sivasspor, nantes, celtic, sparta-prague
+- Nordin Wooter (hollanda): sivasspor, watford, ajax, braga, panathinaikos
+- Etzaz Hussain (norveç): sivasspor, manchester-united, molde
+- Mbaye Niang (senegal): adana-demirspor, genclerbirligi, watford, ac-milan, torino, genoa, sampdoria, empoli, rennes, bordeaux, al-ahli
+- Arijanet Muric (kosova): adana-demirspor, manchester-city, nottingham-forest, burnley, girona, sassuolo
+- Benjamin Stambouli (fransa): adana-demirspor, tottenham, schalke, psg, metz
+- Anderson (brezilya): adana-demirspor, manchester-united, fiorentina, porto, gremio
+- Birkir Bjarnason (izlanda): adana-demirspor, aston-villa, sampdoria, standard-liege, basel, bodo-glimt
+- Dorge Kouemaha (kamerun): adana-demirspor, gaziantepspor, frankfurt, club-brugge
+- Thomas Berthold (almanya): adanaspor, roma, hellas-verona, bayern, stuttgart, frankfurt
+- Magaye Gueye (fransa): adanaspor, ankaraspor, osmanlispor, everton, strasbourg, qarabag
+- Jordan Lukaku (belçika): adanaspor, lazio, vicenza, anderlecht, antwerp
+- Edgar Bruno da Silva (brezilya): adanaspor, porto, vitoria-guimaraes, sao-paulo, vasco, al-duhail
+- Isaac Donkor (gana): adanaspor, inter, bari
+- David Datro Fofana (fildişi sahili): karagumruk, chelsea, union-berlin, molde
+- Eric Lichaj (abd): karagumruk, aston-villa, nottingham-forest, leeds, hull-city
+- Emiliano Viviano (italya): karagumruk, arsenal, inter, fiorentina, bologna, sampdoria, palermo, sporting
+- Salvatore Sirigu (italya): karagumruk, sevilla, osasuna, napoli, fiorentina, torino, genoa, venezia, palermo, psg, nice
+- Medhi Benatia (fas): karagumruk, juventus, roma, udinese, bayern, marseille, clermont, lorient, al-duhail
+- Mervan Çelik (türkiye): karagumruk, genclerbirligi, akhisarspor, rangers
+- Matías Kranevitter (arjantin): karagumruk, atletico-madrid, sevilla, zenit, river-plate
+- Stefano Sturaro (italya): karagumruk, juventus, genoa, hellas-verona, sporting
+- Aleksandar Pešić (sırbistan): karagumruk, atalanta, toulouse, al-ittihad
+- Kaba Diawara (fransa): ankaragucu, gaziantepspor, arsenal, west-ham, blackburn, psg, marseille, rennes, nice, bordeaux
+- Michael Klukowski (kanada): ankaragucu, manisaspor, lille, dijon, club-brugge
+- Sherif Ekramy (mısır): ankaragucu, feyenoord
+- Nii Lamptey (gana): ankaragucu, aston-villa, coventry, venezia, psv, anderlecht
+- Jérôme Rothen (fransa): ankaragucu, psg, monaco, bastia, troyes, rangers
+- Renat Dadashov (azerbaycan): ankaragucu, frankfurt
+- Geremi (kamerun): ankaragucu, genclerbirligi, chelsea, newcastle, middlesbrough, real-madrid
+- Federico Macheda (italya): ankaragucu, manchester-united, nottingham-forest, birmingham, cardiff, qpr, sampdoria, stuttgart, panathinaikos
+- Darius Vassell (ingiltere): ankaragucu, manchester-city, aston-villa, leicester
+- Bakary Koné (burkina faso): ankaragucu, malaga, lyon, strasbourg, guingamp
+- Alessio Cerci (italya): ankaragucu, atletico-madrid, ac-milan, roma, atalanta, fiorentina, torino, genoa, hellas-verona
+- Jesé Rodríguez (ispanya): ankaragucu, stoke, real-madrid, real-betis, sampdoria, psg, sporting
+- Antonio de Nigris (meksika): ankaragucu, ankaraspor, osmanlispor, gaziantepspor, villarreal, santos
+- Tiago Pinto (portekiz): ankaraspor, osmanlispor, deportivo, sporting, braga, rio-ave
+- Darko Bodul (hırvatistan): ankaraspor, osmanlispor, ajax, sparta-rotterdam, dundee-united
+- Artur Moraes (brezilya): ankaraspor, osmanlispor, roma, benfica, braga, cruzeiro
+- Tomás Mejías (ispanya): ankaraspor, osmanlispor, middlesbrough, real-madrid, rayo-vallecano, omonia
+- Raul Rusescu (romanya): ankaraspor, osmanlispor, sevilla, braga
+- Giorgos Samaras (yunanistan): samsunspor, manchester-city, west-brom, heerenveen, celtic, al-hilal
+- André Bahia (brezilya): samsunspor, feyenoord, flamengo, palmeiras
+- Mutiu Adepoju (nijerya): samsunspor, real-madrid, real-sociedad, al-ittihad
+- Wilson Oruma (nijerya): samsunspor, marseille, lens, guingamp, sochaux
+- Ľubomír Šatka (slovakya): samsunspor, newcastle
+- Marius Mouandilmadji (çad): samsunspor, porto
+- Joachim Yaw (gana): samsunspor, real-sociedad
+- Tallo Gadji (fildişi sahili): samsunspor, roma, bari, lille, bastia, vitoria-guimaraes
+- Tonny Vilhena (hollanda): alanyaspor, espanyol, feyenoord, panathinaikos
+- Georgios Tzavellas (yunanistan): alanyaspor, pendikspor, frankfurt, monaco, paok, aek
+- Joel Obi (nijerya): alanyaspor, inter, torino, parma, reggina
+- Stephen Sunday (nijerya): alanyaspor, valencia, real-betis, osasuna
+- Leroy Fer (hollanda): alanyaspor, norwich, swansea, qpr, feyenoord, twente
+- Juanfran (ispanya): alanyaspor, watford, real-madrid, real-betis, getafe, deportivo, leganes
+- Marcos Lopes (portekiz): alanyaspor, manchester-city, sevilla, monaco, lille, nice, troyes, braga, olympiacos
+- Andraž Šporar (slovenya): alanyaspor, middlesbrough, sporting, braga, panathinaikos, basel
+- Ianis Hagi (romanya): alanyaspor, alaves, fiorentina, genk, rangers
+- Rúnar Alex Rúnarsson (izlanda): alanyaspor, arsenal, cardiff, dijon, copenhagen, nordsjaelland
+- Ilian Iliev (bulgaristan): bursaspor, benfica, aek
+- Josué Pesqueira (portekiz): bursaspor, porto, braga
+- Taye Taiwo (nijerya): bursaspor, qpr, ac-milan, marseille, dynamo-kyiv
+- Jozy Altidore (abd): bursaspor, hull-city, sunderland, villarreal, az
+- Hajime Hosogai (japonya): bursaspor, leverkusen, stuttgart, augsburg, hertha
+- Scott Carson (ingiltere): bursaspor, manchester-city, liverpool, aston-villa, leeds, derby, west-brom, wigan
+- Sébastien Frey (fransa): bursaspor, inter, fiorentina, genoa, parma, hellas-verona
+- Balázs Dzsudzsák (macaristan): bursaspor, psv, dynamo-moscow, anzhi
+- Maurice Edu (abd): bursaspor, stoke, rangers
+- Radostin Kishishev (bulgaristan): bursaspor, leicester, brighton, leeds
+- Ricardo Faty (fransa): bursaspor, roma, reggina, leverkusen, strasbourg, nantes, standard-liege
+- Ivan Ergić (sırbistan): bursaspor, juventus, basel
+- Fernando Belluschi (italya): bursaspor, genoa, porto, olympiacos, river-plate
+- Renato Civelli (italya): bursaspor, marseille, lille, nice
+- Ionel Ganea (romanya): bursaspor, wolves, stuttgart
+- Volodymyr Lyutyi (ukrayna): bursaspor, schalke, bochum
+- Ioan Lupescu (romanya): bursaspor, leverkusen, gladbach, al-hilal
+- Tim Matavž (slovenya): bursaspor, genoa, augsburg, psv, vitesse, groningen, omonia
+- Kenny Miller (iskoçya): bursaspor, wolves, derby, cardiff, celtic, rangers
+- Isaac Cuenca (ispanya): bursaspor, barcelona, espanyol, deportivo, granada, ajax, hapoel-beer-sheva
+- Marc Ziegler (almanya): bursaspor, dortmund, stuttgart, hannover, austria-wien
+- William Troost-Ekong (nijerya): bursaspor, tottenham, watford, udinese, groningen, paok
+- John Bostock (ingiltere): bursaspor, tottenham, crystal-palace, brentford, hull-city, lens, antwerp
+- Alfred N'Diaye (senegal): bursaspor, eskisehirspor, sunderland, real-betis
+- Diafra Sakho (senegal): bursaspor, west-ham, rennes, metz
+- Zsolt Petry (macaristan): genclerbirligi, frankfurt, feyenoord, charleroi
+- Ólafur Ingi Skúlason (izlanda): genclerbirligi, arsenal, brentford
+- Radosav Petrović (sırbistan): genclerbirligi, blackburn, sporting, rio-ave, dynamo-kyiv, partizan
+- Tijani Babangida (nijerya): genclerbirligi, ajax, vitesse, al-ittihad
+- Jurica Vranješ (hırvatistan): genclerbirligi, leverkusen, stuttgart, werder-bremen, osijek
+- Jean-Kasongo Banza (demokratik kongo cumhuriyeti): genclerbirligi, wolfsburg
+- Deniz Naki (almanya): genclerbirligi, leverkusen, st-pauli
+- Atli Eðvaldsson (izlanda): genclerbirligi, dortmund, fortuna-dusseldorf
+- Elvis Manu (hollanda): genclerbirligi, akhisarspor, brighton, feyenoord, groningen
+- Mostapha El Kabir (hollanda): genclerbirligi, cagliari, ajax, nec, al-ahli
+- Bent Christensen Arensøe (danimarka): genclerbirligi, schalke, olympiacos
+- Nikola Petković (sırbistan): genclerbirligi, frankfurt, al-ahli
+- Labinot Harbuzi (isveç): genclerbirligi, manisaspor, feyenoord
+- Sambou Yatabaré (fransa): genclerbirligi, werder-bremen, monaco, amiens, bastia, guingamp, sochaux, valenciennes, standard-liege, antwerp, olympiacos
+- Tomasz Zdebel (polonya): genclerbirligi, leverkusen, koln, bochum
+- Mert Çetin (türkiye): genclerbirligi, roma
+- Jordi Figueras Montel (ispanya): eskisehirspor, real-madrid, real-betis, celta-vigo, rayo-vallecano, club-brugge
+- Cédric Mongongu (demokratik kongo cumhuriyeti): eskisehirspor, monaco
+- Dedê (brezilya): eskisehirspor, dortmund, atletico-mineiro
+- Okan Aydın (almanya): eskisehirspor, leverkusen
+- Kris Boyd (iskoçya): eskisehirspor, nottingham-forest, middlesbrough, rangers
+- Pelé (portekiz): eskisehirspor, inter, porto, vitoria-guimaraes, olympiacos
+- Diomansy Kamara (senegal): eskisehirspor, leicester, fulham, west-brom, celtic
+- Rogelio Funes Mori (meksika): eskisehirspor, benfica, river-plate
+- Nassim Ben Khalifa (isviçre): eskisehirspor, wolfsburg
+- Prince-Désir Gouano (fransa): gaziantepspor, bolton, juventus, atalanta, vicenza, le-havre, rio-ave
+- Júlio César Santos Correa (brezilya): gaziantepspor, bolton, real-madrid, real-sociedad, ac-milan, benfica, olympiacos, austria-wien
+- Francisco Lima (brezilya): gaziantepspor, roma, bologna, lokomotiv-moscow, dynamo-moscow, sao-paulo
+- Abdelilah Fahmi (fas): gaziantepspor, lille, strasbourg
+- Fernando Marçal (brezilya): gaziantepspor, wolves, lyon, guingamp, benfica
+- Shola Ameobi (nijerya): gaziantepspor, gaziantep-fk, newcastle, crystal-palace, bolton, stoke
+- Marius Stankevičius (litvanya): gaziantepspor, sevilla, valencia, lazio, sampdoria, hannover
+- Viola (brezilya): gaziantepspor, valencia, palmeiras, santos, corinthians, bahia, vasco
+- Gilles Binya (kamerun): gaziantepspor, benfica
+- Alexandru Maxim (romanya): gaziantep-fk, espanyol, stuttgart, mainz
+- Theódór Elmar Bjarnason (izlanda): gaziantep-fk, akhisarspor, celtic, lyn
+- Roderick (portekiz): gaziantep-fk, wolves, deportivo, benfica, famalicao, rio-ave, olympiacos
+- Alin Toșca (romanya): gaziantep-fk, real-betis, paok
+- Enric Saborit (ispanya): gaziantep-fk, athletic-bilbao, mallorca, espanyol
+- Kenan Kodro (bosna hersek): gaziantep-fk, athletic-bilbao, real-sociedad, osasuna, mainz, copenhagen
+- Hamza Mendyl (fas): gaziantep-fk, schalke, lille, dijon
+- Nicolas Nkoulou (kamerun): gaziantep-fk, watford, torino, marseille, lyon, monaco
+- Tomáš Pekhart (çekya): gaziantep-fk, tottenham, southampton, aek, sparta-prague, hapoel-beer-sheva
+- Kevin Mirallas (belçika): gaziantep-fk, everton, fiorentina, lille, saint-etienne, antwerp, olympiacos
+- Rúben Vezo (portekiz): eyupspor, valencia, granada, levante, olympiacos
+- Abdelhamid Sabiri (almanya): eyupspor, fiorentina, sampdoria, al-fayha
+- Horațiu Moldovan (romanya): eyupspor, atletico-madrid, sassuolo
+- Oumar Niasse (senegal): akhisarspor, everton, hull-city, cardiff, lokomotiv-moscow
+- Hélder Barbosa (portekiz): akhisarspor, porto, braga, aek
+- Ricardo Vaz Tê (portekiz): akhisarspor, west-ham, hull-city, bolton
+- Custódio Castro (portekiz): akhisarspor, sporting, braga, vitoria-guimaraes, dynamo-moscow
+- Cláudio Pitbull (brezilya): manisaspor, porto, gil-vicente, santos, bahia, gremio, fluminense, al-ittihad
+- Darko Čurlinov (kuzey makedonya): kocaelispor, burnley, stuttgart, koln
+- Kwame Ayew (gana): kocaelispor, metz, sporting, boavista
+- Maurice Ross (iskoçya): kocaelispor, wolves, rangers
+- Oleg Salenko (rusya): istanbulspor, valencia, rangers, dynamo-kyiv, zenit
+- Peter van Vossen (hollanda): istanbulspor, ajax, feyenoord, vitesse, anderlecht, rangers
+- John van den Brom (hollanda): istanbulspor, ajax, vitesse
+- Jean-Michel Ferri (fransa): istanbulspor, liverpool, nantes, sochaux
+- George Pușcaș (romanya): bodrum-fk, reading, inter, genoa, palermo, bari
+- Boy Waterman (hollanda): karabukspor, psv, az, heerenveen
+- Jamal Alioui (fransa): karabukspor, lyon, nantes, metz
+- Hocine Ragued (tunus): karabukspor, psg
+- Sébastien Puygrenier (fransa): karabukspor, bolton, monaco, rennes, zenit
+- Joseph Akpala (nijerya): karabukspor, werder-bremen, club-brugge, charleroi
+- Nacer Barazite (hollanda): yeni-malatyaspor, arsenal, derby, monaco, nec, vitesse, austria-wien, al-jazira
+- Aboubakar Kamara (moritanya): yeni-malatyaspor, fulham, monaco, amiens, dijon, olympiacos, al-jazira
+- Jerko Leko (hırvatistan): bucaspor, monaco, dynamo-kyiv, dinamo-zagreb
+- Matthew Amoah (gana): mersin-idmanyurdu, dortmund, heerenveen, vitesse
+- Nikolay Mihaylov (bulgaristan): mersin-idmanyurdu, liverpool, hellas-verona, twente
+- Márkó Futács (macaristan): mersin-idmanyurdu, leicester, werder-bremen
+- Género Zeefuik (hollanda): balikesirspor, ajax, psv, nec, groningen
+- Josip Tadić (hırvatistan): balikesirspor, leverkusen, dinamo-zagreb, osijek, omonia
+- Nuno André Coelho (portekiz): balikesirspor, porto, sporting, braga, standard-liege
+- André Bernardes Santos (portekiz): balikesirspor, deportivo, metz, sporting, vitoria-guimaraes
+- Slobodan Dubajić (yugoslavya): zeytinburnuspor, stuttgart
+- Jernade Meade (ingiltere): arsenal, swansea
+- Paul Davis (ingiltere): arsenal, brentford
+- Paul Merson (ingiltere): arsenal, aston-villa, brentford, middlesbrough
+- Stefan Schwarz (isveç): arsenal, sunderland, valencia, fiorentina, leverkusen, benfica
+- David Ospina (kolombiya): arsenal, napoli, nice, atletico-nacional, al-nassr
+- Jay Simpson (ingiltere): arsenal, hull-city, west-brom, qpr
+- Amaury Bischoff (portekiz): arsenal, werder-bremen, strasbourg
+- Jay Bothroyd (ingiltere): arsenal, wolves, blackburn, cardiff, stoke, qpr, coventry
+- Anders Limpar (isveç): arsenal, everton, birmingham
+- Jamie O'Hara (ingiltere): arsenal, tottenham, fulham, wolves
+- Keith Fahey (irlanda): arsenal, aston-villa, birmingham
+- Cédric Soares (portekiz): arsenal, fulham, southampton, inter, sporting, sao-paulo
+- Lassana Diarra (fransa): arsenal, chelsea, real-madrid, psg, marseille, le-havre, charleroi, lokomotiv-moscow, anzhi, al-jazira
+- John Jensen (danimarka): arsenal, hamburg
+- Andy Linighan (ingiltere): arsenal, crystal-palace, leeds, norwich, qpr
+- Anthony Stokes (irlanda): arsenal, crystal-palace, sheffield-united, sunderland, celtic
+- Graham Rix (ingiltere): arsenal, chelsea, brentford, le-havre
+- Rhys Murphy (ingiltere): arsenal, brentford, preston
+- Ignasi Miquel (ispanya): arsenal, leicester, norwich, barcelona
+- Kyle Bartley (ingiltere): arsenal, sheffield-united, birmingham, bolton, swansea, rangers
+- Matthew Connolly (ingiltere): arsenal, bournemouth, reading, watford, cardiff, qpr
+- Christopher Wreh (liberya): arsenal, bournemouth, birmingham, monaco, guingamp, aek, al-hilal
+- Nwankwo Kanu (nijerya): arsenal, west-brom, inter, ajax
+- Wellington Silva (brezilya): arsenal, bolton, levante, fluminense
+- Jay Emmanuel-Thomas (ingiltere): arsenal, cardiff, qpr
+- Dean Shiels (kuzey irlanda): arsenal, rangers
+- Shkodran Mustafi (almanya): arsenal, everton, valencia, levante, sampdoria, schalke
+- Alan Smith (ingiltere): arsenal, leicester
+- Moritz Volz (almanya): arsenal, fulham, schalke, 1860-munich, st-pauli
+- Oleh Luzhnyi (ukrayna): arsenal, wolves, dynamo-kyiv
+- Clive Allen (ingiltere): arsenal, manchester-city, chelsea, tottenham, west-ham, crystal-palace, qpr, bordeaux
+- Steve Morrow (kuzey irlanda): arsenal, reading, watford, qpr
+- Gilles Grimandi (fransa): arsenal, monaco
+- Steve Bould (ingiltere): arsenal, sunderland, stoke
+- Rohan Ricketts (ingiltere): arsenal, tottenham, wolves, qpr, coventry
+- David Rocastle (ingiltere): arsenal, manchester-city, chelsea, leeds, hull-city, norwich
+- Juan Maldonado Jaimez (brezilya): arsenal, flamengo, sao-paulo, santos, fluminense
+- Aaron Ramsey (galler): arsenal, nottingham-forest, cardiff, juventus, nice, rangers
+- Kim Källström (isveç): arsenal, lyon, rennes, spartak-moscow
+- David Seaman (ingiltere): arsenal, manchester-city, leeds, birmingham, qpr
+- Sol Campbell (ingiltere): arsenal, tottenham, newcastle, west-ham
+- Denílson Pereira Neves (brezilya): arsenal, sao-paulo, cruzeiro
+- Andy Cole (ingiltere): arsenal, manchester-city, manchester-united, newcastle, fulham, nottingham-forest, sunderland, blackburn, birmingham, burnley
+- Sylvain Wiltord (fransa): arsenal, deportivo, marseille, lyon, rennes, bordeaux, nantes, metz
+- Marc Overmars (hollanda): arsenal, barcelona, ajax
+- Ingi Højsted (faroe adaları): arsenal, birmingham
+- Thomas Eisfeld (almanya): arsenal, fulham, bochum
+- Emmanuel Petit (fransa): arsenal, chelsea, barcelona, monaco
+- Steve Sidwell (ingiltere): arsenal, chelsea, aston-villa, brighton, fulham, brentford, reading, stoke
+- Michael Thomas (ingiltere): arsenal, liverpool, middlesbrough, benfica
+- Vito Mannone (italya): arsenal, hull-city, sunderland, reading, monaco, lille, lorient
+- José Antonio Reyes (ispanya): arsenal, real-madrid, atletico-madrid, sevilla, espanyol, benfica
+- Kenny Sansom (ingiltere): arsenal, newcastle, everton, crystal-palace, brentford, watford, qpr, coventry
+- Mart Poom (estonya): arsenal, sunderland, derby, watford
+- Jermaine Pennant (ingiltere): arsenal, liverpool, wolves, leeds, birmingham, watford, wigan, stoke
+- Tony Adams (ingiltere): arsenal
+- Bernd Leno (almanya): arsenal, fulham, leverkusen, stuttgart
+- Emmanuel Frimpong (ingiltere): arsenal, fulham, wolves
+- David Bentley (ingiltere): arsenal, tottenham, west-ham, blackburn, birmingham, norwich
+- Ryo Miyaichi (japonya): arsenal, bolton, wigan, st-pauli, feyenoord, twente
+- Sylvinho (brezilya): arsenal, manchester-city, barcelona, celta-vigo, corinthians
+- David Platt (ingiltere): arsenal, manchester-united, aston-villa, nottingham-forest, juventus, sampdoria, bari
+- Ian Wright (ingiltere): arsenal, west-ham, crystal-palace, nottingham-forest, burnley, celtic
+- Quincy Owusu-Abeyie (gana): arsenal, birmingham, cardiff, celta-vigo, malaga, ajax, nec, boavista, panathinaikos, spartak-moscow, al-sadd
+- Fabrice Muamba (ingiltere): arsenal, birmingham, bolton
+- Fran Mérida (ispanya): arsenal, barcelona, atletico-madrid, real-sociedad, osasuna, espanyol, rayo-vallecano, braga, atletico-paranaense
+- Håvard Nordtveit (norveç): arsenal, west-ham, fulham, gladbach, hoffenheim
+- Stuart Taylor (ingiltere): arsenal, manchester-city, aston-villa, leicester, crystal-palace, leeds, reading, cardiff
+- Martin Keown (ingiltere): arsenal, aston-villa, everton, leicester, brighton, reading
+- Edu (portekiz): arsenal, valencia, corinthians
+- Lauren (kamerun): arsenal, mallorca, levante
+- Brian McDermott (ingiltere): arsenal, fulham, cardiff
+- Luís Boa Morte (portekiz): arsenal, west-ham, fulham, southampton, sporting
+- Justin Hoyte (ingiltere): arsenal, sunderland, middlesbrough
+- Jérémie Aliadière (fransa): arsenal, west-ham, wolves, middlesbrough, lorient, celtic
+- Niall Quinn (irlanda): arsenal, manchester-city, sunderland
+- Henri Lansbury (ingiltere): arsenal, aston-villa, west-ham, norwich, watford
+- Nacho Monreal (ispanya): arsenal, real-sociedad, osasuna, malaga
+- Ian Allinson (ingiltere): arsenal, stoke
+- Jim Leighton (iskoçya): arsenal, manchester-united, sheffield-united, reading
+- Lee Dixon (ingiltere): arsenal, burnley, stoke
+- Guy Demel (fildişi sahili): arsenal, west-ham, dortmund, hamburg, dundee-united
+- John Hartson (galler): arsenal, west-ham, norwich, west-brom, coventry, celtic
+- Liam Brady (irlanda): arsenal, west-ham, inter, juventus, sampdoria
+- Joel Campbell (kosta rika): arsenal, villarreal, real-betis, lorient, sporting, olympiacos
+- Viv Anderson (ingiltere): arsenal, manchester-united, nottingham-forest, middlesbrough
+- Pedro Mamerto Silva Botelho (brezilya): arsenal, celta-vigo, levante, rayo-vallecano, atletico-mineiro, atletico-paranaense
+- Rami Shaaban (isveç): arsenal, west-ham, brighton
+- Paul Dickov (iskoçya): arsenal, manchester-city, leicester, brighton, crystal-palace, leeds, blackburn, derby
+- Nigel Winterburn (ingiltere): arsenal, west-ham, birmingham
+- Richard Wright (ingiltere): arsenal, manchester-city, west-ham, everton, southampton, sheffield-united, preston
+- Ray Parlour (ingiltere): arsenal, hull-city, middlesbrough
+- Gavin Hoyte (ingiltere): arsenal, brighton, watford
+- Mark Randall (ingiltere): arsenal, burnley
+- Kerrea Gilbert (ingiltere): arsenal, leicester, cardiff
+- Tomas Danilevičius (litvanya): arsenal, bologna, parma, club-brugge, dynamo-moscow
+- Efstathios Tavlaridis (yunanistan): arsenal, lille, saint-etienne, panathinaikos
+- Nelson Vivas (arjantin): arsenal, celta-vigo, inter, boca-juniors, river-plate
+- Glenn Helder (hollanda): arsenal, sparta-rotterdam, vitesse, benfica
+- Vladimir Petrović (yugoslavya): arsenal, standard-liege, antwerp
+- Eddie McGoldrick (irlanda): arsenal, manchester-city, crystal-palace
+- Sigurður Jónsson (izlanda): arsenal, dundee-united
+- Lucas Pérez (ispanya): arsenal, west-ham, alaves, deportivo, cadiz, rayo-vallecano, psv, dynamo-kyiv, paok
+- Giorgos Efrem (kıbrıs): arsenal, rangers, omonia
+- Hal Robson-Kanu (ingiltere): arsenal, reading, west-brom
+- Jerome Thomas (ingiltere): arsenal, crystal-palace, leeds, west-brom, qpr
+- Peter Nicholas (galler): arsenal, chelsea, crystal-palace, watford
+- Kyle Ebecilio (hollanda): arsenal, nottingham-forest, twente
+- Julian Gray (ingiltere): arsenal, crystal-palace, fulham, birmingham, cardiff, coventry
+- Conor Henderson (irlanda): arsenal, hull-city, coventry
+- Sean McDermott (irlanda): arsenal, leeds
+- Jon Toral (ispanya): arsenal, brentford, hull-city, birmingham, barcelona, granada, rangers
+- Takuma Asano (japonya): arsenal, mallorca, stuttgart, hannover, bochum, partizan
+- Glen Kamara (finlandiya): arsenal, leeds, qpr, rennes, rangers, dundee-united, al-shabab
+- Chuba Akpom (ingiltere): arsenal, brighton, nottingham-forest, leeds, brentford, hull-city, middlesbrough, coventry, lille, ajax, paok
+- Gedion Zelalem (abd): arsenal, rangers
+- Albert Sambi Lokonga (belçika): arsenal, sevilla, hamburg, anderlecht
+- Folarin Balogun (abd): arsenal, middlesbrough, monaco
+- Mathieu Debuchy (fransa): arsenal, newcastle, lille, bordeaux, saint-etienne, valenciennes
+- Laurent Koscielny (fransa): arsenal, bordeaux, guingamp, lorient
+- William Gallas (fransa): arsenal, chelsea, tottenham, marseille
+- Bacary Sagna (fransa): arsenal, manchester-city
+- Sébastien Squillaci (fransa): arsenal, sevilla, lyon, monaco, bastia
+- Abou Diaby (fransa): arsenal, marseille
+- Freddie Ljungberg (isveç): arsenal, west-ham, celtic
+- Manuel Almunia (ispanya): arsenal, west-ham, watford, celta-vigo, osasuna
+- Tommie Hoban (irlanda): arsenal, watford
+- Rémi Garde (fransa): arsenal, aston-villa, lyon, strasbourg
+- Alexandre Lacazette (fransa): arsenal, lyon
+- Jack Wilshere (ingiltere): arsenal, west-ham, bournemouth, bolton
+- Tomáš Rosický (çekya): arsenal, dortmund, sparta-prague
+- Carl Jenkinson (ingiltere): arsenal, west-ham, nottingham-forest, birmingham
+- Theo Walcott (ingiltere): arsenal, everton, southampton
+- Łukasz Fabiański (polonya): arsenal, west-ham, swansea
+- Kieran Gibbs (ingiltere): arsenal, norwich, west-brom, inter-miami
+- Marouane Chamakh (fas): arsenal, west-ham, crystal-palace, cardiff, bordeaux
+- Calum Chambers (ingiltere): arsenal, aston-villa, fulham, southampton, middlesbrough, cardiff
+- Andrey Arshavin (rusya): arsenal, zenit
+- Carlos Vela (meksika): arsenal, west-brom, real-sociedad, celta-vigo, osasuna, lafc
+- Li Ke (ingiltere): arsenal, bournemouth, brentford
+- Neto (brezilya): arsenal, bournemouth, barcelona, valencia, juventus, fiorentina, atletico-paranaense
+- Kelechi Nwakali (nijerya): arsenal, porto
+- Matt Turner (abd): arsenal, crystal-palace, nottingham-forest
+- Chris Willock (ingiltere): arsenal, benfica
+- Ezri Konsa (ingiltere): arsenal, aston-villa, brentford
+- Faiq Bolkiah (brunei): arsenal, chelsea, leicester, southampton
+- Aaron Ramsdale (ingiltere): arsenal, newcastle, bournemouth, southampton, sheffield-united
+- Stephy Mavididi (ingiltere): arsenal, juventus, dijon
+- Reiss Nelson (ingiltere): arsenal, fulham, brentford, hoffenheim, feyenoord
+- Josh Dasilva (ingiltere): arsenal, brentford
+- Joe Willock (ingiltere): arsenal, newcastle
+- Eddie Nketiah (ingiltere): arsenal, crystal-palace, leeds
+- Konstantinos Mavropanos (yunanistan): arsenal, west-ham, stuttgart
+- Emile Smith Rowe (ingiltere): arsenal, fulham, rb-leipzig
+- João Virgínia (portekiz): arsenal, everton, reading, benfica
+- Nuno Tavares (portekiz): arsenal, benfica
+- Jakub Kiwior (polonya): arsenal, porto
+- Fábio Vieira (portekiz): arsenal, hamburg, porto
+- Christos Tzolis (yunanistan): arsenal, norwich, fortuna-dusseldorf, twente, club-brugge, paok
+- Omar Rekik (hollanda): arsenal, wigan, sparta-rotterdam
+- Piero Hincapié (ekvador): arsenal, leverkusen
+- Marquinhos (brezilya): arsenal, sao-paulo
+- Charlie Patino (ingiltere): arsenal, swansea, deportivo
+- Cristhian Mosquera (ispanya): arsenal, valencia
+- Brooke Norton-Cuffy (ingiltere): arsenal, hull-city, coventry, genoa
+- Ethan Nwaneri (ingiltere): arsenal, dortmund, marseille
+- Ayden Heaven (ingiltere): arsenal, manchester-united
+- Guillaume Warmuz (fransa): arsenal, dortmund, marseille, monaco, lens
+- Stefán Gíslason (izlanda): arsenal, lyn
+- Charlie Nicholas (iskoçya): arsenal, celtic
+- Francis Jeffers (ingiltere): arsenal, everton, blackburn, rangers
+- Michal Papadopulos (çekya): arsenal, leverkusen, heerenveen
+- Rui Fonte (portekiz): arsenal, crystal-palace, fulham, espanyol, lille, benfica, sporting, braga
+- Kevin Richardson (ingiltere): arsenal, aston-villa, everton, southampton, watford, coventry, real-sociedad
+- Gilles Sunu (fransa): arsenal, derby, angers, lorient
+- Jehad Muntasser (libya): arsenal, atalanta, empoli
+- Jamie Ashdown (ingiltere): arsenal, leeds, bournemouth, reading, norwich
+- Paulo Nagamura (brezilya): arsenal, la-galaxy, sao-paulo
+- Perry Groves (ingiltere): arsenal, southampton
+- Graham Stack (irlanda): arsenal, wolves, leeds, reading
+- Neil Kilkenny (avustralya): arsenal, leeds, preston, birmingham
+- Leon Britton (ingiltere): arsenal, west-ham, sheffield-united, swansea
+- Sebastian Svärd (danimarka): arsenal, stoke, gladbach, vitoria-guimaraes, copenhagen
+- Richard Hughes (iskoçya): arsenal, bournemouth, atalanta
+- Ryan Smith (ingiltere): arsenal, leicester, crystal-palace, southampton, derby
+- Mathew Ryan (avustralya): arsenal, brighton, valencia, real-sociedad, levante, roma, lens, az, club-brugge, genk, copenhagen
+- Lee Johnson (ingiltere): arsenal, brighton, brentford, derby
+- Lee Chapman (ingiltere): arsenal, west-ham, everton, nottingham-forest, leeds, sunderland, swansea, stoke
+- Nicky Maynard (ingiltere): arsenal, west-ham, wigan, cardiff
+- Chuks Aneke (ingiltere): arsenal, preston
+- Denís Suárez (ispanya): arsenal, manchester-city, barcelona, sevilla, villarreal, celta-vigo, espanyol, alaves
+- Yaya Sanogo (fransa): arsenal, crystal-palace, toulouse, ajax
+- Arturo Lupoli (italya): arsenal, sheffield-united, derby, norwich, fiorentina, parma
+- Isaac Hayden (ingiltere): arsenal, newcastle, hull-city, norwich, qpr, standard-liege
+- Kristoffer Olsson (isveç): arsenal, midtjylland
+- Héctor Bellerín (ispanya): arsenal, watford, barcelona, real-betis, sporting
+- Julio Pleguezuelo (ispanya): arsenal, barcelona, mallorca, twente
+- Dani Ceballos (ispanya): arsenal, real-madrid, real-betis
+- Krystian Bielik (polonya): arsenal, derby, birmingham, west-brom, cardiff
+- Ainsley Maitland-Niles (ingiltere): arsenal, everton, southampton, west-brom, roma, lyon
+- Stefan O'Connor (ingiltere): arsenal, crystal-palace
+- Kieran Tierney (iskoçya): arsenal, real-sociedad, celtic
+- Jeff Reine-Adélaïde (fransa): arsenal, lyon, lens, angers
+- Ismaël Bennacer (fransa): arsenal, ac-milan, empoli, marseille, dinamo-zagreb
+- Rob Holding (ingiltere): arsenal, crystal-palace, sheffield-united, bolton
+- Semi Ajayi (ingiltere): arsenal, west-brom, cardiff
+- Pablo Marí (ispanya): arsenal, manchester-city, girona, mallorca, deportivo, fiorentina, udinese, flamengo, al-hilal
+- Per Mertesacker (almanya): arsenal, werder-bremen, hannover
+- Sebastian Larsson (isveç): arsenal, hull-city, sunderland, birmingham
+- Robert Pires (fransa): arsenal, aston-villa, villarreal, marseille, metz
+- Frank Stapleton (irlanda): arsenal, manchester-united, brighton, blackburn, derby, le-havre, ajax, anderlecht
+- Sead Kolašinac (bosna hersek): arsenal, atalanta, schalke, marseille
+- David O'Leary (irlanda): arsenal, leeds
+- John Lukic (ingiltere): arsenal, leeds
+- Tony Woodcock (ingiltere): arsenal, nottingham-forest, koln
+- Nicklas Bendtner (danimarka): arsenal, nottingham-forest, sunderland, birmingham, juventus, wolfsburg, copenhagen, rosenborg
+- Giovanni van Bronckhorst (hollanda): arsenal, barcelona, feyenoord, rangers
+- Mikaël Silvestre (fransa): arsenal, manchester-united, inter, werder-bremen, rennes
+- Francis Coquelin (fransa): arsenal, villarreal, valencia, freiburg, lorient
+- Pascal Cygan (fransa): arsenal, villarreal, lille
+- Eduardo da Silva (hırvatistan): arsenal, shakhtar, dinamo-zagreb, flamengo, atletico-paranaense
+- Thomas Vermaelen (belçika): arsenal, barcelona, roma, ajax, vissel-kobe
+- Santi Cazorla (ispanya): arsenal, villarreal, malaga, al-sadd
+- Mikel Arteta (ispanya): arsenal, everton, barcelona, real-sociedad, psg, rangers
+- Philippe Senderos (isviçre): arsenal, aston-villa, everton, fulham, valencia, ac-milan, rangers
+- Danny Welbeck (ingiltere): arsenal, manchester-united, chelsea, brighton, sunderland, preston, watford
+- Alex Song (kamerun): arsenal, west-ham, barcelona, bastia
+- Davor Šuker (hırvatistan): arsenal, west-ham, real-madrid, sevilla, 1860-munich, dinamo-zagreb, osijek
+- Yossi Benayoun (israil): arsenal, chelsea, liverpool, west-ham, qpr, ajax, hapoel-beer-sheva
+- Gilberto Silva (brezilya): arsenal, panathinaikos, atletico-mineiro, gremio
+- Sokratis Papastathopoulos (yunanistan): arsenal, real-betis, ac-milan, genoa, dortmund, werder-bremen, olympiacos, aek
+- Alexander Manninger (avusturya): arsenal, liverpool, espanyol, juventus, fiorentina, torino, bologna, udinese, augsburg, salzburg
+- Matthew Upson (ingiltere): arsenal, west-ham, leicester, brighton, crystal-palace, nottingham-forest, reading, birmingham, stoke
+- Mathieu Flamini (fransa): arsenal, crystal-palace, getafe, ac-milan, marseille
+- Júlio Baptista (brezilya): arsenal, real-madrid, sevilla, malaga, roma, sao-paulo, cruzeiro
+- Stephan Lichtsteiner (isviçre): arsenal, juventus, lazio, augsburg, lille
+- Park Chu-young (güney kore): arsenal, watford, celta-vigo, monaco, al-shabab
+- Martin Angha (isviçre): arsenal, 1860-munich
+- Rubén Sobrino (ispanya): manchester-city, real-madrid, valencia, girona, alaves, cadiz
+- Chidiebere Nwakali (nijerya): manchester-city, girona, malaga
+- Erik Palmer-Brown (abd): manchester-city, troyes, porto, panathinaikos, austria-wien
+- Bersant Celina (norveç): manchester-city, swansea, twente
+- José Ángel Pozo (ispanya): manchester-city, real-madrid, rayo-vallecano
+- Zack Steffen (abd): manchester-city, middlesbrough, freiburg, fortuna-dusseldorf
+- Seko Fofana (fildişi sahili): manchester-city, fulham, udinese, rennes, lens, bastia, porto, al-nassr
+- Aleix García (ispanya): manchester-city, villarreal, girona, leverkusen
+- Kō Itakura (japonya): manchester-city, schalke, gladbach, ajax, groningen, kawasaki-frontale
+- Martin Samuelsen (norveç): manchester-city, west-ham
+- Angus Gunn (iskoçya): manchester-city, norwich
+- Olivier Ntcham (fransa): manchester-city, genoa, celtic
+- Thierry Ambrose (guadeloupe): manchester-city, lens, metz
+- Marlos Moreno (kolombiya): manchester-city, girona, deportivo, flamengo, atletico-nacional
+- Yangel Herrera (venezuela): manchester-city, real-sociedad, girona, espanyol, granada
+- Manu García (ispanya): manchester-city, alaves, toulouse
+- Thomas Agyepong (gana): manchester-city, twente
+- Tosin Adarabioyo (ingiltere): manchester-city, chelsea, tottenham, fulham, blackburn, west-brom
+- Jack Harrison (ingiltere): manchester-city, leeds, middlesbrough
+- David Pizarro (şili): manchester-city, inter, roma, fiorentina, udinese
+- Adam Johnson (ingiltere): manchester-city, leeds, sunderland, middlesbrough, watford
+- Stephen Ireland (irlanda): manchester-city, aston-villa, newcastle, bolton, stoke
+- Wayne Hennessey (galler): manchester-city, crystal-palace, nottingham-forest, wolves, burnley
+- Michael Tarnat (almanya): manchester-city, bayern, hannover, karlsruher
+- Martín Demichelis (arjantin): manchester-city, atletico-madrid, malaga, espanyol, bayern, river-plate
+- Roque Santa Cruz (ispanya): manchester-city, blackburn, real-betis, malaga, bayern
+- Dietmar Hamann (almanya): manchester-city, liverpool, newcastle, bolton, bayern
+- Fabian Delph (ingiltere): manchester-city, aston-villa, everton, leeds
+- George Weah (liberya): manchester-city, chelsea, ac-milan, psg, marseille, monaco, al-jazira
+- Justin Fashanu (ingiltere): manchester-city, newcastle, west-ham, brighton, nottingham-forest, southampton, norwich
+- Peter Schmeichel (danimarka): manchester-city, manchester-united, aston-villa, sporting
+- Craig Davies (galler): manchester-city, brighton, wolves, preston, bolton, wigan, hellas-verona
+- Joe Hart (ingiltere): manchester-city, tottenham, west-ham, birmingham, burnley, torino, celtic
+- Craig Bellamy (galler): manchester-city, liverpool, newcastle, west-ham, blackburn, norwich, cardiff, coventry, celtic
+- James Milner (ingiltere): manchester-city, liverpool, aston-villa, newcastle, brighton, leeds
+- Gareth Barry (ingiltere): manchester-city, aston-villa, everton, west-brom
+- Shaun Wright-Phillips (ingiltere): manchester-city, chelsea, qpr
+- Kit Symons (galler): manchester-city, crystal-palace, fulham
+- Joey Barton (ingiltere): manchester-city, newcastle, burnley, qpr, marseille, rangers
+- Vedran Ćorluka (hırvatistan): manchester-city, tottenham, leverkusen, dinamo-zagreb, lokomotiv-moscow
+- Robbie Fowler (ingiltere): manchester-city, liverpool, leeds, blackburn, cardiff
+- Martin Petrov (bulgaristan): manchester-city, bolton, atletico-madrid, espanyol, wolfsburg
+- Wayne Bridge (ingiltere): manchester-city, chelsea, west-ham, brighton, fulham, southampton, sunderland, reading
+- Micah Richards (ingiltere): manchester-city, aston-villa, fiorentina
+- Paulo Wanchope (kosta rika): manchester-city, west-ham, derby, malaga
+- Aleksandar Kolarov (sırbistan): manchester-city, inter, roma, lazio
+- Gélson Fernandes (isviçre): manchester-city, leicester, udinese, frankfurt, freiburg, rennes, saint-etienne, sporting
+- Shay Given (irlanda): manchester-city, aston-villa, newcastle, sunderland, blackburn, middlesbrough, stoke, celtic
+- Joleon Lescott (ingiltere): manchester-city, aston-villa, everton, wolves, sunderland, west-brom, aek
+- Vladimír Weiss (slovakya): manchester-city, bolton, espanyol, rangers, olympiacos, al-duhail
+- Marc-Vivien Foé (kamerun): manchester-city, west-ham, lyon, lens
+- Richard Dunne (irlanda): manchester-city, aston-villa, everton, qpr
+- Pablo Zabaleta (arjantin): manchester-city, west-ham, espanyol
+- Abdul Razak (fildişi sahili): manchester-city, west-ham, brighton, anzhi
+- Geovanni Deiberson Maurício (brezilya): manchester-city, hull-city, barcelona, benfica, cruzeiro
+- Árni Gautur Arason (izlanda): manchester-city, rosenborg
+- John Deehan (ingiltere): manchester-city, aston-villa, norwich, west-brom
+- Hatem Trabelsi (tunus): manchester-city, ajax, al-hilal
+- Geert De Vlieger (belçika): manchester-city, club-brugge, anderlecht
+- David White (ingiltere): manchester-city, leeds, sheffield-united
+- Earl Barrett (ingiltere): manchester-city, aston-villa, everton, sheffield-united
+- Tal Ben Haim (israil): manchester-city, chelsea, west-ham, sunderland, bolton, qpr, standard-liege
+- John Sheridan (irlanda): manchester-city, nottingham-forest, leeds, birmingham, bolton
+- Georgi Kinkladze (gürcistan): manchester-city, derby, ajax, boca-juniors
+- Ishmael Miller (ingiltere): manchester-city, nottingham-forest, middlesbrough, west-brom, qpr
+- Uwe Rösler (almanya): manchester-city, southampton, west-brom, wigan
+- Eliaquim Mangala (fransa): manchester-city, everton, valencia, saint-etienne, porto, standard-liege
+- Brian Murphy (irlanda): manchester-city, swansea, qpr
+- Peter Barnes (ingiltere): manchester-city, manchester-united, leeds, hull-city, sunderland, bolton, west-brom, coventry, real-betis
+- Michael Frontzeck (almanya): manchester-city, stuttgart, gladbach, freiburg, bochum
+- Steve McMahon (ingiltere): manchester-city, liverpool, aston-villa, everton
+- Mikheil Kavelashvili (gürcistan): manchester-city, basel
+- Mohammed Abu (gana): manchester-city, rayo-vallecano, frankfurt, lorient
+- Kelvin Etuhu (nijerya): manchester-city, leicester, cardiff
+- Darren Huckerby (ingiltere): manchester-city, newcastle, nottingham-forest, leeds, norwich, coventry
+- Alf-Inge Haaland (norveç): manchester-city, nottingham-forest, leeds
+- David Sommeil (guadeloupe): manchester-city, sheffield-united, marseille, rennes, bordeaux, valenciennes
+- Eyal Berkovic (israil): manchester-city, west-ham, southampton, blackburn, celtic
+- Paddy McCarthy (irlanda): manchester-city, leicester, crystal-palace, sheffield-united, preston, bolton
+- Nicky Weaver (ingiltere): manchester-city, burnley, dundee-united
+- Danny Allsopp (avustralya): manchester-city, hull-city
+- Ben Thatcher (galler): manchester-city, tottenham, leicester
+- Stefan Ortega (almanya): manchester-city, nottingham-forest, 1860-munich, olympiacos
+- Dino Toppmöller (almanya): manchester-city, frankfurt, augsburg, bochum
+- Bradley Wright-Phillips (ingiltere): manchester-city, brentford, southampton, lafc
+- Gláuber (brezilya): manchester-city, palmeiras, atletico-mineiro
+- Alex Nimely (liberya): manchester-city, crystal-palace, middlesbrough, coventry
+- Steve Howey (ingiltere): manchester-city, newcastle, leicester, bolton
+- Stephen Jordan (ingiltere): manchester-city, sheffield-united, burnley
+- Danny Tiatto (avustralya): manchester-city, leicester, stoke
+- Keith Curle (ingiltere): manchester-city, wolves, sheffield-united, reading
+- Shaleum Logan (ingiltere): manchester-city, brentford
+- Egil Østenstad (norveç): manchester-city, southampton, blackburn, rangers
+- Stephen Elliott (irlanda): manchester-city, wolves, sunderland, preston, norwich, coventry
+- Kevin Stuhr Ellegaard (danimarka): manchester-city, hertha, heerenveen, nordsjaelland
+- Eduard Abazi (arnavutluk): manchester-city, benfica, boavista
+- Michael Brown (ingiltere): manchester-city, tottenham, fulham, leeds, sheffield-united, wigan
+- Gary Megson (ingiltere): manchester-city, newcastle, everton, nottingham-forest, norwich
+- Ali Benarbia (fransa): manchester-city, psg, monaco, bordeaux
+- Paul Walsh (ingiltere): manchester-city, liverpool, tottenham, qpr
+- Shaun Goater (bermuda): manchester-city, manchester-united, reading, coventry
+- Willo Flood (irlanda): manchester-city, middlesbrough, cardiff, coventry, celtic, dundee-united
+- Mark Kennedy (irlanda): manchester-city, liverpool, crystal-palace, wolves, cardiff, qpr
+- Karim Rekik (hollanda): manchester-city, blackburn, sevilla, hertha, marseille, psv, al-jazira
+- Kakhaber Tskhadadze (gürcistan): manchester-city, frankfurt, spartak-moscow, dynamo-moscow, anzhi
+- Gerry Taggart (kuzey irlanda): manchester-city, leicester, bolton, stoke
+- Mark Robins (ingiltere): manchester-city, manchester-united, leicester, reading, norwich, copenhagen
+- Michael Robinson (irlanda): manchester-city, liverpool, brighton, preston, qpr, osasuna
+- Nigel Clough (ingiltere): manchester-city, liverpool, nottingham-forest
+- Terry Cooke (ingiltere): manchester-city, manchester-united, sunderland, birmingham, wigan
+- Florian Lejeune (fransa): manchester-city, villarreal, girona
+- Ched Evans (galler): manchester-city, sheffield-united, norwich
+- Djamel Belmadi (cezayir): manchester-city, southampton, celta-vigo, psg, marseille, valenciennes, al-ittihad
+- Alan Kernaghan (irlanda): manchester-city, middlesbrough, bolton
+- Ronnie Ekelund (danimarka): manchester-city, southampton, coventry, barcelona, toulouse
+- Hussein Yasser (mısır): manchester-city, manchester-united, braga, boavista, antwerp, al-sadd
+- Luke Brattan (avustralya): manchester-city, bolton
+- Marcello Trotta (italya): manchester-city, fulham, brentford, watford, napoli, sassuolo
+- Steve McManaman (ingiltere): manchester-city, liverpool, real-madrid
+- Kasper Schmeichel (danimarka): manchester-city, leicester, leeds, cardiff, coventry, nice, anderlecht, celtic
+- Jack Rodwell (ingiltere): manchester-city, everton, sheffield-united, sunderland, blackburn
+- Gunnar Nielsen (faroe adaları): manchester-city, blackburn
+- Teerasil Dangda (tayland): manchester-city
+- Abdisalam Ibrahim (norveç): manchester-city, nec, olympiacos
+- Javi García (ispanya): manchester-city, real-madrid, real-betis, osasuna, benfica, boavista, zenit
+- Scott Sinclair (ingiltere): manchester-city, chelsea, aston-villa, crystal-palace, preston, birmingham, west-brom, wigan, swansea, qpr, celtic
+- Nedum Onuoha (ingiltere): manchester-city, sunderland, qpr
+- Dickson Etuhu (nijerya): manchester-city, fulham, sunderland, blackburn, preston, norwich
+- Valeri Bojinov (bulgaristan): manchester-city, juventus, fiorentina, parma, hellas-verona, vicenza, sporting, partizan
+- Rolando Bianchi (italya): manchester-city, mallorca, lazio, atalanta, torino, bologna, cagliari, reggina
+- Andrei Kanchelskis (rusya): manchester-city, manchester-united, everton, southampton, fiorentina, rangers, shakhtar, dynamo-kyiv, al-hilal
+- DaMarcus Beasley (abd): manchester-city, hannover, psv, rangers, la-galaxy
+- Javier Garrido (ispanya): manchester-city, norwich, real-sociedad, lazio
+- Sylvain Distin (fransa): manchester-city, newcastle, everton, bournemouth, psg
+- Glenn Whelan (irlanda): manchester-city, aston-villa, stoke
+- Danny Mills (ingiltere): manchester-city, leeds, hull-city, derby, middlesbrough, norwich
+- Djamel Abdoun (fransa): manchester-city, nottingham-forest, nantes, olympiacos
+- Benjani Mwaruwari (zimbabve): manchester-city, sunderland, blackburn
+- Dedryck Boyata (belçika): manchester-city, bolton, hertha, twente, club-brugge, celtic
+- Gai Assulin (ispanya): manchester-city, brighton, barcelona, mallorca, granada
+- Peter Beardsley (ingiltere): manchester-city, manchester-united, liverpool, newcastle, everton, fulham, bolton
+- Émile Mpenza (belçika): manchester-city, schalke, hamburg, standard-liege
+- Nery Castillo (meksika): manchester-city, rayo-vallecano, shakhtar, olympiacos, danubio
+- Felipe Caicedo (ekvador): manchester-city, malaga, espanyol, levante, inter, lazio, genoa, sporting, lokomotiv-moscow, basel, al-jazira
+- Chris Killen (yeni zelanda): manchester-city, middlesbrough, norwich, celtic
+- Stuart Pearce (ingiltere): manchester-city, newcastle, west-ham, nottingham-forest, coventry
+- Keiren Westwood (irlanda): manchester-city, sunderland, qpr, coventry
+- Peter Reid (ingiltere): manchester-city, everton, southampton, bolton, qpr
+- Claudio Reyna (abd): manchester-city, sunderland, leverkusen, wolfsburg, rangers
+- Wilfried Bony (fildişi sahili): manchester-city, swansea, stoke, nec, vitesse, sparta-prague, al-ittihad
+- Michael Ball (ingiltere): manchester-city, everton, leicester, psv, rangers
+- John Guidetti (isveç): manchester-city, burnley, stoke, celta-vigo, alaves, hannover, feyenoord, celtic
+- Adrian Heath (ingiltere): manchester-city, aston-villa, everton, sheffield-united, burnley, stoke, espanyol
+- Ronald Waterreus (hollanda): manchester-city, psv, az, rangers
+- Sun Jihai (çin): manchester-city, crystal-palace, sheffield-united
+- Ousmane Dabo (fransa): manchester-city, inter, lazio, atalanta, parma, vicenza, monaco, rennes
+- Chris Coleman (galler): manchester-city, crystal-palace, fulham, blackburn, swansea
+- Ryan McGivern (kuzey irlanda): manchester-city, leicester, crystal-palace
+- Trevor Sinclair (ingiltere): manchester-city, west-ham, cardiff, qpr
+- Owen Hargreaves (ingiltere): manchester-city, manchester-united, bayern
+- Mick McCarthy (irlanda): manchester-city, lyon, celtic
+- Neil Lennon (kuzey irlanda): manchester-city, leicester, nottingham-forest, celtic
+- Costel Pantilimon (romanya): manchester-city, nottingham-forest, sunderland, watford, deportivo, omonia
+- Carlo Nash (ingiltere): manchester-city, everton, crystal-palace, wolves, preston, middlesbrough, norwich, wigan, stoke
+- Willy Caballero (arjantin): manchester-city, chelsea, southampton, malaga, boca-juniors
+- Paul Bosvelt (hollanda): manchester-city, feyenoord, twente, heerenveen
+- Matija Nastasić (sırbistan): manchester-city, mallorca, leganes, fiorentina, schalke, partizan
+- Greg Cunningham (irlanda): manchester-city, leicester, nottingham-forest, preston
+- Nolito (ispanya): manchester-city, barcelona, sevilla, celta-vigo, granada, benfica
+- Márton Fülöp (macaristan): manchester-city, tottenham, leicester, sunderland, west-brom, stoke, coventry
+- Colin Hendry (iskoçya): manchester-city, blackburn, preston, bolton, coventry, rangers
+- Bernardo Corradi (italya): manchester-city, valencia, inter, lazio, parma, cagliari, udinese, reggina
+- Aaron Mooy (avustralya): manchester-city, brighton, bolton, celtic, shanghai-port
+- Goku Román (ispanya): manchester-city, barcelona, villarreal, espanyol, braga
+- Antoine Sibierski (fransa): manchester-city, newcastle, norwich, wigan, lille, lens, nantes
+- Tyrone Mears (jamaika): manchester-city, west-ham, derby, preston, bolton, burnley, west-brom, marseille
+- Tim Flowers (ingiltere): manchester-city, leicester, wolves, southampton, blackburn, coventry
+- Niclas Jensen (danimarka): manchester-city, fulham, dortmund, psv, copenhagen
+- David James (ingiltere): manchester-city, liverpool, aston-villa, west-ham, bournemouth, watford
+- Michael Johnson (ingiltere): manchester-city, everton, leicester
+- Daniel Van Buyten (belçika): manchester-city, bayern, hamburg, marseille, standard-liege, charleroi
+- Brandon Barker (ingiltere): manchester-city, preston
+- Pablo Maffeo (ispanya): manchester-city, girona, mallorca, stuttgart
+- Philippe Sandler (hollanda): manchester-city, anderlecht
+- Uriel Antuna (meksika): manchester-city, la-galaxy
+- Omar Marmoush (mısır): manchester-city, tottenham, stuttgart, frankfurt, wolfsburg, st-pauli
+- Sergio Gómez (ispanya): manchester-city, real-sociedad, dortmund, anderlecht
+- Joel Latibeaudiere (ingiltere): manchester-city, swansea, coventry, twente
+- Lukas Nmecha (almanya): manchester-city, preston, anderlecht
+- Benjamín Garré (arjantin): manchester-city, vasco
+- Marc Guéhi (ingiltere): manchester-city, chelsea, crystal-palace, swansea
+- Rabbi Matondo (galler): manchester-city, cardiff, schalke
+- Adrián Bernabé (ispanya): manchester-city, barcelona, espanyol
+- Felix Nmecha (almanya): manchester-city
+- Rayan Cherki (fransa): manchester-city, lyon
+- Issa Kaboré (burkina faso): manchester-city, werder-bremen, troyes, benfica
+- Taylor Harwood-Bellis (ingiltere): manchester-city, anderlecht
+- Liam Delap (ingiltere): manchester-city, chelsea, nottingham-forest, hull-city, preston, stoke
+- Elliot Anderson (ingiltere): manchester-city, newcastle, nottingham-forest
+- Iliman Ndiaye (senegal): manchester-city, everton, sheffield-united, marseille
+- Kayky (brezilya): manchester-city, fluminense
+- Nicolás González Iglesias (ispanya): manchester-city, newcastle, barcelona, valencia, porto
+- James Trafford (ingiltere): manchester-city, bolton, burnley
+- Abdukodir Khusanov (özbekistan): manchester-city, lens
+- Divin Mubama (ingiltere): manchester-city, west-ham
+- Sverre Nypan (norveç): manchester-city, middlesbrough, rosenborg
+- Claudio Echeverri (arjantin): manchester-city, girona, leverkusen, benfica, river-plate
+- Nico O'Reilly (ingiltere): manchester-city
+- Ayyoub Bouaddi (fransa): manchester-city, lille
+- Eike Immel (batı almanya): manchester-city, dortmund, stuttgart
+- Matt Mills (ingiltere): manchester-city, leicester, nottingham-forest, bournemouth, southampton, reading, bolton, coventry
+- Adam Clayton (ingiltere): manchester-city, leeds, middlesbrough
+- Terry Phelan (irlanda): manchester-city, chelsea, everton, crystal-palace, fulham, leeds, sheffield-united, swansea
+- Kåre Ingebrigtsen (norveç): manchester-city, rosenborg
+- Andy Hinchcliffe (ingiltere): manchester-city, everton
+- Benjamin Mendy (fransa): manchester-city, marseille, monaco, le-havre, lorient
+- Frédéric Veseli (isviçre): manchester-city, manchester-united, empoli, le-mans
+- Ben Mee (ingiltere): manchester-city, leicester, brentford, sheffield-united, burnley
+- Bruno Zuculini (arjantin): manchester-city, middlesbrough, valencia, rayo-vallecano, hellas-verona, aek, river-plate
+- Godsway Donyoh (gana): manchester-city, nordsjaelland
+- Ahmad Benali (libya): manchester-city, palermo
+- Harry Bunn (ingiltere): manchester-city, sheffield-united, preston
+- Gerónimo Rulli (arjantin): manchester-city, villarreal, real-sociedad, marseille, ajax
+- Emyr Huws (galler): manchester-city, birmingham, wigan, swansea
+- Patrick Roberts (ingiltere): manchester-city, fulham, sunderland, derby, middlesbrough, birmingham, norwich, girona, troyes, celtic
+- Steve Lomas (kuzey irlanda): manchester-city, west-ham, qpr
+- Tony Grealish (irlanda): manchester-city, brighton, west-brom
+- Albert Rusnák (slovakya): manchester-city, birmingham, groningen
+- Allan (brezilya): manchester-city, palmeiras
+- Jeremy Monga (ingiltere): manchester-city, leicester, swansea, coventry
+- Ben Amos (ingiltere): manchester-united, hull-city, bolton, molde
+- Jack Butland (ingiltere): manchester-united, crystal-palace, leeds, hull-city, derby, birmingham, stoke, rangers
+- David Healy (kuzey irlanda): manchester-united, fulham, leeds, sunderland, preston, norwich, rangers
+- Gordon Strachan (iskoçya): manchester-united, leeds, coventry
+- Éric Djemba-Djemba (kamerun): manchester-united, aston-villa, burnley, nantes, partizan
+- Danny Simpson (ingiltere): manchester-united, newcastle, leicester, sunderland, blackburn, qpr, antwerp
+- Dong Fangzhuo (çin): manchester-united, antwerp, hebei
+- Danny Guthrie (ingiltere): manchester-united, liverpool, newcastle, fulham, southampton, blackburn, reading, bolton
+- Paul McShane (irlanda): manchester-united, brighton, crystal-palace, hull-city, sunderland, reading, west-brom
+- Denis Irwin (irlanda): manchester-united, wolves, leeds
+- Nick Powell (ingiltere): manchester-united, leicester, hull-city, wigan, stoke
+- Rodrigo Possebon (italya): manchester-united, vicenza, braga, santos
+- Mike Phelan (ingiltere): manchester-united, burnley, norwich, west-brom
+- Sylvan Ebanks-Blake (ingiltere): manchester-united, wolves, preston, antwerp
+- Sam Johnstone (ingiltere): manchester-united, aston-villa, crystal-palace, wolves, preston, west-brom, celtic
+- Steve Bruce (ingiltere): manchester-united, sheffield-united, birmingham, norwich
+- Quinton Fortune (güney afrika): manchester-united, tottenham, sheffield-united, bolton, atletico-madrid, mallorca
+- Jesper Blomqvist (isveç): manchester-united, everton, ac-milan, parma
+- Henning Berg (norveç): manchester-united, blackburn, rangers, lyn
+- Massimo Taibi (italya): manchester-united, ac-milan, atalanta, torino, venezia, como, reggina
+- Mark Bosnich (avustralya): manchester-united, chelsea, aston-villa
+- Robbie Savage (galler): manchester-united, leicester, brighton, blackburn, derby, birmingham
+- Ray Wilkins (ingiltere): manchester-united, chelsea, crystal-palace, qpr, ac-milan, psg, rangers
+- Jonathan Greening (ingiltere): manchester-united, fulham, nottingham-forest, middlesbrough, west-brom
+- Tom Heaton (ingiltere): manchester-united, aston-villa, burnley, cardiff, qpr, antwerp
+- Alexander Büttner (hollanda): manchester-united, ajax, vitesse, anderlecht, dynamo-moscow
+- Paul McGrath (irlanda): manchester-united, aston-villa, sheffield-united, derby
+- Norman Whiteside (kuzey irlanda): manchester-united, everton
+- Gary Pallister (ingiltere): manchester-united, middlesbrough
+- Danny Higginbotham (cebelitarık): manchester-united, nottingham-forest, southampton, sheffield-united, sunderland, derby, stoke, antwerp
+- Ricardo (ispanya): manchester-united, atletico-madrid, osasuna
+- Jesper Olsen (danimarka): manchester-united, bordeaux, ajax
+- Richard Eckersley (ingiltere): manchester-united, burnley
+- David Jones (ingiltere): manchester-united, wolves, blackburn, derby, preston, burnley, wigan, nec
+- Craig Cathcart (kuzey irlanda): manchester-united, watford, antwerp
+- Brian McClair (iskoçya): manchester-united, aston-villa, celtic
+- Arthur Albiston (iskoçya): manchester-united, west-brom, molde
+- Neil Webb (ingiltere): manchester-united, nottingham-forest, reading
+- Liam Miller (irlanda): manchester-united, leeds, sunderland, qpr, celtic
+- Michael Tonge (ingiltere): manchester-united, leeds, sheffield-united, derby, preston, stoke
+- Tomasz Kuszczak (polonya): manchester-united, brighton, wolves, birmingham, watford, west-brom, hertha
+- Louis Saha (fransa): manchester-united, tottenham, newcastle, everton, fulham, sunderland, lazio, metz
+- Michael Gray (ingiltere): manchester-united, wolves, leeds, sunderland, blackburn, celtic
+- Marcos Rojo (arjantin): manchester-united, sporting, spartak-moscow, boca-juniors
+- Martin Dúbravka (slovakya): manchester-united, tottenham, newcastle, burnley, sparta-prague
+- Zeki Fryers (ingiltere): manchester-united, tottenham, crystal-palace, standard-liege
+- Darren Ferguson (iskoçya): manchester-united, wolves, sparta-rotterdam
+- David Gray (iskoçya): manchester-united, preston, wigan, antwerp
+- John Sivebæk (danimarka): manchester-united, monaco, saint-etienne
+- Febian Brandy (ingiltere): manchester-united, swansea
+- Andy Goram (iskoçya): manchester-united, sheffield-united, coventry, rangers
+- Laurie Cunningham (ingiltere): manchester-united, leicester, west-brom, real-madrid, rayo-vallecano, marseille, charleroi
+- Dion Dublin (ingiltere): manchester-united, aston-villa, leicester, norwich, coventry, celtic
+- Phil Bardsley (iskoçya): manchester-united, aston-villa, sheffield-united, sunderland, burnley, stoke, antwerp, rangers
+- Michael Keane (ingiltere): manchester-united, everton, leicester, blackburn, derby, burnley
+- Wes Brown (ingiltere): manchester-united, sunderland, blackburn
+- Magnus Wolff Eikrem (norveç): manchester-united, cardiff, heerenveen, molde
+- Fraizer Campbell (ingiltere): manchester-united, tottenham, crystal-palace, hull-city, sunderland, cardiff, antwerp
+- Ron-Robert Zieler (almanya): manchester-united, leicester, stuttgart, koln, hannover
+- Jonathan Spector (abd): manchester-united, west-ham, birmingham
+- Nemanja Vidić (sırbistan): manchester-united, inter, spartak-moscow
+- Jason Statham (ingiltere): manchester-united
+- Dimitar Berbatov (bulgaristan): manchester-united, tottenham, fulham, leverkusen, monaco, paok
+- Eric Cantona (fransa): manchester-united, leeds, marseille, bordeaux
+- Darren Fletcher (iskoçya): manchester-united, west-brom, stoke
+- Antonio Valencia (ekvador): manchester-united, wigan, villarreal
+- Henrik Larsson (isveç): manchester-united, barcelona, feyenoord, celtic
+- Souleymane Mamam (belçika): manchester-united, antwerp
+- Roy Keane (irlanda): manchester-united, nottingham-forest, celtic
+- Fabien Barthez (fransa): manchester-united, marseille, monaco, toulouse, nantes
+- Dwight Yorke (trinidad ve tobago): manchester-united, aston-villa, sunderland, blackburn, birmingham
+- Tim Howard (abd): manchester-united, everton
+- Phil Jones (ingiltere): manchester-united, blackburn
+- Zoran Tošić (sırbistan): manchester-united, koln, cska-moscow, partizan
+- Fabio (brezilya): manchester-united, middlesbrough, cardiff, qpr, nantes, gremio, fluminense
+- Mark Hughes (galler): manchester-united, chelsea, everton, southampton, blackburn, barcelona, bayern
+- Sergio Romero (arjantin): manchester-united, sampdoria, venezia, monaco, az, boca-juniors
+- Alan Smith (ingiltere): manchester-united, newcastle, leeds
+- Jaap Stam (hollanda): manchester-united, ac-milan, lazio, ajax, psv
+- Phil Neville (ingiltere): manchester-united, everton
+- Lee Martin (ingiltere): manchester-united, nottingham-forest, sheffield-united, stoke, antwerp, rangers
+- Giuseppe Rossi (italya): manchester-united, newcastle, villarreal, celta-vigo, levante, fiorentina, genoa, parma
+- Darron Gibson (irlanda): manchester-united, everton, wolves, sunderland, wigan, antwerp
+- Karel Poborský (çekya): manchester-united, lazio, benfica, sparta-prague
+- Teddy Sheringham (ingiltere): manchester-united, tottenham, west-ham, nottingham-forest
+- Anders Lindegaard (danimarka): manchester-united, preston, burnley, west-brom
+- Ryan Shawcross (ingiltere): manchester-united, stoke, antwerp, inter-miami
+- Erik Nevland (norveç): manchester-united, fulham, groningen
+- Roy Carroll (kuzey irlanda): manchester-united, west-ham, hull-city, derby, wigan, rangers, olympiacos
+- Diego Forlán (uruguay): manchester-united, atletico-madrid, villarreal, inter
+- Kenny Cooper (abd): manchester-united, 1860-munich
+- Marouane Fellaini (belçika): manchester-united, everton, standard-liege
+- Danny Pugh (ingiltere): manchester-united, leeds, preston, stoke, coventry
+- Jordi Cruyff (hollanda): manchester-united, barcelona, celta-vigo, espanyol, alaves, ajax
+- Nicky Butt (ingiltere): manchester-united, newcastle, birmingham
+- Chris Eagles (ingiltere): manchester-united, bolton, burnley, watford, nec
+- Bryan Robson (ingiltere): manchester-united, middlesbrough, west-brom
+- Gabriel Obertan (fransa): manchester-united, newcastle, wigan, bordeaux, lorient, anzhi
+- John O'Shea (irlanda): manchester-united, bournemouth, sunderland, reading, antwerp
+- Kieran Richardson (ingiltere): manchester-united, aston-villa, west-ham, fulham, sunderland, west-brom, cardiff
+- Ritchie De Laet (belçika): manchester-united, aston-villa, leicester, sheffield-united, preston, middlesbrough, norwich, stoke, antwerp
+- Paul Ince (ingiltere): manchester-united, liverpool, west-ham, wolves, middlesbrough, inter
+- David May (ingiltere): manchester-united, blackburn, burnley
+- Luke Steele (ingiltere): manchester-united, nottingham-forest, west-brom, coventry, panathinaikos
+- Ravel Morrison (ingiltere): manchester-united, west-ham, birmingham, cardiff, qpr, lazio
+- Mal Donaghy (kuzey irlanda): manchester-united, chelsea
+- Larnell Cole (ingiltere): manchester-united, fulham
+- Lee Sharpe (ingiltere): manchester-united, leeds, sampdoria
+- Garry Birtles (ingiltere): manchester-united, nottingham-forest
+- Will Keane (irlanda): manchester-united, preston, wigan, qpr
+- Garth Crooks (ingiltere): manchester-united, tottenham, west-brom, stoke
+- Matty James (ingiltere): manchester-united, leicester, preston
+- Paul Parker (ingiltere): manchester-united, chelsea, fulham, sheffield-united, derby, qpr
+- Alan Tate (ingiltere): manchester-united, leeds, swansea, antwerp
+- Bojan Djordjic (isveç): manchester-united, antwerp, rangers
+- Ryan Tunnicliffe (ingiltere): manchester-united, fulham, blackburn, wigan
+- Corry Evans (kuzey irlanda): manchester-united, hull-city, blackburn
+- Billy Davies (iskoçya): manchester-united, leicester, rangers
+- Oliver Norwood (ingiltere): manchester-united, fulham, reading, coventry
+- Odion Ighalo (nijerya): manchester-united, watford, granada, udinese, lyn, al-hilal, al-shabab
+- Jimmy Nicholl (kuzey irlanda): manchester-united, sunderland, west-brom, rangers
+- Kevin Moran (irlanda): manchester-united, blackburn
+- Raimond van der Gouw (hollanda): manchester-united, west-ham, vitesse
+- Mike Duxbury (ingiltere): manchester-united, everton, blackburn
+- Jimmy Davis (ingiltere): manchester-united, watford, antwerp
+- Clayton Blackmore (galler): manchester-united, middlesbrough
+- Ángelo Henríquez (şili): manchester-united, wigan, dinamo-zagreb
+- David McCreery (kuzey irlanda): manchester-united, newcastle, qpr
+- Kieran Lee (ingiltere): manchester-united, qpr
+- Peter Davenport (ingiltere): manchester-united, nottingham-forest, sunderland, middlesbrough
+- Alan Brazil (iskoçya): manchester-united, tottenham, qpr, coventry
+- Alan McLoughlin (irlanda): manchester-united, aston-villa, southampton, wigan
+- Alex Bruce (kuzey irlanda): manchester-united, leicester, leeds, hull-city, blackburn, birmingham, wigan
+- Ritchie Jones (ingiltere): manchester-united, antwerp
+- Adam Eckersley (ingiltere): manchester-united, antwerp
+- Tom Thorpe (ingiltere): manchester-united, birmingham
+- Tom Cleverley (ingiltere): manchester-united, aston-villa, everton, leicester, watford, wigan
+- Ben Foster (ingiltere): manchester-united, birmingham, watford, west-brom, stoke
+- Robbie Brady (irlanda): manchester-united, bournemouth, hull-city, preston, burnley, norwich
+- Juan Sebastián Verón (arjantin): manchester-united, chelsea, inter, lazio, parma, sampdoria, boca-juniors
+- Park Ji-Sung (güney kore): manchester-united, qpr, psv
+- Gabriel Heinze (arjantin): manchester-united, real-madrid, roma, psg, marseille, sporting
+- Guillermo Varela (uruguay): manchester-united, real-madrid, dynamo-moscow, copenhagen
+- Tyler Blackett (ingiltere): manchester-united, reading, birmingham, celtic
+- Reece James (ingiltere): manchester-united, sunderland, blackburn, wigan
+- Tom Lawrence (galler): manchester-united, everton, leicester, blackburn, derby, cardiff
+- James Wilson (ingiltere): manchester-united, brighton, sheffield-united, derby
+- Vanja Milinković-Savić (sırbistan): manchester-united, napoli, torino, standard-liege
+- Saidy Janko (gambiya): manchester-united, bolton, celtic
+- Andreas Pereira (brezilya): manchester-united, fulham, valencia, granada, lazio, flamengo, palmeiras
+- Paddy McNair (kuzey irlanda): manchester-united, hull-city, sunderland, middlesbrough, west-brom
+- Donny van de Beek (hollanda): manchester-united, everton, girona, frankfurt, ajax
+- Ben Pearson (ingiltere): manchester-united, preston
+- Donald Love (iskoçya): manchester-united, wigan
+- Cameron Borthwick-Jackson (ingiltere): manchester-united, wolves, leeds
+- Jordan Thompson (kuzey irlanda): manchester-united, rangers
+- Anthony Elanga (isveç): manchester-united, newcastle, nottingham-forest
+- Álvaro Fernández (ispanya): manchester-united, chelsea, preston, real-madrid, deportivo, granada, benfica
+- Willy Kambwala (fransa): manchester-united, villarreal
+- Patrick Dorgu (danimarka): manchester-united, nordsjaelland
+- Keith Gillespie (kuzey irlanda): manchester-united, newcastle, leicester, sheffield-united, blackburn, wigan
+- Jovan Kirovski (abd): manchester-united, crystal-palace, birmingham, dortmund, sporting, la-galaxy
+- Luke Daniels (ingiltere): manchester-united, west-brom
+- Ander Herrera (ispanya): manchester-united, athletic-bilbao, psg, boca-juniors
+- Phil Hughes (kuzey irlanda): manchester-united, leeds, wigan
+- Victor Lindelöf (isveç): manchester-united, aston-villa, benfica
+- Laurent Blanc (fransa): manchester-united, barcelona, inter, napoli, marseille, saint-etienne
+- Ole Gunnar Solskjær (norveç): manchester-united, molde
+- Chris Smalling (ingiltere): manchester-united, fulham, roma, porto, al-fayha
+- Jonny Evans (kuzey irlanda): manchester-united, leicester, sunderland, west-brom, antwerp
+- Michael Carrick (ingiltere): manchester-united, tottenham, west-ham, birmingham
+- David Bellion (fransa): manchester-united, west-ham, sunderland, nice, bordeaux
+- Ashley Fletcher (ingiltere): manchester-united, west-ham, watford
+- Timothy Fosu-Mensah (hollanda): manchester-united, crystal-palace, fulham, leverkusen
+- James Weir (ingiltere): manchester-united, wigan
+- Sergio Reguilón (ispanya): manchester-united, tottenham, brentford, real-madrid, atletico-madrid, sevilla, inter-miami
+- Tahith Chong (hollanda): manchester-united, sheffield-united, birmingham, werder-bremen, club-brugge
+- Axel Tuanzebe (demokratik kongo cumhuriyeti): manchester-united, aston-villa, burnley, stoke, napoli
+- Daniel James (galler): manchester-united, fulham, leeds, swansea
+- Tyrell Malacia (hollanda): manchester-united, feyenoord
+- Aaron Wan-Bissaka (ingiltere): manchester-united, aston-villa, west-ham, crystal-palace
+- James Garner (ingiltere): manchester-united, everton
+- Brandon Williams (ingiltere): manchester-united, norwich
+- Hannibal Mejbri (tunus): manchester-united, birmingham
+- Senne Lammens (belçika): manchester-united, club-brugge, antwerp
+- Carlos Baleba (kamerun): manchester-united, brighton, lille
+- Luke Chadwick (ingiltere): manchester-united, west-ham, reading, burnley, norwich, stoke, antwerp
+- Cameron Stewart (ingiltere): manchester-united, leeds, hull-city, blackburn, burnley
+- Joe Dudgeon (ingiltere): manchester-united, hull-city
+- Anthony Martial (fransa): manchester-united, sevilla, lyon, monaco, aek
+- Scott Wootton (ingiltere): manchester-united, liverpool, nottingham-forest, leeds
+- Paul Rachubka (abd): manchester-united, leeds, bolton, burnley, antwerp
+- Marnick Vermijl (belçika): manchester-united, preston, nec
+- Jesse Lingard (ingiltere): manchester-united, west-ham, leicester, brighton, nottingham-forest, derby, birmingham, corinthians
+- Mats Møller Dæhli (norveç): manchester-united, cardiff, freiburg, molde
+- Mark Dempsey (ingiltere): manchester-united, sheffield-united
+- Michael Appleton (ingiltere): manchester-united, preston, west-brom
+- Paul Heckingbottom (ingiltere): manchester-united, sunderland, norwich
+- Philip Mulryne (kuzey irlanda): manchester-united, norwich, cardiff
+- James Chester (galler): manchester-united, aston-villa, hull-city, derby, west-brom, stoke
+- Claudio Pizarro (peru): chelsea, bayern, werder-bremen, koln
+- Winston Bogarde (hollanda): chelsea, barcelona, ac-milan, ajax, sparta-rotterdam
+- Lucas Piazon (brezilya): chelsea, fulham, reading, malaga, frankfurt, vitesse, braga, rio-ave
+- Ken Monkou (hollanda): chelsea, southampton, feyenoord
+- Robert Huth (almanya): chelsea, leicester, middlesbrough, stoke
+- Carlton Cole (ingiltere): chelsea, aston-villa, west-ham, wolves, celtic
+- Mark Schwarzer (avustralya): chelsea, leicester, fulham, middlesbrough
+- Christian Panucci (italya): chelsea, real-madrid, inter, ac-milan, roma, genoa, parma, monaco
+- Tony Dorigo (ingiltere): chelsea, aston-villa, leeds, derby, stoke, torino
+- Pedro (ispanya): chelsea, barcelona, roma, lazio
+- Salomon Kalou (fildişi sahili): chelsea, hertha, lille, feyenoord
+- Yuri Zhirkov (rusya): chelsea, zenit, cska-moscow, dynamo-moscow, anzhi
+- Paulo Ferreira (portekiz): chelsea, porto
+- Joe Cole (ingiltere): chelsea, liverpool, aston-villa, west-ham, coventry, lille
+- Glen Johnson (ingiltere): chelsea, liverpool, west-ham, stoke
+- Eiður Guðjohnsen (izlanda): chelsea, tottenham, fulham, bolton, stoke, barcelona, monaco, psv, club-brugge, aek, molde
+- Khalid Boulahrouz (hollanda): chelsea, sevilla, stuttgart, hamburg, feyenoord, az, sporting
+- Damien Duff (irlanda): chelsea, newcastle, fulham, blackburn
+- Roberto Di Matteo (italya): chelsea, lazio
+- Marcel Desailly (fransa): chelsea, ac-milan, marseille, nantes
+- Jeffrey Bruma (hollanda): chelsea, leicester, hamburg, psv, feyenoord
+- Robert Green (ingiltere): chelsea, west-ham, leeds, norwich, qpr
+- Adrian Mutu (romanya): chelsea, inter, juventus, fiorentina, parma, hellas-verona
+- Carlo Cudicini (italya): chelsea, tottenham, ac-milan, lazio, como, la-galaxy
+- Emerson Thome (brezilya): chelsea, sunderland, derby, bolton, wigan, benfica, vissel-kobe
+- Tiago Mendes (portekiz): chelsea, atletico-madrid, juventus, lyon, benfica, braga
+- Kurt Zouma (fransa): chelsea, west-ham, everton, stoke, saint-etienne
+- Brian Laudrup (danimarka): chelsea, ac-milan, fiorentina, bayern, ajax, rangers, copenhagen
+- Scott Parker (ingiltere): chelsea, tottenham, newcastle, west-ham, fulham, norwich
+- Henrique Hilário (portekiz): chelsea, porto
+- Tore André Flo (norveç): chelsea, leeds, sunderland, rangers
+- Alex Rodrigo Dias da Costa (brezilya): chelsea, ac-milan, psg, psv, santos
+- Jimmy Floyd Hasselbaink (hollanda): chelsea, leeds, middlesbrough, cardiff, atletico-madrid, az, boavista
+- Gary Cahill (ingiltere): chelsea, aston-villa, crystal-palace, bournemouth, sheffield-united, bolton, burnley
+- Marco Amelia (italya): chelsea, ac-milan, roma, genoa, parma, palermo
+- Juliano Belletti (brezilya): chelsea, barcelona, villarreal, sao-paulo, atletico-mineiro, cruzeiro, fluminense
+- Gianluca Vialli (italya): chelsea, juventus, sampdoria
+- Ross Turnbull (ingiltere): chelsea, leeds, middlesbrough, cardiff
+- Ian Pearce (ingiltere): chelsea, west-ham, fulham, southampton, blackburn
+- Matej Delač (hırvatistan): chelsea, vitesse, vitoria-guimaraes
+- Frode Grodås (norveç): chelsea, tottenham, schalke
+- Boudewijn Zenden (hollanda): chelsea, liverpool, sunderland, middlesbrough, barcelona, marseille, psv
+- Jordan Henderson (ingiltere): chelsea, liverpool, brentford, sunderland, coventry, ajax
+- Oriol Romeu (ispanya): chelsea, southampton, barcelona, valencia, girona, stuttgart
+- Dave Beasant (ingiltere): chelsea, tottenham, newcastle, brighton, fulham, nottingham-forest, wolves, southampton, wigan
+- Frank Leboeuf (fransa): chelsea, marseille, strasbourg, al-sadd
+- Ryan Bertrand (ingiltere): chelsea, aston-villa, leicester, nottingham-forest, bournemouth, southampton, reading, norwich
+- Jesper Grønkjær (danimarka): chelsea, birmingham, atletico-madrid, stuttgart, ajax, copenhagen
+- Glenn Hoddle (ingiltere): chelsea, tottenham, monaco
+- Vinnie Jones (galler): chelsea, leeds, sheffield-united, qpr
+- Gaël Kakuta (fransa): chelsea, fulham, bolton, sevilla, deportivo, rayo-vallecano, lazio, lens, amiens, dijon, vitesse, hebei
+- Josh McEachran (ingiltere): chelsea, brentford, middlesbrough, birmingham, watford, wigan, swansea, vitesse
+- Asier del Horno (ispanya): chelsea, valencia, athletic-bilbao, levante
+- Jared Borgetti (meksika): chelsea, bolton, al-ittihad
+- Celestine Babayaro (nijerya): chelsea, newcastle, anderlecht, la-galaxy
+- Mineiro (brezilya): chelsea, schalke, hertha, sao-paulo
+- Sam Hutchinson (ingiltere): chelsea, nottingham-forest, vitesse
+- Michael Mancienne (ingiltere): chelsea, nottingham-forest, wolves, qpr, hamburg
+- Albert Ferrer (ispanya): chelsea, barcelona
+- Baba Rahman (gana): chelsea, reading, mallorca, schalke, augsburg, paok
+- Patrick Bamford (ingiltere): chelsea, crystal-palace, nottingham-forest, derby, middlesbrough, norwich
+- Ross Barkley (ingiltere): chelsea, aston-villa, everton, leeds, nice
+- Dennis Wise (ingiltere): chelsea, leicester, southampton, coventry
+- Islam Feruz (iskoçya): chelsea, celtic
+- Gus Poyet (uruguay): chelsea, tottenham, real-betis
+- Magnus Hedman (isveç): chelsea, coventry, celtic
+- Ben Sahar (israil): chelsea, qpr, espanyol, hertha, hapoel-beer-sheva
+- Ed de Goey (hollanda): chelsea, stoke, feyenoord, sparta-rotterdam
+- Mikael Forssell (finlandiya): chelsea, crystal-palace, leeds, birmingham, gladbach, hannover, bochum
+- Jürgen Macho (avusturya): chelsea, sunderland, aek, rapid-wien, lask
+- Slobodan Rajković (sırbistan): chelsea, palermo, hamburg, psv, twente, vitesse, lokomotiv-moscow
+- Mario Stanić (hırvatistan): chelsea, parma, benfica, club-brugge, dinamo-zagreb, zeljeznicar
+- Filipe Luís (brezilya): chelsea, atletico-madrid, deportivo, ajax, flamengo
+- Mario Melchiot (hollanda): chelsea, birmingham, wigan, rennes, ajax
+- Graeme Le Saux (ingiltere): chelsea, southampton, blackburn
+- Chris Sutton (ingiltere): chelsea, aston-villa, blackburn, birmingham, norwich, celtic
+- Alexey Smertin (rusya): chelsea, fulham, bordeaux, lokomotiv-moscow, dynamo-moscow
+- Pierluigi Casiraghi (italya): chelsea, juventus, lazio
+- Steve Clarke (iskoçya): chelsea, west-ham
+- Asmir Begović (bosna hersek): chelsea, everton, leicester, bournemouth, stoke, qpr, ac-milan, qarabag
+- Jack Cork (ingiltere): chelsea, bournemouth, southampton, burnley, watford, swansea, coventry
+- Marcos Alonso Mendoza (ispanya): chelsea, sunderland, bolton, real-madrid, barcelona, celta-vigo, fiorentina
+- Kano (ingiltere): chelsea, west-ham
+- Jiří Jarošík (çekya): chelsea, birmingham, alaves, celtic, cska-moscow, sparta-prague
+- Ulises Dávila (meksika): chelsea, vitesse
+- Diego Costa (ispanya): chelsea, wolves, atletico-madrid, celta-vigo, rayo-vallecano, braga, atletico-mineiro, gremio
+- Alcides Araújo Alves (brezilya): chelsea, schalke, psv, benfica, santos, atletico-paranaense
+- Tony Cascarino (irlanda): chelsea, aston-villa, marseille, celtic
+- Wallace Oliveira dos Santos (brezilya): chelsea, inter, vitesse, gremio, fluminense
+- Didier Deschamps (fransa): chelsea, valencia, juventus, marseille, bordeaux, nantes
+- Serey Dié (fildişi sahili): chelsea, stuttgart, basel
+- Andy Townsend (irlanda): chelsea, aston-villa, southampton, middlesbrough, norwich, west-brom
+- Dmitri Kharine (rusya): chelsea, celtic, cska-moscow, dynamo-moscow
+- Mbark Boussoufa (hollanda): chelsea, ajax, anderlecht, lokomotiv-moscow, anzhi, al-shabab, al-jazira
+- Pierre Issa (güney afrika): chelsea, watford, marseille
+- Marco van Ginkel (hollanda): chelsea, stoke, ac-milan, psv, vitesse, boavista
+- Tom Boyd (iskoçya): chelsea, celtic
+- Frank Sinclair (jamaika): chelsea, leicester, burnley, west-brom
+- Bjarne Goldbæk (danimarka): chelsea, fulham, schalke, koln, copenhagen
+- Erland Johnsen (norveç): chelsea, bayern, rosenborg
+- Kerry Dixon (ingiltere): chelsea, southampton, reading, watford
+- Gordon Durie (iskoçya): chelsea, tottenham, rangers
+- Thorgan Hazard (belçika): chelsea, dortmund, gladbach, lens, psv, anderlecht
+- Enrique de Lucas (ispanya): chelsea, celta-vigo, espanyol, alaves, psg
+- Muzzy Izzet (ingiltere): chelsea, leicester, birmingham
+- Jody Morris (ingiltere): chelsea, leeds
+- Amin Affane (isveç): chelsea, wolfsburg
+- Tomáš Kalas (çekya): chelsea, fulham, middlesbrough, koln, vitesse
+- Saúl Ñíguez (ispanya): chelsea, atletico-madrid, sevilla, rayo-vallecano, flamengo
+- Christian Atsu (gana): chelsea, newcastle, everton, bournemouth, malaga, vitesse, porto, rio-ave
+- Yves Ma-Kalambay (belçika): chelsea, watford, swansea, antwerp
+- Pat Nevin (iskoçya): chelsea, everton
+- Slaviša Jokanović (yugoslavya): chelsea, deportivo, partizan
+- Samuele Dalla Bona (italya): chelsea, ac-milan, napoli, atalanta, bologna, sampdoria, hellas-verona
+- Jacopo Sala (italya): chelsea, atalanta, sampdoria, hellas-verona, hamburg
+- Alec Chamberlain (ingiltere): chelsea, liverpool, everton, sunderland, watford
+- Nathaniel Chalobah (ingiltere): chelsea, fulham, nottingham-forest, reading, middlesbrough, burnley, watford, napoli
+- Maniche (portekiz): chelsea, atletico-madrid, inter, koln, porto, benfica, sporting, dynamo-moscow
+- André Schürrle (almanya): chelsea, fulham, dortmund, leverkusen, wolfsburg, mainz, spartak-moscow
+- Stipe Perica (hırvatistan): chelsea, udinese
+- Michael Hector (jamaika): chelsea, reading
+- Joao Rodríguez ( pecho frío) (kolombiya): chelsea, bastia
+- Izzy Brown (ingiltere): chelsea, leeds, west-brom, vitesse
+- Mario Pašalić (hırvatistan): chelsea, ac-milan, atalanta, monaco, spartak-moscow
+- Kenedy (brezilya): chelsea, newcastle, watford, getafe, granada, flamengo, fluminense
+- Tiemoué Bakayoko (fransa): chelsea, ac-milan, napoli, monaco, rennes, lorient, paok
+- Danilo Pantić (sırbistan): chelsea, vitesse, partizan
+- Marcus Bettinelli (ingiltere): chelsea, fulham, middlesbrough
+- Matt Miazga (abd): chelsea, reading, anderlecht
+- Nathan (brezilya): chelsea, vitesse, atletico-paranaense
+- John Swift (ingiltere): chelsea, brentford, reading
+- Dominic Solanke (ingiltere): chelsea, liverpool, tottenham, bournemouth, vitesse
+- Victorien Angban (fildişi sahili): chelsea, granada, metz
+- Ola Aina (nijerya): chelsea, nottingham-forest, hull-city, torino
+- Lesley Ugochukwu (fransa): chelsea, rennes
+- Carney Chukwuemeka (ingiltere): chelsea, aston-villa, dortmund
+- Filip Jörgensen (danimarka): chelsea, villarreal
+- Lewis Hall (ingiltere): chelsea, newcastle
+- Mike Penders (belçika): chelsea, strasbourg, genk
+- Marc Guiu Paz (ispanya): chelsea, sunderland, barcelona, rb-leipzig
+- Aaron Anselmino (arjantin): chelsea, strasbourg, boca-juniors
+- Michael Essien (gana): chelsea, real-madrid, ac-milan, lyon, bastia, panathinaikos
+- Paul Elliott (ingiltere): chelsea, aston-villa, celtic
+- Craig Forrest (kanada): chelsea, west-ham
+- Eddie Newton (ingiltere): chelsea, birmingham, cardiff
+- Dave Mitchell (avustralya): chelsea, newcastle, frankfurt, feyenoord, nec, rangers
+- Roy Wegerle (abd): chelsea, blackburn, qpr, coventry
+- Joey Jones (galler): chelsea, liverpool
+- John Spencer (iskoçya): chelsea, everton, qpr, rangers
+- Liam Bridcutt (iskoçya): chelsea, brighton, leeds, sunderland, watford
+- Craig Burley (iskoçya): chelsea, derby, preston, celtic
+- Michael Duberry (ingiltere): chelsea, leeds, bournemouth, reading, stoke
+- Neil Sullivan (iskoçya): chelsea, tottenham, crystal-palace, leeds
+- Eamonn Bannon (iskoçya): chelsea, dundee-united
+- Robert Fleck (iskoçya): chelsea, reading, bolton, norwich, rangers
+- Gerry Peyton (irlanda): chelsea, west-ham, everton, fulham, bournemouth, brentford, bolton, burnley, norwich
+- Sergio Tejera (ispanya): chelsea, mallorca, espanyol, alaves
+- Shaun Cummings (jamaika): chelsea, reading, west-brom
+- Cristian Cuevas (şili): chelsea, vitesse
+- Denis Zakaria (isviçre): chelsea, juventus, gladbach, monaco
+- Charly Musonda (belçika): chelsea, real-betis, vitesse, celtic
+- Jake Clarke-Salter (ingiltere): chelsea, sunderland, birmingham, vitesse
+- Axel Disasi (fransa): chelsea, aston-villa, west-ham, crystal-palace, monaco
+- Ethan Ampadu (galler): chelsea, leeds, sheffield-united, venezia, rb-leipzig
+- Malang Sarr (fransa): chelsea, monaco, nice, lens, porto
+- Édouard Mendy (senegal): chelsea, rennes, al-ahli
+- Trevoh Chalobah (ingiltere): chelsea, lorient
+- Callum Hudson-Odoi (ingiltere): chelsea, nottingham-forest, leverkusen
+- Robert Sánchez (ispanya): chelsea, brighton, como
+- Benoît Badiashile (fransa): chelsea, napoli, monaco
+- Maxence Lacroix (fransa): chelsea, crystal-palace, wolfsburg, sochaux
+- Juan Familia Castillo (hollanda): chelsea, ajax
+- Tariq Lamptey (ingiltere): chelsea, brighton
+- Kiernan Dewsbury-Hall (ingiltere): chelsea, everton, leicester
+- Armando Broja (arnavutluk): chelsea, everton, fulham, southampton, burnley, vitesse
+- Pep Chavarría (ispanya): chelsea, rayo-vallecano
+- Caleb Wiley (abd): chelsea, preston, watford, strasbourg
+- Dário Essugo (portekiz): chelsea, strasbourg, sporting
+- Mamadou Sarr (senegal): chelsea, real-sociedad, lyon, strasbourg
+- Diego Moreira (belçika): chelsea, ac-milan, strasbourg, benfica
+- Omari Hutchinson (ingiltere): chelsea, nottingham-forest, ac-milan
+- Geovany Quenda (portekiz): chelsea, sporting
+- Marco Palestra (italya): chelsea, atalanta, cagliari
+- Davide Zappacosta (italya): chelsea, roma, atalanta, torino, genoa
+- Emerson Palmieri (italya): chelsea, west-ham, roma, palermo, marseille, lyon, santos
+- Jamal Blackman (ingiltere): chelsea, middlesbrough, lafc
+- George Saville (kuzey irlanda): chelsea, wolves, brentford, reading, middlesbrough
+- Todd Kane (ingiltere): chelsea, nottingham-forest, blackburn, preston, nec
+- Kalidou Koulibaly (fransa): chelsea, napoli, metz, genk, al-hilal
+- Papy Djilobodji (senegal): chelsea, werder-bremen, nantes
+- Timo Werner (almanya): chelsea, tottenham, rb-leipzig, stuttgart
+- Philipp Degen (isviçre): liverpool, dortmund, stuttgart, basel
+- Simon Mignolet (belçika): liverpool, sunderland, club-brugge
+- Anthony Le Tallec (fransa): liverpool, sunderland, saint-etienne, le-havre, le-mans, sochaux, valenciennes
+- Zak Whitbread (abd): liverpool, leicester, derby, norwich
+- Christian Ziege (almanya): liverpool, tottenham, middlesbrough, ac-milan, bayern, gladbach
+- Patrik Berger (çekya): liverpool, aston-villa, stoke, dortmund, sparta-prague
+- Andy Carroll (ingiltere): liverpool, newcastle, west-ham, reading, preston, west-brom, bordeaux, amiens
+- Karl-Heinz Riedle (almanya): liverpool, fulham, lazio, dortmund, werder-bremen, augsburg
+- Pepe Reina (ispanya): liverpool, aston-villa, barcelona, villarreal, ac-milan, napoli, lazio, como, bayern
+- Ryan Flynn (iskoçya): liverpool, sheffield-united
+- Jamie Carragher (ingiltere): liverpool
+- Phil Babb (irlanda): liverpool, sunderland, coventry, sporting
+- Peter Crouch (ingiltere): liverpool, tottenham, aston-villa, southampton, burnley, norwich, stoke, qpr
+- Daniel Agger (danimarka): liverpool
+- Robbie Keane (irlanda): liverpool, tottenham, aston-villa, west-ham, wolves, leeds, coventry, inter, celtic, la-galaxy
+- John Arne Riise (norveç): liverpool, fulham, roma, monaco
+- Jerzy Dudek (polonya): liverpool, real-madrid, feyenoord
+- Maxi Rodriguez (arjantin): liverpool, atletico-madrid, espanyol
+- Alberto Aquilani (italya): liverpool, ac-milan, juventus, roma, fiorentina, sassuolo, sporting
+- Emile Heskey (ingiltere): liverpool, aston-villa, leicester, birmingham, bolton, wigan
+- Sami Hyypiä (finlandiya): liverpool, leverkusen
+- Victor Pálsson (izlanda): liverpool, nec
+- Stewart Downing (ingiltere): liverpool, aston-villa, west-ham, sunderland, blackburn, middlesbrough
+- Christian Poulsen (danimarka): liverpool, sevilla, juventus, schalke, ajax, copenhagen
+- Sotiris Kyrgiakos (yunanistan): liverpool, sunderland, frankfurt, wolfsburg, rangers, panathinaikos, aek
+- Milan Jovanović (sırbistan): liverpool, anderlecht, standard-liege, shakhtar, lokomotiv-moscow
+- Jari Litmanen (finlandiya): liverpool, fulham, barcelona, ajax
+- Mark González (şili): liverpool, real-betis, real-sociedad, cska-moscow
+- Andriy Voronin (ukrayna): liverpool, leverkusen, gladbach, koln, mainz, hertha, fortuna-dusseldorf, dynamo-moscow
+- Mohamed Sissoko (mali): liverpool, valencia, levante, juventus, fiorentina, psg, sochaux
+- Fábio Aurélio (brezilya): liverpool, valencia, sao-paulo, gremio
+- Ian Rush (galler): liverpool, newcastle, leeds, sheffield-united, juventus
+- David Martin (ingiltere): liverpool, west-ham, leicester, leeds, derby
+- Lucas Leiva (brezilya): liverpool, lazio, gremio
+- Doni (brezilya): liverpool, roma, santos, corinthians, cruzeiro
+- Steve Finnan (irlanda): liverpool, fulham, birmingham, espanyol
+- Stephen Warnock (ingiltere): liverpool, aston-villa, leeds, blackburn, derby, bolton, wigan, coventry
+- Suso (ispanya): liverpool, sevilla, cadiz, ac-milan, genoa
+- Luis Alberto (ispanya): liverpool, barcelona, sevilla, malaga, deportivo, lazio, al-duhail
+- José Enrique (ispanya): liverpool, newcastle, villarreal, valencia, celta-vigo
+- Álvaro Arbeloa (ispanya): liverpool, west-ham, real-madrid, deportivo
+- Djimi Traoré (mali): liverpool, birmingham, marseille, monaco, rennes, lens
+- Stig Inge Bjørnebye (norveç): liverpool, blackburn, rosenborg
+- Mark Lawrenson (ingiltere): liverpool, brighton, preston
+- Adam Hammill (ingiltere): liverpool, wolves, southampton, middlesbrough
+- Danny Wilson (iskoçya): liverpool, rangers
+- Martin Kelly (ingiltere): liverpool, crystal-palace, west-brom, wigan
+- John Scales (ingiltere): liverpool, tottenham, leeds
+- Nick Barmby (ingiltere): liverpool, tottenham, everton, nottingham-forest, leeds, hull-city, middlesbrough
+- Steve Nicol (iskoçya): liverpool, west-brom
+- Craig Johnston (ingiltere): liverpool, middlesbrough
+- Luis García (ispanya): liverpool, barcelona, atletico-madrid, panathinaikos
+- Danny Murphy (ingiltere): liverpool, tottenham, fulham, blackburn
+- Jay Spearing (ingiltere): liverpool, leicester, blackburn, bolton
+- Brad Jones (avustralya): liverpool, derby, middlesbrough, feyenoord, nec, al-nassr
+- Diego Cavalieri (brezilya): liverpool, crystal-palace, palmeiras, fluminense
+- Nabil El Zhar (fas): liverpool, levante, leganes, paok
+- Vladimír Šmicer (çekya): liverpool, lens, bordeaux
+- David Ngog (fransa): liverpool, bolton, swansea, psg
+- Charlie Adam (iskoçya): liverpool, reading, stoke, rangers
+- Sebastián Coates (uruguay): liverpool, sunderland, sporting
+- Dani Pacheco (ispanya): liverpool, norwich, barcelona, atletico-madrid, real-betis, getafe, malaga, alaves, rayo-vallecano
+- Andrea Dossena (italya): liverpool, sunderland, napoli, udinese, hellas-verona, palermo
+- Mamadou Sakho (fransa): liverpool, crystal-palace, psg
+- Mikel San José (ispanya): liverpool, birmingham, athletic-bilbao
+- Jan Kromkamp (hollanda): liverpool, villarreal, psv, az
+- Paul Konchesky (ingiltere): liverpool, tottenham, west-ham, leicester, fulham, nottingham-forest, qpr
+- Antonio Barragán (ispanya): liverpool, middlesbrough, valencia, real-betis, deportivo
+- Mauricio Pellegrino (arjantin): liverpool, barcelona, valencia, alaves
+- Stéphane Henchoz (isviçre): liverpool, blackburn, wigan, hamburg, celtic
+- Joe Allen (galler): liverpool, swansea, stoke
+- Chris Kirkland (ingiltere): liverpool, leicester, preston, west-brom, wigan, coventry
+- Jon Flanagan (ingiltere): liverpool, bolton, burnley, charleroi, rangers
+- Oussama Assaidi (fas): liverpool, stoke, twente, heerenveen
+- Steve Staunton (irlanda): liverpool, aston-villa, crystal-palace, coventry
+- Damien Plessis (fransa): liverpool, lyon, panathinaikos
+- Jamie Redknapp (ingiltere): liverpool, tottenham, bournemouth, southampton
+- Krisztián Németh (macaristan): liverpool, olympiacos, aek
+- Øyvind Leonhardsen (norveç): liverpool, tottenham, aston-villa, rosenborg, molde, lyn
+- Gabriel Paletta (italya): liverpool, ac-milan, atalanta, parma, boca-juniors, jiangsu-suning
+- Miki Roqué (ispanya): liverpool, real-betis
+- Sander Westerveld (hollanda): liverpool, everton, real-sociedad, mallorca, twente, sparta-rotterdam, vitesse
+- Florent Sinama Pongolle (fransa): liverpool, blackburn, atletico-madrid, saint-etienne, le-havre, sporting, dundee-united
+- John Aldridge (irlanda): liverpool, real-sociedad
+- Daniel Ayala (ispanya): liverpool, nottingham-forest, hull-city, blackburn, derby, middlesbrough, norwich, sevilla
+- Dejan Lovren (hırvatistan): liverpool, southampton, lyon, dinamo-zagreb, paok, zenit
+- Salif Diao (senegal): liverpool, birmingham, stoke, monaco
+- Gary McAllister (iskoçya): liverpool, leicester, leeds, coventry
+- Péter Gulácsi (macaristan): liverpool, hull-city, villarreal, rb-leipzig, salzburg
+- Stephen Darby (ingiltere): liverpool, bolton
+- Josemi (ispanya): liverpool, villarreal, mallorca, malaga
+- István Kozma (macaristan): liverpool, bordeaux
+- Dean Bouzanis (avustralya): liverpool, reading
+- Jim Beglin (irlanda): liverpool, leeds, blackburn
+- Lauri Dalla Valle (finlandiya): liverpool, fulham, bournemouth, inter, dundee-united, molde
+- Titi Camara (fransa): liverpool, west-ham, marseille, lens, saint-etienne, amiens, al-ittihad, al-ahli
+- Gary Gillespie (iskoçya): liverpool, coventry, celtic
+- Daniele Padelli (italya): liverpool, inter, torino, sampdoria, udinese, como, bari
+- Paul Jewell (ingiltere): liverpool, wigan
+- Darren Potter (irlanda): liverpool, everton, wolves, southampton, blackburn
+- El Hadji Diouf (senegal): liverpool, leeds, sunderland, blackburn, bolton, rennes, lens, sochaux, rangers
+- Neil Ruddock (ingiltere): liverpool, tottenham, west-ham, crystal-palace, southampton, qpr
+- Tony Warner (trinidad ve tobago): liverpool, leicester, fulham, leeds, hull-city, norwich, cardiff, celtic
+- Dave Watson (ingiltere): liverpool, newcastle, everton, norwich
+- David Fairclough (ingiltere): liverpool, norwich, wigan
+- David Thompson (ingiltere): liverpool, blackburn, bolton, wigan, coventry
+- Rob Jones (galler): liverpool, west-ham
+- Richard Money (ingiltere): liverpool, fulham, derby
+- John Welsh (ingiltere): liverpool, hull-city, preston
+- Torben Piechnik (danimarka): liverpool, copenhagen
+- Stephen Wright (ingiltere): liverpool, brentford, sunderland, stoke, coventry
+- Paul Anderson (ingiltere): liverpool, nottingham-forest, hull-city, swansea
+- Chris Mavinga (fransa): liverpool, psg, rennes, troyes, genk, la-galaxy
+- Paul Jones (galler): liverpool, wolves, southampton, watford, qpr
+- Bjørn Tore Kvarme (norveç): liverpool, real-sociedad, saint-etienne, bastia, rosenborg
+- Neil Mellor (ingiltere): liverpool, west-ham, preston, wigan
+- Harry Wilson (galler): liverpool, fulham, leeds, bournemouth, hull-city, derby, cardiff
+- Pegguy Arphexad (fransa): liverpool, leicester, coventry, marseille, lille, lens
+- Lawrence Vigouroux (şili): liverpool, tottenham
+- Don Hutchison (iskoçya): liverpool, west-ham, everton, sheffield-united, sunderland, coventry
+- Frank McGarvey (iskoçya): liverpool, celtic
+- Jim Magilton (kuzey irlanda): liverpool, southampton
+- Javier Manquillo (ispanya): liverpool, newcastle, sunderland, atletico-madrid, celta-vigo, marseille
+- Julian Dicks (ingiltere): liverpool, west-ham, birmingham
+- Adrián (ispanya): liverpool, west-ham, real-betis
+- Sammy Lee (ingiltere): liverpool, southampton, bolton, qpr, osasuna
+- Divock Origi (belçika): liverpool, nottingham-forest, ac-milan, wolfsburg, lille, genk
+- Alou Diarra (fransa): liverpool, west-ham, bayern, marseille, lyon, rennes, lens, bordeaux, bastia, le-havre, rangers
+- Djibril Cissé (fransa): liverpool, sunderland, qpr, lazio, marseille, bastia, panathinaikos
+- Tom Ince (ingiltere): liverpool, crystal-palace, nottingham-forest, hull-city, derby
+- Iago Aspas (ispanya): liverpool, sevilla, celta-vigo
+- Fernando Morientes (ispanya): liverpool, real-madrid, valencia, marseille, monaco
+- Joël Matip (kamerun): liverpool, schalke
+- Andre Wisdom (ingiltere): liverpool, derby, norwich, west-brom, salzburg
+- Adam Lallana (ingiltere): liverpool, brighton, bournemouth, southampton
+- Markus Babbel (almanya): liverpool, blackburn, bayern, stuttgart, hamburg
+- Marko Grujić (sırbistan): liverpool, cardiff, hertha, porto, aek
+- Armin Hodžić (bosna hersek): liverpool, dinamo-zagreb, zeljeznicar
+- Naby Keïta (gine): liverpool, rb-leipzig, werder-bremen, salzburg
+- Joe Gomez (ingiltere): liverpool
+- Sheyi Ojo (ingiltere): liverpool, fulham, wolves, wigan, cardiff, rangers
+- Danny Ward (galler): liverpool, leicester
+- Taiwo Awoniyi (nijerya): liverpool, nottingham-forest, coventry, union-berlin, mainz, nec
+- Sergi Canós (ispanya): liverpool, brentford, norwich, barcelona, valencia, olympiacos
+- Pedro Chirivella (ispanya): liverpool, nantes, panathinaikos
+- Kostas Tsimikas (yunanistan): liverpool, roma, olympiacos
+- Ovie Ejaria (ingiltere): liverpool, sunderland, reading, rangers
+- Arthur Melo (brezilya): liverpool, barcelona, girona, juventus, fiorentina, santos, gremio
+- Rhian Brewster (ingiltere): liverpool, sheffield-united, swansea
+- Caoimhín Kelleher (irlanda): liverpool, brentford
+- Nat Phillips (ingiltere): liverpool, bournemouth, derby, west-brom, cardiff, stuttgart, celtic
+- Neco Williams (galler): liverpool, fulham, nottingham-forest
+- Fábio Carvalho (portekiz): liverpool, fulham, hull-city, rb-leipzig
+- Conor Bradley (kuzey irlanda): liverpool, bolton
+- Ben Gannon-Doak (iskoçya): liverpool, bournemouth, middlesbrough, celtic
+- Milos Kerkez (macaristan): liverpool, bournemouth, ac-milan, az
+- Stefan Bajcetic (ispanya): liverpool, salzburg
+- Sebastián Leto (arjantin): liverpool, olympiacos, panathinaikos
+- Bernard Diomède (fransa): liverpool, clermont
+- Craig Lindfield (ingiltere): liverpool, bournemouth
+- Jack Robinson (ingiltere): liverpool, wolves, qpr
+- Jan Mølby (danimarka): liverpool, norwich, swansea, ajax
+- Igor Bišćan (hırvatistan): liverpool, dinamo-zagreb, panathinaikos
+- Alexander Kačaniklić (isveç): liverpool, fulham, burnley, watford, copenhagen
+- Jack Hobbs (ingiltere): liverpool, leicester, nottingham-forest, hull-city, bolton
+- Glenn Hysén (isveç): liverpool, fiorentina, psv
+- Bruce Grobbelaar (zimbabve): liverpool, southampton, stoke
+- Stan Collymore (ingiltere): liverpool, aston-villa, leicester, crystal-palace, fulham, nottingham-forest
+- Bruno Cheyrou (fransa): liverpool, marseille, lille, rennes, bordeaux, nantes
+- Avi Cohen (israil): liverpool, rangers
+- Ragnar Klavan (estonya): liverpool, cagliari, augsburg, az
+- David Nugent (ingiltere): liverpool, leicester, derby, preston, middlesbrough, burnley
+- Sean Dundee (almanya): liverpool, stuttgart, karlsruher, austria-wien
+- Besian Idrizaj (avusturya): liverpool, crystal-palace, blackburn, swansea, lask
+- Rickie Lambert (ingiltere): liverpool, southampton, west-brom, cardiff
+- Samed Yeşil (almanya): liverpool, leverkusen
+- Nathan Eccleston (ingiltere): liverpool, coventry
+- Gary Ablett (ingiltere): liverpool, everton, sheffield-united, hull-city, derby, birmingham
+- Mark Wright (ingiltere): liverpool, southampton, derby
+- David Burrows (ingiltere): liverpool, west-ham, everton, birmingham, west-brom, coventry
+- Daniel Sjölund (finlandiya): liverpool, west-ham
+- Pajtim Kasami (isviçre): liverpool, fulham, nottingham-forest, lazio, sampdoria, palermo, olympiacos, basel
+- David Amoo (ingiltere): liverpool, hull-city, preston
+- Patrice Luzi (fransa): liverpool, monaco, rennes, charleroi
+- Grégory Vignal (fransa): liverpool, southampton, birmingham, espanyol, rennes, lens, bastia, rangers, dundee-united
+- Martin Hansen (danimarka): liverpool, hannover, nordsjaelland
+- Antonio Núñez (ispanya): liverpool, real-madrid, celta-vigo, deportivo
+- Kevin MacDonald (iskoçya): liverpool, leicester, cardiff, coventry, rangers
+- Ádám Bogdán (macaristan): liverpool, bolton, wigan
+- Erik Meijer (hollanda): liverpool, preston, leverkusen, hamburg, psv, antwerp
+- Jason McAteer (irlanda): liverpool, sunderland, blackburn, bolton
+- Ray Houghton (irlanda): liverpool, aston-villa, west-ham, crystal-palace, fulham, reading
+- Kevin Sheedy (irlanda): liverpool, newcastle, everton
+- Nathaniel Clyne (ingiltere): liverpool, crystal-palace, bournemouth, southampton
+- Vegard Heggem (norveç): liverpool, rosenborg
+- Frode Kippe (norveç): liverpool, stoke
+- John Wark (iskoçya): liverpool, middlesbrough
+- Conor Coady (ingiltere): liverpool, everton, leicester, wolves, sheffield-united
+- Dominic Matteo (iskoçya): liverpool, leeds, sunderland, blackburn, stoke
+- Ronny Rosenthal (israil): liverpool, tottenham, watford, club-brugge, standard-liege
+- Lee Peltier (ingiltere): liverpool, leicester, nottingham-forest, leeds, hull-city, cardiff
+- Astrit Ajdarević (arnavutluk): liverpool, leicester, standard-liege, aek
+- Mark Walters (ingiltere): liverpool, aston-villa, wolves, southampton, stoke, rangers
+- Gary Mackay-Steven (iskoçya): liverpool, fulham, celtic, dundee-united
+- Jordon Ibe (ingiltere): liverpool, derby, birmingham
+- João Carlos Teixeira (portekiz): liverpool, brighton, brentford
+- Alberto Moreno (ispanya): liverpool, sevilla, villarreal, mallorca, como
+- Ben Davies (ingiltere): liverpool, sheffield-united, preston, rangers
+- Danny Ings (ingiltere): liverpool, aston-villa, west-ham, bournemouth, southampton, sheffield-united, burnley
+- Jerome Sinclair (ingiltere): liverpool, watford, wigan
+- Tiago Ilori (portekiz): liverpool, aston-villa, reading, granada, bordeaux, sporting
+- Billy Koumetio (fransa): liverpool, lyon
+- Giorgi Mamardashvili (gürcistan): liverpool, valencia
+- Rhys Williams (ingiltere): liverpool, swansea
+- Víctor Muñoz (ispanya): liverpool, real-madrid, osasuna
+- Jérémy Jacquet (fransa): liverpool, rennes, clermont
+- Giovanni Leoni (italya): liverpool, parma, sampdoria
+- Mark Duffy (ingiltere): liverpool, birmingham
+- Wataru Endō (japonya): liverpool, stuttgart
+- Kevin Stewart (jamaika): liverpool, tottenham
+- Krisztián Adorján (macaristan): liverpool, groningen
+- Brad Smith (avustralya): liverpool, bournemouth
+- Emil Hallfreðsson (izlanda): tottenham, udinese, hellas-verona, reggina, lyn
+- Ruel Fox (ingiltere): tottenham, newcastle, norwich, west-brom
+- Guðni Bergsson (izlanda): tottenham, bolton, 1860-munich
+- Jacques Maghoma (demokratik kongo cumhuriyeti): tottenham, birmingham
+- Jonathan Obika (ingiltere): tottenham, brighton, crystal-palace
+- Chris Armstrong (ingiltere): tottenham, crystal-palace, bolton
+- Paolo Tramezzani (italya): tottenham, inter, atalanta, empoli, venezia
+- Yuri Berchiche (ispanya): tottenham, athletic-bilbao, real-sociedad, psg
+- Matt Doherty (irlanda): tottenham, wolves, sheffield-united, atletico-madrid
+- Ryan Mason (ingiltere): tottenham, bournemouth, hull-city, lorient
+- Alex Pritchard (ingiltere): tottenham, west-ham, brentford, west-brom
+- Sandro Raniere (brezilya): tottenham, west-brom, qpr
+- Moussa Sissoko (fransa): tottenham, newcastle, watford, toulouse, nantes, panathinaikos
+- Étienne Capoue (fransa): tottenham, watford, villarreal, toulouse
+- Mounir El Hamdaoui (hollanda): tottenham, derby, malaga, fiorentina, ajax, az, twente
+- Stephen Clemence (ingiltere): tottenham, leicester, birmingham
+- Charlie Daniels (ingiltere): tottenham, bournemouth
+- Kevin Wimmer (avusturya): tottenham, stoke, koln, hannover, karlsruher, rapid-wien, lask
+- Pierre-Emile Højbjerg (danimarka): tottenham, southampton, bayern, schalke, augsburg, marseille
+- Georges-Kévin Nkoudou (fransa): tottenham, burnley, marseille, monaco, nantes
+- Cristian Ceballos (ispanya): tottenham, barcelona
+- Nabil Bentaleb (cezayir): tottenham, newcastle, schalke, lille, angers
+- Tomislav Gomelt (hırvatistan): tottenham, bari, antwerp
+- Clément Lenglet (fransa): tottenham, aston-villa, barcelona, atletico-madrid, sevilla, benfica
+- Miloš Veljković (sırbistan): tottenham, middlesbrough, werder-bremen
+- Steven Bergwijn (hollanda): tottenham, ajax, psv, al-ittihad
+- Pierluigi Gollini (italya): tottenham, aston-villa, roma, napoli, atalanta, fiorentina, genoa, hellas-verona
+- Harry Winks (ingiltere): tottenham, leicester, sampdoria, cagliari
+- Josh Onomah (ingiltere): tottenham, aston-villa
+- Rodrigo Bentancur (uruguay): tottenham, juventus, boca-juniors
+- Dominic Ball (ingiltere): tottenham, rangers
+- Nathan Oduwa (ingiltere): tottenham, rangers
+- Reece Oxford (ingiltere): tottenham, west-ham, reading
+- Giovani Lo Celso (italya): tottenham, villarreal, real-betis, psg
+- Ismail Azzaoui (belçika): tottenham, wolfsburg
+- Arnaut Danjuma (hollanda): tottenham, everton, bournemouth, villarreal, valencia, girona, nec, club-brugge
+- Paulinho (brezilya): tottenham, barcelona, corinthians, al-ahli
+- Sean Davis (ingiltere): tottenham, fulham, bolton
+- Lars Hirschfeld (kanada): tottenham, leicester, dundee-united, rosenborg
+- Benoît Assou-Ekotto (kamerun): tottenham, qpr, lens, metz, saint-etienne
+- Danny Rose (ingiltere): tottenham, newcastle, leeds, sunderland, watford
+- Niko Kranjčar (hırvatistan): tottenham, qpr, rangers, dynamo-kyiv, dinamo-zagreb
+- Ben Davies (galler): tottenham, swansea
+- Paulo Gazzaniga (arjantin): tottenham, southampton, rayo-vallecano
+- Toby Alderweireld (belçika): tottenham, southampton, atletico-madrid, ajax, antwerp, al-duhail
+- Noureddine Naybet (fas): tottenham, deportivo, nantes, sporting
+- Bobby Zamora (ingiltere): tottenham, west-ham, brighton, fulham, qpr
+- Ivan Perišić (hırvatistan): tottenham, inter, bayern, dortmund, wolfsburg, sochaux, psv, club-brugge
+- Steve Hodge (ingiltere): tottenham, aston-villa, nottingham-forest, leeds, derby, watford, qpr
+- Roman Pavlyuchenko (rusya): tottenham, spartak-moscow, lokomotiv-moscow
+- Heurelho Gomes (brezilya): tottenham, watford, hoffenheim, psv, cruzeiro
+- Edgar Davids (hollanda): tottenham, crystal-palace, barcelona, inter, ac-milan, juventus, ajax
+- Fernando Llorente (ispanya): tottenham, swansea, sevilla, athletic-bilbao, juventus, napoli, udinese
+- Jermain Defoe (ingiltere): tottenham, west-ham, bournemouth, sunderland, rangers
+- Steven Pienaar (güney afrika): tottenham, everton, sunderland, dortmund, ajax
+- Clint Dempsey (abd): tottenham, fulham
+- Ledley King (ingiltere): tottenham
+- Michel Vorm (hollanda): tottenham, swansea
+- Ryan Nelsen (yeni zelanda): tottenham, blackburn, qpr
+- Stipe Pletikosa (hırvatistan): tottenham, deportivo, shakhtar, spartak-moscow
+- Darren Bent (ingiltere): tottenham, aston-villa, brighton, fulham, sunderland, derby
+- Hélder Postiga (portekiz): tottenham, valencia, deportivo, lazio, saint-etienne, porto, sporting, rio-ave, panathinaikos
+- Bongani Khumalo (güney afrika): tottenham, reading, preston, paok
+- Paul Robinson (ingiltere): tottenham, leeds, blackburn, burnley
+- Frédéric Kanouté (fransa): tottenham, west-ham, sevilla, lyon
+- Anthony Gardner (ingiltere): tottenham, everton, crystal-palace, hull-city
+- Tom Huddlestone (ingiltere): tottenham, wolves, hull-city, derby
+- Pascal Chimbonda (fransa): tottenham, sunderland, blackburn, wigan, qpr, bastia, le-havre
+- Mido (mısır): tottenham, west-ham, middlesbrough, wigan, celta-vigo, roma, marseille, ajax
+- Luke Young (ingiltere): tottenham, aston-villa, middlesbrough, qpr
+- Jermaine Jenas (ingiltere): tottenham, aston-villa, newcastle, nottingham-forest, qpr
+- Jonathan Woodgate (ingiltere): tottenham, newcastle, leeds, middlesbrough, stoke, real-madrid
+- Wilson Palacios (honduras): tottenham, birmingham, wigan, stoke
+- Alan Hutton (iskoçya): tottenham, aston-villa, nottingham-forest, sunderland, bolton, mallorca, rangers
+- Simon Davies (galler): tottenham, everton, fulham
+- Lewis Holtby (almanya): tottenham, fulham, blackburn, schalke, hamburg, mainz, bochum
+- Younes Kaboul (fransa): tottenham, sunderland, watford
+- Gilberto da Silva Melo (brezilya): tottenham, inter, hertha, flamengo, cruzeiro, gremio, vasco
+- Steffen Iversen (norveç): tottenham, crystal-palace, wolves, rosenborg
+- Paul Stalteri (kanada): tottenham, fulham, werder-bremen, gladbach
+- Lee Young-pyo (güney kore): tottenham, dortmund, psv, al-hilal
+- Paul Gascoigne (ingiltere): tottenham, newcastle, everton, middlesbrough, burnley, lazio, rangers
+- Steed Malbranque (fransa): tottenham, fulham, sunderland, lyon, saint-etienne
+- David Ginola (fransa): tottenham, aston-villa, newcastle, everton, psg, nice
+- Gary Lineker (ingiltere): tottenham, everton, leicester, barcelona
+- Jürgen Klinsmann (almanya): tottenham, inter, sampdoria, bayern, stuttgart, monaco
+- Adam Smith (ingiltere): tottenham, leeds, bournemouth, derby
+- Gylfi Sigurðsson (izlanda): tottenham, everton, reading, swansea, hoffenheim
+- Michael Dawson (ingiltere): tottenham, nottingham-forest, hull-city
+- Mousa Dembélé (belçika): tottenham, fulham, az
+- Yves Bissouma (mali): tottenham, brighton, lille, ajax
+- Ryan Sessegnon (ingiltere): tottenham, fulham
+- Kevin Danso (avusturya): tottenham, southampton, sunderland, augsburg, fortuna-dusseldorf, lens
+- Manor Solomon (israil): tottenham, fulham, leeds, shakhtar
+- Juan Foyth (arjantin): tottenham, villarreal
+- Emerson Royal (brezilya): tottenham, barcelona, real-betis, ac-milan, flamengo, atletico-mineiro
+- Joe Rodon (galler): tottenham, leeds, swansea, rennes
+- Oliver Skipp (ingiltere): tottenham, leicester, norwich
+- Djed Spence (ingiltere): tottenham, leeds, middlesbrough, inter, genoa, rennes
+- Bryan Gil (ispanya): tottenham, sevilla, valencia, girona, leganes
+- Brennan Johnson (galler): tottenham, crystal-palace, nottingham-forest
+- Troy Parrott (irlanda): tottenham, preston, real-betis, az
+- Destiny Udogie (italya): tottenham, udinese, hellas-verona
+- Radu Drăgușin (romanya): tottenham, juventus, fiorentina, genoa, sampdoria
+- Pape Matar Sarr (senegal): tottenham, juventus, metz
+- Kota Takai (japonya): tottenham, gladbach, kawasaki-frontale
+- Alejo Véliz (arjantin): tottenham, sevilla, espanyol, bahia
+- Wilson Odobert (fransa): tottenham, burnley, troyes
+- Archie Gray (ingiltere): tottenham, leeds
+- Mateus Fernandes (portekiz): tottenham, west-ham, southampton, sporting
+- Luka Vušković (hırvatistan): tottenham, brighton, hamburg
+- Yang Min-hyuk (güney kore): tottenham, qpr
+- Dorian Dervite (fransa): tottenham, bolton, lille
+- Tim Sherwood (ingiltere): tottenham, blackburn, norwich, watford, coventry
+- Souleymane Coulibaly (fildişi sahili): tottenham, bari
+- Rodrigo Defendi (brezilya): tottenham, roma, udinese, vitoria-guimaraes, palmeiras
+- Mark Bowen (galler): tottenham, west-ham, reading, norwich, wigan
+- Mauricio Taricco (arjantin): tottenham, west-ham, brighton, real-betis
+- David Button (ingiltere): tottenham, fulham, bournemouth, brentford
+- John Metgod (hollanda): tottenham, nottingham-forest, real-madrid, feyenoord, az
+- Nico Claesen (belçika): tottenham, stuttgart, standard-liege, antwerp
+- Nayim (ispanya): tottenham, barcelona
+- Jonathan Blondel (belçika): tottenham, club-brugge
+- Roger Nilsen (norveç): tottenham, sheffield-united, koln, molde
+- Gary Stevens (ingiltere): tottenham, brighton
+- Vlad Chiricheș (romanya): tottenham, napoli, sassuolo
+- Terry Fenwick (ingiltere): tottenham, leicester, crystal-palace, qpr
+- Dean Richards (ingiltere): tottenham, wolves, southampton
+- Simon Dawkins (ingiltere): tottenham, aston-villa, derby
+- Espen Baardsen (norveç): tottenham, everton, watford
+- Gary Doherty (irlanda): tottenham, norwich
+- Noel Brotherston (kuzey irlanda): tottenham, blackburn
+- Moussa Saïb (cezayir): tottenham, valencia, monaco, lorient, al-nassr
+- Massimo Luongo (avustralya): tottenham, middlesbrough, qpr
+- Nathan Byrne (ingiltere): tottenham, wolves, bournemouth, brentford, wigan
+- Paul Allen (ingiltere): tottenham, west-ham, southampton, stoke
+- Ryan Fredericks (ingiltere): tottenham, west-ham, fulham, brentford, middlesbrough
+- Jan Vertonghen (belçika): tottenham, ajax, benfica, anderlecht
+- César Sánchez (ispanya): tottenham, real-madrid, valencia
+- Erik Edman (isveç): tottenham, wigan, torino, karlsruher, rennes, heerenveen
+- Teemu Tainio (finlandiya): tottenham, sunderland, birmingham, ajax
+- Pedro Mendes (portekiz): tottenham, porto, sporting, vitoria-guimaraes, rangers
+- Sébastien Bassong (kamerun): tottenham, newcastle, wolves, norwich, watford, metz
+- José Dominguez (portekiz): tottenham, birmingham, benfica, sporting, vasco, al-ahli
+- Stephen Kelly (irlanda): tottenham, fulham, reading, birmingham, watford, stoke, qpr
+- David Limberský (çekya): tottenham, sparta-prague
+- Matthew Etherington (ingiltere): tottenham, west-ham, stoke
+- Erik Lamela (arjantin): tottenham, sevilla, roma, aek, river-plate
+- Jake Livermore (ingiltere): tottenham, leeds, hull-city, derby, watford, west-brom
+- Stephen Carr (irlanda): tottenham, newcastle, birmingham
+- Federico Fazio (arjantin): tottenham, sevilla, roma
+- Milenko Ačimovič (slovenya): tottenham, lille, austria-wien, al-ittihad
+- Radek Černý (çekya): tottenham, qpr
+- Kyle Naughton (ingiltere): tottenham, leicester, sheffield-united, middlesbrough, norwich, swansea
+- Fraser Forster (ingiltere): tottenham, newcastle, bournemouth, southampton, norwich, celtic
+- Adel Taarabt (fransa): tottenham, fulham, qpr, ac-milan, genoa, lens, benfica
+- Chris Hughton (irlanda): tottenham, west-ham, brentford
+- Chris Waddle (ingiltere): tottenham, newcastle, sunderland, burnley, marseille
+- Ian Walker (ingiltere): tottenham, leicester, bolton
+- Kasey Keller (abd): tottenham, leicester, fulham, southampton, rayo-vallecano, gladbach
+- Timothée Atouba (kamerun): tottenham, hamburg, ajax, basel
+- Alan Pardew (ingiltere): tottenham, crystal-palace, reading
+- Darren Anderton (ingiltere): tottenham, wolves, bournemouth, birmingham
+- Wayne Routledge (ingiltere): tottenham, aston-villa, newcastle, crystal-palace, fulham, swansea, cardiff, qpr
+- Kazuyuki Toda (japonya): tottenham
+- Hossam Ghaly (mısır): tottenham, derby, feyenoord, al-nassr
+- Noé Pamarot (fransa): tottenham, granada, nice
+- Ian Crook (ingiltere): tottenham, norwich
+- Iago Falque (ispanya): tottenham, southampton, barcelona, rayo-vallecano, juventus, roma, torino, genoa, bari
+- Grzegorz Rasiak (polonya): tottenham, southampton, reading, derby, bolton, watford
+- Ilie Dumitrescu (romanya): tottenham, west-ham, sevilla
+- Nicola Berti (italya): tottenham, alaves, inter, fiorentina, parma
+- Andy Reid (irlanda): tottenham, nottingham-forest, sheffield-united, sunderland
+- Chris Gunter (galler): tottenham, nottingham-forest, reading, cardiff
+- Ricardo Rocha (portekiz): tottenham, benfica, braga, famalicao, standard-liege
+- Steffen Freund (almanya): tottenham, leicester, dortmund, schalke
+- Bruno Uvini (brezilya): tottenham, napoli, twente, sao-paulo, santos
+- Colin Calderwood (iskoçya): tottenham, aston-villa, nottingham-forest
+- Calum Davenport (ingiltere): tottenham, west-ham, southampton, sunderland, norwich, watford, coventry
+- Steve Archibald (iskoçya): tottenham, fulham, blackburn, reading, barcelona, espanyol
+- Andy Sinton (ingiltere): tottenham, wolves, brentford, qpr
+- Erik Thorstvedt (norveç): tottenham, gladbach
+- Ben Alnwick (ingiltere): tottenham, leicester, leeds, sunderland, norwich
+- Allan Nielsen (danimarka): tottenham, wolves, watford, bayern, copenhagen
+- Tom Carroll (ingiltere): tottenham, aston-villa, reading, derby, swansea, qpr
+- Dean Marney (ingiltere): tottenham, hull-city, burnley, norwich, qpr
+- Ramon Vega (isviçre): tottenham, watford, cagliari, celtic
+- Jon Jönsson (isveç): tottenham, toulouse
+- Stéphane Dalmat (fransa): tottenham, inter, psg, marseille, rennes, lens, bordeaux, toulouse, sochaux
+- Richard Gough (iskoçya): tottenham, everton, nottingham-forest, rangers, dundee-united
+- Bobby Campbell (ingiltere): aston-villa, sheffield-united, derby, wigan
+- Stephen Henderson (irlanda): aston-villa, west-ham, bournemouth
+- Ludwig Augustinsson (isveç): aston-villa, sevilla, mallorca, werder-bremen, anderlecht, copenhagen
+- Carles Gil (ispanya): aston-villa, valencia, deportivo
+- Daniel Johnson (jamaika): aston-villa, preston, stoke
+- Derrick Williams (irlanda): aston-villa, la-galaxy
+- Lewis Grabban (ingiltere): aston-villa, crystal-palace, bournemouth, brentford, norwich
+- Jonathan Hogg (ingiltere): aston-villa, watford
+- Troy Deeney (ingiltere): aston-villa, birmingham, watford
+- Shaun Maloney (iskoçya): aston-villa, hull-city, wigan, celtic
+- Idrissa Gueye (senegal): aston-villa, everton, psg, lille
+- Thomas Hitzlsperger (almanya): aston-villa, west-ham, everton, lazio, bayern, stuttgart, wolfsburg
+- Jed Steer (ingiltere): aston-villa, norwich
+- Jonathan Kodjia (fransa): aston-villa, angers, amiens
+- Alexandre Moreno Lopera (ispanya): aston-villa, nottingham-forest, barcelona, real-betis, girona, mallorca, rayo-vallecano
+- Anwar El Ghazi (hollanda): aston-villa, everton, cardiff, mainz, lille, ajax, psv
+- Marvelous Nakamba (zimbabve): aston-villa, vitesse, club-brugge
+- Matt Targett (ingiltere): aston-villa, newcastle, fulham, southampton, hull-city, middlesbrough
+- Aaron Tshibola (ingiltere): aston-villa, reading
+- Emiliano Buendía (arjantin): aston-villa, norwich, getafe, leverkusen
+- André Campos Moreira (portekiz): aston-villa, atletico-madrid
+- Wesley (brezilya): aston-villa, club-brugge
+- Matty Cash (polonya): aston-villa, nottingham-forest
+- Wes Harding (jamaika): aston-villa, birmingham
+- Matija Sarkic (karadağ): aston-villa, wolves, birmingham, wigan, stoke
+- Moussa Diaby (fransa): aston-villa, leverkusen, psg, al-ittihad
+- Lamare Bogarde (hollanda): aston-villa, barcelona
+- Jaden Philogene (ingiltere): aston-villa, hull-city, cardiff, stoke
+- Samuel Iling-Junior (ingiltere): aston-villa, juventus, bologna
+- Johan Manzambi (isviçre): aston-villa, freiburg
+- Martin Laursen (danimarka): aston-villa, ac-milan, parma, hellas-verona
+- Marcus Allbäck (isveç): aston-villa, bari, heerenveen, copenhagen
+- Habib Beye (senegal): aston-villa, newcastle, marseille, strasbourg
+- Gareth Southgate (ingiltere): aston-villa, crystal-palace, southampton, middlesbrough
+- Benjamin Siegrist (isviçre): aston-villa, genoa, celtic, dundee-united
+- Jamie Ward (kuzey irlanda): aston-villa, nottingham-forest, sheffield-united, derby
+- Liam Ridgewell (ingiltere): aston-villa, brighton, bournemouth, hull-city, birmingham, west-brom, wigan
+- David Unsworth (ingiltere): aston-villa, west-ham, everton, sheffield-united, burnley, wigan
+- Grant Holt (ingiltere): aston-villa, nottingham-forest, wolves, norwich, wigan
+- Jores Okore (danimarka): aston-villa, copenhagen, nordsjaelland
+- Nicky Shorey (ingiltere): aston-villa, fulham, nottingham-forest, reading, west-brom
+- Ciaran Clark (irlanda): aston-villa, newcastle, sheffield-united, stoke
+- Ulises Cruz (ekvador): aston-villa, reading, birmingham, cruzeiro
+- Steven Davis (kuzey irlanda): aston-villa, fulham, southampton, rangers
+- Gavin McCann (ingiltere): aston-villa, everton, sunderland, bolton
+- Luc Nilis (belçika): aston-villa, psv, anderlecht, genk
+- Jordan Ayew (gana): aston-villa, leicester, crystal-palace, sheffield-united, swansea, marseille, lorient, sochaux
+- Nolberto Solano (peru): aston-villa, newcastle, west-ham, leicester, hull-city, boca-juniors
+- Boško Balaman (hırvatistan): aston-villa, club-brugge, dinamo-zagreb
+- Cyrille Regis (ingiltere): aston-villa, wolves, west-brom, coventry
+- Boaz Myhill (ingiltere): aston-villa, hull-city, birmingham, west-brom, stoke
+- Isaiah Osbourne (ingiltere): aston-villa, nottingham-forest, middlesbrough
+- Barry Bannan (iskoçya): aston-villa, crystal-palace, leeds, derby, bolton, celtic
+- Michael Oakes (ingiltere): aston-villa, wolves, cardiff
+- Ahmed Elmohamady (mısır): aston-villa, hull-city, sunderland
+- George Boateng (hollanda): aston-villa, nottingham-forest, hull-city, middlesbrough, coventry, feyenoord
+- Alan Curbishley (ingiltere): aston-villa, west-ham, brighton, birmingham
+- Peter Enckelman (finlandiya): aston-villa, blackburn, cardiff
+- Andreas Weimann (avusturya): aston-villa, wolves, blackburn, derby, watford, west-brom, rapid-wien
+- José Ángel Crespo (ispanya): aston-villa, sevilla, rayo-vallecano, bologna, hellas-verona, paok
+- Andy Gray (iskoçya): aston-villa, everton, wolves, west-brom, rangers, dundee-united
+- Rudy Gestede (fransa): aston-villa, blackburn, cardiff, metz
+- Andy Marshall (ingiltere): aston-villa, wolves, bournemouth, norwich, coventry
+- Gábor Király (macaristan): aston-villa, west-ham, crystal-palace, fulham, burnley, leverkusen, 1860-munich, hertha
+- Gary Williams (ingiltere): aston-villa, leeds, watford
+- Chris Herd (avustralya): aston-villa, bolton, wigan
+- Steve Stone (ingiltere): aston-villa, nottingham-forest, leeds
+- Robert Snodgrass (iskoçya): aston-villa, west-ham, leeds, hull-city, norwich, west-brom
+- Ross McCormack (iskoçya): aston-villa, fulham, leeds, cardiff, rangers
+- Karim El Ahmadi (fas): aston-villa, feyenoord, twente, al-ittihad
+- Charles N'Zogbia (fransa): aston-villa, newcastle, wigan
+- Carlos Sánchez (kolombiya): aston-villa, west-ham, watford, espanyol, fiorentina, valenciennes, danubio
+- Alan McInally (iskoçya): aston-villa, bayern, celtic
+- Carlos Cuéllar (ispanya): aston-villa, sunderland, norwich, osasuna, rangers
+- Craig Gardner (ingiltere): aston-villa, sunderland, birmingham, west-brom
+- Gabriel Agbonlahor (ingiltere): aston-villa, watford
+- Brett Holman (avustralya): aston-villa, feyenoord, az, nec
+- Zat Knight (ingiltere): aston-villa, fulham, reading, bolton
+- James Collins (galler): aston-villa, west-ham, cardiff
+- Stiliyan Petrov (bulgaristan): aston-villa, celtic
+- Libor Kozák (çekya): aston-villa, lazio, bari, sparta-prague
+- Luke Moore (ingiltere): aston-villa, derby, west-brom, swansea
+- Olof Mellberg (isveç): aston-villa, villarreal, juventus, olympiacos, copenhagen
+- Michael Bradley (abd): aston-villa, roma, gladbach, heerenveen
+- Thomas Sørensen (danimarka): aston-villa, sunderland, stoke
+- Ron Vlaar (hollanda): aston-villa, feyenoord, az
+- Marco Bizot (hollanda): aston-villa, ajax, az, groningen, genk
+- Zoltán Stieber (macaristan): aston-villa, hamburg, mainz
+- Joe Bennett (ingiltere): aston-villa, brighton, bournemouth, middlesbrough
+- Brad Guzan (abd): aston-villa, hull-city, middlesbrough
+- Marlon Harewood (ingiltere): aston-villa, newcastle, west-ham, nottingham-forest, wolves
+- Savo Milošević (sırbistan): aston-villa, celta-vigo, osasuna, espanyol, parma, partizan
+- Mark Delaney (galler): aston-villa, cardiff
+- Leandro Bacuna (curaçao): aston-villa, reading, groningen
+- Kevin Phillips (ingiltere): aston-villa, leicester, crystal-palace, southampton, sunderland, birmingham, watford, west-brom
+- Nigel Spink (ingiltere): aston-villa, west-ham, west-brom
+- Nigel Reo-Coker (ingiltere): aston-villa, west-ham, bolton
+- Jlloyd Samuel (ingiltere): aston-villa, west-ham, bolton, cardiff
+- Wilfred Bouma (hollanda): aston-villa, psv
+- Aaron Hughes (kuzey irlanda): aston-villa, newcastle, brighton, fulham, qpr
+- Juan Pablo Ángel (kolombiya): aston-villa, la-galaxy, river-plate, atletico-nacional
+- Mustapha Hadji (fas): aston-villa, coventry, espanyol, deportivo, sporting
+- Nathan Delfouneso (ingiltere): aston-villa, leicester, blackburn, bolton, burnley, coventry
+- Marc Albrighton (ingiltere): aston-villa, leicester, west-brom, wigan
+- Curtis Davies (ingiltere): aston-villa, leicester, hull-city, derby, birmingham, west-brom
+- Gilles De Bilde (belçika): aston-villa, psv, anderlecht
+- Stefan Beinlich (almanya): aston-villa, leverkusen, hamburg, hertha
+- Peter Whittingham (ingiltere): aston-villa, blackburn, derby, burnley, cardiff
+- Didier Agathe (fransa): aston-villa, celtic
+- Mark Kinsella (irlanda): aston-villa, west-brom
+- Stephen O'Halloran (irlanda): aston-villa, leeds, southampton, swansea, coventry
+- Roy Aitken (iskoçya): aston-villa, newcastle, celtic
+- Henrik Larsen (danimarka): aston-villa, copenhagen
+- Jordan Veretout (fransa): aston-villa, roma, fiorentina, marseille, lyon, nantes, saint-etienne
+- Matthew Lowton (ingiltere): aston-villa, sheffield-united, burnley
+- Oskars Kļava (letonya): aston-villa, newcastle, monaco, anzhi
+- Ørjan Nyland (norveç): aston-villa, bournemouth, reading, norwich, sevilla, rb-leipzig, molde
+- Gary Charles (ingiltere): aston-villa, west-ham, leicester, nottingham-forest, derby, birmingham, benfica
+- Gary Gardner (ingiltere): aston-villa, brighton, nottingham-forest, coventry
+- Gordon Cowans (ingiltere): aston-villa, wolves, sheffield-united, blackburn, derby, burnley, bari
+- Steve Foster (ingiltere): aston-villa, brighton
+- Alan Wright (ingiltere): aston-villa, nottingham-forest, leeds, sheffield-united, blackburn, derby, middlesbrough, cardiff
+- Mark Bunn (ingiltere): aston-villa, leicester, sheffield-united, blackburn, norwich
+- Lee Hendrie (ingiltere): aston-villa, leicester, brighton, sheffield-united, derby, stoke
+- Václav Drobný (çekya): aston-villa, augsburg, strasbourg, sparta-prague
+- Simon Grayson (ingiltere): aston-villa, leicester, leeds, blackburn
+- Tony Daley (ingiltere): aston-villa, wolves, watford
+- George Boyd (ingiltere): aston-villa, nottingham-forest, hull-city, burnley
+- Joey Guðjónsson (izlanda): aston-villa, leicester, wolves, burnley, real-betis, az, genk
+- Dariusz Kubicki (polonya): aston-villa, wolves, sunderland
+- Alan Thompson (ingiltere): aston-villa, newcastle, leeds, bolton, celtic
+- Neil Taylor (galler): aston-villa, middlesbrough, swansea
+- Kevin Poole (ingiltere): aston-villa, leicester, derby, middlesbrough, birmingham, bolton
+- Ugo Ehiogu (ingiltere): aston-villa, leeds, sheffield-united, middlesbrough, west-brom, rangers
+- John Fashanu (ingiltere): aston-villa, crystal-palace, norwich
+- Gary Shaw (ingiltere): aston-villa, copenhagen
+- Allan Evans (iskoçya): aston-villa, leicester
+- Stefan Postma (hollanda): aston-villa, wolves
+- Mathieu Berson (fransa): aston-villa, levante, toulouse, nantes
+- Mark Burke (ingiltere): aston-villa, wolves, middlesbrough
+- Benito Carbone (italya): aston-villa, derby, middlesbrough, inter, roma, napoli, torino, parma, como, reggina, vicenza
+- Tommy Elphick (ingiltere): aston-villa, brighton, bournemouth
+- Lovre Kalinić (hırvatistan): aston-villa, toulouse
+- John McGinn (iskoçya): aston-villa
+- Leander Dendoncker (belçika): aston-villa, wolves, napoli, anderlecht
+- Jordan Amavi (fransa): aston-villa, getafe, marseille, nice
+- Callum Robinson (irlanda): aston-villa, preston
+- Adama Traoré (ispanya): aston-villa, west-ham, fulham, wolves, middlesbrough, barcelona, deportivo
+- Jan Bednarek (polonya): aston-villa, southampton, porto
+- Scott Hogan (irlanda): aston-villa, brentford
+- Tyrone Mings (ingiltere): aston-villa, bournemouth
+- Robin Olsen (isveç): aston-villa, everton, sheffield-united, roma, cagliari, paok, copenhagen
+- Morgan Sanson (fransa): aston-villa, marseille, nice, strasbourg, le-mans
+- Ibrahim Mbaye (fransa): aston-villa, psg
+- Jacob Ramsey (ingiltere): aston-villa, newcastle
+- Cameron Archer (ingiltere): aston-villa, southampton, sheffield-united, preston, middlesbrough
+- Zion Suzuki (japonya): aston-villa, parma
+- Indiana Vassilev (abd): aston-villa, inter-miami
+- Matteo Ruggeri (italya): aston-villa, atletico-madrid, atalanta
+- Evann Guessand (fransa): aston-villa, nice, nantes
+- Aleksandar Tonev (bulgaristan): aston-villa, celtic
+- Björn Engels (belçika): aston-villa, club-brugge, antwerp, olympiacos
+- Lloyd Dyer (ingiltere): aston-villa, leicester, birmingham, burnley, watford, west-brom, qpr, coventry
+- Rob Edwards (galler): aston-villa, crystal-palace, wolves, derby, norwich
+- Shane Lowry (avustralya): aston-villa, leeds, sheffield-united, birmingham
+- Eirik Bakke (norveç): aston-villa, leeds
+- Harry Forrester (ingiltere): aston-villa, brentford, rangers
+- Frank McAvennie (iskoçya): aston-villa, west-ham, celtic
+- Hassan Kachloul (fransa): aston-villa, wolves, southampton, metz, saint-etienne
+- Albert Adomah (gana): aston-villa, nottingham-forest, middlesbrough, cardiff, qpr
+- Borja Bastón (ispanya): aston-villa, swansea, atletico-madrid, malaga, alaves, deportivo, granada, leganes
+- Antonio Luna Rodríguez (ispanya): aston-villa, sevilla, mallorca, hellas-verona
+- Mark Draper (ingiltere): aston-villa, leicester, southampton, rayo-vallecano
+- José Ignacio Peleteiro (ispanya): aston-villa, brentford, birmingham, celta-vigo, alaves
+- Conor Hourihane (irlanda): aston-villa, sunderland
+- Curtis Good (avustralya): newcastle, dundee-united
+- David Edgar (kanada): newcastle, sheffield-united, birmingham, burnley, swansea
+- Haris Vučkić (slovenya): newcastle, wigan, cardiff, rangers
+- Fabrice Pancrate (fransa): newcastle, real-betis, psg, nantes, guingamp, le-mans, sochaux
+- Didier Domi (fransa): newcastle, leeds, espanyol, psg, olympiacos
+- Peter Ramage (ingiltere): newcastle, crystal-palace, birmingham, qpr, coventry
+- Alessandro Pistone (italya): newcastle, everton, inter, venezia, vicenza
+- Pavel Srniček (çekya): newcastle, west-ham
+- Marcelino Elena (ispanya): newcastle, mallorca
+- Shane Ferguson (kuzey irlanda): newcastle, birmingham, rangers
+- Michael Bridges (ingiltere): newcastle, leeds, hull-city, sunderland, bolton
+- Carl Cort (ingiltere): newcastle, leicester, wolves, brentford, norwich
+- Leon Best (irlanda): newcastle, brighton, bournemouth, southampton, blackburn, derby, qpr, coventry
+- Rob Elliot (irlanda): newcastle, watford
+- Facundo Ferreyra (arjantin): newcastle, celta-vigo, espanyol, benfica, shakhtar
+- Romain Amalfitano (fransa): newcastle, dijon
+- Nile Ranger (ingiltere): newcastle, crystal-palace, southampton
+- John Carver (ingiltere): newcastle, cardiff
+- Grant Hanley (iskoçya): newcastle, blackburn, birmingham, norwich
+- Franck Dumas (fransa): newcastle, marseille, monaco, lens
+- Valentino Lazaro (avusturya): newcastle, inter, torino, gladbach, hertha, benfica, salzburg
+- Jamaal Lascelles (ingiltere): newcastle, leicester, nottingham-forest
+- Karl Darlow (galler): newcastle, nottingham-forest, leeds
+- Michael O'Neill (kuzey irlanda): newcastle, reading, wigan, coventry, dundee-united
+- Ian Stewart (kuzey irlanda): newcastle, brentford, qpr
+- Nikos Dabizas (yunanistan): newcastle, leicester, olympiacos
+- Alain Goma (fransa): newcastle, fulham, psg
+- Daryl Murphy (irlanda): newcastle, nottingham-forest, sunderland, bolton, celtic
+- Olivier Bernard (fransa): newcastle, southampton, lyon, rangers
+- Darren Ambrose (ingiltere): newcastle, crystal-palace, birmingham
+- Darren Jackson (iskoçya): newcastle, coventry, celtic, dundee-united
+- David Kelly (irlanda): newcastle, west-ham, leicester, wolves, sheffield-united, sunderland
+- Paul Huntington (ingiltere): newcastle, leeds, preston
+- Lee Clark (ingiltere): newcastle, fulham, sunderland
+- Silvio Marić (hırvatistan): newcastle, porto, dinamo-zagreb, panathinaikos
+- Warren Barton (ingiltere): newcastle, derby, qpr
+- Chancel Mbemba (demokratik kongo cumhuriyeti): newcastle, marseille, lille, porto, anderlecht
+- Matt Ritchie (ingiltere): newcastle, bournemouth
+- Chris Wood (yeni zelanda): newcastle, leicester, brighton, nottingham-forest, leeds, birmingham, burnley, west-brom
+- Odysseas Vlachodimos (yunanistan): newcastle, nottingham-forest, sevilla, stuttgart, benfica, panathinaikos
+- James Tavernier (ingiltere): newcastle, leeds, wigan, rangers
+- Titus Bramble (ingiltere): newcastle, sunderland, wigan
+- Stéphane Guivarc'h (fransa): newcastle, rennes, guingamp, rangers
+- Jack Colback (ingiltere): newcastle, nottingham-forest, sunderland, qpr
+- Kevin Nolan (ingiltere): newcastle, west-ham, bolton
+- Craig Moore (avustralya): newcastle, crystal-palace, gladbach, rangers
+- Giorgos Georgiadis (yunanistan): newcastle, olympiacos, panathinaikos, paok
+- Tamás Kádár (macaristan): newcastle, dynamo-kyiv
+- Daryl Janmaat (hollanda): newcastle, watford, feyenoord, heerenveen
+- Gary Speed (galler): newcastle, everton, leeds, sheffield-united, bolton
+- Jon Dahl Tomasson (danimarka): newcastle, villarreal, ac-milan, stuttgart, feyenoord, heerenveen
+- Oguchi Onyewu (abd): newcastle, qpr, malaga, ac-milan, metz, twente, sporting, standard-liege
+- Obafemi Martins (nijerya): newcastle, birmingham, levante, inter, wolfsburg
+- Jonás Gutiérrez (arjantin): newcastle, norwich, mallorca, deportivo
+- Fabricio Coloccini (arjantin): newcastle, atletico-madrid, villarreal, alaves, deportivo, ac-milan, boca-juniors
+- Caçapa (brezilya): newcastle, lyon, atletico-mineiro, cruzeiro
+- Mark Viduka (avustralya): newcastle, leeds, middlesbrough, celtic, dinamo-zagreb
+- John Ruddy (ingiltere): newcastle, everton, wolves, birmingham, norwich
+- Andy O'Brien (irlanda): newcastle, leeds, bolton
+- Jean-Alain Boumsong (fransa): newcastle, juventus, lyon, le-havre, rangers, panathinaikos
+- Hugo Viana (portekiz): newcastle, valencia, osasuna, sporting, braga
+- Davide Santon (italya): newcastle, inter, roma
+- Jetro Willems (hollanda): newcastle, frankfurt, psv, nec, sparta-rotterdam, groningen
+- Tim Krul (hollanda): newcastle, brighton, norwich, ajax, az
+- David Rozehnal (çekya): newcastle, lazio, hamburg, psg, lille, club-brugge
+- Seydou Doumbia (fildişi sahili): newcastle, girona, roma, sporting, cska-moscow, basel
+- Kieron Dyer (ingiltere): newcastle, west-ham, middlesbrough, qpr
+- Abdoulaye Faye (senegal): newcastle, west-ham, hull-city, bolton, stoke, lens
+- Cheick Tioté (fildişi sahili): newcastle, twente, anderlecht
+- Albert Luque (ispanya): newcastle, barcelona, mallorca, malaga, deportivo, ajax
+- Steve Harper (ingiltere): newcastle, brighton, hull-city, sunderland
+- Ki Sung-yueng (güney kore): newcastle, sunderland, swansea, mallorca, celtic
+- Luuk de Jong (hollanda): newcastle, barcelona, sevilla, gladbach, psv, twente, porto
+- Ignacio María González (uruguay): newcastle, valencia, levante, monaco, standard-liege, danubio
+- Vurnon Anita (hollanda): newcastle, leeds, ajax
+- Dan Gosling (ingiltere): newcastle, everton, bournemouth, watford
+- Shaka Hislop (trinidad ve tobago): newcastle, west-ham, reading
+- Sammy Ameobi (ingiltere): newcastle, nottingham-forest, middlesbrough, bolton, cardiff
+- Gary Caldwell (iskoçya): newcastle, derby, wigan, coventry, celtic
+- Peter Løvenkrands (danimarka): newcastle, birmingham, schalke, rangers
+- Siem de Jong (hollanda): newcastle, ajax, psv, heerenveen
+- Xisco (ispanya): newcastle, osasuna, mallorca, deportivo
+- Temur Ketsbaia (gürcistan): newcastle, wolves, aek
+- Lee Bowyer (ingiltere): newcastle, west-ham, leeds, birmingham
+- Salomón Rondón (venezuela): newcastle, everton, west-brom, malaga, zenit, cska-moscow, river-plate
+- Faustino Asprilla (kolombiya): newcastle, parma, palmeiras, fluminense, atletico-nacional
+- David Batty (ingiltere): newcastle, leeds, blackburn
+- Steven Caldwell (iskoçya): newcastle, leeds, sunderland, birmingham, burnley, wigan
+- Mohamed Diamé (fransa): newcastle, west-ham, hull-city, wigan, rayo-vallecano
+- Shefki Kuqi (finlandiya): newcastle, crystal-palace, fulham, blackburn, derby, swansea
+- Jeff Hendrick (irlanda): newcastle, reading, derby, burnley, qpr
+- Mapou Yanga-Mbiwa (fransa): newcastle, roma, lyon
+- Laurent Robert (fransa): newcastle, derby, levante, psg, benfica
+- Mike Williamson (ingiltere): newcastle, wolves, southampton, watford
+- Amdy Faye (senegal): newcastle, leeds, stoke, monaco, rangers
+- Diego Gavilán (paraguay): newcastle, udinese, flamengo, gremio
+- Rob Lee (ingiltere): newcastle, west-ham, derby
+- Duncan Ferguson (iskoçya): newcastle, everton, rangers, dundee-united
+- Alan Shearer (ingiltere): newcastle, southampton, blackburn
+- Andreas Andersson (isveç): newcastle, ac-milan
+- Kazenga LuaLua (demokratik kongo cumhuriyeti): newcastle, brighton
+- Kevin Gallacher (iskoçya): newcastle, blackburn, preston, coventry, dundee-united
+- Andy Griffin (ingiltere): newcastle, reading, derby, stoke
+- Ryan Taylor (ingiltere): newcastle, hull-city, wigan
+- Michael Chopra (ingiltere): newcastle, nottingham-forest, sunderland, watford, cardiff
+- Philippe Albert (belçika): newcastle, fulham, anderlecht, charleroi
+- Mark McGhee (iskoçya): newcastle, reading, hamburg, celtic
+- Hélder Cristóvão (portekiz): newcastle, deportivo, psg, benfica
+- Marc Hottiger (isviçre): newcastle, everton
+- Federico Fernández (arjantin): newcastle, swansea, getafe, napoli, al-duhail
+- Rémy Cabella (fransa): newcastle, marseille, lille, nantes, saint-etienne, olympiacos
+- James Perch (ingiltere): newcastle, nottingham-forest, wigan, qpr
+- Jesús Gámez (ispanya): newcastle, atletico-madrid, malaga
+- Glenn Roeder (ingiltere): newcastle, west-ham, norwich, watford, qpr
+- Yohan Cabaye (fransa): newcastle, crystal-palace, psg, lille, saint-etienne
+- Hatem Ben Arfa (fransa): newcastle, hull-city, psg, marseille, lyon, lille, rennes, nice, bordeaux
+- Fitz Hall (ingiltere): newcastle, west-ham, crystal-palace, southampton, watford, wigan, qpr
+- Gaël Bigirimana (ingiltere): newcastle, coventry, rangers
+- Florian Thauvin (fransa): newcastle, udinese, marseille, lille, lens, bastia
+- Sylvain Marveaux (fransa): newcastle, rennes, guingamp
+- Yoan Gouffran (fransa): newcastle, bordeaux
+- Ryan Fraser (iskoçya): newcastle, bournemouth, southampton
+- Francisco Ernandi Lima da Silva (brezilya): newcastle, palmeiras, corinthians
+- Callum Wilson (ingiltere): newcastle, west-ham, bournemouth, brentford, coventry
+- Dan Burn (ingiltere): newcastle, brighton, fulham, birmingham, wigan
+- Emil Krafth (isveç): newcastle, bologna, amiens
+- Yoshinori Muto (japonya): newcastle, mainz, vissel-kobe
+- Ayoze Pérez (ispanya): newcastle, leicester, villarreal, real-betis
+- Jacob Murphy (ingiltere): newcastle, norwich, coventry
+- Achraf Lazaar (italya): newcastle, palermo
+- Nick Pope (ingiltere): newcastle, burnley
+- Sean Longstaff (ingiltere): newcastle, leeds
+- Lloyd Kelly (ingiltere): newcastle, bournemouth, juventus
+- Jamal Lewis (kuzey irlanda): newcastle, norwich, watford, sao-paulo
+- Sven Norman Botman (hollanda): newcastle, lille, heerenveen
+- Tino Livramento (ingiltere): newcastle, southampton
+- William Osula (danimarka): newcastle, sheffield-united, derby
+- Yankuba Minteh (gambiya): newcastle, brighton, feyenoord
+- Matias Fernandez-Pardo (ispanya): newcastle, lille
+- Bazoumana Touré (fildişi sahili): newcastle, hoffenheim
+- Sean Steur (hollanda): newcastle, ajax
+- Aladji Bamba (fransa): newcastle, monaco
+- Kevin Mbabu (isviçre): newcastle, fulham, sampdoria, wolfsburg, rangers, midtjylland
+- Matz Sels (belçika): newcastle, nottingham-forest, strasbourg, anderlecht
+- Paul Dummett (galler): newcastle, wigan
+- Rolando Aarons (ingiltere): newcastle, hellas-verona
+- Adam Armstrong (ingiltere): newcastle, coventry
+- Joelinton (brezilya): newcastle, hoffenheim, rapid-wien
+- Emmanuel Rivière (fransa): newcastle, osasuna, monaco, toulouse, metz, saint-etienne
+- Yoane Wissa (demokratik kongo cumhuriyeti): newcastle, brentford, angers, lorient
+- Amar Dedić (bosna hersek): newcastle, marseille, benfica, salzburg
+- Nick Woltemade (almanya): newcastle, juventus, stuttgart, werder-bremen
+- Lukáš Horníček (çekya): newcastle, braga
+- Darren Randolph (irlanda): west-ham, bournemouth, middlesbrough, birmingham
+- Aaron Cresswell (ingiltere): west-ham, stoke
+- Doneil Henry (kanada): west-ham, blackburn, lafc
+- Simone Zaza (italya): west-ham, valencia, juventus, atalanta, torino, sampdoria, sassuolo
+- Anthony Hudson (abd): west-ham, nec
+- Frank Nouble (ingiltere): west-ham, wolves, west-brom, swansea, coventry
+- Luděk Mikloško (çekya): west-ham, qpr
+- Iain Dowie (kuzey irlanda): west-ham, crystal-palace, fulham, southampton, qpr
+- Robbie Slater (avustralya): west-ham, wolves, southampton, blackburn, lens, anderlecht
+- Manuel Lanzini (arjantin): west-ham, river-plate, fluminense, al-jazira
+- Wellington Paulista (brezilya): west-ham, alaves, palmeiras, santos, cruzeiro, fluminense
+- James Tomkins (ingiltere): west-ham, crystal-palace, derby
+- Craig Dawson (ingiltere): west-ham, wolves, bolton, watford, west-brom
+- Michail Antonio (jamaika): west-ham, nottingham-forest, southampton, reading, watford
+- Pedro Obiang (ispanya): west-ham, atletico-madrid, sampdoria, sassuolo
+- Sam Baldock (ingiltere): west-ham, brighton, reading
+- Hayden Foxe (avustralya): west-ham, leeds, ajax
+- Matthew Kilgallon (ingiltere): west-ham, leeds, sheffield-united, sunderland, blackburn, middlesbrough
+- Hugo Porfírio (portekiz): west-ham, nottingham-forest, benfica, sporting, al-nassr
+- Stephen Bywater (ingiltere): west-ham, wolves, hull-city, derby, cardiff, coventry
+- Fabio Daprelà (isviçre): west-ham, palermo
+- Tommy Coyne (irlanda): west-ham, celtic, dundee-united
+- Jimmy Quinn (kuzey irlanda): west-ham, leicester, bournemouth, blackburn, reading
+- James Ward-Prowse (ingiltere): west-ham, nottingham-forest, southampton, burnley
+- Brian Deane (ingiltere): west-ham, leicester, leeds, sheffield-united, sunderland, middlesbrough, benfica
+- José Fonte (portekiz): west-ham, crystal-palace, southampton, lille, benfica, braga
+- Mauro Zárate (arjantin): west-ham, birmingham, watford, qpr, inter, lazio, fiorentina, boca-juniors, danubio, al-sadd
+- Marc Keller (fransa): west-ham, blackburn, karlsruher, strasbourg
+- Joël Veltman (hollanda): west-ham, brighton, ajax
+- George McCartney (kuzey irlanda): west-ham, leeds, sunderland
+- Winston Reid (danimarka): west-ham, brentford, midtjylland
+- Matt Jarvis (ingiltere): west-ham, wolves, norwich
+- Mark Noble (ingiltere): west-ham, hull-city
+- Matthew Taylor (ingiltere): west-ham, bolton, burnley
+- Joey O'Brien (irlanda): west-ham, bolton
+- Jack Collison (galler): west-ham, bournemouth, wigan
+- Malky Mackay (iskoçya): west-ham, norwich, watford, celtic
+- Guillermo Franco (meksika): west-ham, villarreal
+- Alessandro Diamanti (italya): west-ham, watford, atalanta, fiorentina, bologna, empoli, palermo
+- John Paintsil (gana): west-ham, leicester, fulham
+- Lars Jacobsen (danimarka): west-ham, everton, blackburn, hamburg, guingamp, copenhagen
+- Antonio Nocerino (italya): west-ham, ac-milan, juventus, torino, genoa, parma, palermo
+- Benni McCarthy (güney afrika): west-ham, blackburn, celta-vigo, ajax, porto
+- Victor Obinna (nijerya): west-ham, malaga, inter, lokomotiv-moscow
+- Valon Behrami (isviçre): west-ham, watford, napoli, lazio, fiorentina, genoa, udinese, hellas-verona, hamburg
+- Nikica Jelavić (hırvatistan): west-ham, everton, hull-city, rangers, rapid-wien
+- Niclas Alexandersson (isveç): west-ham, everton
+- Mladen Petrić (hırvatistan): west-ham, fulham, dortmund, hamburg, panathinaikos, basel
+- Jussi Jääskeläinen (finlandiya): west-ham, bolton, wigan
+- Radoslav Kováč (çekya): west-ham, spartak-moscow, basel, sparta-prague
+- Andriy Yarmolenko (ukrayna): west-ham, dortmund, dynamo-kyiv
+- Emanuel Pogatetz (avusturya): west-ham, middlesbrough, leverkusen, union-berlin, hannover, lask, spartak-moscow
+- Lionel Scaloni (arjantin): west-ham, mallorca, deportivo, lazio, atalanta
+- Danny Gabbidon (galler): west-ham, crystal-palace, west-brom, cardiff, qpr
+- Angelo Ogbonna (italya): west-ham, watford, juventus, torino
+- Răzvan Raț (romanya): west-ham, rayo-vallecano, shakhtar, paok
+- Marko Arnautović (avusturya): west-ham, stoke, inter, bologna, werder-bremen, twente, shanghai-port
+- Papa Bouba Diop (senegal): west-ham, fulham, birmingham, lens, aek
+- Jan Laštůvka (çekya): west-ham, fulham, bochum, shakhtar
+- Bernard Lama (fransa): west-ham, psg, lille, rennes, lens, metz
+- Julien Faubert (fransa): west-ham, real-madrid, bordeaux
+- Henri Camara (senegal): west-ham, wolves, southampton, sheffield-united, wigan, stoke, strasbourg, celtic
+- Nenê (brezilya): west-ham, celta-vigo, mallorca, espanyol, alaves, psg, monaco, palmeiras, sao-paulo, santos, corinthians
+- Dean Ashton (ingiltere): west-ham, norwich
+- Tony Cottee (ingiltere): west-ham, everton, leicester, birmingham, norwich
+- Luis Antonio Jiménez (italya): west-ham, inter, lazio, fiorentina, parma
+- Florin Răducioiu (romanya): west-ham, espanyol, ac-milan, hellas-verona, bari, stuttgart, monaco
+- Paulo Futre (portekiz): west-ham, atletico-madrid, ac-milan, reggina, marseille, porto, benfica, sporting
+- Pablo Armero (kolombiya): west-ham, ac-milan, napoli, udinese, flamengo, palmeiras, bahia
+- Roger Johnson (ingiltere): west-ham, wolves, birmingham, cardiff
+- Dimitri Payet (fransa): west-ham, marseille, lille, nantes, saint-etienne, vasco
+- Frédéric Piquionne (fransa): west-ham, lyon, monaco, rennes, saint-etienne
+- Jimmy Bullard (ingiltere): west-ham, fulham, hull-city, wigan
+- Hérita Ilunga (demokratik kongo cumhuriyeti): west-ham, rennes, toulouse, saint-etienne
+- Morgan Amalfitano (fransa): west-ham, west-brom, marseille, lille, lorient
+- Dušan Kuciak (slovakya): west-ham, hull-city
+- Richard Garcia (avustralya): west-ham, hull-city
+- David Connolly (irlanda): west-ham, leicester, wolves, southampton, sunderland, watford, wigan, feyenoord
+- Hannu Tihinen (finlandiya): west-ham, anderlecht
+- Stan Lazaridis (avustralya): west-ham, birmingham
+- David Forde (irlanda): west-ham, bournemouth, cardiff
+- Roberto Jiménez Gago (ispanya): west-ham, atletico-madrid, malaga, espanyol, alaves, benfica, olympiacos
+- Freddie Sears (ingiltere): west-ham, crystal-palace, coventry
+- Savio Nsereko (almanya): west-ham, fiorentina, bologna, 1860-munich
+- Slaven Bilić (hırvatistan): west-ham, everton, karlsruher
+- Dieter Eckstein (almanya): west-ham, frankfurt, schalke, augsburg
+- Igor Štimac (hırvatistan): west-ham, derby, cadiz
+- Andy Melville (galler): west-ham, fulham, nottingham-forest, sunderland, swansea
+- Matt Holland (irlanda): west-ham, bournemouth
+- David Di Michele (italya): west-ham, torino, udinese, reggina, palermo
+- Kepa Blanco (ispanya): west-ham, sevilla, getafe
+- Freddy Eastwood (galler): west-ham, wolves, coventry
+- Cheikhou Kouyaté (senegal): west-ham, crystal-palace, nottingham-forest, anderlecht
+- Chris Cohen (ingiltere): west-ham, nottingham-forest
+- Modibo Maïga (mali): west-ham, qpr, metz, le-mans, sochaux, al-nassr
+- Tomáš Řepka (çekya): west-ham, fiorentina, sparta-prague
+- Chris Powell (ingiltere): west-ham, leicester, crystal-palace, derby, watford
+- Gary Breen (irlanda): west-ham, wolves, sunderland, birmingham, coventry
+- Carl Fletcher (galler): west-ham, crystal-palace, nottingham-forest, bournemouth, watford
+- Hogan Ephraim (ingiltere): west-ham, leeds, qpr
+- Svetoslav Todorov (bulgaristan): west-ham, wigan
+- Jobi McAnuff (ingiltere): west-ham, crystal-palace, reading, watford, cardiff
+- Gary O'Neil (ingiltere): west-ham, middlesbrough, bolton, norwich, cardiff, qpr
+- Christian Dailly (iskoçya): west-ham, southampton, blackburn, derby, rangers, dundee-united
+- Daniel da Cruz Carvalho (portekiz): west-ham, atletico-madrid, ajax, benfica, sporting
+- Felipe Anderson (brezilya): west-ham, lazio, porto, palmeiras, santos
+- Jeroen Boere (hollanda): west-ham, crystal-palace, west-brom
+- Elliott Ward (ingiltere): west-ham, nottingham-forest, bournemouth, blackburn, preston, norwich, coventry
+- Marc Rieper (danimarka): west-ham, celtic
+- Paulo Alves (portekiz): west-ham, bastia, porto, sporting, braga, gil-vicente
+- John Harkes (abd): west-ham, nottingham-forest, derby
+- Hólmar Örn Eyjólfsson (izlanda): west-ham, bochum, rosenborg
+- Hayden Mullins (ingiltere): west-ham, crystal-palace, reading, birmingham
+- Ragnvald Soma (norveç): west-ham, rapid-wien, nordsjaelland
+- Marek Štěch (çekya): west-ham, bournemouth, sparta-prague
+- Zavon Hines (ingiltere): west-ham, bournemouth, burnley, coventry
+- Junior Stanislas (ingiltere): west-ham, bournemouth, burnley
+- Danny Collins (galler): west-ham, nottingham-forest, sunderland, stoke
+- Sam Byram (ingiltere): west-ham, leeds
+- Kortney Hause (ingiltere): west-ham, wolves
+- Moses Ashikodi (antigua ve barbuda): west-ham, watford, rangers
+- Oliver Lee (ingiltere): west-ham, birmingham
+- Sébastien Haller (fildişi sahili): west-ham, leganes, dortmund, frankfurt, ajax
+- Diego Tristán (ispanya): west-ham, real-betis, mallorca, deportivo, cadiz
+- Maxwel Cornet (fransa): west-ham, southampton, burnley, genoa, lyon, metz
+- Saïd Benrahma (cezayir): west-ham, brentford, lyon, nice, angers
+- Vladimír Coufal (çekya): west-ham, hoffenheim
+- Sebastian Lletget (abd): west-ham, la-galaxy
+- Reece Burke (ingiltere): west-ham, wigan
+- Ilan (brezilya): west-ham, saint-etienne, bastia, sochaux, sao-paulo, atletico-paranaense
+- Marco Borriello (italya): west-ham, ac-milan, juventus, roma, atalanta, genoa, sampdoria, cagliari, empoli, reggina
+- Paolo Di Canio (italya): west-ham, ac-milan, juventus, napoli, lazio, celtic
+- Fabián Balbuena (paraguay): west-ham, corinthians
+- Jonathan Calleri (arjantin): west-ham, boca-juniors, sao-paulo
+- Nikola Vlašić (hırvatistan): west-ham, everton, torino, cska-moscow
+- Xande Silva (portekiz): west-ham, vitoria-guimaraes
+- Guido Rodríguez (arjantin): west-ham, valencia, real-betis, river-plate
+- Sead Hakšabanović (isveç): west-ham, stoke
+- Josh Cullen (irlanda): west-ham, bolton, anderlecht
+- Thilo Kehrer (almanya): west-ham, schalke, psg, monaco, ajax
+- Tomáš Souček (çekya): west-ham
+- Edimilson Fernandes (isviçre): west-ham, fiorentina
+- Pablo Fornals (ispanya): west-ham, villarreal, malaga
+- Issa Dioo (fransa): west-ham, fulham, toulouse
+- Gianluca Scamacca (italya): west-ham, atalanta, genoa, sassuolo
+- Carlos Soler (ispanya): west-ham, valencia, real-sociedad, psg
+- Nayef Aguerd (fas): west-ham, real-sociedad, marseille, rennes, dijon
+- Alex Král (çekya): west-ham, espanyol, schalke, union-berlin, spartak-moscow, copenhagen
+- Taty Castellanos (arjantin): west-ham, girona, lazio
+- Jean-Clair Todibo (fransa): west-ham, barcelona, schalke, nice, lens, toulouse, benfica
+- Crysencio Summerville (hollanda): west-ham, al-hilal
+- El Hadji Malick Diouf (senegal): west-ham, brentford
+- Adama Boiro (ispanya): west-ham, athletic-bilbao, osasuna
+- Jonas Lössl (danimarka): everton, brentford, mainz, guingamp, midtjylland
+- Jake Bidwell (ingiltere): everton, brentford, swansea, qpr
+- Neil Adams (ingiltere): everton, norwich, stoke
+- Eduardo Vargas (şili): everton, qpr, valencia, napoli, hoffenheim, atletico-mineiro, gremio
+- João Pedro Pereira Silva (portekiz): everton, palermo, bari, feirense, hebei
+- Allan (brezilya): everton, napoli, udinese, vasco
+- Shane Duffy (kuzey irlanda): everton, brighton, fulham, blackburn, derby, burnley, norwich, celtic
+- Anthony Gerrard (irlanda): everton, hull-city, cardiff
+- Alan Irvine (ingiltere): everton, crystal-palace, blackburn, dundee-united
+- Conor McAleny (ingiltere): everton, brentford, wigan, cardiff
+- Marcus Hahnemann (abd): everton, fulham, wolves, reading
+- Bernard (brezilya): everton, shakhtar, panathinaikos, atletico-mineiro
+- Maarten Stekelenburg (hollanda): everton, fulham, southampton, roma, monaco, ajax
+- Tim Cahill (avustralya): everton
+- Leighton Baines (ingiltere): everton, wigan
+- Diniyar Bilyaletdinov (rusya): everton, spartak-moscow, lokomotiv-moscow, anzhi
+- Ján Mucha (slovakya): everton
+- Landon Donovan (abd): everton, bayern, leverkusen, la-galaxy
+- Aiden McGeady (irlanda): everton, sunderland, preston, celtic, spartak-moscow
+- Phil Jagielka (ingiltere): everton, sheffield-united, derby, stoke
+- Antolín Alcaraz (paraguay): everton, wigan, fiorentina, club-brugge
+- Eddy Bosnar (avustralya): everton, dinamo-zagreb
+- Leon Osman (ingiltere): everton, derby
+- Andrew Johnson (ingiltere): everton, crystal-palace, fulham, birmingham, qpr
+- Cuco Martina (curaçao): everton, southampton, stoke, feyenoord, twente
+- Nigel Martyn (ingiltere): everton, crystal-palace, leeds
+- Tony Hibbert (ingiltere): everton
+- James McFadden (iskoçya): everton, sunderland, birmingham
+- Thomas Gravesen (danimarka): everton, real-madrid, hamburg, celtic
+- Nuno Valente (portekiz): everton, porto, sporting
+- Andy van der Meyde (hollanda): everton, inter, ajax, psv, twente
+- Victor Anichebe (nijerya): everton, sunderland, west-brom
+- James Vaughan (ingiltere): everton, leicester, crystal-palace, sunderland, derby, birmingham, norwich, wigan
+- Brian McBride (abd): everton, fulham, preston, wolfsburg
+- Olivier Dacourt (fransa): everton, fulham, leeds, inter, roma, lens, strasbourg, standard-liege
+- David Carney (avustralya): everton, sheffield-united, norwich, twente
+- Séamus Coleman (irlanda): everton
+- Gary Naysmith (iskoçya): everton, sheffield-united
+- Danny Fox (ingiltere): everton, nottingham-forest, southampton, burnley, wigan, coventry, celtic
+- Stefan Wessels (almanya): everton, bayern, koln, basel
+- Mickaël Madar (fransa): everton, deportivo, psg, monaco, sochaux
+- Stuart McCall (iskoçya): everton, sheffield-united, rangers
+- John Collins (iskoçya): everton, fulham, monaco, celtic
+- Luke Garbutt (ingiltere): everton, fulham, wigan
+- Bjarni Viðarsson (izlanda): everton, bournemouth, twente
+- Ibrahima Bakayoko (fransa): everton, osasuna, marseille, paok
+- Araz Abdullayev (azerbaycan): everton, qarabag
+- Claus Thomsen (danimarka): everton, wolfsburg
+- Dave Jones (ingiltere): everton, preston, coventry
+- Apostolos Vellios (yunanistan): everton, nottingham-forest
+- Denis Stracqualursi (arjantin): everton, tigre
+- Scot Gemmill (iskoçya): everton, leicester, nottingham-forest, preston
+- Mo Johnston (iskoçya): everton, watford, nantes, celtic, rangers
+- John Oster (galler): everton, crystal-palace, leeds, sunderland, reading, burnley
+- Kevin Ratcliffe (galler): everton, nottingham-forest, derby, cardiff
+- Segundo Castillo De Barberan (ekvador): everton, wolves, al-hilal
+- Bryan Oviedo (kosta rika): everton, sunderland, copenhagen, nordsjaelland
+- Mark Pembridge (galler): everton, fulham, derby, benfica
+- Felipe Mattioni (brezilya): everton, mallorca, espanyol, ac-milan, gremio
+- Per Krøldrup (danimarka): everton, fiorentina, udinese
+- Kevin Kilbane (irlanda): everton, hull-city, sunderland, derby, preston, west-brom, wigan, coventry
+- James Beattie (ingiltere): everton, southampton, sheffield-united, blackburn, stoke, rangers
+- Gerard Deulofeu (ispanya): everton, barcelona, sevilla
+- Lee Carsley (irlanda): everton, blackburn, derby, birmingham, coventry
+- Iain Turner (iskoçya): everton, crystal-palace, nottingham-forest, sheffield-united, preston, coventry
+- Muhamed Bešić (bosna hersek): everton, sheffield-united, middlesbrough, hamburg
+- Alex Nyarko (gana): everton, karlsruher, psg, monaco, lens, basel
+- Ramiro Funes Mori (arjantin): everton, villarreal, river-plate, al-nassr
+- Gary Stevens (ingiltere): everton, rangers
+- Neville Southall (galler): everton, stoke
+- Steven Naismith (iskoçya): everton, norwich, rangers
+- Jermaine Beckford (ingiltere): everton, leicester, leeds, preston, bolton
+- Jose Baxter (ingiltere): everton, sheffield-united
+- Tomasz Radzinski (kanada): everton, fulham, anderlecht
+- Eldin Jakupović (isviçre): everton, leicester, hull-city, lokomotiv-moscow, lafc
+- David Weir (iskoçya): everton, rangers
+- Li Tie (çin): everton, sheffield-united
+- Trevor Steven (ingiltere): everton, burnley, marseille, rangers
+- Marcus Bent (ingiltere): everton, leicester, crystal-palace, wolves, brentford, sheffield-united, blackburn, middlesbrough, birmingham, wigan, qpr
+- André Gomes (portekiz): everton, barcelona, valencia, lille, benfica
+- Steve Simonsen (ingiltere): everton, sheffield-united, preston, stoke, rangers
+- Ashley Williams (galler): everton, west-brom, swansea, stoke
+- James McCarthy (irlanda): everton, crystal-palace, wigan, celtic
+- Joel Robles (ispanya): everton, leeds, wigan, atletico-madrid, real-betis, rayo-vallecano, al-qadsiah
+- Lukas Jutkiewicz (ingiltere): everton, middlesbrough, birmingham, bolton, burnley, coventry
+- Alan Stubbs (ingiltere): everton, sunderland, derby, bolton, celtic
+- Idan Tal (israil): everton, bolton, rayo-vallecano
+- Rodrigo Riep (arjantin): everton, barcelona, olympiacos, river-plate
+- Lacina Traoré (fildişi sahili): everton, monaco, amiens, cska-moscow, anzhi
+- David Henen (belçika): everton, monaco, anderlecht, charleroi, olympiacos
+- Abdoulaye Doucouré (mali): everton, watford, granada
+- Tyias Browning (ingiltere): everton, sunderland, preston, wigan, shanghai-port
+- Matthew Pennington (ingiltere): everton, coventry
+- Demarai Gray (jamaika): everton, leicester, birmingham, leverkusen
+- Yerry Mina (kolombiya): everton, barcelona, fiorentina, cagliari, palmeiras
+- Leandro Joaquín Rodríguez (uruguay): everton, brentford
+- Jonjoe Kenny (ingiltere): everton, wigan, schalke, hertha, celtic, paok
+- Sandro Ramírez (ispanya): everton, barcelona, sevilla
+- Gethin Jones (galler): everton, bolton
+- Ryan Hedges (galler): everton, swansea
+- Mason Holgate (ingiltere): everton, southampton, sheffield-united, west-brom
+- Dominic Calvert-Lewin (ingiltere): everton, leeds, sheffield-united
+- Ben Godfrey (ingiltere): everton, norwich, atalanta
+- Callum Connolly (ingiltere): everton, wigan
+- Tom Davies (ingiltere): everton, sheffield-united
+- Moise Kean (italya): everton, juventus, fiorentina, como, hellas-verona, psg
+- Antonee Robinson (abd): everton, fulham, bolton, wigan
+- Dwight McNeil (ingiltere): everton, burnley
+- Norberto Bercique Gomes Betuncal (gine-bissau): everton, fiorentina, udinese
+- Djibril Sidibé (fransa): everton, monaco, lille, toulouse, troyes, le-mans, aek
+- Jarrad Branthwaite (ingiltere): everton, blackburn, psv
+- Youssef Chermiti (portekiz): everton, sporting, rangers
+- Thierno Barry (fransa): everton, villarreal, sochaux, basel
+- John Heitinga (hollanda): everton, fulham, atletico-madrid, hertha, ajax
+- Hope Akpan (nijerya): everton, hull-city, blackburn, reading
+- Matty Kennedy (iskoçya): everton, cardiff
+- Adam Forshaw (ingiltere): everton, brentford, middlesbrough, wigan
+- James Tarkowski (ingiltere): everton, brentford, burnley
+- Craig Shakespeare (ingiltere): everton, west-brom
+- Eunan O'Kane (irlanda): everton, leeds
+- Francisco Júnior (gine-bissau): everton, wigan, vitesse
+- Gary Rowett (ingiltere): everton, leicester, derby, birmingham
+- Vitaliy Mykolenko (ukrayna): everton, dynamo-kyiv
+- Jindřich Staněk (çekya): everton, sparta-prague
+- Nampalys Mendy (fransa): leicester, monaco, nice
+- Lee Tomlin (ingiltere): leicester, bournemouth, middlesbrough
+- Ben Hamer (ingiltere): leicester, nottingham-forest, brentford, reading
+- Ricardo Pereira (portekiz): leicester, nice, porto, vitoria-guimaraes
+- Neil Danns (guyana): leicester, crystal-palace, blackburn, birmingham, bolton
+- Bruno Berner (isviçre): leicester, blackburn, freiburg, basel
+- Zeljko Kalac (avustralya): leicester, ac-milan
+- Zsolt Laczkó (macaristan): leicester, sampdoria, vicenza, olympiacos
+- Sean St Ledger (irlanda): leicester, preston, middlesbrough
+- Theodoros Zagorakis (yunanistan): leicester, bologna, paok, aek
+- Mark Davies (ingiltere): leicester, wolves, bolton
+- Shinji Okazaki (japonya): leicester, malaga, stuttgart, mainz
+- Marcin Wasilewski (polonya): leicester, anderlecht
+- Jeffrey Schlupp (gana): leicester, crystal-palace, brentford, norwich, celtic
+- Anthony Knockaert (fransa): leicester, brighton, guingamp, standard-liege
+- Yuki Abe (japonya): leicester
+- Ade Akinbiyi (nijerya): leicester, brighton, crystal-palace, wolves, sheffield-united, burnley, norwich, stoke
+- Christian Fuchs (avusturya): leicester, schalke, mainz, bochum
+- Packie Bonner (irlanda): leicester, reading, celtic
+- Ricardo (portekiz): leicester, real-betis, sporting, boavista
+- Andrej Kramarić (hırvatistan): leicester, hoffenheim, dinamo-zagreb
+- Hossein Kaebi (iran): leicester, al-sadd
+- Andy King (galler): leicester, derby, swansea, rangers
+- Michael Lamey (nijerya): leicester, ajax, psv, az
+- Jacob Laursen (danimarka): leicester, wolves, derby, rapid-wien, copenhagen
+- Richard Stearman (ingiltere): leicester, fulham, wolves, sheffield-united, derby
+- Patrick Kisnorbo (italya): leicester, leeds
+- DJ Campbell (ingiltere): leicester, brentford, blackburn, derby, birmingham, qpr
+- Carl Ikeme (nijerya): leicester, wolves, sheffield-united, middlesbrough, qpr
+- Aleksandar Dragović (avusturya): leicester, leverkusen, dynamo-kyiv, austria-wien, basel
+- Arnar Gunnlaugsson (izlanda): leicester, bolton, stoke, sochaux, feyenoord, dundee-united
+- Nils-Eric Johansson (isveç): leicester, blackburn, bayern
+- Collins John (hollanda): leicester, fulham, watford, twente, nec
+- Bruno Ngotty (fransa): leicester, birmingham, bolton, ac-milan, venezia, psg, marseille, lyon
+- Billy McKay (kuzey irlanda): leicester, wigan, dundee-united
+- Yann Kermorgant (fransa): leicester, bournemouth, reading
+- Billy McKinlay (iskoçya): leicester, fulham, blackburn, preston, dundee-united
+- Marc Edworthy (ingiltere): leicester, crystal-palace, wolves, derby, norwich, coventry
+- David Stockdale (ingiltere): leicester, brighton, fulham, hull-city, birmingham, coventry
+- Paul Ramsey (kuzey irlanda): leicester, cardiff
+- Miguel Vítor (portekiz): leicester, benfica, paok, hapoel-beer-sheva
+- Gareth McAuley (kuzey irlanda): leicester, west-brom, rangers
+- Leonardo Ulloa (arjantin): leicester, brighton, rayo-vallecano
+- Gary Taylor-Fletcher (ingiltere): leicester, hull-city
+- Joe Mattock (ingiltere): leicester, brighton, sheffield-united, west-brom
+- Steve Corica (avustralya): leicester, wolves
+- Paul Gallagher (iskoçya): leicester, sheffield-united, blackburn, preston, stoke
+- Charlie Miller (iskoçya): leicester, watford, rangers, dundee-united
+- Dean Hammond (ingiltere): leicester, brighton, southampton, sheffield-united
+- Dennis Praet (belçika): leicester, torino, sampdoria, anderlecht, antwerp
+- Jason Wilcox (ingiltere): leicester, leeds, blackburn
+- Nathan Dyer (ingiltere): leicester, southampton, sheffield-united, burnley, swansea
+- Matt Oakley (ingiltere): leicester, southampton, derby
+- Wes Morgan (jamaika): leicester, nottingham-forest
+- Iain Hume (kanada): leicester, preston
+- Robbie Neilson (iskoçya): leicester, brentford, dundee-united
+- Nicky Walker (iskoçya): leicester, burnley, rangers
+- Matty Fryatt (ingiltere): leicester, nottingham-forest, hull-city
+- Aleksandar Tunchev (bulgaristan): leicester, crystal-palace
+- Yohan Benalouane (tunus): leicester, atalanta, fiorentina, parma, saint-etienne
+- Vicente Iborra (ispanya): leicester, sevilla, levante, olympiacos
+- Martyn Waghorn (ingiltere): leicester, hull-city, sunderland, wigan, rangers
+- Adrien Silva (portekiz): leicester, sampdoria, monaco, sporting, rio-ave
+- Damien Delaney (irlanda): leicester, crystal-palace, hull-city, qpr
+- Barry Hayles (ingiltere): leicester, fulham, sheffield-united
+- Liam Moore (jamaika): leicester, brentford, reading
+- Sam Clucas (ingiltere): leicester, hull-city
+- Bartosz Kapustka (polonya): leicester, freiburg
+- Timothy Castagne (belçika): leicester, fulham, atalanta, genk
+- Luis Hernández Rodríguez (ispanya): leicester, real-madrid
+- Jamie Vardy (ingiltere): leicester, burnley
+- Jonny Hayes (irlanda): leicester, reading, celtic
+- Roberto Mancini (italya): leicester, lazio, bologna, sampdoria
+- Patson Daka (zambiya): leicester, salzburg
+- Hamza Choudhury (ingiltere): leicester, sheffield-united, watford
+- Harry Souttar (avustralya): leicester, sheffield-united, stoke, dundee-united
+- James Justin (ingiltere): leicester, leeds
+- Boubakary Soumaré (fransa): leicester, sevilla, lille
+- Kamal Sowah (gana): leicester, az
+- Victor Kristiansen (danimarka): leicester, bologna, panathinaikos, copenhagen
+- Abdul Fatawu Issahak (gana): leicester, sporting
+- Bilal El Khannouss (fas): leicester, stuttgart, genk
+- David Rodríguez Sánchez (ispanya): brighton, atletico-madrid, celta-vigo, osasuna
+- Francisco Sandaza (ispanya): brighton, girona, rangers, dundee-united
+- Alireza Jahanbakhsh (iran): brighton, feyenoord, az, heerenveen, nec
+- Richie Towell (irlanda): brighton, celtic
+- Martín Montoya (ispanya): brighton, barcelona, valencia, real-betis, inter
+- Rajiv van La Parra (hollanda): brighton, wolves, feyenoord, heerenveen
+- Vicente Rodríguez (ispanya): brighton, valencia, levante
+- Bruno Saltor (ispanya): brighton, valencia, espanyol
+- Uwe Hünemeier (almanya): brighton, dortmund
+- Leon Balogun (nijerya): brighton, wigan, qpr, werder-bremen, mainz, hannover, fortuna-dusseldorf, rangers
+- Pascal Groß (almanya): brighton, dortmund, hoffenheim, karlsruher
+- David López Moreno (ispanya): brighton, athletic-bilbao, osasuna
+- David Yelldell (abd): brighton, blackburn, leverkusen
+- Beram Kayal (israil): brighton, celtic
+- Davy Pröpper (hollanda): brighton, psv, vitesse
+- Paddy McCourt (kuzey irlanda): brighton, celtic
+- Andrea Orlandi (ispanya): brighton, swansea, barcelona, alaves
+- Connor Goldson (ingiltere): brighton, rangers
+- Mahmoud Dahoud (almanya): brighton, dortmund, stuttgart, frankfurt, gladbach
+- Jürgen Locadia (curaçao): brighton, hoffenheim, bochum, psv
+- Ansu Fati (ispanya): brighton, barcelona, monaco
+- Simon Adingra (fildişi sahili): brighton, sunderland, monaco, ajax, union-sg, nordsjaelland
+- Brajan Gruda (almanya): brighton, rb-leipzig, mainz
+- Chema Andrés (ispanya): brighton, real-madrid, stuttgart
+- Pervis Estupiñán (ekvador): brighton, watford, villarreal, osasuna, mallorca, granada, ac-milan
+- Andi Zeqiri (isviçre): brighton, juventus, augsburg, genk, basel
+- Jan Mlakar (slovenya): brighton, wigan, qpr, fiorentina, venezia
+- Leo Østigård (norveç): brighton, stoke, coventry, napoli, genoa, hoffenheim, st-pauli, rennes, molde
+- Matt O'Riley (danimarka): brighton, fulham, celtic
+- Mats Wieffer (hollanda): brighton, feyenoord, twente
+- Gordan Petrić (sırbistan): crystal-palace, rangers, dundee-united, aek, partizan
+- Kevin Muscat (avustralya): crystal-palace, wolves, rangers
+- Iván Kaviedes Toaquiza (ekvador): crystal-palace, celta-vigo, porto
+- Joe Ledley (galler): crystal-palace, derby, cardiff, celtic
+- Fernando de Ornelas (venezuela): crystal-palace, qpr, celtic
+- Ivano Bonetti (italya): crystal-palace, juventus, atalanta, torino, bologna, genoa, sampdoria
+- Neil Alexander (iskoçya): crystal-palace, cardiff, rangers
+- Michele Padovano (italya): crystal-palace, juventus, napoli, genoa, como, metz
+- José Campaña (ispanya): crystal-palace, sevilla, sampdoria, porto
+- Aliou Cissé (senegal): crystal-palace, birmingham, psg, lille
+- Valérien Ismaël (fransa): crystal-palace, bayern, werder-bremen, hannover, lens, strasbourg
+- Joonas Kolkka (finlandiya): crystal-palace, gladbach, psv, feyenoord, panathinaikos
+- Franck Songo'o (fransa): crystal-palace, bournemouth, preston, barcelona, real-sociedad, deportivo, metz
+- Marco Reich (almanya): crystal-palace, derby, werder-bremen, koln
+- Nicola Ventola (italya): crystal-palace, inter, atalanta, torino, bologna, bari
+- Elliot Grandin (fransa): crystal-palace, marseille, nice
+- Gonzalo Sorondo (brezilya): crystal-palace, inter, standard-liege, gremio, defensor
+- Attilio Lombardo (italya): crystal-palace, juventus, lazio, sampdoria
+- Craig Beattie (iskoçya): crystal-palace, sheffield-united, preston, watford, west-brom, swansea, celtic
+- Wes Foderingham (ingiltere): crystal-palace, fulham, rangers
+- Jaïro Riedewald (hollanda): crystal-palace, sheffield-united, ajax, antwerp
+- Víctor Camarasa (ispanya): crystal-palace, cardiff, real-betis, alaves, levante
+- Daichi Kamada (japonya): crystal-palace, lazio, frankfurt
+- Borna Sosa (hırvatistan): crystal-palace, torino, stuttgart, koln, ajax, dinamo-zagreb
+- Lucas Estella Perri (brezilya): crystal-palace, leeds, torino, lyon, sao-paulo
+- Ismaïla Sarr (senegal): crystal-palace, watford, marseille, rennes, metz
+- Jean-Philippe Mateta (fransa): crystal-palace, mainz, lyon, le-havre
+- Steve Mandanda (fransa): crystal-palace, marseille, rennes, le-havre
+- Vicente Guaita (ispanya): crystal-palace, valencia, celta-vigo, getafe, parma
+- Pape Souaré (senegal): crystal-palace, lille
+- Chris Richards (abd): crystal-palace, bayern, hoffenheim
+- Yéremy Pino (ispanya): crystal-palace, villarreal
+- Óscar Mingueza (ispanya): crystal-palace, barcelona, celta-vigo
+- Honest Ahanor (italya): crystal-palace, atalanta, genoa
+- Fernando Amorebieta (ispanya): fulham, middlesbrough, athletic-bilbao
+- Jaroslav Drobný (çekya): fulham, werder-bremen, hamburg, bochum, hertha, fortuna-dusseldorf
+- Rafik Halliche (cezayir): fulham, benfica
+- Pascal Zuberbühler (isviçre): fulham, west-brom, leverkusen, basel
+- Bryan Ruiz (kosta rika): fulham, psv, twente, sporting, santos
+- Luciano Vietto (arjantin): fulham, atletico-madrid, sevilla, villarreal
+- Stefano Okaka (italya): fulham, roma, parma, sampdoria, bari, anderlecht
+- Philippe Christanval (fransa): fulham, barcelona, marseille, monaco
+- Pierre Womé (kamerun): fulham, espanyol, inter, roma, bologna, vicenza, werder-bremen, koln
+- Antti Niemi (finlandiya): fulham, southampton, rangers, copenhagen
+- Ashkan Dejagah (almanya): fulham, nottingham-forest, wolfsburg, hertha
+- Sascha Riether (almanya): fulham, wolfsburg, schalke, freiburg, koln
+- Stanislav Manolev (bulgaristan): fulham, psv, dynamo-moscow
+- Leon Andreasen (danimarka): fulham, werder-bremen, mainz, hannover
+- Steve Marlet (fransa): fulham, wolfsburg, marseille, lyon, lorient
+- Michael Turner (ingiltere): fulham, brentford, hull-city, sunderland, norwich, inter
+- Sone Aluko (ingiltere): fulham, hull-city, reading, birmingham, rangers
+- Thanos Petsos (yunanistan): fulham, leverkusen, werder-bremen, rapid-wien
+- Danny Hoesen (hollanda): fulham, ajax, groningen, paok
+- Zakaria Labyad (fas): fulham, ajax, psv, vitesse, sporting, corinthians
+- Zdeněk Grygera (çekya): fulham, juventus, ajax, sparta-prague
+- Giorgos Karagounis (yunanistan): fulham, inter, benfica, panathinaikos
+- Pavel Pogrebnyak (rusya): fulham, reading, stuttgart, zenit, spartak-moscow, dynamo-moscow
+- Carlos Salcido (meksika): fulham, psv
+- Carlos Bocanegra (abd): fulham, rennes, saint-etienne, rangers
+- Terence Kongolo (hollanda): fulham, monaco, le-havre, feyenoord, rapid-wien
+- Mahamadou Diarra (mali): fulham, real-madrid, lyon, monaco, vitesse
+- Vincenzo Montella (italya): fulham, roma, genoa, sampdoria, empoli
+- William Kvist (danimarka): fulham, wigan, stuttgart, copenhagen
+- Urby Emanuelson (hollanda): fulham, ac-milan, roma, atalanta, hellas-verona, ajax
+- Orlando Sá (portekiz): fulham, reading, porto, braga
+- Karim Laribi (italya): fulham, inter, bologna, sassuolo, hellas-verona, palermo
+- Jérôme Bonnissel (fransa): fulham, deportivo, marseille, bordeaux, rangers
+- Neeskens Kebano (demokratik kongo cumhuriyeti): fulham, psg, genk, charleroi
+- Yohan Mollo (fransa): fulham, granada, monaco, saint-etienne, sochaux, panathinaikos, zenit
+- Layvin Kurzawa (fransa): fulham, psg, monaco, boavista
+- Peter Møller (danimarka): fulham, psv, copenhagen
+- Sylvain Legwinski (fransa): fulham, monaco, bordeaux
+- Martin Djetou (fransa): fulham, bolton, parma, monaco, nice, strasbourg
+- Kostas Stafylidis (yunanistan): fulham, stoke, leverkusen, hoffenheim, augsburg, bochum, paok
+- Stefan Johansen (norveç): fulham, celtic, bodo-glimt
+- Moussa Dembélé (fransa): fulham, atletico-madrid, lyon, celtic
+- Luís Rafael Soares Alves (portekiz): fulham, porto, vitoria-guimaraes, famalicao, rio-ave, paok
+- Tim Hoogland (almanya): fulham, stuttgart, schalke, mainz, bochum
+- Marcelo Djaló (ispanya): fulham, girona, granada, juventus
+- Jorge Cuenca (ispanya): fulham, barcelona, villarreal, getafe
+- Fodé Ballo-Touré (senegal): fulham, ac-milan, monaco, lille, metz, le-havre
+- César Palacios (ispanya): fulham, real-madrid
+- Ivan Cavaleiro (portekiz): fulham, wolves, deportivo, monaco, benfica
+- Sergio Rico (ispanya): fulham, sevilla, mallorca, psg
+- Einar Jan Aas (norveç): nottingham-forest, bayern
+- Willy Boly (fildişi sahili): nottingham-forest, wolves, porto, braga
+- Panagiotis Tachtsidis (yunanistan): nottingham-forest, roma, torino, genoa, cagliari, hellas-verona, olympiacos, aek, al-fayha
+- Chris Woods (ingiltere): nottingham-forest, southampton, sunderland, reading, burnley, norwich, qpr, rangers
+- Kris Commons (iskoçya): nottingham-forest, derby, stoke, celtic
+- Stefanos Kapino (yunanistan): nottingham-forest, werder-bremen, mainz, olympiacos, panathinaikos
+- Nicolao Dumitru (italya): nottingham-forest, napoli, empoli, reggina
+- Chris Burke (iskoçya): nottingham-forest, birmingham, cardiff, rangers
+- Andrea Silenzi (italya): nottingham-forest, napoli, torino, venezia
+- Bernard Allou (fransa): nottingham-forest, psg
+- Kelvin Wilson (ingiltere): nottingham-forest, preston, celtic
+- David Vaughan (galler): nottingham-forest, sunderland, real-sociedad
+- Carlos Merino (ispanya): nottingham-forest, athletic-bilbao
+- Jean-Claude Darcheville (fransa): nottingham-forest, rennes, bordeaux, nantes, lorient, valenciennes, rangers
+- Damien Perquis (polonya): nottingham-forest, real-betis, saint-etienne, troyes, sochaux
+- Vladimir Stojković (sırbistan): nottingham-forest, wigan, getafe, nantes, vitesse, sporting, partizan, al-fayha
+- Bryan Roy (hollanda): nottingham-forest, hertha, ajax
+- Bojan Jokić (slovenya): nottingham-forest, villarreal, sochaux
+- Hans van Breukelen (hollanda): nottingham-forest, psv
+- Felipe Augusto de Almeida Monteiro (brezilya): nottingham-forest, atletico-madrid, porto, corinthians
+- Mikkel Beck (danimarka): nottingham-forest, derby, middlesbrough, qpr, lille
+- Ståle Stensaas (norveç): nottingham-forest, rangers, rosenborg, lyn
+- Brice Samba (fransa): nottingham-forest, marseille, rennes, lens, le-havre
+- Renan Lodi (brezilya): nottingham-forest, atletico-madrid, marseille, atletico-mineiro, atletico-paranaense, al-hilal
+- Arnaud Kalimuendo (fransa): nottingham-forest, psg, rennes, lens
+- Giovanni Reyna (abd): nottingham-forest, dortmund, gladbach
+- Ousmane Diomande (fildişi sahili): nottingham-forest, sporting, midtjylland
+- Remo Freuler (isviçre): nottingham-forest, atalanta, bologna, olympiacos
+- Gil Bastião Dias (portekiz): nottingham-forest, granada, fiorentina, stuttgart, monaco, benfica, famalicao, rio-ave, olympiacos
+- Oliver Burke (iskoçya): nottingham-forest, rb-leipzig
+- Moussa Niakhaté (senegal): nottingham-forest, mainz, lyon, metz, valenciennes
+- João Carvalho (portekiz): nottingham-forest, benfica, olympiacos
+- Léo Bonatini (brezilya): nottingham-forest, wolves, juventus, vitoria-guimaraes, cruzeiro, al-hilal
+- Xaver Schlager (avusturya): nottingham-forest, rb-leipzig, wolfsburg, salzburg
+- Rafa Mir (ispanya): nottingham-forest, wolves, barcelona, sevilla, valencia
+- Nikola Milenković (sırbistan): nottingham-forest, fiorentina, partizan
+- Miguel Ángel Guerrero (ispanya): nottingham-forest, real-madrid, leganes, rayo-vallecano, olympiacos
+- Fernando Gómez Colomer (ispanya): wolves, valencia
+- Kevin Kyle (iskoçya): wolves, sunderland, coventry, rangers
+- John de Wolf (hollanda): wolves, feyenoord, sparta-rotterdam, groningen
+- Willian José (brezilya): wolves, real-madrid, real-betis, real-sociedad, spartak-moscow, sao-paulo, santos, bahia, gremio
+- Jonathan Castro Otto (ispanya): wolves, atletico-madrid, celta-vigo, alaves, paok
+- Gonçalo Guedes (portekiz): wolves, villarreal, valencia, real-sociedad, psg, benfica
+- Jesús Vallejo (ispanya): wolves, real-madrid, granada, frankfurt
+- Hwang Hee-chan (güney kore): wolves, rb-leipzig, schalke, hamburg, salzburg
+- Fábio Silva (portekiz): wolves, dortmund, psv, porto, anderlecht, rangers
+- Joachim Björklund (isveç): wolves, sunderland, valencia, venezia, vicenza, rangers
+- Jackie McNamara (iskoçya): wolves, celtic
+- Stefan Maierhofer (avusturya): wolves, bayern, koln, salzburg, rapid-wien
+- Ronald Zubar (fransa): wolves, marseille
+- Pablo Sarabia (ispanya): wolves, real-madrid, sevilla, getafe, psg, sporting
+- Alex Rae (iskoçya): wolves, sunderland, rangers
+- Håvard Flo (norveç): wolves, werder-bremen
+- Leigh Griffiths (iskoçya): wolves, celtic
+- Krisztián Simon (macaristan): wolves, 1860-munich, feyenoord
+- Mo Camara (gine): wolves, derby, burnley, norwich, lille, le-havre, troyes, celtic
+- Steven Fletcher (iskoçya): wolves, sunderland, burnley, stoke, marseille, dundee-united
+- Lee Naylor (ingiltere): wolves, derby, cardiff, celtic
+- Jelle Van Damme (belçika): wolves, southampton, werder-bremen, ajax, anderlecht, standard-liege, antwerp, la-galaxy
+- Charlie Mulgrew (iskoçya): wolves, celtic, dundee-united
+- Steven Mouyokolo (fransa): wolves, hull-city, sochaux, celtic
+- Yannick Sagbo (fildişi sahili): wolves, hull-city, monaco
+- Hugo Bueno (ispanya): wolves, feyenoord
+- Daniel Podence (portekiz): wolves, sporting, olympiacos, al-shabab
+- Michael Doyle (irlanda): leeds, sheffield-united, coventry, celtic
+- Marius Žaliūkas (litvanya): leeds, rangers
+- Thorstein Helstad (norveç): leeds, monaco, le-mans, austria-wien, rosenborg
+- Zoumana Camara (fransa): leeds, inter, empoli, psg, marseille, lens, saint-etienne, bastia
+- Pablo Hernández Domínguez (ispanya): leeds, swansea, valencia, getafe, cadiz, rayo-vallecano
+- Raúl Bravo (ispanya): leeds, real-madrid, rayo-vallecano, olympiacos
+- Teddy Lučić (isveç): leeds, bologna, leverkusen
+- Roque Júnior (brezilya): leeds, ac-milan, leverkusen, palmeiras
+- Mika Väyrynen (finlandiya): leeds, psv, heerenveen, la-galaxy
+- Paul Okon (avustralya): leeds, middlesbrough, watford, lazio, fiorentina, vicenza, club-brugge
+- Luciano Becchio (arjantin): leeds, norwich, barcelona, boca-juniors, belgrano
+- Serge Branco (kamerun): leeds, qpr, stuttgart, frankfurt
+- Darren O'Dea (irlanda): leeds, reading, celtic
+- Rodrigo (ispanya): leeds, bolton, real-madrid, valencia, celta-vigo, benfica, flamengo
+- Tony Yeboah (gana): leeds, frankfurt, hamburg
+- Federico Bessone (arjantin): leeds, swansea, barcelona, espanyol
+- Mark Hateley (ingiltere): leeds, hull-city, qpr, coventry, ac-milan, monaco, rangers
+- Kiko Casilla (ispanya): leeds, real-madrid, getafe, espanyol, cadiz
+- Lamine Sakho (senegal): leeds, marseille, lens, saint-etienne
+- Ouasim Bouy (hollanda): leeds, juventus, palermo, hamburg, panathinaikos
+- Stephen Crainey (iskoçya): leeds, southampton, wigan, celtic
+- Armando Sá (mozambik): leeds, villarreal, espanyol, benfica, braga, rio-ave
+- Granddi N'Goyi (fransa): leeds, palermo, psg, nantes, clermont, troyes, dijon
+- Kemar Roofe (jamaika): leeds, west-brom, anderlecht, rangers
+- Yōsuke Ideguchi (japonya): leeds, celtic, vissel-kobe
+- Jean-Kévin Augustin (fransa): leeds, rb-leipzig, psg, monaco, nantes
+- Tyler Adams (abd): leeds, bournemouth, rb-leipzig
+- Maximilian Wöber (avusturya): leeds, sevilla, schalke, werder-bremen, gladbach, ajax, salzburg, rapid-wien
+- Luis Sinisterra (kolombiya): leeds, feyenoord
+- Robin Koch (almanya): leeds, frankfurt, freiburg
+- Jean-Mattéo Bahoya (fransa): leeds, frankfurt, angers
+- Dario Del Fabro (italya): leeds, juventus, cagliari
+- Diego Llorente (ispanya): leeds, real-madrid, real-betis, real-sociedad, malaga, rayo-vallecano, roma
+- John McClelland (kuzey irlanda): leeds, watford, cardiff, rangers
+- Luther Blissett (ingiltere): bournemouth, watford, west-brom, ac-milan
+- Illya Zabarnyi (ukrayna): bournemouth, psg, dynamo-kyiv
+- Juanlu Sánchez (ispanya): bournemouth, sevilla
+- Álvaro Rodríguez (uruguay): bournemouth, real-madrid, getafe
+- Diego Rico (ispanya): bournemouth, real-sociedad, leganes
+- Ionuț Radu (romanya): bournemouth, celta-vigo, inter, genoa, parma, venezia
+- Matías Viña (uruguay): bournemouth, roma, sassuolo, river-plate, flamengo, palmeiras, cruzeiro
+- Michele Di Gregorio (italya): bournemouth, inter, juventus
+- Hamed Junior Traoré (fildişi sahili): bournemouth, genoa, marseille
+- Jack Simpson (ingiltere): bournemouth, cardiff, rangers
+- Artur Boruc (polonya): bournemouth, southampton, fiorentina, celtic
+- Scott McDonald (avustralya): bournemouth, southampton, middlesbrough, celtic, dundee-united
+- Lorenzo Davids (hollanda): bournemouth, augsburg, feyenoord, nec
+- Juan Manuel Iturbe (paraguay): bournemouth, roma, hellas-verona, porto, river-plate
+- Philipp Hofmann (almanya): brentford, schalke
+- Akaki Gogia (almanya): brentford, wolfsburg, augsburg, st-pauli
+- Nick Proschwitz (almanya): brentford, hull-city, coventry, wolfsburg, hannover
+- Javi Venta (ispanya): brentford, villarreal, levante
+- Marcus Gayle (ingiltere): brentford, watford, rangers
+- Niall McGinn (kuzey irlanda): brentford, celtic
+- Mark Flekken (hollanda): brentford, leverkusen, freiburg
+- Thomas Strakosha (arnavutluk): brentford, lazio, aek
+- Marcos Tébar (ispanya): brentford, real-madrid, girona, rayo-vallecano
+- Vitaly Janelt (almanya): brentford, rb-leipzig, bochum
+- Álvaro Fernández (ispanya): brentford, sevilla, osasuna, espanyol, deportivo, monaco
+- Mohamed Elyounoussi (norveç): southampton, celtic, basel, copenhagen, molde
+- Guido Carrillo EL GOAT (arjantin): southampton, leganes, monaco
+- Stuart Armstrong (iskoçya): southampton, celtic, dundee-united
+- Wesley Hoedt (hollanda): southampton, celta-vigo, lazio, az, anderlecht
+- Duje Ćaleta-Car (hırvatistan): southampton, real-sociedad, sassuolo, marseille, lyon, salzburg
+- Sofiane Boufal (fas): southampton, celta-vigo, lille, angers, le-havre, union-sg
+- Joe Aribo (nijerya): southampton, rangers
+- Yukinari Sugawara (japonya): southampton, cagliari, werder-bremen, az
+- Mohammed Salisu (gana): southampton, monaco
+- Carlos Alcaraz (arjantin): southampton, juventus
+- Nathan Tella (nijerya): southampton, leverkusen
+- Manolo Gabbiadini (italya): southampton, juventus, napoli, atalanta, bologna, sampdoria
+- Martín Cáceres (uruguay): southampton, barcelona, sevilla, villarreal, levante, juventus, lazio, fiorentina, cagliari, hellas-verona, la-galaxy, defensor
+- Jordy Clasie (hollanda): southampton, feyenoord, club-brugge
+- Graziano Pellè (italya): southampton, parma, sampdoria, feyenoord, az
+- Maya Yoshida (japonya): southampton, sampdoria, schalke, la-galaxy
+- Filip Đuričić (sırbistan): southampton, sampdoria, sassuolo, mainz, heerenveen, benfica, anderlecht, panathinaikos
+- Dani Osvaldo (italya): southampton, espanyol, inter, juventus, roma, atalanta, fiorentina, bologna, porto, boca-juniors
+- Rudi Skácel (çekya): southampton, hertha, marseille, dundee-united, panathinaikos, sparta-prague
+- Marek Saganowski (polonya): southampton, hamburg, troyes, feyenoord, vitoria-guimaraes
+- Iñigo Idiakez (ispanya): southampton, derby, qpr, real-sociedad, rayo-vallecano
+- Tomasz Hajto (polonya): southampton, derby, schalke
+- Guilherme do Prado (brezilya): southampton, fiorentina
+- Jhon Viáfara (kolombiya): southampton, real-sociedad
+- Tahar El Khalej (fas): southampton, benfica
+- Victor Wanyama (kenya): southampton, celtic
+- Alexander Östlund (isveç): southampton, feyenoord, vitoria-guimaraes
+- Jos Hooiveld (hollanda): southampton, norwich, twente, heerenveen, celtic, copenhagen
+- Juanmi Jiménez (ispanya): southampton, real-betis, real-sociedad, getafe, malaga, cadiz
+- Peter Madsen (danimarka): southampton, wolfsburg, koln, bochum
+- Papa Waigo (senegal): southampton, fiorentina, genoa, hellas-verona
+- Saphir Taïder (fransa): southampton, inter, bologna, sassuolo
+- Lee Baxter (isveç): sheffield-united, rangers, vissel-kobe
+- Traianos Dellas (yunanistan): sheffield-united, roma, aek
+- Richairo Zivkovic (hollanda): sheffield-united, ajax, groningen
+- Zé Maria (brezilya): sheffield-united, levante, inter, parma, flamengo, palmeiras, cruzeiro, vasco
+- Jan Åge Fjørtoft (norveç): sheffield-united, middlesbrough, frankfurt, rapid-wien
+- Patrick Suffo (kamerun): sheffield-united, coventry, barcelona, nantes, al-hilal
+- Barry Robson (iskoçya): sheffield-united, middlesbrough, celtic, rangers, dundee-united
+- Daniel Lafferty (kuzey irlanda): sheffield-united, burnley, celtic
+- Vinicius Souza (brezilya): sheffield-united, espanyol, wolfsburg, flamengo
+- Dieumerci Mbokani (demokratik kongo cumhuriyeti): hull-city, norwich, wolfsburg, monaco, anderlecht, standard-liege, antwerp, dynamo-kyiv
+- Tijani Belaïd (tunus): hull-city, inter, union-berlin, psv
+- David Marshall (iskoçya): hull-city, derby, norwich, wigan, cardiff, qpr, celtic
+- Jan Vennegoor of Hesselink (hollanda): hull-city, psv, twente, celtic, rapid-wien
+- Andrea Ranocchia (italya): hull-city, inter, genoa, sampdoria, bari
+- Daniel Cousin (gabon): hull-city, lens, le-mans, rangers
+- Bernard Mendy (fransa): hull-city, bolton, psg
+- Mohamed-Ali Cho (fransa): hull-city, real-sociedad, nice, angers
+- Nobel Mendy (senegal): hull-city, real-betis, rayo-vallecano
+- Gustavo Puerta (kolombiya): hull-city, leverkusen, olympiacos
+- Hidemasa Morita (japonya): hull-city, sporting, kawasaki-frontale
+- Jackson Irvine (avustralya): hull-city, st-pauli, celtic
+- Stéphane Sessègnon (benin): sunderland, west-brom, psg, le-mans
+- Craig Gordon (iskoçya): sunderland, celtic
+- Sulley Muntari (gana): sunderland, deportivo, inter, ac-milan, udinese, al-ittihad
+- Emanuele Giaccherini (italya): sunderland, juventus, napoli, bologna
+- Stanislav Varga (slovakya): sunderland, burnley, west-brom, celtic
+- John Mensah (gana): sunderland, genoa, lyon, rennes
+- Ally McCoist (iskoçya): sunderland, rangers
+- Ricky Álvarez (arjantin): sunderland, inter, sampdoria
+- Adam Matthews (galler): sunderland, cardiff, celtic
+- Adilson Tavares Varela (isviçre): sunderland, sevilla, genoa, basel
+- Terry Butcher (ingiltere): sunderland, coventry, rangers
+- Ji Dong-won (güney kore): sunderland, dortmund, mainz, augsburg
+- Jordi Gómez (ispanya): sunderland, blackburn, wigan, swansea, barcelona, espanyol, rayo-vallecano, omonia
+- Thomas Helmer (almanya): sunderland, bayern, dortmund, hertha
+- Edwin Zoetebier (hollanda): sunderland, psv, feyenoord, vitesse
+- Jan Kirchhoff (almanya): sunderland, bolton, bayern, schalke, mainz
+- Modibo Diakité (fransa): sunderland, deportivo, lazio, fiorentina, sampdoria, cagliari
+- Anthony Réveillère (fransa): sunderland, valencia, napoli, lyon, rennes
+- Yann M'Vila (fransa): sunderland, west-brom, inter, rennes, saint-etienne, amiens, olympiacos
+- Ola Toivonen (isveç): sunderland, rennes, toulouse, psv
+- Glenn Loovens (hollanda): sunderland, cardiff, feyenoord, celtic
+- Patrice Carteron (fransa): sunderland, lyon, rennes, saint-etienne
+- Ross Wallace (iskoçya): sunderland, preston, burnley, celtic
+- Adil Aouchiche (fransa): sunderland, psg, saint-etienne, lorient
+- Patrick Mboma (kamerun): sunderland, parma, cagliari, psg, metz, vissel-kobe
+- Talal El Karkouri (fas): sunderland, psg
+- Éric Roy (fransa): sunderland, rayo-vallecano, marseille, lyon, nice, troyes
+- Jon McLaughlin (iskoçya): sunderland, rangers
+- Jobe Bellingham (ingiltere): sunderland, birmingham, dortmund
+- Malick Fofana (belçika): sunderland, lyon
+- Timothée Pembélé (fransa): sunderland, psg, bordeaux
+- Nordi Mukiele (fransa): sunderland, leverkusen, rb-leipzig, psg
+- Lutsharel Geertruida (hollanda): sunderland, rb-leipzig, psv, feyenoord
+- Yordi (ispanya): blackburn, atletico-madrid, sevilla, getafe, mallorca
+- Dario Marcolin (italya): blackburn, napoli, lazio, genoa, sampdoria, cagliari
+- Tony Watt (iskoçya): blackburn, cardiff, standard-liege, celtic
+- Per Frandsen (danimarka): blackburn, bolton, wigan, lille, copenhagen
+- Ian Black (iskoçya): blackburn, rangers
+- Bryan Dabo (burkina faso): blackburn, fiorentina
+- Tore Pedersen (norveç): blackburn, frankfurt, st-pauli
+- Aaron Mokoena (güney afrika): blackburn, leverkusen, ajax, genk
+- Nuno Gomes (portekiz): blackburn, fiorentina, benfica, braga, boavista
+- André Ooijer (hollanda): blackburn, ajax, psv
+- Míchel Salgado (ispanya): blackburn, real-madrid, celta-vigo
+- Youri Djorkaeff (fransa): blackburn, bolton, inter, psg, monaco, strasbourg
+- Gaël Givet (fransa): blackburn, marseille, monaco
+- Brett Emerton (avustralya): blackburn, feyenoord
+- Nikola Kalinić (hırvatistan): blackburn, atletico-madrid, ac-milan, roma, fiorentina, hellas-verona
+- Patrik Andersson (isveç): blackburn, barcelona, bayern, gladbach
+- Johann Vogel (isviçre): blackburn, real-betis, ac-milan, psv
+- Barry Ferguson (iskoçya): blackburn, birmingham, rangers
+- Martin Dahlin (isveç): blackburn, roma, gladbach, hamburg
+- Dino Baggio (italya): blackburn, inter, juventus, lazio, torino, parma
+- Lorenzo Amoruso (italya): blackburn, fiorentina, bari, rangers
+- Simon Vukčević (karadağ): blackburn, sporting, partizan
+- Víctor Aristizábal (kolombiya): blackburn, valencia, sao-paulo, santos, cruzeiro, atletico-nacional
+- Javier de Pedro (ispanya): blackburn, real-sociedad
+- Anders Andersson (isveç): blackburn, benfica
+- Rubén Rochina (ispanya): blackburn, barcelona, valencia, granada, rayo-vallecano
+- Richard Witschge (hollanda): blackburn, barcelona, alaves, bordeaux, ajax
+- Vratislav Greško (slovakya): blackburn, inter, parma, leverkusen
+- Anthony Modeste (fransa): blackburn, dortmund, koln, hoffenheim, nice, bordeaux, angers, saint-etienne, bastia
+- Saeid Ezzatollahi (iran): reading, atletico-madrid, anzhi
+- Álex Fernández (ispanya): reading, real-madrid, espanyol, cadiz
+- Danny Loader (ingiltere): reading, porto
+- Alen Halilović (hırvatistan): reading, birmingham, barcelona, ac-milan, hamburg, heerenveen, standard-liege, dinamo-zagreb
+- Roy Beerens (hollanda): reading, hertha, psv, az, heerenveen, nec
+- Ola John (hollanda): reading, deportivo, hamburg, twente, benfica
+- Daniel Carriço (portekiz): reading, sevilla, sporting
+- Avi Nimni (israil): derby, atletico-madrid
+- Erik Pieters (hollanda): derby, burnley, west-brom, stoke, amiens, psv
+- Mile Sterjovski (avustralya): derby, lille, basel
+- Fabrizio Ravanelli (italya): derby, middlesbrough, juventus, lazio, marseille
+- Khalilou Fadiga (belçika): derby, bolton, coventry, inter, club-brugge
+- Aljoša Asanović (hırvatistan): derby, napoli, metz, panathinaikos, austria-wien
+- Taribo West (nijerya): derby, inter, ac-milan, partizan
+- Muhamed Konjić (bosna hersek): derby, coventry, monaco
+- Elpídio Silva (brezilya): derby, sporting, braga, vitoria-guimaraes, boavista, atletico-mineiro
+- Stefano Eranio (italya): derby, ac-milan, genoa
+- Przemysław Kaźmierczak (polonya): derby, porto, boavista
+- Stephen Pearson (iskoçya): derby, stoke, celtic
+- Francesco Baiano (italya): derby, napoli, fiorentina, parma, empoli
+- Alberto Bueno (ispanya): derby, real-madrid, rayo-vallecano, porto
+- Omar Mascarell (ispanya): derby, real-madrid, mallorca
+- David Moyes (iskoçya): preston, celtic
+- Andrew Little (kuzey irlanda): preston, rangers
+- Juvhel Tsoumou (kongo): preston, frankfurt
+- Jonathan Gould (iskoçya): preston, west-brom, coventry, celtic
+- Fábio Rochemback (brezilya): middlesbrough, barcelona, sporting, gremio
+- Damià Abella (ispanya): middlesbrough, barcelona, real-betis, osasuna
+- Michael Agazzi (italya): middlesbrough, ac-milan, atalanta, cagliari, sassuolo
+- Doriva (brezilya): middlesbrough, celta-vigo, sampdoria, porto, sao-paulo, atletico-mineiro
+- Enrique Sola (ispanya): middlesbrough, athletic-bilbao, getafe, osasuna
+- Emilio Nsue (ispanya): middlesbrough, birmingham, real-sociedad, mallorca
+- Dwight Tiendalli (hollanda): middlesbrough, swansea, ajax, feyenoord, twente, sparta-rotterdam
+- Tony Mowbray (ingiltere): middlesbrough, celtic
+- Massimo Maccarone (italya): middlesbrough, ac-milan, parma, sampdoria, empoli, palermo
+- Marco Branca (italya): middlesbrough, inter, roma, fiorentina, parma, sampdoria, cagliari, udinese
+- Yanic Wildschut (hollanda): middlesbrough, wigan, ajax, heerenveen
+- Emerson Moisés Costa (brezilya): middlesbrough, atletico-madrid, deportivo, porto, rangers, aek, flamengo, vasco
+- Malaury Martin (fransa): middlesbrough, palermo, monaco
+- Kevin Thomson (iskoçya): middlesbrough, rangers
+- Derek Whyte (iskoçya): middlesbrough, celtic
+- Martin Braithwaite (danimarka): middlesbrough, barcelona, espanyol, leganes, bordeaux, toulouse, gremio
+- Chris Morris (irlanda): middlesbrough, celtic
+- Viktor Fischer (danimarka): middlesbrough, mainz, ajax, antwerp, copenhagen
+- Luke Wilkshire (avustralya): middlesbrough, feyenoord, twente, dynamo-moscow
+- Bartholomew Ogbeche (nijerya): middlesbrough, alaves, cadiz, psg, metz, bastia, al-jazira
+- Tony Vidmar (avustralya): middlesbrough, cardiff, rangers
+- Didier Digard (fransa): middlesbrough, real-betis, psg, nice, le-havre
+- Christian Karembeu (fransa): middlesbrough, real-madrid, sampdoria, nantes, bastia, olympiacos
+- Gaizka Mendieta (ispanya): middlesbrough, barcelona, valencia, lazio
+- Alen Bokšić (hırvatistan): middlesbrough, juventus, lazio, marseille
+- Juninho Paulista (brezilya): middlesbrough, atletico-madrid, celtic, flamengo, palmeiras, sao-paulo, vasco
+- Lee Dong-gook (güney kore): middlesbrough, werder-bremen
+- Branco (brezilya): middlesbrough, genoa, porto, flamengo, corinthians, gremio, fluminense
+- Joseph-Désiré Job (kamerun): middlesbrough, lyon, nice, lens, metz, al-ittihad
+- Stephen McManus (iskoçya): middlesbrough, celtic
+- Michael Reiziger (hollanda): middlesbrough, barcelona, ac-milan, ajax, psv, groningen
+- Rafael Schmitz (brezilya): birmingham, lille, valenciennes, atletico-paranaense
+- Paul Caddis (iskoçya): birmingham, celtic, dundee-united
+- Marvin Ducksch (almanya): birmingham, dortmund, werder-bremen, hannover, st-pauli, fortuna-dusseldorf
+- Christophe Dugarry (fransa): birmingham, barcelona, ac-milan, marseille, bordeaux
+- Nikola Žigić (sırbistan): birmingham, valencia
+- Pablo Ibáñez (ispanya): birmingham, west-brom, atletico-madrid
+- Walter Pandiani (uruguay): birmingham, villarreal, osasuna, mallorca, espanyol, deportivo
+- Olivier Kapo (fransa): birmingham, wigan, levante, juventus, monaco, celtic
+- Daniël de Ridder (hollanda): birmingham, wigan, celta-vigo, ajax, heerenveen
+- Luciano Figueroa (arjantin): birmingham, villarreal, genoa, panathinaikos, boca-juniors, river-plate
+- Antoine Hey (almanya): birmingham, schalke, fortuna-dusseldorf
+- Piotr Świerczewski (polonya): birmingham, marseille, saint-etienne, bastia
+- Arkadiusz Bąk (polonya): birmingham, benfica
+- Jefferson Montero (ekvador): birmingham, west-brom, swansea, villarreal, real-betis, getafe, levante
+- Scott Allan (iskoçya): birmingham, west-brom, celtic, dundee-united
+- Tomoki Iwata (japonya): birmingham, celtic
+- Kyogo Furuhashi (japonya): birmingham, rennes, celtic, la-galaxy, vissel-kobe
+- Emil Hansson (norveç): birmingham, hannover, feyenoord
+- Derik Osede (ispanya): bolton, real-madrid
+- José Manuel Casado Bizcocho (ispanya): bolton, barcelona, sevilla, malaga, rayo-vallecano
+- Matt Gilks (iskoçya): bolton, burnley, norwich, wigan, rangers
+- Franck Passi (fransa): bolton, marseille, monaco, toulouse
+- Javi Moreno (ispanya): bolton, barcelona, atletico-madrid, alaves, ac-milan
+- Salva Ballesta (ispanya): bolton, atletico-madrid, sevilla, valencia, malaga, levante
+- Mark Fish (güney afrika): bolton, lazio
+- Abdoulaye Méïté (fildişi sahili): bolton, west-brom, marseille, dijon, panathinaikos
+- Hidetoshi Nakata (japonya): bolton, roma, fiorentina, bologna, parma
+- Ivan Klasnić (hırvatistan): bolton, werder-bremen, mainz, st-pauli, nantes
+- Fernando Hierro (ispanya): bolton, real-madrid
+- Ebi Smolarek (polonya): bolton, dortmund, feyenoord
+- Christian Wilhelmsson (isveç): bolton, deportivo, roma, nantes, anderlecht, la-galaxy, al-hilal
+- Chinedu Obasi (nijerya): bolton, schalke, hoffenheim, lyn
+- Vincent Candela (fransa): bolton, roma, udinese, toulouse, guingamp
+- Iván Campo (ispanya): bolton, real-madrid, valencia, mallorca, alaves
+- Mikel Alonso (ispanya): bolton, athletic-bilbao, real-sociedad
+- Simeon Slavchev (bulgaristan): bolton, sporting
+- Fredi Bobic (almanya): bolton, dortmund, stuttgart, hannover, hertha
+- Scott Arfield (kanada): burnley, rangers
+- Remco van der Schaaf (hollanda): burnley, psv, vitesse
+- Steven Defour (belçika): burnley, porto, anderlecht, genk, standard-liege, antwerp
+- Johan Audel (fransa): burnley, stuttgart, lille, nice, nantes, lorient, valenciennes
+- Lyle Foster (güney afrika): burnley, monaco, vitoria-guimaraes
+- Ameen Al-Dakhil (belçika): burnley, stuttgart, standard-liege
+- Zeki Amdouni (isviçre): burnley, benfica
+- Quilindschy Hartman (hollanda): burnley, espanyol, feyenoord
+- Jonatan Johansson (finlandiya): norwich, rangers
+- Juan Velasco Damas (ispanya): norwich, atletico-madrid, sevilla, celta-vigo, espanyol
+- Youssouf Mulumbu (fransa): norwich, west-brom, psg, amiens
+- Jurgen Colin (hollanda): norwich, ajax, psv, genk
+- Thomas Helveg (danimarka): norwich, inter, ac-milan, udinese, gladbach
+- Wynton Rufer (yeni zelanda): norwich, werder-bremen
+- Moritz Leitner (almanya): norwich, lazio, dortmund, stuttgart, augsburg, 1860-munich
+- Ricky van Wolfswinkel (hollanda): norwich, real-betis, saint-etienne, twente, vitesse, sporting, basel
+- Ivo Pinto (portekiz): norwich, porto, gil-vicente, rio-ave, dinamo-zagreb
+- Felix Passlack (almanya): norwich, dortmund, hoffenheim, bochum
+- Josh Sargent (abd): norwich, werder-bremen
+- Borja Sainz (ispanya): norwich, athletic-bilbao, alaves, porto
+- Jonathan Rowe (ingiltere): norwich, atalanta, bologna, marseille
+- Ralf Fährmann (almanya): norwich, frankfurt, schalke
+- Teemu Pukki (finlandiya): norwich, sevilla, schalke, celtic
+- Timm Klose (isviçre): norwich, wolfsburg, basel
+- Gary Hooper (ingiltere): norwich, celtic
+- Steven Whittaker (iskoçya): norwich, rangers
+- Josip Drmić (isviçre): norwich, leverkusen, gladbach, hamburg, dinamo-zagreb
+- Steve Leo Beleck (kamerun): watford, fiorentina, udinese, aek
+- Prince Buaben (gana): watford, ajax, dundee-united
+- Ikechi Anya (iskoçya): watford, sevilla, celta-vigo, granada, cadiz
+- Marco Cassetti (italya): watford, roma, udinese, como, hellas-verona
+- Víctor Ibarbo (kolombiya): watford, roma, cagliari, panathinaikos, atletico-nacional
+- Kiko Femenía (ispanya): watford, villarreal, getafe, alaves
+- Miguel Layún (meksika): watford, sevilla, villarreal, atalanta, porto
+- Gianni Munari (italya): watford, fiorentina, parma, sampdoria, cagliari, sassuolo, hellas-verona, palermo
+- Sietes (ispanya): watford, valencia, alaves
+- Patrick Blondeau (fransa): watford, marseille, monaco, bordeaux
+- Miguel Britos (uruguay): watford, napoli, bologna
+- Iriney Santos da Silva (brezilya): watford, real-betis, celta-vigo, mallorca, granada, rayo-vallecano
+- Filippo Galli (italya): watford, ac-milan
+- André Carrillo (peru): watford, benfica, sporting, corinthians, al-hilal, al-qadsiah
+- Marvin Zeegelaar (hollanda): watford, espanyol, udinese, ajax, sporting, rio-ave
+- Steven Berghuis (hollanda): watford, feyenoord, az, twente
+- José Holebas (yunanistan): watford, roma, 1860-munich, olympiacos
+- Orestis Karnezis (yunanistan): watford, granada, napoli, udinese, lille, panathinaikos
+- Roberto Pereyra (arjantin): watford, juventus, udinese, aek, river-plate
+- Sebastian Prödl (avusturya): watford, udinese, werder-bremen
+- Alexander Merkel (almanya): watford, ac-milan, genoa, udinese, stuttgart
+- Marco Motta (italya): watford, juventus, roma, atalanta, torino, bologna, genoa, udinese, omonia
+- Carlos Javier Acuña (ispanya): watford, real-madrid, girona, osasuna, mallorca, cadiz, udinese
+- José Manuel Jurado (ispanya): watford, real-madrid, atletico-madrid, mallorca, espanyol, cadiz, schalke, spartak-moscow, al-ahli
+- Mario Suárez (ispanya): watford, atletico-madrid, valencia, celta-vigo, mallorca, rayo-vallecano, fiorentina
+- Juan Camilo Zúñiga (kolombiya): watford, napoli, bologna, atletico-nacional
+- Mario Gaspar Pérez (ispanya): watford, villarreal
+- Marco Davide Faraoni (italya): watford, inter, udinese
+- Dodi Lukebakio (belçika): watford, fortuna-dusseldorf, toulouse, benfica, anderlecht, charleroi
+- Cucho Hernández (kolombiya): watford, real-betis, getafe, mallorca
+- Luis Suárez (kolombiya): watford, granada, marseille, sporting
+- Krepin Diatta (senegal): watford, monaco, club-brugge
+- Ismaël Koné (kanada): watford, marseille
+- Andwélé Slory (hollanda): west-brom, feyenoord
+- Cristian Gamboa (kosta rika): west-brom, bochum, celtic, copenhagen, rosenborg
+- Marc-Antoine Fortuné (fransa): west-brom, wigan, coventry, lille, celtic
+- Morten Skoubo (danimarka): west-brom, real-sociedad, gladbach, midtjylland
+- Filipe Teixeira (portekiz): west-brom, psg
+- Gianni Zuiverloon (hollanda): west-brom, mallorca, feyenoord, heerenveen
+- Markus Rosenberg (isveç): west-brom, werder-bremen, ajax
+- Borja Valero (ispanya): west-brom, real-madrid, villarreal, mallorca, inter, fiorentina
+- Cosmin Contra (romanya): west-brom, atletico-madrid, getafe, alaves, ac-milan
+- Martin Jol (hollanda): west-brom, coventry, bayern, twente
+- Peter Odemwingie (rusya): west-brom, cardiff, stoke, lille, cska-moscow, lokomotiv-moscow
+- Enzo Maresca (italya): west-brom, sevilla, malaga, juventus, fiorentina, bologna, sampdoria, hellas-verona, palermo, olympiacos
+- Boštjan Cesar (slovenya): west-brom, marseille, dinamo-zagreb
+- Grzegorz Krychowiak (polonya): west-brom, sevilla, psg, bordeaux, nantes, aek, lokomotiv-moscow, al-shabab
+- Ahmed Hegazi (mısır): west-brom, fiorentina, al-ittihad
+- Derek McInnes (iskoçya): west-brom, toulouse, rangers, dundee-united
+- Tom Rogic (avustralya): west-brom, celtic
+- Eduard Campabadal (ispanya): wigan, barcelona, mallorca
+- Josh Windass (ingiltere): wigan, rangers
+- Andy Webster (iskoçya): wigan, coventry, rangers, dundee-united
+- Denny Landzaat (hollanda): wigan, ajax, feyenoord, az, twente
+- Steve Gohouri (fildişi sahili): wigan, bologna, gladbach, psg
+- Marcelo Martins Moreno (bolivya): wigan, werder-bremen, shakhtar, flamengo, cruzeiro, gremio
+- Lee McCulloch (iskoçya): wigan, rangers
+- Thomas Rogne (norveç): wigan, celtic
+- Dariusz Adamczuk (polonya): wigan, udinese, frankfurt, rangers
+- Oriol Riera (ispanya): wigan, barcelona, celta-vigo, osasuna, deportivo
+- Jesús Seba (ispanya): wigan, villarreal
+- Antonio Amaya (ispanya): wigan, real-betis, rayo-vallecano
+- Roque Mesa (ispanya): swansea, sevilla
+- Alberto Paloschi (italya): swansea, ac-milan, atalanta, genoa, parma, cagliari
+- Éder (portekiz): swansea, lille, braga, lokomotiv-moscow
+- Luciano Narsingh (hollanda): swansea, ajax, psv, feyenoord, twente, heerenveen
+- Miguel Pérez Cuesta (ispanya): swansea, celta-vigo, rayo-vallecano, napoli
+- Jonathan de Guzmán (hollanda): swansea, villarreal, mallorca, napoli, frankfurt, feyenoord, sparta-rotterdam
+- José Manuel Flores (ispanya): swansea, barcelona, mallorca, cadiz, genoa, al-duhail
+- Gerhard Tremmel (almanya): swansea, bayern, werder-bremen, hannover, hertha, salzburg
+- José Moreira (portekiz): swansea, benfica, omonia
+- Jordi Amat (endonezya): swansea, real-betis, espanyol, rayo-vallecano
+- Steve Kean (iskoçya): swansea, celtic
+- Jordi López (ispanya): swansea, qpr, real-madrid, barcelona, sevilla, mallorca, vitesse
+- José Canas Ruiz-Herrera (ispanya): swansea, real-betis, espanyol, paok
+- Alejandro Pozuelo (ispanya): swansea, real-betis, rayo-vallecano, genk, inter-miami
+- Steven MacLean (iskoçya): cardiff, rangers
+- Lex Immers (hollanda): cardiff, feyenoord
+- Kenneth Zohore (danimarka): cardiff, fiorentina, copenhagen
+- Cala (ispanya): cardiff, sevilla, getafe, granada, cadiz, aek
+- Jo Inge Berget (norveç): cardiff, udinese, celtic, molde, lyn
+- Javi Guerra (ispanya): cardiff, valencia, mallorca, malaga, espanyol, alaves, granada, levante, cadiz, rayo-vallecano
+- Ibrahim Afellay (hollanda): stoke, barcelona, schalke, psv, olympiacos
+- Bojan Krkić (ispanya): stoke, barcelona, alaves, ac-milan, roma, mainz, ajax, vissel-kobe
+- Bruno Martins Indi (hollanda): stoke, feyenoord, az, sparta-rotterdam, porto
+- Éric Maxim Choupo-Moting (kamerun): stoke, bayern, schalke, hamburg, mainz, st-pauli, psg
+- Marc Muniesa (ispanya): stoke, barcelona, girona
+- Mohammed Gargo (gana): stoke, torino, genoa, udinese, venezia, bayern, dortmund
+- Tosh McKinlay (iskoçya): stoke, celtic
+- Jamie Ness (iskoçya): stoke, rangers
+- Peter Hoekstra (hollanda): stoke, ajax, psv, groningen
+- Giannelli Imbula (fransa): stoke, valencia, rayo-vallecano, marseille, guingamp, porto
+- Philipp Wollscheid (almanya): stoke, leverkusen, wolfsburg, mainz, metz
+- Samuel Di Carmine (italya): qpr, fiorentina, hellas-verona
+- Ned Zelic (avustralya): qpr, dortmund, frankfurt, 1860-munich
+- Ákos Buzsáky (macaristan): qpr, porto
+- Ernesto Javier Chevantón (uruguay): qpr, sevilla, atalanta, monaco, danubio
+- Esteban Granero (ispanya): qpr, real-madrid, real-sociedad, getafe, espanyol
+- Damiano Tommasi (italya): qpr, levante, inter, roma, hellas-verona
+- Abdenasser El Khayati (hollanda): qpr, psv
+- Paul Nardi (fransa): qpr, monaco, rennes, lorient
+- Dani Parejo (ispanya): qpr, real-madrid, villarreal, valencia, getafe
+- Sebastian Polter (almanya): qpr, wolfsburg, union-berlin, mainz
+- Guilherme Augusto Alves Dellatorre (brezilya): qpr, porto, atletico-paranaense
+- Stefano Sensi (italya): coventry, inter, sampdoria, sassuolo
+- Robert Jarni (hırvatistan): coventry, real-madrid, real-betis, juventus, torino, bari, panathinaikos
+- José Perdomo (uruguay): coventry, real-betis, genoa
+- Steven Pressley (iskoçya): coventry, celtic, rangers, dundee-united
+- Vicente Engonga (ekvator ginesi): coventry, valencia, celta-vigo, mallorca
+- Youssef Chippo (fas): coventry, porto, al-hilal, al-sadd
+- John Fleck (iskoçya): coventry, rangers
+- Laurent Delorge (belçika): coventry, ajax, anderlecht
+- Raúl Albiol (ispanya): real-madrid, villarreal, valencia, getafe, napoli
+- Raúl (ispanya): real-madrid, schalke, al-sadd
+- Sergio Canales Madrazo (nijerya): real-madrid, valencia, real-betis, real-sociedad
+- Klaas-Jan Huntelaar (hollanda): real-madrid, ac-milan, schalke, ajax, psv, heerenveen
+- Javier Paredes (ispanya): real-madrid, getafe
+- Carlos Aranda (ispanya): real-madrid, sevilla, villarreal, osasuna, granada, levante
+- José María Movilla (ispanya): real-madrid, atletico-madrid, malaga, rayo-vallecano
+- José María Martín Bejarano-Serrano (ispanya): real-madrid, levante
+- Víctor Pérez Alonso (ispanya): real-madrid, getafe, levante
+- Emilio Butragueño (ispanya): real-madrid
+- Bernd Schuster (almanya): real-madrid, barcelona, atletico-madrid, leverkusen, koln
+- José Callejón (ispanya): real-madrid, espanyol, granada, napoli, fiorentina
+- Zé Roberto (brezilya): real-madrid, bayern, leverkusen, hamburg, flamengo, palmeiras, santos, gremio
+- Jesús Fernández Collado (ispanya): real-madrid, granada, levante, cadiz
+- Juan Esnáider (arjantin): real-madrid, atletico-madrid, espanyol, juventus, porto, river-plate
+- Mario Gila (ispanya): real-madrid, ac-milan, lazio
+- Iván Fresneda (ispanya): real-madrid, leganes, sporting
+- Jacobo Ramón (ispanya): real-madrid, como
+- Yan Diomandi (fildişi sahili): real-madrid, leganes, rb-leipzig
+- Thiago Pitarch (ispanya): real-madrid, atletico-madrid, getafe, leganes
+- José Antonio Salguero García (ispanya): real-madrid, sevilla
+- Juan José Narváez (kolombiya): real-madrid, real-betis
+- Manu Barreiro (ispanya): real-madrid, alaves, cadiz
+- Lucas Vázquez (ispanya): real-madrid, espanyol, leverkusen
+- Isaac Becerra (ispanya): real-madrid, barcelona, girona, espanyol
+- Quini (ispanya): real-madrid, granada, rayo-vallecano, olympiacos
+- Jorge Casado (ispanya): real-madrid, real-betis
+- Lucas Silva (brezilya): real-madrid, marseille, cruzeiro, gremio
+- Borja Mayoral (ispanya): real-madrid, getafe, levante, roma, wolfsburg
+- Javier Muñoz (ispanya): real-madrid, alaves
+- Álvaro Odriozola (ispanya): real-madrid, real-sociedad, fiorentina, bayern
+- Luca Zidane (cezayir): real-madrid, granada, leganes, rayo-vallecano
+- Philipp Lienhart (avusturya): real-madrid, freiburg
+- Mario Hermoso Canseco (ispanya): real-madrid, atletico-madrid, espanyol, cadiz, roma, leverkusen
+- Álvaro Tejero (ispanya): real-madrid, espanyol, leganes
+- David Soria (ispanya): real-madrid, sevilla, getafe
+- Takefusa Kubo (japonya): real-madrid, villarreal, real-sociedad, getafe, mallorca
+- Andriy Lunin (ukrayna): real-madrid, leganes
+- Reinier (brezilya): real-madrid, girona, granada, dortmund, flamengo, atletico-mineiro
+- Miguel Gutiérrez (ispanya): real-madrid, girona, napoli, leverkusen
+- Fran García (ispanya): real-madrid, real-betis, rayo-vallecano
+- David Belenguer (ispanya): real-madrid, real-betis, celta-vigo, getafe, leganes
+- José Antonio García Calvo (ispanya): real-madrid, atletico-madrid
+- Manuel Herrera Yagüe (ispanya): real-madrid, real-betis, levante
+- Gonzalo Bergessio (arjantin): real-madrid, sampdoria, saint-etienne, benfica
+- Perica Ognjenović (sırbistan): real-madrid, angers, dynamo-kyiv
+- Igor Jovićević (hırvatistan): real-madrid, metz
+- Iván Pérez Muñoz (ispanya): real-madrid, real-betis, girona, deportivo, leganes, bordeaux
+- Laureano Sanabria Ruiz (ispanya): real-madrid, deportivo, leganes
+- Christian Giménez (meksika): real-madrid, boca-juniors
+- David Aganzo (ispanya): real-madrid, espanyol, alaves, levante, rayo-vallecano
+- Samuel Sáiz (ispanya): real-madrid, getafe
+- Alberto Toril (ispanya): real-madrid, celta-vigo, espanyol
+- Fernando Sanz (ispanya): real-madrid, malaga
+- Julio Álvarez Mosquera (ispanya): real-madrid, mallorca, deportivo, rayo-vallecano
+- Jaime Sánchez Fernández (ispanya): real-madrid, deportivo, hannover
+- Borja García Freire (ispanya): real-madrid, girona, rayo-vallecano
+- Isidoro San José (ispanya): real-madrid, mallorca
+- Óscar Miñambres (ispanya): real-madrid, espanyol
+- Dejan Petković (sırbistan): real-madrid, sevilla, venezia, flamengo, santos, atletico-mineiro, vasco, fluminense, al-ittihad
+- Rafael García Cortés (ispanya): real-madrid, mallorca, rayo-vallecano
+- Iarley (brezilya): real-madrid, boca-juniors, corinthians
+- Antonio Rozzi (italya): real-madrid, lazio, bari
+- Milan Janković (yugoslavya): real-madrid, anderlecht
+- Bryan Rabello (polonya): real-madrid, sevilla, deportivo, leganes
+- Sebastián Losada (ispanya): real-madrid, atletico-madrid, sevilla, celta-vigo, espanyol
+- Juan Antonio Señor (ispanya): real-madrid, alaves
+- Iván González López (ispanya): real-madrid, malaga
+- Miguel Torres Gómez (ispanya): real-madrid, getafe, malaga, olympiacos
+- Diego López (ispanya): real-madrid, sevilla, villarreal, espanyol, rayo-vallecano, ac-milan
+- David Mateos (ispanya): real-madrid, aek
+- Santiago Solari (arjantin): real-madrid, atletico-madrid, inter, river-plate
+- Efraín Juárez (meksika): real-madrid, barcelona, celtic
+- Alfonso Pérez (ispanya): real-madrid, barcelona, real-betis, marseille, al-ittihad
+- Jordi Codina (ispanya): real-madrid, getafe, espanyol
+- Enzo Zidane (fransa): real-madrid, alaves, juventus
+- Javier Balboa (ekvator ginesi): real-madrid, benfica
+- Oscar Ruggeri (arjantin): real-madrid, boca-juniors, river-plate
+- José Luis Caminero (ispanya): real-madrid, atletico-madrid
+- Javier García Portillo (ispanya): real-madrid, osasuna, fiorentina, club-brugge
+- Quique Sánchez Flores (ispanya): real-madrid, valencia
+- Carlos Diogo (uruguay): real-madrid, river-plate
+- Joaquín Caparrós (ispanya): real-madrid, leganes
+- Ismael Urzaiz (ispanya): real-madrid, athletic-bilbao, celta-vigo, espanyol, rayo-vallecano, ajax
+- Rafael Martín Vázquez (ispanya): real-madrid, deportivo, torino, karlsruher, marseille
+- José María Antón (ispanya): real-madrid, real-betis, salzburg
+- Pedro Munitis (ispanya): real-madrid, deportivo
+- Riki (ispanya): real-madrid, atletico-madrid, deportivo, granada
+- Sávio (brezilya): real-madrid, real-sociedad, levante, bordeaux, flamengo
+- Aitor Karanka (ispanya): real-madrid, athletic-bilbao, alaves
+- Adrián González (ispanya): real-madrid, celta-vigo, getafe, rayo-vallecano
+- Agostinho (portekiz): real-madrid, sevilla, malaga, psg, vitoria-guimaraes, rio-ave
+- Ricardo Rocha (brezilya): real-madrid, sporting, flamengo, sao-paulo, santos, vasco, fluminense
+- Francisco Buyo (ispanya): real-madrid, sevilla, mallorca, deportivo
+- Luis García Fernández (ispanya): real-madrid, mallorca, espanyol
+- Alípio (brezilya): real-madrid, benfica, rio-ave, omonia
+- José Emilio Amavisca (ispanya): real-madrid, espanyol, deportivo
+- Albert Celades (ispanya): real-madrid, barcelona, celta-vigo, bordeaux
+- Javier Camuñas (ispanya): real-madrid, villarreal, getafe, osasuna, deportivo, rayo-vallecano
+- Ricardo Gallego (ispanya): real-madrid, rayo-vallecano, udinese
+- Rafael Gordillo (ispanya): real-madrid, real-betis
+- Fábio Coentrão (portekiz): real-madrid, monaco, benfica, sporting, rio-ave
+- Hugo Sánchez (meksika): real-madrid, atletico-madrid, rayo-vallecano, lask
+- Antonio Adán (ispanya): real-madrid, atletico-madrid, real-betis, cagliari, sporting
+- Andreas Laudrup (danimarka): real-madrid, saint-etienne, nordsjaelland
+- Julen Lopetegui (ispanya): real-madrid, barcelona, rayo-vallecano
+- Rafael Alkorta (ispanya): real-madrid, athletic-bilbao
+- Asier Illarramendi (ispanya): real-madrid, real-sociedad
+- Pedro Mosquera (ispanya): real-madrid, getafe, deportivo
+- Christoph Metzelder (almanya): real-madrid, dortmund, schalke
+- Antonio Cassano (italya): real-madrid, inter, ac-milan, roma, parma, sampdoria, hellas-verona, bari
+- Álvaro Domínguez (ispanya): real-madrid, atletico-madrid, gladbach
+- Javier Saviola (arjantin): real-madrid, barcelona, sevilla, malaga, hellas-verona, monaco, benfica, olympiacos, river-plate
+- Fernando Gago (arjantin): real-madrid, valencia, roma, boca-juniors
+- Michael Laudrup (danimarka): real-madrid, barcelona, juventus, lazio, ajax, vissel-kobe
+- Iván Zamorano (şili): real-madrid, sevilla, inter
+- Walter Samuel (arjantin): real-madrid, inter, roma, basel, boca-juniors
+- Juanan (ispanya): real-madrid, deportivo, leganes, fortuna-dusseldorf
+- Juanfran Torres (ispanya): real-madrid, atletico-madrid, osasuna, espanyol, sao-paulo
+- Rubén (ispanya): real-madrid, getafe
+- Emerson (brezilya): real-madrid, ac-milan, juventus, roma, leverkusen, santos, gremio
+- Luis Enrique (ispanya): real-madrid, barcelona
+- Freddy Rincón (kolombiya): real-madrid, napoli, palmeiras, santos, corinthians, cruzeiro
+- Predrag Mijatović (yugoslavya): real-madrid, valencia, levante, fiorentina, partizan
+- Denis Cheryshev (ispanya): real-madrid, sevilla, villarreal, valencia, venezia
+- Ádám Szalai (macaristan): real-madrid, stuttgart, schalke, mainz, hannover
+- Gonzalo García García (uruguay): real-madrid, heerenveen, groningen
+- Santiago Cañizares (ispanya): real-madrid, valencia, celta-vigo
+- Pablo Gabriel García (uruguay): real-madrid, atletico-madrid, celta-vigo, osasuna, ac-milan, venezia, paok
+- Fernando Redondo (arjantin): real-madrid, ac-milan
+- Ezequiel Garay (arjantin): real-madrid, valencia, benfica, zenit
+- Iván Helguera (ispanya): real-madrid, valencia, espanyol, roma
+- Robert Prosinečki (hırvatistan): real-madrid, barcelona, sevilla, standard-liege, dinamo-zagreb
+- Jorge Valdano (arjantin): real-madrid, alaves
+- Pedro León (ispanya): real-madrid, getafe, levante
+- José Antonio Camacho (ispanya): real-madrid
+- Jorge Campos (meksika): real-madrid, la-galaxy
+- Rubén González Rocha (ispanya): real-madrid, celta-vigo, osasuna, mallorca, gladbach
+- Miguel Palanca (ispanya): real-madrid, espanyol
+- Rodrigo Fabri (brezilya): real-madrid, atletico-madrid, sporting, flamengo, sao-paulo, santos, atletico-mineiro, gremio
+- Albano Bizzarri (arjantin): real-madrid, lazio, genoa, udinese
+- Víctor Sánchez (ispanya): real-madrid, real-betis, deportivo, panathinaikos
+- Predrag Spasić (yugoslavya): real-madrid, osasuna, partizan
+- Dani Hernández (venezuela): real-madrid, rayo-vallecano
+- Míchel (ispanya): real-madrid
+- César Navas (ispanya): real-madrid, malaga
+- Borja Fernández (ispanya): real-madrid, getafe, mallorca, deportivo
+- Fernando Fernández Escribano (ispanya): real-madrid, real-betis, malaga
+- Ángel Luis Rodríguez Díaz (ispanya): real-madrid, getafe, mallorca, levante
+- Antoni Lima Solá (andorra): real-madrid, espanyol
+- Danilinho (brezilya): real-madrid, schalke, santos, atletico-mineiro
+- Aleix Vidal (ispanya): real-madrid, barcelona, sevilla, espanyol, alaves
+- Víctor (ispanya): real-madrid, villarreal, leganes
+- Raúl de Tomás (ispanya): real-madrid, espanyol, rayo-vallecano, benfica
+- Fernando Muñoz (ispanya): real-madrid, barcelona, sevilla, espanyol
+- Hipólito Rincón (ispanya): real-madrid, real-betis
+- Rubén Pulido (ispanya): real-madrid, getafe, rayo-vallecano
+- Gary Kagelmacher (uruguay): real-madrid, 1860-munich, monaco, valenciennes, danubio
+- José Manuel Ochotorena (ispanya): real-madrid, valencia
+- Pedro Contreras (ispanya): real-madrid, real-betis, malaga, cadiz, rayo-vallecano
+- Christopher Schorch (almanya): real-madrid, koln, bochum, hertha
+- Carlos Secretário (portekiz): real-madrid, porto, braga, gil-vicente, famalicao
+- Miguel Tendillo (ispanya): real-madrid, valencia
+- David Cobeño (ispanya): real-madrid, sevilla, rayo-vallecano
+- Alberto Rivera Pizarro (ispanya): real-madrid, real-betis, levante, marseille
+- David Barral (ispanya): real-madrid, granada, levante
+- Javi Guerrero (ispanya): real-madrid, atletico-madrid, celta-vigo
+- Marcos Alonso Peña (ispanya): real-madrid, barcelona, atletico-madrid
+- Bodo Illgner (almanya): real-madrid, koln
+- Miquel Soler (ispanya): real-madrid, barcelona, atletico-madrid, sevilla, mallorca, espanyol
+- Juan Carlos Pérez López (ispanya): real-madrid, real-betis, malaga, granada, braga, panathinaikos
+- Daniel García Lara (ispanya): real-madrid, barcelona, mallorca, espanyol, olympiacos
+- Edwin Valencia (kolombiya): real-madrid, santos, atletico-paranaense, fluminense
+- Edwin Congo (ispanya): real-madrid, levante, toulouse, vitoria-guimaraes
+- Mikel Lasa (ispanya): real-madrid, athletic-bilbao, real-sociedad
+- Federico Magallanes (uruguay): real-madrid, sevilla, atalanta, torino, venezia, dijon, defensor
+- Gerardo García León (ispanya): real-madrid, villarreal, valencia, real-sociedad, osasuna, malaga, leganes
+- Pedro Luis Jaro (ispanya): real-madrid, atletico-madrid, real-betis, malaga, cadiz
+- Borja Gómez Pérez (ispanya): real-madrid, granada, rayo-vallecano
+- Tote (ispanya): real-madrid, atletico-madrid, real-betis, malaga, benfica
+- José Aurelio Gay (ispanya): real-madrid, espanyol
+- Miguel Ángel Portugal (ispanya): real-madrid, cadiz, rayo-vallecano
+- Jorge Pulido (ispanya): real-madrid, atletico-madrid, rayo-vallecano
+- Jaime Romero (ispanya): real-madrid, granada, udinese, bari
+- Fernando Sánchez Cipitria (ispanya): real-madrid, real-betis, osasuna, deportivo, leganes, hannover
+- Adolfo Aldana (ispanya): real-madrid, espanyol, deportivo
+- Álvarito Benito (ispanya): real-madrid, getafe
+- Cristian Benavente (peru): real-madrid, nantes, antwerp, charleroi
+- Juan Carlos Mandiá (ispanya): real-madrid, celta-vigo, espanyol
+- Luis Miguel Ramis (ispanya): real-madrid, sevilla, deportivo
+- Pedro Mendes (portekiz): real-madrid, parma, sassuolo, rennes, sporting
+- Andrés Sabido (ispanya): real-madrid, osasuna, mallorca
+- Francisco Llorente Gento (ispanya): real-madrid, atletico-madrid
+- Mariano Díaz (dominik cumhuriyeti): real-madrid, sevilla, alaves, lyon
+- Luis Milla (ispanya): real-madrid, barcelona, valencia
+- Javier Dorado (ispanya): real-madrid, mallorca, malaga, rayo-vallecano
+- Valdo (brezilya): real-madrid, osasuna, malaga, espanyol, levante
+- Sergio Sánchez Ortega (ispanya): real-madrid, sevilla, malaga, espanyol, cadiz, panathinaikos
+- Enrique Corrales (ispanya): real-madrid, osasuna, mallorca, granada
+- Francisco Villarroya (ispanya): real-madrid, deportivo
+- Víctor Laguardia (ispanya): real-madrid, alaves
+- Fernando Pacheco Flores (ispanya): real-madrid, espanyol, alaves
+- Jorge Franco (ispanya): real-madrid, espanyol
+- Adrián Embarba Blázquez (ispanya): real-madrid, rayo-vallecano
+- Pablo Felipe Teixeira (brezilya): real-madrid, atletico-paranaense
+- Luís Castro (portekiz): real-madrid, vitoria-guimaraes
+- Rubén Yáñez (ispanya): real-madrid, getafe, malaga, cadiz
+- Álvaro Medrán (ispanya): real-madrid, getafe, rayo-vallecano
+- Andrés Prieto (ispanya): real-madrid, espanyol
+- Édgar Antonio Méndez Ortega (ispanya): real-madrid, real-betis, granada
+- Cristo González (ispanya): real-madrid, udinese
+- Juan Carlos Unzué (ispanya): barcelona, sevilla, osasuna
+- Cristian Hidalgo (ispanya): barcelona, deportivo
+- Víctor Vázquez Solsona (ispanya): barcelona, club-brugge, la-galaxy
+- Antonio Hidalgo (ispanya): barcelona, osasuna, malaga
+- Antonio Pinilla (ispanya): barcelona, mallorca
+- Carlos Antonio Muñoz Cobo (ispanya): barcelona, atletico-madrid
+- Mohamed Camara (fas): barcelona, real-sociedad, girona, osasuna, espanyol, levante
+- Raúl Baena (ispanya): barcelona, espanyol, rayo-vallecano
+- Pedro Mario Álvarez Abrante (ispanya): barcelona, atletico-madrid, real-betis, getafe
+- Pablo Alfaro Armengot (ispanya): barcelona, atletico-madrid, sevilla
+- Armando Lozano (ispanya): barcelona, malaga, levante
+- Sergi Roberto (ispanya): barcelona, como, la-galaxy
+- Francisco Javier Peral (ispanya): barcelona, deportivo, olympiacos
+- Richard Dutruel (fransa): barcelona, celta-vigo, alaves, psg, strasbourg
+- Marc Bernaus (andorra): barcelona, getafe, girona
+- Ramón Calderé (ispanya): barcelona, real-betis
+- Pablo Maqueda (ispanya): barcelona, mallorca
+- Daniel Fernández Artola (ispanya): barcelona, feyenoord, nec, genk
+- Ibán Cuadrado (ispanya): barcelona, malaga, rayo-vallecano, shanghai-port
+- Fidel Martínez (ekvador): barcelona, cruzeiro
+- Giorgi Chanturia (gürcistan): barcelona, hellas-verona, vitesse
+- Urko Rafael Pardo (belçika): barcelona, olympiacos
+- Quique Álvarez (ispanya): barcelona, villarreal
+- Mohamed Zidan (mısır): barcelona, dortmund, werder-bremen, hamburg, mainz, midtjylland
+- Sergi Gómez (ispanya): barcelona, sevilla, celta-vigo, espanyol
+- Jasper Cillessen (hollanda): barcelona, valencia, ajax, nec
+- Mark van Bommel (hollanda): barcelona, ac-milan, bayern, psv
+- Julio Salinas (ispanya): barcelona, atletico-madrid, athletic-bilbao, alaves, deportivo
+- Pep Guardiola (ispanya): barcelona, roma
+- Gianluca Zambrotta (italya): barcelona, ac-milan, juventus, como, bari
+- Rafael Márquez (meksika): barcelona, hellas-verona, monaco
+- Hristo Stoichkov (bulgaristan): barcelona, parma, al-nassr
+- Seydou Keita (mali): barcelona, sevilla, valencia, roma, marseille, lens, lorient
+- Thiago Motta (italya): barcelona, atletico-madrid, inter, genoa, psg
+- Ronald Koeman (hollanda): barcelona, ajax, psv, feyenoord, groningen
+- Gabriel Milito (arjantin): barcelona
+- Francesc Arnau (ispanya): barcelona, malaga
+- Cristóbal Parralo (ispanya): barcelona, espanyol, psg
+- Iván Iglesias (ispanya): barcelona, rayo-vallecano
+- Urbano Ortega (ispanya): barcelona, malaga, espanyol
+- Jesús Landáburu (ispanya): barcelona, atletico-madrid, rayo-vallecano
+- Ángel Pedraza (ispanya): barcelona, villarreal, mallorca
+- Llorenç Riera Ortega (ispanya): barcelona, espanyol
+- David Lombán (ispanya): barcelona, valencia, granada
+- Javi Martos (ispanya): barcelona, girona, charleroi
+- Toni Jiménez (ispanya): barcelona, atletico-madrid, espanyol, rayo-vallecano
+- Luis López Rekarte (ispanya): barcelona, real-sociedad, mallorca, alaves, deportivo
+- Cristian Lobato (ispanya): barcelona, osasuna
+- Albert Tomàs (ispanya): barcelona, levante, vissel-kobe
+- Juan Carlos Rodríguez (ispanya): barcelona, atletico-madrid, valencia
+- Martí Riverola (ispanya): barcelona, mallorca, bologna, vitesse
+- Marc Valiente (ispanya): barcelona, sevilla, partizan
+- Tomás Reñones Crego (ispanya): barcelona, atletico-madrid
+- Paqui (ispanya): barcelona, osasuna
+- Luis Cembranos (ispanya): barcelona, espanyol, rayo-vallecano
+- Mariano González Maroto (ispanya): barcelona, cadiz, panathinaikos
+- Sergio Santamaría (ispanya): barcelona, alaves
+- Víctor Daniel Bravo (ispanya): barcelona, atletico-madrid
+- Rodri (ispanya): barcelona, sevilla, 1860-munich
+- José Manuel Rueda (ispanya): barcelona, omonia
+- Toni Calvo (ispanya): barcelona, parma
+- Samuel Okunowo (nijerya): barcelona, benfica
+- Juan Carlos Heredia (ispanya): barcelona, porto, river-plate, belgrano
+- Jordi Ferrón (ispanya): barcelona, rayo-vallecano
+- Aloísio Pires Alves (brezilya): barcelona, porto
+- Ricardo Serna (ispanya): barcelona, sevilla, mallorca, deportivo, granada
+- Quique Estebaranz (ispanya): barcelona, atletico-madrid, sevilla
+- Javier Espinosa (ispanya): barcelona, villarreal
+- Ilie Sánchez (ispanya): barcelona, 1860-munich, lafc
+- Toni Velamazán (ispanya): barcelona, espanyol
+- Edu Bedia (ispanya): barcelona, 1860-munich
+- Roger García Junyent (ispanya): barcelona, villarreal, espanyol, ajax
+- Onésimo Sánchez (ispanya): barcelona, sevilla, cadiz, rayo-vallecano
+- Ángel Cuéllar (ispanya): barcelona, real-betis, levante
+- Iván Carril (ispanya): barcelona, deportivo
+- Carles Planas (ispanya): barcelona, celta-vigo
+- Iván Balliu (arnavutluk): barcelona, metz
+- Xavi Torres (ispanya): barcelona, real-betis, getafe, malaga, levante
+- Delfí Geli (ispanya): barcelona, atletico-madrid, girona, alaves
+- Macky Bagnack (kamerun): barcelona, nantes
+- Goran Vučević (hırvatistan): barcelona, koln
+- Nano (ispanya): barcelona, atletico-madrid, getafe, osasuna, alaves, cadiz
+- Jofre Mateu (ispanya): barcelona, girona, mallorca, espanyol, levante, rayo-vallecano
+- Sergi López Segú (ispanya): barcelona, mallorca
+- Sergio Rodríguez García (ispanya): barcelona, deportivo, rayo-vallecano, spartak-moscow
+- Marc Pedraza (ispanya): barcelona, espanyol, alaves
+- Lluís Carreras (ispanya): barcelona, atletico-madrid, mallorca, alaves
+- Patricio Gabarrón (ispanya): barcelona, lazio
+- Julio Alberto (ispanya): barcelona, atletico-madrid
+- Daniel Toribio (ispanya): barcelona, villarreal, malaga, alaves
+- Macnelly Torress (kolombiya): barcelona, atletico-nacional, al-shabab
+- Dragan Ćirić (yugoslavya): barcelona, aek, partizan
+- Josep Maria Comadevall (ispanya): barcelona, real-betis, girona, deportivo
+- Adrián Ortolá (ispanya): barcelona, deportivo
+- Alejandro García Casañas (ispanya): barcelona, granada, cadiz, rayo-vallecano
+- Jordi Masip (ispanya): barcelona
+- Mario Rosas (ispanya): barcelona, girona, alaves, cadiz
+- Luis Gustavo Ledes (portekiz): barcelona, celta-vigo, rio-ave
+- Esteban Vigo (ispanya): barcelona, malaga
+- José Bordalás (ispanya): barcelona, alaves
+- Toni Dovale (ispanya): barcelona, celta-vigo, leganes, rayo-vallecano
+- Abraham González Casanova (ispanya): barcelona, espanyol, cadiz
+- Oriol Rosell (ispanya): barcelona, sporting, vitoria-guimaraes, la-galaxy
+- Alberto García Cabrera (ispanya): barcelona, rayo-vallecano
+- Sebastián Méndez (italya): barcelona, celta-vigo
+- Rubén Alcaraz (ispanya): barcelona, girona, espanyol
+- Aitor Cantalapiedra (ispanya): barcelona, villarreal, twente, panathinaikos
+- José Machín (ekvator ginesi): barcelona, roma
+- Carles Aleñá (ispanya): barcelona, real-betis, getafe, alaves
+- Maxwell (brezilya): barcelona, inter, empoli, psg, ajax, cruzeiro
+- Andoni Zubizarreta (ispanya): barcelona, valencia, athletic-bilbao, real-sociedad, alaves
+- Andreu Fontàs (ispanya): barcelona, celta-vigo, girona, mallorca
+- Ludovic Giuly (fransa): barcelona, roma, psg, lyon, monaco, lorient
+- Juan Pablo Sorín (arjantin): barcelona, villarreal, juventus, lazio, hamburg, psg, river-plate, cruzeiro
+- Tito Vilanova (ispanya): barcelona, celta-vigo, mallorca
+- Miguel Ángel Lozano (ispanya): barcelona, real-betis, malaga, levante
+- Demetrio Albertini (italya): barcelona, atletico-madrid, ac-milan, lazio, atalanta
+- Ronald de Boer (hollanda): barcelona, ajax, twente, rangers
+- Jeffrén Suárez (ispanya): barcelona, sporting
+- Óscar García Junyent (ispanya): barcelona, valencia, espanyol
+- Óscar López Hernández (ispanya): barcelona, real-betis, lazio
+- Vítor Baía (portekiz): barcelona, porto
+- Edmílson (brezilya): barcelona, villarreal, lyon, palmeiras, sao-paulo
+- Dmytro Chyhrynskyi (ukrayna): barcelona, shakhtar, aek
+- Fernando Navarro (ispanya): barcelona, sevilla, mallorca, deportivo
+- Miguel Ángel Nadal (ispanya): barcelona, mallorca
+- Santiago Ezquerro (ispanya): barcelona, atletico-madrid, athletic-bilbao, osasuna, mallorca
+- Maxi López (italya): barcelona, mallorca, ac-milan, torino, sampdoria, udinese, river-plate, gremio, vasco
+- Jérémy Mathieu (fransa): barcelona, valencia, toulouse, sochaux, sporting
+- Sergio García de la Fuente (ispanya): barcelona, real-betis, espanyol, levante
+- Fernando Couto (portekiz): barcelona, lazio, parma, porto, famalicao
+- Henrique (brezilya): barcelona, napoli, leverkusen, palmeiras, corinthians, fluminense
+- Oleguer Presas (ispanya): barcelona, ajax
+- Albert Jorquera (ispanya): barcelona, girona
+- Sonny Anderson (brezilya): barcelona, villarreal, marseille, lyon, monaco, vasco
+- Keirrison (brezilya): barcelona, fiorentina, benfica, palmeiras, santos, cruzeiro
+- Diego Capel (ispanya): barcelona, sevilla, genoa, sporting, anderlecht
+- Víctor Sánchez Mata (ispanya): barcelona, getafe, espanyol
+- Iván de la Peña (ispanya): barcelona, espanyol, lazio, marseille
+- Txiki Begiristain (ispanya): barcelona, real-sociedad, deportivo
+- Abelardo Fernández (ispanya): barcelona, espanyol, alaves
+- José Mari Bakero (ispanya): barcelona, real-sociedad
+- Francesco Coco (italya): barcelona, inter, ac-milan, torino, vicenza
+- Marc Crosas (ispanya): barcelona, lyon, celtic
+- Robert Fernández (ispanya): barcelona, villarreal, valencia
+- Sergi Barjuan (ispanya): barcelona, atletico-madrid
+- Guillermo Amor (ispanya): barcelona, villarreal, fiorentina
+- Gabri García (ispanya): barcelona, ajax
+- Jon Andoni Goikoetxea (ispanya): barcelona, athletic-bilbao, real-sociedad, osasuna
+- Joan Verdú (ispanya): barcelona, real-betis, espanyol, deportivo, levante, fiorentina
+- Ernesto Valverde (ispanya): barcelona, athletic-bilbao, mallorca, espanyol, alaves
+- Eusebio Sacristán (ispanya): barcelona, atletico-madrid, celta-vigo
+- Rubén Miño (ispanya): barcelona, mallorca
+- Oier Olazábal (ispanya): barcelona, real-sociedad, espanyol, granada, levante
+- Jonathan Soriano (ispanya): barcelona, girona, espanyol, salzburg, al-hilal
+- Meho Kodro (bosna hersek): barcelona, real-sociedad, alaves
+- Víctor Muñoz (ispanya): barcelona, sampdoria
+- Rubén Iván Martínez (ispanya): barcelona, osasuna, malaga, deportivo, levante, rayo-vallecano, anderlecht
+- Giovanni Silva de Oliveira (brezilya): barcelona, olympiacos, santos, al-hilal
+- Lobo Carrasco (ispanya): barcelona, sochaux
+- Emmanuel Amunike (nijerya): barcelona, sporting
+- José Ramón Alexanko (ispanya): barcelona, athletic-bilbao, alaves
+- Gerard López (ispanya): barcelona, valencia, girona, alaves, monaco
+- Rafinha (ispanya): barcelona, real-sociedad, celta-vigo, inter, psg
+- Haruna Babangida (nijerya): barcelona, cadiz, mainz, ajax, vitesse, olympiacos
+- Roberto Bonano (arjantin): barcelona, alaves, river-plate
+- Alberto Botía (ispanya): barcelona, sevilla, olympiacos, al-hilal
+- Nigel Hasselbaink (surinam): barcelona, ajax, psv
+- Dani Nieto (ispanya): barcelona, girona, espanyol
+- David Juncà (ispanya): barcelona, celta-vigo, girona
+- José Manuel Martínez Toral (ispanya): barcelona, granada
+- Eric Abidal (fransa): barcelona, lyon, monaco, lille, olympiacos
+- Phillip Cocu (hollanda): barcelona, psv, az, vitesse, al-jazira
+- Samuel Umtiti (fransa): barcelona, lyon, lille
+- Jonathan dos Santos (meksika): barcelona, villarreal, la-galaxy
+- José Manuel Pinto (ispanya): barcelona, real-betis, celta-vigo
+- Diego Maradona (arjantin): barcelona, sevilla, napoli, boca-juniors
+- Roberto Trashorras (ispanya): barcelona, celta-vigo, rayo-vallecano
+- Thomas Christiansen (ispanya): barcelona, villarreal, osasuna, hannover, bochum
+- Paco Alcácer (ispanya): barcelona, villarreal, valencia, getafe, dortmund
+- Juan Antonio Pizzi (ispanya): barcelona, villarreal, valencia, porto, river-plate
+- Paco Fortes (ispanya): barcelona, espanyol
+- Igor Korneev (rusya): barcelona, espanyol, feyenoord, heerenveen, cska-moscow
+- Francisco Rufete (ispanya): barcelona, valencia, mallorca, malaga, espanyol
+- Frédéric Déhu (fransa): barcelona, levante, psg, marseille, lens
+- Álex Carbonell (ispanya): barcelona, valencia
+- Carles Pérez (ispanya): barcelona, celta-vigo, getafe, girona, roma
+- Ilias Akhomach (fas): barcelona, villarreal
+- Chadi Riad (fas): barcelona, real-betis
+- Abde Ezzalzouli (fas): barcelona, real-betis, osasuna
+- Ferran Jutglà (ispanya): barcelona, valencia, club-brugge
+- Joan Garcia (ispanya): barcelona, espanyol
+- Vitor Roque (brezilya): barcelona, real-betis, palmeiras, atletico-paranaense, cruzeiro
+- Pablo Torre (ispanya): barcelona, girona, mallorca
+- Dani Rodríguez (ispanya): barcelona, real-sociedad, dinamo-zagreb
+- Ander Astralaga (ispanya): barcelona, athletic-bilbao, granada
+- Héctor Fort (ispanya): barcelona, real-sociedad
+- Lluís Sastre (ispanya): barcelona, leganes
+- Francisco Montañés (ispanya): barcelona, espanyol
+- Agostinho Cá (portekiz): barcelona, girona, sporting
+- Cristian Tello (ispanya): barcelona, real-betis, fiorentina, porto, lafc
+- Sergi Samper (ispanya): barcelona, granada, vissel-kobe
+- Joan Campins (ispanya): barcelona, mallorca
+- Matías Nahuel (arjantin): barcelona, villarreal, real-betis, olympiacos
+- Munir El Haddadi (ispanya): barcelona, sevilla, valencia, getafe, alaves, leganes
+- Lee Seung-woo (güney kore): barcelona, hellas-verona
+- Malcom (brezilya): barcelona, bordeaux, zenit, corinthians, al-hilal, al-jazira
+- Moisés Delgado López (ispanya): barcelona, sevilla
+- Jonathan Rodríguez Menéndez (ispanya): barcelona, osasuna, malaga, alaves, lazio
+- Marlon (brezilya): barcelona, lafc, fluminense
+- Jordan Larsson (isveç): barcelona, schalke, nec, spartak-moscow, copenhagen
+- Gerard Gumbau (ispanya): barcelona, girona
+- Wilfrid Kaptoum (kamerun): barcelona, real-betis
+- Franck Kessié (fildişi sahili): barcelona, ac-milan, atalanta, al-ahli
+- Ariel Lassiter (abd): barcelona, inter-miami, la-galaxy
+- José Aurelio Suárez (ispanya): barcelona, girona
+- Mamadou Sylla Diallo (senegal): barcelona, espanyol
+- Ilaix Moriba (gine): barcelona, valencia, rb-leipzig
+- Andri Guðjohnsen (izlanda): barcelona, espanyol
+- Pau Víctor (ispanya): barcelona, girona, braga
+- Roony Bardghji (isveç): barcelona, copenhagen
+- Sergi Domínguez (ispanya): barcelona, dinamo-zagreb
+- Álvaro Cortés (ispanya): barcelona, antwerp
+- Jofre Torrents (ispanya): barcelona, ajax
+- Juan del Carmen Cámara (ispanya): barcelona, girona
+- Manu Trigueros (ispanya): barcelona, villarreal, granada
+- Víctor Rodríguez Romero (ispanya): barcelona, getafe
+- Pedro Fernández Sarmiento (ispanya): barcelona, psg
+- Marc Gual (ispanya): barcelona, sevilla, girona, espanyol
+- Marc Navarro (ispanya): barcelona, espanyol
+- Martin Hongla (kamerun): barcelona, granada, hellas-verona, antwerp
+- Moussa Wagué (senegal): barcelona, nice, paok
+- Oriol Busquets (ispanya): barcelona, juventus
+- Riqui Puig (ispanya): barcelona, la-galaxy
+- Robert Navarro (ispanya): barcelona, athletic-bilbao, real-sociedad, osasuna, mallorca, cadiz, monaco
+- Konrad de la Fuente (abd): barcelona, marseille, olympiacos
+- Josep Martínez (ispanya): barcelona, inter, genoa, rb-leipzig
+- Grégory Coupet (fransa): atletico-madrid, psg, lyon, saint-etienne
+- Éver Banega (arjantin): atletico-madrid, sevilla, valencia, inter, boca-juniors, al-shabab
+- Ignacio Camacho (ispanya): atletico-madrid, malaga, wolfsburg
+- Christian Abbiati (italya): atletico-madrid, ac-milan, juventus, torino
+- Morten Hjulmand (danimarka): atletico-madrid, sporting
+- Thiago Almada (arjantin): atletico-madrid, river-plate
+- Sergio Camello (ispanya): atletico-madrid, rayo-vallecano
+- Johnny Cardoso (abd): atletico-madrid, real-betis
+- Marc Pubill (ispanya): atletico-madrid, levante
+- Giuliano Simeone (arjantin): atletico-madrid, alaves
+- Santiago Mouriño (uruguay): atletico-madrid, alaves
+- Samu Aghehowa (ispanya): atletico-madrid, alaves, granada, porto
+- Cedric Mabwati (demokratik kongo cumhuriyeti): atletico-madrid, real-betis, osasuna
+- Emiliano Velázquez (uruguay): atletico-madrid, getafe, rayo-vallecano, danubio
+- Enrique Ramos González (ispanya): atletico-madrid, rayo-vallecano
+- Juan Carlos Carcedo (ispanya): atletico-madrid, sevilla, leganes, psg, nice, spartak-moscow
+- Juan Musso (arjantin): atletico-madrid, atalanta, udinese
+- Miguel de las Cuevas (ispanya): atletico-madrid, osasuna
+- Vladimir Jugović (yugoslavya): atletico-madrid, inter, juventus, lazio, sampdoria, monaco
+- Paulo Assunção (brezilya): atletico-madrid, deportivo, porto, aek, palmeiras, sao-paulo
+- Hugo Leal (portekiz): atletico-madrid, psg, porto, benfica, braga
+- Joan Capdevila (ispanya): atletico-madrid, villarreal, espanyol, deportivo, benfica
+- Diego Godín (uruguay): atletico-madrid, villarreal, inter, cagliari, atletico-mineiro
+- Juanito (ispanya): atletico-madrid, real-betis, cadiz
+- Rubén Olivera (uruguay): atletico-madrid, juventus, fiorentina, genoa, sampdoria, danubio
+- Zvonimir Vukić (sırbistan): atletico-madrid, shakhtar, paok, partizan
+- Zé Castro (portekiz): atletico-madrid, deportivo, rayo-vallecano
+- Álvaro Novo (ispanya): atletico-madrid, real-sociedad, mallorca
+- Ángel Guirado (filipinler): atletico-madrid, deportivo
+- Diego Simeone (arjantin): atletico-madrid, sevilla, inter, lazio
+- Kiko (ispanya): atletico-madrid, cadiz
+- Daniel Prodan (romanya): atletico-madrid, rangers
+- Óliver Torres (ispanya): atletico-madrid, villarreal, porto
+- Carlos Gamarra (paraguay): atletico-madrid, inter, benfica, aek, flamengo, palmeiras, corinthians
+- Giourkas Seitaridis (yunanistan): atletico-madrid, porto, panathinaikos, dynamo-moscow
+- Antonio López (ispanya): atletico-madrid, osasuna, mallorca
+- Rubén Baraja (ispanya): atletico-madrid, valencia
+- Costinha (portekiz): atletico-madrid, atalanta, monaco, porto, dynamo-moscow
+- Juan Carlos Valerón (ispanya): atletico-madrid, mallorca, deportivo
+- Dani Aranzubia (ispanya): atletico-madrid, athletic-bilbao, deportivo
+- Kevin Gameiro (fransa): atletico-madrid, sevilla, valencia, psg, strasbourg, lorient
+- Adrián López Álvarez (ispanya): atletico-madrid, villarreal, osasuna, malaga, alaves, deportivo, porto
+- Sergio Asenjo (ispanya): atletico-madrid, villarreal, malaga
+- Cristian Rodríguez (uruguay): atletico-madrid, parma, psg, porto, benfica, gremio
+- Ariel Ibagaza (ispanya): atletico-madrid, villarreal, mallorca, olympiacos
+- Luis Amaranto Perea (kolombiya): atletico-madrid, boca-juniors
+- Raúl García (ispanya): atletico-madrid, athletic-bilbao, osasuna
+- Daniel Wass (danimarka): atletico-madrid, valencia, celta-vigo, benfica
+- Mariano Pernía (ispanya): atletico-madrid, getafe, tigre
+- Miranda (brezilya): atletico-madrid, inter, sochaux, sao-paulo, jiangsu-suning
+- Abel Resino (ispanya): atletico-madrid, rayo-vallecano
+- Lyuboslav Penev (bulgaristan): atletico-madrid, valencia, celta-vigo
+- Léo Baptistão (brezilya): atletico-madrid, villarreal, real-betis, espanyol, rayo-vallecano
+- Rúben Micael (portekiz): atletico-madrid, porto, braga
+- Juan Valera Espín (ispanya): atletico-madrid, getafe
+- Ángel Javier Arizmendi (ispanya): atletico-madrid, valencia, getafe, mallorca, deportivo
+- Cata Díaz (arjantin): atletico-madrid, getafe, boca-juniors
+- José Chamot (arjantin): atletico-madrid, leganes, ac-milan, lazio
+- Germán Burgos (arjantin): atletico-madrid, mallorca, river-plate
+- João Vieira Pinto (portekiz): atletico-madrid, benfica, sporting, braga, boavista
+- Igor Dobrovolski (rusya): atletico-madrid, genoa, fortuna-dusseldorf, marseille, dynamo-moscow
+- Luciano Galletti (arjantin): atletico-madrid, napoli, parma, olympiacos
+- Jackson Martínez (kolombiya): atletico-madrid, porto
+- Rubén Gracia (ispanya): atletico-madrid, villarreal, deportivo
+- Andoni Goikoetxea (ispanya): atletico-madrid, athletic-bilbao
+- Gabriel Fernández Arena (ispanya): atletico-madrid, getafe, al-sadd
+- Peter Luccin (fransa): atletico-madrid, celta-vigo, psg, marseille, bordeaux
+- Manuel del Moral (ispanya): atletico-madrid, sevilla, getafe
+- Antonio López Habas (ispanya): atletico-madrid, sevilla
+- Adolfo Valencia (kolombiya): atletico-madrid, reggina, bayern, paok
+- Eduardo Salvio (arjantin): atletico-madrid, benfica, boca-juniors
+- Nicolás Gaitán (arjantin): atletico-madrid, lille, benfica, braga, boca-juniors
+- Guilherme Siqueira (brezilya): atletico-madrid, valencia, granada, inter, lazio, udinese, benfica
+- José Mari (ispanya): atletico-madrid, sevilla, villarreal, real-betis, ac-milan
+- Šime Vrsaljko (hırvatistan): atletico-madrid, inter, genoa, sassuolo, dinamo-zagreb, olympiacos
+- José Francisco Molina (ispanya): atletico-madrid, villarreal, valencia, deportivo, levante
+- Raphaël Wicky (isviçre): atletico-madrid, werder-bremen, hamburg
+- Baltazar (brezilya): atletico-madrid, celta-vigo, rennes, porto, flamengo, palmeiras, gremio
+- Demis Nikolaidis (almanya): atletico-madrid, aek
+- Rade Bogdanović (sırbistan): atletico-madrid, werder-bremen, zeljeznicar
+- Elias (brezilya): atletico-madrid, sporting, flamengo, corinthians, bahia
+- Cléber Santana (brezilya): atletico-madrid, mallorca, flamengo, sao-paulo, santos, atletico-paranaense
+- Jorge Otero (ispanya): atletico-madrid, valencia, real-betis, celta-vigo
+- Ismael Falcón (ispanya): atletico-madrid, celta-vigo
+- Jacobo Ynclán (ispanya): atletico-madrid, alaves
+- Miguel Ángel Moyá (ispanya): atletico-madrid, valencia, real-sociedad, getafe, mallorca
+- Braulio Nóbrega (ispanya): atletico-madrid, getafe, mallorca
+- Radek Bejbl (çekya): atletico-madrid, lens, rapid-wien
+- Luis García Postigo (meksika): atletico-madrid, real-sociedad
+- Augusto Fernández (arjantin): atletico-madrid, celta-vigo, cadiz, saint-etienne, river-plate
+- Milinko Pantić (yugoslavya): atletico-madrid, le-havre, partizan
+- Rubén Pérez del Mármol (ispanya): atletico-madrid, real-betis, getafe, deportivo, granada, leganes, torino, panathinaikos
+- Gerson Guimarães Junior (brezilya): atletico-madrid, rapid-wien
+- Roberto Fresnedoso (ispanya): atletico-madrid, girona, espanyol, rayo-vallecano
+- Jorge Larena (ispanya): atletico-madrid, celta-vigo
+- Mista (ispanya): atletico-madrid, valencia, deportivo
+- Iván Cuéllar (ispanya): atletico-madrid, leganes
+- Keko (ispanya): atletico-madrid, girona, malaga
+- Diego Alonso (italya): atletico-madrid, valencia, malaga
+- Donato Gama da Silveira (brezilya): atletico-madrid, deportivo, vasco
+- Marcelo Sosa (uruguay): atletico-madrid, osasuna, spartak-moscow, river-plate, danubio
+- Héctor Herrera (meksika): atletico-madrid, porto
+- Leonardo Biagini (arjantin): atletico-madrid, mallorca, rayo-vallecano
+- Leandro Cabrera (uruguay): atletico-madrid, getafe, espanyol, defensor
+- Diego Rivas (ispanya): atletico-madrid, real-sociedad, getafe, cadiz
+- Ibrahima Baldé (senegal): atletico-madrid, osasuna
+- Marcelo Saralegui (uruguay): atletico-madrid, torino, defensor
+- Charles Fabian Figueiredo Santos (brezilya): atletico-madrid, malaga, boca-juniors, flamengo, bahia, cruzeiro, gremio
+- José Antonio Delgado Villar (ispanya): atletico-madrid, real-betis
+- José Fernando Marqués Martín (ispanya): atletico-madrid, espanyol, rayo-vallecano, parma
+- Mirsad Hibić (bosna hersek): atletico-madrid, sevilla
+- Quique Setién (ispanya): atletico-madrid, levante
+- Santiago Arias (kolombiya): atletico-madrid, granada, leverkusen, psv, sporting, bahia
+- Pedro Uralde (ispanya): atletico-madrid, athletic-bilbao, real-sociedad, deportivo
+- Hugo Fraile (ispanya): atletico-madrid, getafe, rayo-vallecano
+- Yusuf Otubanjo (nijerya): atletico-madrid, salzburg
+- Fernando Correa (uruguay): atletico-madrid, mallorca
+- Agustín Elduayen (ispanya): atletico-madrid, real-sociedad, deportivo
+- Jordi Lardín (ispanya): atletico-madrid, espanyol, leganes
+- Josuha Guilavogui (fransa): atletico-madrid, wolfsburg, saint-etienne
+- Toché (ispanya): atletico-madrid, deportivo, panathinaikos
+- Íñigo López Montaña (ispanya): atletico-madrid, celta-vigo, deportivo, granada, paok
+- Gonzalo de los Santos (uruguay): atletico-madrid, valencia, mallorca, malaga
+- Veljko Paunović (sırbistan): atletico-madrid, getafe, mallorca, hannover, partizan
+- Sergio Sánchez Sánchez (ispanya): atletico-madrid, getafe, espanyol
+- Alemão (brezilya): atletico-madrid, napoli, atalanta, sao-paulo
+- Gonzalo Colsa (ispanya): atletico-madrid, mallorca
+- Richard Núñez (uruguay): atletico-madrid, danubio
+- Roberto Solozábal (ispanya): atletico-madrid, real-betis
+- Miroslav Votava (almanya): atletico-madrid, dortmund, werder-bremen
+- Celso Ayala (paraguay): atletico-madrid, real-betis, river-plate, sao-paulo
+- Sílvio Manuel Pereira (portekiz): atletico-madrid, deportivo, benfica, braga, rio-ave
+- Cristian Ansaldi (arjantin): atletico-madrid, inter, torino, genoa, parma, zenit
+- Javier Casquero (ispanya): atletico-madrid, sevilla, getafe
+- Juan Manuel Ortiz (ispanya): atletico-madrid, osasuna, granada, rangers
+- Daniel N'Gom Kome (kamerun): atletico-madrid, getafe, mallorca, levante
+- Geoffrey Kondogbia (orta afrika cumhuriyeti): atletico-madrid, sevilla, valencia, inter, marseille, monaco, lens
+- Nano Rivas (ispanya): atletico-madrid, real-betis, getafe, levante
+- Juan González (uruguay): atletico-madrid, granada
+- Gerhard Rodax (avusturya): atletico-madrid, rapid-wien
+- Esteban Andrés Suárez (ispanya): atletico-madrid, sevilla, celta-vigo
+- Luis Islas (arjantin): atletico-madrid, tigre
+- Jorge Orosmán da Silva (uruguay): atletico-madrid, river-plate, danubio, defensor
+- Francisco Molinero (ispanya): atletico-madrid, real-betis, getafe, mallorca, malaga, levante
+- Matías Lequi (arjantin): atletico-madrid, celta-vigo, lazio, river-plate
+- Javier Pinola (arjantin): atletico-madrid, boca-juniors
+- Michele Serena (italya): atletico-madrid, inter, juventus, fiorentina, parma, sampdoria, venezia, hellas-verona
+- Moacir Rodrigues Santos (brezilya): atletico-madrid, sevilla, flamengo, corinthians, atletico-mineiro
+- Cătălin Munteanu (romanya): atletico-madrid, espanyol
+- Vladan Lukić (yugoslavya): atletico-madrid, metz
+- Jovan Stanković (yugoslavya): atletico-madrid, mallorca, marseille
+- Roberto López Ufarte (ispanya): atletico-madrid, real-betis, real-sociedad
+- Miguel Ángel Benítez (paraguay): atletico-madrid, espanyol
+- Rufino Segovia del Burgo (ispanya): atletico-madrid, rayo-vallecano
+- Aleksandar Stanojević (sırbistan): atletico-madrid, mallorca, partizan
+- Iván Amaya (ispanya): atletico-madrid, getafe, espanyol, granada, rayo-vallecano, udinese
+- José Luis Villarreal (arjantin): atletico-madrid, boca-juniors, river-plate, belgrano
+- Jean-François Hernández (fransa): atletico-madrid, rayo-vallecano, marseille, toulouse, sochaux
+- Sergio Hercules Hector (ispanya): atletico-madrid, celta-vigo, getafe, cadiz
+- Armando Álvarez (ispanya): atletico-madrid, mallorca, deportivo
+- Yassine Bounou (fas): atletico-madrid, sevilla, girona, al-hilal
+- Gelson Martins (portekiz): atletico-madrid, monaco, sporting, olympiacos
+- Martín Maximiliano Mantovani (italya): atletico-madrid, leganes
+- Rafael Santos Borré (kolombiya): atletico-madrid, villarreal, frankfurt, werder-bremen, river-plate
+- Sergio Marcos González (ispanya): atletico-madrid, villarreal
+- Jorge Miramón (ispanya): atletico-madrid, leganes
+- Nacho Monsalve (ispanya): atletico-madrid, deportivo, rayo-vallecano
+- Dávid Hancko (slovakya): atletico-madrid, fiorentina, feyenoord, sparta-prague
+- Amath Ndiaye Diedhiou (senegal): atletico-madrid, getafe, mallorca
+- Caio Henrique (brezilya): atletico-madrid, monaco, ajax, gremio, fluminense
+- Roberto Olabe del Arco (ispanya): atletico-madrid, real-sociedad, deportivo
+- Roberto Marina (ispanya): atletico-madrid, mallorca
+- José Manuel Jiménez Ortiz (ispanya): atletico-madrid, getafe
+- Pablo Amo (ispanya): atletico-madrid, deportivo
+- Jean-François Larios (fransa): atletico-madrid, lyon, nice, strasbourg, saint-etienne, bastia
+- Pierre Kunde (kamerun): atletico-madrid, olympiacos
+- Julio Prieto Martín (ispanya): atletico-madrid, celta-vigo
+- Patxi Ferreira (ispanya): atletico-madrid, sevilla, valencia, athletic-bilbao, rayo-vallecano
+- Alberto Gómez Fernández (ispanya): atletico-madrid, girona, levante
+- Vitolo (ispanya): atletico-madrid, sevilla, getafe
+- Ángel Correa (arjantin): atletico-madrid, river-plate
+- Thomas Lemar (fransa): atletico-madrid, girona, monaco
+- José Manuel Rodríguez Benito (ispanya): atletico-madrid, levante
+- Jairo Samperio (ispanya): sevilla, mainz
+- Luis de la Fuente (ispanya): sevilla, athletic-bilbao, alaves
+- Marko Dmitrović (sırbistan): sevilla, espanyol, leganes
+- Diogo Figueiras (portekiz): sevilla, genoa, braga, famalicao, rio-ave, olympiacos
+- Munas Dabbur (israil): sevilla, salzburg
+- Lautaro Acosta (arjantin): sevilla, boca-juniors
+- Željko Petrović (yugoslavya): sevilla, psv, dinamo-zagreb
+- Marco Andreolli (italya): sevilla, inter, roma, cagliari, sassuolo, vicenza
+- Alejandro Alfaro (ispanya): sevilla, mallorca
+- Nicolás Olivera (uruguay): sevilla, valencia, defensor
+- Aitor Ocio (ispanya): sevilla, athletic-bilbao, osasuna
+- Maxime Gonalons (fransa): sevilla, granada, roma, lyon, clermont
+- Luca Cigarini (italya): sevilla, napoli, atalanta, parma, sampdoria
+- Daniel Bertoni (arjantin): sevilla, napoli, fiorentina, udinese
+- Vasilis Tsiartas (yunanistan): sevilla, koln, aek
+- Aquivaldo Mosquera (kolombiya): sevilla, atletico-nacional
+- Ivan Jurić (hırvatistan): sevilla, genoa
+- Tarik Oulida (hollanda): sevilla, ajax
+- Antonio Notario (ispanya): sevilla, celta-vigo, granada
+- Antonio Álvarez Giráldez (ispanya): sevilla, malaga, granada
+- Jesús Manuel Corona (meksika): sevilla, twente, porto
+- Dmitri Cheryshev (rusya): sevilla, dynamo-moscow
+- Ivica Mornar (hırvatistan): sevilla, frankfurt, rennes, anderlecht, standard-liege
+- Nemanja Gudelj (sırbistan): sevilla, getafe, ajax, az, sporting
+- José Luis Martí (ispanya): sevilla, real-sociedad, mallorca
+- Sergio Escudero Palomo (ispanya): sevilla, getafe, deportivo, granada, schalke
+- Hiroshi Kiyotake (japonya): sevilla, hannover
+- Diego Rodríguez Fernández (ispanya): sevilla, real-betis
+- Mauricio Larriera (uruguay): sevilla, levante, defensor
+- Axel Rodrigues de Arruda (brezilya): sevilla, sao-paulo, santos, atletico-mineiro, atletico-paranaense, bahia
+- Tiberio Guarente (italya): sevilla, atalanta, bologna, empoli, hellas-verona
+- Francisco Gallardo (ispanya): sevilla, getafe, deportivo, vitoria-guimaraes
+- Baba Diawara (senegal): sevilla, getafe, levante
+- Mariano Barbosa (arjantin): sevilla, villarreal, valencia, river-plate
+- Hiroshi Ibusuki (japonya): sevilla, girona
+- Miklos Molnar (danimarka): sevilla, saint-etienne, standard-liege
+- Thomas Delaney (danimarka): sevilla, dortmund, werder-bremen, hoffenheim, anderlecht, copenhagen
+- Sébastien Corchia (fransa): sevilla, espanyol, lille, nantes, le-mans, sochaux, benfica
+- David Castedo (ispanya): sevilla, mallorca, levante
+- Thomas Rytter (danimarka): sevilla, wolfsburg, copenhagen
+- Josimar (brezilya): sevilla, flamengo
+- Lúcio Wagner (brezilya): sevilla, benfica
+- Gabriel Mercado (arjantin): sevilla, river-plate
+- Fernando Sales (ispanya): sevilla, real-betis, celta-vigo, levante
+- Tomáš Vaclík (çekya): sevilla, boavista, olympiacos, basel, sparta-prague
+- Quincy Promes (hollanda): sevilla, ajax, twente, spartak-moscow
+- Johannes Geis (almanya): sevilla, schalke, mainz
+- Manuel Ortiz Toribio (ispanya): sevilla, osasuna, malaga
+- Emílio Peixe (portekiz): sevilla, porto, benfica, sporting
+- Francisco López Alfaro (ispanya): sevilla, espanyol
+- Marcelo Otero (uruguay): sevilla, vicenza
+- Fanis Katergiannakis (yunanistan): sevilla, cagliari, olympiacos
+- Inti Podestá (uruguay): sevilla, danubio
+- Igor Gluščević (karadağ): sevilla, vitesse, sparta-prague
+- Jorge Andújar Moreno (ispanya): sevilla, levante, rayo-vallecano, schalke
+- Frode Olsen (norveç): sevilla, rosenborg
+- Franco Vázquez (arjantin): sevilla, rayo-vallecano, parma, palermo, belgrano
+- José Carlos Fernández Vázquez (ispanya): sevilla, rayo-vallecano, aek
+- Miroslav Stevanović (bosna hersek): sevilla, alaves, zeljeznicar
+- Alejandro Arribas (ispanya): sevilla, osasuna, deportivo, rayo-vallecano
+- Sebastián Cristóforo (uruguay): sevilla, fiorentina
+- Marcos Vales (ispanya): sevilla, mallorca, deportivo
+- Carlos Bacca (kolombiya): sevilla, villarreal, granada, ac-milan, club-brugge
+- Aldo Duscher (arjantin): sevilla, espanyol, deportivo, sporting
+- Wissam Ben Yedder (fransa): sevilla, monaco, toulouse
+- Piotr Trochowski (almanya): sevilla, bayern, hamburg, augsburg
+- Romaric (fildişi sahili): sevilla, espanyol, bastia, le-mans, omonia
+- Javi Navarro (ispanya): sevilla, valencia
+- Timothée Kolodziejczak (fransa): sevilla, lyon, nice
+- Carlos Marchena (ispanya): sevilla, villarreal, valencia, deportivo, benfica
+- Luís Fabiano (brezilya): sevilla, rennes, porto, sao-paulo, vasco
+- Lucas Ocampos (arjantin): sevilla, ac-milan, genoa, marseille, monaco, ajax, river-plate
+- Aleksandr Kerzhakov (rusya): sevilla, zenit, dynamo-moscow
+- Bebeto (brezilya): sevilla, deportivo, flamengo, bahia, cruzeiro, vasco, al-ittihad
+- Antonio Puerta (ispanya): sevilla
+- Andrés Palop (ispanya): sevilla, villarreal, valencia, leverkusen
+- Hedwiges Maduro (hollanda): sevilla, valencia, ajax, groningen, paok, omonia
+- Michael Krohn-Dehli (danimarka): sevilla, celta-vigo, deportivo, ajax, sparta-rotterdam
+- Emir Spahić (bosna hersek): sevilla, leverkusen, hamburg, lokomotiv-moscow, anzhi
+- Yevhen Konoplyanka (ukrayna): sevilla, schalke, shakhtar
+- Rinat Dasayev (sovyet sosyalist cumhuriyetler birliği): sevilla, spartak-moscow
+- Abdoulay Konko (fransa): sevilla, juventus, lazio, atalanta, genoa
+- Ivica Dragutinović (sırbistan): sevilla, standard-liege
+- Toni Polster (avusturya): sevilla, rayo-vallecano, torino, gladbach, koln, salzburg, austria-wien
+- Paulo Henrique Ganso (brezilya): sevilla, amiens, sao-paulo, santos
+- Duda (portekiz): sevilla, malaga, levante, cadiz
+- Tom De Mul (belçika): sevilla, ajax, vitesse, genk, standard-liege
+- Nikos Machlas (yunanistan): sevilla, ajax, vitesse
+- Nicolás Pareja (italya): sevilla, espanyol, anderlecht, spartak-moscow
+- Matías Almeyda (arjantin): sevilla, inter, lazio, parma, lyn, river-plate
+- Darío Silva (uruguay): sevilla, malaga, espanyol, cagliari, defensor
+- Mouhamadou Dabo (fransa): sevilla, lyon, saint-etienne, troyes
+- Renato Dirnei Florêncio (brezilya): sevilla, santos
+- Marcos Acuña (arjantin): sevilla, sporting, boca-juniors
+- Joaquín Correa (arjantin): sevilla, inter, lazio, sampdoria, marseille
+- Joan Jordan (ispanya): sevilla, espanyol, alaves
+- Ibrahim Amadou (fransa): sevilla, lille, angers
+- Marko Rog (hırvatistan): sevilla, napoli, cagliari, dinamo-zagreb
+- Juan Muñoz Muñoz (ispanya): sevilla, leganes
+- Jorge Carrascalle (kolombiya): sevilla, cska-moscow, dynamo-moscow, river-plate, flamengo
+- Kasper Dolberg (danimarka): sevilla, hoffenheim, nice, ajax, anderlecht
+- Diego González Polanco (ispanya): sevilla, cadiz
+- Joris Gnagnon (fransa): sevilla, rennes
+- Borja Lasso (ispanya): sevilla, osasuna
+- Juan Soriano Oropesa (ispanya): sevilla, real-betis
+- Djibril Sow (isviçre): sevilla, genoa, frankfurt, gladbach
+- Jon Guridi (ispanya): sevilla, real-sociedad, alaves
+- Ruben Vargas (isviçre): sevilla, augsburg
+- Adrià Pedrosa (ispanya): sevilla, espanyol
+- Akor Adams (nijerya): sevilla, venezia
+- Tanguy Nianzou (fransa): sevilla, bayern, psg, lille
+- Giorgi Kochorashvili (gürcistan): sevilla, levante, sporting
+- Carlos Álvarez Rivera (ispanya): sevilla, levante
+- Pablo Machín (ispanya): sevilla, girona, espanyol, alaves
+- Israel Puerto (ispanya): sevilla, villarreal
+- André Silva (portekiz): sevilla, real-sociedad, ac-milan, rb-leipzig, frankfurt, werder-bremen, porto
+- Carlos Fernández Luna (ispanya): sevilla, real-sociedad, deportivo, granada
+- Raúl Rodríguez Navas (ispanya): sevilla, real-sociedad, celta-vigo
+- Cicinho (brezilya): sevilla, palmeiras, bahia
+- Benoît Trémoulinas (fransa): sevilla, bordeaux, saint-etienne, dynamo-kyiv
+- Javi Varas (ispanya): sevilla, celta-vigo
+- Andreas Hinkel (almanya): sevilla, stuttgart, freiburg, celtic
+- Emiliano Armenteros (italya): sevilla, osasuna, rayo-vallecano
+- Luis Muriel (kolombiya): sevilla, granada, atalanta, fiorentina, sampdoria, udinese
+- Diego Cagna (arjantin): villarreal, boca-juniors
+- Javier Matilla (ispanya): villarreal, real-betis
+- Tomás Pina Isla (ispanya): villarreal, mallorca, alaves
+- Óscar Téllez (ispanya): villarreal, valencia, alaves
+- Gustavo Barros Schelotto (arjantin): villarreal, boca-juniors
+- Verza (ispanya): villarreal, levante
+- Aïssa Mandi (cezayir): villarreal, real-betis, levante, lille
+- Gonzalo Castellani (arjantin): villarreal, boca-juniors
+- Goran Milojević (sırbistan): villarreal, celta-vigo, mallorca, partizan
+- José Luis Moreno Barroso (ispanya): villarreal, mallorca, granada
+- Leonardo Sigali (arjantin): villarreal, dinamo-zagreb
+- Moi Gómez (ispanya): villarreal, getafe
+- Salem Al-Dawsari (suudi arabistan): villarreal, al-hilal
+- Edu Ramos (ispanya): villarreal, malaga, leganes
+- Javi Gracia (ispanya): villarreal, real-sociedad
+- Gerard Moreno (ispanya): villarreal, mallorca, espanyol
+- Johan Mojica (kolombiya): villarreal, getafe, girona, osasuna, mallorca, rayo-vallecano, atalanta
+- Jaume Costa (ispanya): villarreal, valencia, mallorca, cadiz
+- Pablo Íñiguez de Heredia Larraz (ispanya): villarreal, girona, rayo-vallecano
+- Imanol Alguacil (ispanya): villarreal, real-sociedad
+- Samuel García Sánchez (ispanya): villarreal, malaga, levante, leganes
+- Franco Acosta (uruguay): villarreal, braga
+- Cesar Arzo (ispanya): villarreal, aek
+- Roberto Ayala (arjantin): villarreal, valencia, ac-milan, napoli, river-plate
+- Marcos Senna (ispanya): villarreal, corinthians
+- Martín Palermo (arjantin): villarreal, real-betis, alaves, boca-juniors
+- Nilmar (brezilya): villarreal, lyon, santos, corinthians, al-duhail
+- Joseba Llorente (ispanya): villarreal, real-sociedad, osasuna
+- Daniele Bonera (italya): villarreal, ac-milan, parma
+- Ángel López (ispanya): villarreal, real-betis, celta-vigo
+- Iván Marcano (ispanya): villarreal, getafe, roma, olympiacos
+- David Albelda (ispanya): villarreal, valencia
+- Héctor Font (ispanya): villarreal, osasuna
+- Sebastián Eguren (uruguay): villarreal, rosenborg, palmeiras, danubio
+- Matías Fernandez (şili): villarreal, ac-milan, fiorentina, sporting
+- Miguel Ángel Angulo (ispanya): villarreal, valencia, sporting
+- Rio Mavuba (fransa): villarreal, lille, bordeaux, sparta-prague
+- Cristián Zapata (kolombiya): villarreal, ac-milan, genoa, udinese, atletico-nacional
+- Fernando Cavenaghi (arjantin): villarreal, mallorca, bordeaux, spartak-moscow, river-plate
+- Gonzalo Rodríguez (arjantin): villarreal, fiorentina
+- Antonio Rukavina (sırbistan): villarreal, dortmund, 1860-munich, partizan
+- Damián Escudero (arjantin): villarreal, boca-juniors, atletico-mineiro, gremio
+- Bruno Soriano (ispanya): villarreal
+- Rodolfo Arruabarrena (arjantin): villarreal, aek, boca-juniors, tigre
+- Ikechukwu Uche (nijerya): villarreal, getafe, malaga, granada
+- Alessio Tacchinardi (italya): villarreal, juventus, atalanta
+- Sebastián Battaglia (arjantin): villarreal, boca-juniors
+- David Fuster (ispanya): villarreal, getafe, olympiacos
+- Miodrag Belodedici (romanya): villarreal, valencia
+- Nicola Sansone (almanya): villarreal, bologna, parma, sassuolo
+- Jonathan Pereira Rodríguez (ispanya): villarreal, real-betis, rayo-vallecano
+- Jorge López Montaña (ispanya): villarreal, valencia, mallorca, cadiz
+- Nicki Bille Nielsen (danimarka): villarreal, rayo-vallecano, reggina, nordsjaelland, rosenborg
+- Juan Manuel Peña (bolivya): villarreal, celta-vigo
+- Marco Ruben (arjantin): villarreal, dynamo-kyiv, boca-juniors, river-plate
+- Fabricio Fuentes (arjantin): villarreal, guingamp
+- Antonio Guayre (ispanya): villarreal, celta-vigo
+- José Antonio Dorado (ispanya): villarreal, real-betis, rayo-vallecano
+- Sergio Ballesteros (ispanya): villarreal, mallorca, levante, rayo-vallecano
+- Álex Gálvez (ispanya): villarreal, rayo-vallecano, werder-bremen
+- Xisco Nadal (ispanya): villarreal, levante
+- Marcos García Barreno (ispanya): villarreal, real-sociedad
+- Gheorghe Craioveanu (romanya): villarreal, real-sociedad, getafe
+- Leandro Somoza (arjantin): villarreal, real-betis, boca-juniors
+- Javier López Vallejo (ispanya): villarreal, osasuna
+- Javier Farinós (ispanya): villarreal, valencia, mallorca, levante, inter
+- Joan Oriol (ispanya): villarreal, osasuna, mallorca
+- Mubarak Wakaso (gana): villarreal, espanyol, alaves, granada, celtic, panathinaikos, jiangsu-suning
+- Bruno Marioni (arjantin): villarreal, sporting, boca-juniors
+- José Ángel Valdés (ispanya): villarreal, real-sociedad, osasuna, roma, porto
+- Mateo Musacchio (arjantin): villarreal, ac-milan, lazio, river-plate
+- Diego Mariño Villar (ispanya): villarreal, granada, levante
+- Juanma (ispanya): villarreal, real-betis, alaves, levante
+- Javier Calleja (ispanya): villarreal, osasuna, malaga
+- Hernán Pérez (paraguay): villarreal, espanyol, olympiacos
+- José Manuel Velázquez (italya): villarreal, panathinaikos
+- Joan Tomás Campasol (ispanya): villarreal, celta-vigo, espanyol
+- Walter Gaitán (arjantin): villarreal, boca-juniors
+- Cyrille Makanaky (kamerun): villarreal, lens
+- Francisco José Olivas (ispanya): villarreal, girona, malaga
+- Javier Aquino (meksika): villarreal, rayo-vallecano
+- Robert Mario Flores (uruguay): villarreal, river-plate
+- Alejandro Hernán Martinuccio (italya): villarreal, cruzeiro, fluminense
+- Rúben Semedo (portekiz): villarreal, porto, sporting, rio-ave, olympiacos, al-duhail
+- Aarón Escandell (ispanya): villarreal, valencia, malaga, granada
+- Cristian Espinoza (arjantin): villarreal, alaves, boca-juniors
+- Samu Castillejo (ispanya): villarreal, valencia, ac-milan, sassuolo
+- Jaume Doménech (ispanya): villarreal, valencia
+- Borja Iglesias (ispanya): villarreal, valencia, real-betis, celta-vigo, espanyol, leverkusen
+- Akram Afif (katar): villarreal, al-sadd
+- Miguel Juan Llambrich (ispanya): villarreal, espanyol
+- Mario González Gutiérrez (ispanya): villarreal, lafc
+- Manu Morlanes (ispanya): villarreal, mallorca
+- Pape Gueye (senegal): villarreal
+- Boulaye Dia (senegal): villarreal, lazio, rennes
+- Iván Martín Núñez (ispanya): villarreal, girona, alaves
+- Tajon Buchanan (kanada): villarreal, inter, club-brugge
+- Andrei Rațiu (romanya): villarreal, rayo-vallecano
+- Arnau Francisco Tenas Bazan (ispanya): villarreal, psg
+- Georges Mikautadze (gürcistan): villarreal, lyon, metz, ajax
+- Ramón Terrats (ispanya): villarreal, getafe, girona, espanyol
+- Nicolás Serrano (ispanya): villarreal, athletic-bilbao, osasuna
+- Carlos Romero (ispanya): villarreal, espanyol
+- Nathan Saliba (kanada): villarreal, anderlecht
+- Juan Bernat (ispanya): villarreal, valencia, getafe, bayern, psg, benfica
+- Álvaro González Soberón (ispanya): villarreal, espanyol, marseille, al-nassr, al-qadsiah
+- David Navarro (ispanya): valencia, mallorca, levante
+- Marco Caneira (portekiz): valencia, inter, reggina, bordeaux, benfica, sporting
+- Mazinho (brezilya): valencia, celta-vigo, fiorentina, palmeiras, vasco
+- Frank Arnesen (danimarka): valencia, ajax, psv, anderlecht
+- Miku (venezuela): valencia, getafe, rayo-vallecano, celtic
+- Alejandro Domínguez (arjantin): valencia, rayo-vallecano, olympiacos, zenit, river-plate
+- Mario Regueiro (uruguay): valencia, defensor
+- Jandro (ispanya): valencia, celta-vigo, girona, alaves, cadiz
+- Alberto Costa (fransa): valencia, fiorentina, genoa, spartak-moscow, atletico-nacional
+- Fabián Orellana (şili): valencia, celta-vigo, granada, udinese
+- Marcelinho Carioca (brezilya): valencia, flamengo, santos, corinthians, vasco, al-nassr
+- Fabián Estoyanoff (uruguay): valencia, deportivo, cadiz, al-nassr
+- Miroslav Đukić (yugoslavya): valencia, deportivo
+- Rabah Madjer (cezayir): valencia, porto
+- Jaime Gavilán (ispanya): valencia, getafe, levante
+- Goran Vlaović (hırvatistan): valencia, dinamo-zagreb, osijek, panathinaikos
+- Ludovic Butelle (fransa): valencia, lille, angers, metz, club-brugge
+- Voro (ispanya): valencia, deportivo
+- Fabián Canobbio (uruguay): valencia, celta-vigo, danubio
+- Amedeo Carboni (italya): valencia, roma, fiorentina, parma, sampdoria, empoli, bari
+- Jocelyn Angloma (fransa): valencia, inter, torino, psg, marseille, lille, rennes
+- Francesco Tavano (italya): valencia, roma, fiorentina, empoli
+- Gabriel Popescu (romanya): valencia
+- Leandro Machado (brezilya): valencia, sporting, dynamo-kyiv, flamengo, santos
+- Dorlan Pabón (kolombiya): valencia, real-betis, parma, sao-paulo, atletico-nacional
+- Juan Luis Mora (ispanya): valencia, espanyol, levante
+- Enrique Romero (ispanya): valencia, real-betis, mallorca, deportivo
+- Alain Roche (fransa): valencia, psg, marseille, bordeaux
+- Thiago Carleto (brezilya): valencia, sao-paulo, santos, fluminense
+- Carlos Bellvís (ispanya): valencia, celta-vigo
+- Iago Herrerín (ispanya): valencia, athletic-bilbao, leganes
+- Sisinio González Martínez (ispanya): valencia, osasuna
+- Lucas Orban (arjantin): valencia, levante, bordeaux, boca-juniors, river-plate, tigre
+- Stole Dimitrievski (kuzey makedonya): valencia, granada, rayo-vallecano
+- Federico Cartabia (ispanya): valencia, deportivo
+- Santi Mina (ispanya): valencia, celta-vigo, al-shabab
+- Vinícius Araújo (brezilya): valencia, standard-liege, cruzeiro
+- Zakaria Bakkali (belçika): valencia, deportivo, psv
+- José Luis Gayà (ispanya): valencia
+- Aderlan Leandro de Jesus Santos (brezilya): valencia, braga
+- Filipe Augusto (brezilya): valencia, braga, rio-ave, bahia
+- Nemanja Maksimović (sırbistan): valencia, getafe, panathinaikos
+- Roman Yaremchuk (ukrayna): valencia, lyon, benfica, club-brugge, dynamo-kyiv, olympiacos
+- Robert Ibáñez (ispanya): valencia, granada, leganes
+- Baptiste Santamaria (fransa): valencia, freiburg, rennes, nice, angers, paok
+- Danilo Barbosa (brezilya): valencia, braga, standard-liege, vasco
+- Antonio Latorre Grueso (ispanya): valencia, mallorca, psv
+- Sadiq Umar (nijerya): valencia, real-sociedad, roma, torino, bologna, rangers, partizan
+- Selim Amallah (belçika): valencia, standard-liege
+- Eray Cömert (isviçre): valencia, torino, nantes, basel
+- Ignacio Vidal Miralles (ispanya): valencia, osasuna, mallorca
+- Unai Núñez (ispanya): valencia, athletic-bilbao, celta-vigo, espanyol, hellas-verona
+- Lucas Beltrán (arjantin): valencia, fiorentina, river-plate
+- Yunus Musah (ingiltere): valencia, ac-milan
+- Koba Leïn Koindredi (fransa): valencia, sporting
+- Julen Agirrezabala (ispanya): valencia, athletic-bilbao
+- Ángel Montoro (ispanya): valencia, granada
+- Javi Fuego (ispanya): valencia, espanyol, levante, rayo-vallecano
+- Enzo Nicolás Pérez (arjantin): valencia, benfica, river-plate
+- Fernando Cáceres (arjantin): valencia, celta-vigo, boca-juniors, river-plate
+- Miguel Pallardó (ispanya): valencia, getafe, levante
+- Fernando Giner (ispanya): valencia, levante
+- David Cerrajería (ispanya): valencia, levante
+- Pedro López Muñoz (ispanya): valencia, levante
+- Eufemio Cabral (paraguay): valencia, rio-ave
+- Miguel Alfonso Herrero (ispanya): valencia, getafe, deportivo, levante
+- Wilmar Cabrera (uruguay): valencia, nice
+- Jonathan Viera (ispanya): valencia, rayo-vallecano, standard-liege
+- José Ignacio Sáenz (ispanya): valencia, celta-vigo
+- Juan Sánchez Romero (ispanya): valencia, celta-vigo, mallorca
+- Yoel Rodríguez (ispanya): valencia, celta-vigo, rayo-vallecano
+- Salva Ruiz (ispanya): valencia, granada
+- Andrés Guardado (meksika): valencia, real-betis, deportivo, leverkusen, psv
+- Leonardo Araújo (brezilya): valencia, ac-milan, psg, flamengo, sao-paulo
+- Aritz Aduriz (ispanya): valencia, athletic-bilbao, mallorca
+- Timo Hildebrand (almanya): valencia, stuttgart, frankfurt, schalke, hoffenheim, sporting
+- Pablo Aimar (arjantin): valencia, benfica, river-plate
+- Marco Di Vaio (italya): valencia, juventus, lazio, bologna, genoa, parma, hellas-verona, bari, monaco
+- Ricardo Costa (portekiz): valencia, granada, wolfsburg, lille, porto, boavista, paok
+- Nelson Valdez (paraguay): valencia, dortmund, frankfurt, werder-bremen, olympiacos, al-jazira
+- Zlatko Zahovič (slovenya): valencia, porto, benfica, vitoria-guimaraes, olympiacos, partizan
+- Álvaro Cervera (ispanya): valencia, mallorca
+- elpisha (ispanya): valencia, real-betis, malaga, fiorentina
+- Miguel Monteiro (portekiz): valencia, benfica
+- Claudio López (arjantin): valencia, lazio
+- Xisco (ispanya): valencia, real-betis, levante
+- Aarón Ñíguez (ispanya): valencia, celta-vigo, malaga, braga, rangers
+- Cristiano Lucarelli (italya): valencia, napoli, atalanta, torino, parma, shakhtar
+- Valeri Karpin (rusya): valencia, real-sociedad, celta-vigo, cska-moscow, spartak-moscow
+- Diego Alves (brezilya): valencia, celta-vigo, flamengo, atletico-mineiro
+- Emiliano Moretti (italya): valencia, juventus, fiorentina, torino, bologna, genoa, parma
+- Kily González (arjantin): valencia, inter, boca-juniors
+- Ricardo Oliveira (brezilya): valencia, real-betis, ac-milan, sao-paulo, santos, atletico-mineiro, al-jazira
+- Stefano Fiore (italya): valencia, lazio, fiorentina, torino, parma, udinese
+- Pablo Piatti (arjantin): valencia, espanyol
+- Jonas (brezilya): valencia, benfica, santos, gremio
+- Manuel Cervantes (ispanya): real-betis, real-sociedad
+- Héctor Rodas (ispanya): real-betis, levante
+- Daniel Giménez Hernández (ispanya): real-betis, celta-vigo, deportivo, rayo-vallecano
+- Garikoitz Brašanac (sırbistan): real-betis, alaves, partizan
+- Germán Pezzella (arjantin): real-betis, fiorentina, river-plate
+- Oli (ispanya): real-betis, cadiz
+- Zouhair Feddal (fas): real-betis, alaves, levante, parma, palermo, sporting
+- Cristiano Piccini (italya): real-betis, fiorentina
+- Sergio León (ispanya): real-betis, osasuna, levante
+- Guillermo Sara (arjantin): real-betis, boca-juniors
+- Antonio Sanabria (paraguay): real-betis, roma, torino, genoa, sassuolo
+- Riza Durmisi (danimarka): real-betis, lazio, nice
+- Youssouf Sabaly (senegal): real-betis, psg, bordeaux, nantes, al-duhail
+- Nabil Fekir (fransa): real-betis, lyon, al-jazira
+- Heiko Westermann (almanya): real-betis, schalke, hamburg, ajax, austria-wien
+- Foued Kadir (cezayir): real-betis, marseille, rennes, amiens, valenciennes
+- Papakouli Diop (senegal): real-betis, espanyol, levante, rennes
+- Rubén Pardo (ispanya): real-betis, real-sociedad, leganes, bordeaux
+- Ezequiel Calvente (ispanya): real-betis, freiburg
+- Markus Steinhöfer (almanya): real-betis, bayern, frankfurt, 1860-munich, salzburg, basel, sparta-prague
+- David Odonkor (almanya): real-betis, dortmund
+- Alejandro Lembo (uruguay): real-betis, parma, belgrano, danubio
+- Felipe Gutiérrez (şili): real-betis, twente
+- Nenad Bjelica (hırvatistan): real-betis, osijek
+- Stephan Andersen (danimarka): real-betis, copenhagen
+- William Carvalho (portekiz): real-betis, sporting
+- Juan Manuel Vargas (peru): real-betis, fiorentina, genoa
+- Denílson de Oliveira (brezilya): real-betis, bordeaux, flamengo, palmeiras, sao-paulo, al-nassr
+- Achille Emaná (kamerun): real-betis, toulouse, al-hilal
+- Ryad Boudebouz (cezayir): real-betis, celta-vigo, saint-etienne, bastia, sochaux, al-ahli
+- Luis Fernandez (fransa): real-betis, psg
+- Dídac Vilà (ispanya): real-betis, espanyol, ac-milan, aek
+- Marko Babić (hırvatistan): real-betis, leverkusen, hertha, osijek, lask
+- Rafael Sóbis (brezilya): real-betis, cruzeiro, fluminense, al-jazira
+- Branko Ilić (slovenya): real-betis, lokomotiv-moscow, partizan
+- Victor Ikpeba (nijerya): real-betis, dortmund, monaco, charleroi, al-ittihad, al-sadd
+- Finidi George (nijerya): real-betis, mallorca, ajax
+- Michal Bílek (çekya): real-betis, sparta-prague
+- Albert Nađ (sırbistan): real-betis, deportivo, partizan
+- Vali Gasimov (azerbaycan): real-betis, spartak-moscow, dynamo-moscow
+- Luciano Fabián Monzón (arjantin): real-betis, udinese, lyon, nice, boca-juniors, fluminense
+- Andrija Delibašić (karadağ): real-betis, real-sociedad, mallorca, rayo-vallecano, benfica, braga, aek, partizan
+- Javi López (ispanya): real-betis, espanyol
+- Juan Pablo Caffa (arjantin): real-betis, boca-juniors, defensor
+- Sebastián Ariel Romero (arjantin): real-betis, toulouse, panathinaikos
+- Ignacio Pérez Santamaría (ispanya): real-betis, real-sociedad, getafe, malaga, levante
+- João Tomás (portekiz): real-betis, benfica, braga, vitoria-guimaraes, rio-ave, boavista
+- Guillermo Molins (isveç): real-betis, anderlecht, panathinaikos, rosenborg
+- Paolo Castellini (italya): real-betis, roma, torino, parma, sampdoria
+- Marcos Assunção (brezilya): real-betis, roma, flamengo, palmeiras, santos
+- Juanlu (ispanya): real-betis, osasuna, levante
+- José Fábio Alves Azevedo (brezilya): real-betis, flamengo, sao-paulo, santos, bahia
+- Benjamín Zarandona (ispanya): real-betis, cadiz
+- Andrey Kobelev (rusya): real-betis, zenit, dynamo-moscow
+- Pepe Mel (ispanya): real-betis, getafe, osasuna, granada, angers
+- Jonas Martin (fransa): real-betis, amiens
+- Salvador Agra (portekiz): real-betis, braga
+- Francisco Portillo Soler (ispanya): real-betis, malaga
+- Momo (ispanya): real-betis, deportivo
+- Vlada Stošić (yugoslavya): real-betis, mallorca
+- Iñaki Goitia (ispanya): real-betis, malaga, alaves
+- Álvaro Cejudo (ispanya): real-betis, osasuna
+- Roberto Ríos (ispanya): real-betis, athletic-bilbao
+- Ito (ispanya): real-betis, celta-vigo, espanyol
+- Trifon Ivanov (bulgaristan): real-betis, rapid-wien, austria-wien
+- Beñat Etxebarria (ispanya): real-betis, athletic-bilbao
+- Luís Eduardo Schmidt (italya): real-betis, celta-vigo, sao-paulo
+- Nery Pumpido (arjantin): real-betis, river-plate
+- Nélson Marcos (portekiz): real-betis, osasuna, palermo, benfica, boavista
+- Gabriel Calderón (arjantin): real-betis, psg
+- Paulo Afonso Santos Júnior (brezilya): real-betis, saint-etienne, braga, atletico-mineiro, vasco
+- Capi (ispanya): real-betis, granada
+- Jorge Wagner (brezilya): real-betis, lokomotiv-moscow, sao-paulo, corinthians, bahia, cruzeiro
+- Rubén Castro (ispanya): real-betis, malaga, deportivo, rayo-vallecano
+- Daniel Martín (ispanya): real-betis, cadiz
+- Carlos García Badías (ispanya): real-betis, espanyol
+- Petros Matheus dos Santos Araujo (brezilya): real-betis, sao-paulo, corinthians, al-nassr
+- Pau López (ispanya): real-betis, espanyol, roma
+- Ezequiel Ávila (arjantin): real-betis, osasuna
+- Javier Ontiveros (ispanya): real-betis, malaga, cadiz
+- Luiz Felipe Ramos Marchi (italya): real-betis, rayo-vallecano, lazio, marseille, al-ittihad
+- Toni Doblas (ispanya): real-betis, napoli
+- Salva Sevilla (ispanya): real-betis, mallorca, espanyol, alaves, deportivo
+- Takashi Inui (japonya): real-betis, alaves, frankfurt, bochum, vissel-kobe
+- Leandro Damião (brezilya): real-betis, flamengo, santos, cruzeiro
+- Iker Losada (ispanya): real-betis, celta-vigo
+- Natan Bernardo de Souza (brezilya): real-betis, napoli, flamengo
+- Luiz Henrique (brezilya): real-betis, zenit, fluminense
+- Assane Diao (ispanya): real-betis, como
+- Ustaritz Aldekoaotalora (ispanya): real-betis, athletic-bilbao
+- Javier Chica (ispanya): real-betis, espanyol
+- Aitor Ruibal (ispanya): real-betis, leganes
+- Vincenzo Rennella (italya): real-betis, genoa
+- Johnny Ekström (isveç): real-betis, empoli, bayern, frankfurt
+- Robert de Pinho de Souza (brezilya): real-betis, psv, spartak-moscow, palmeiras, bahia, cruzeiro, al-ittihad, kawasaki-frontale
+- Faruk Hadžibegić (yugoslavya): real-betis, toulouse, sochaux
+- Mariano Pavone (arjantin): real-betis, boca-juniors, river-plate
+- Diego Tardelli (brezilya): real-betis, psv, anzhi, flamengo, sao-paulo, atletico-mineiro
+- Roman Zozulya (ukrayna): real-betis, rayo-vallecano, dynamo-kyiv
+- José Calado (portekiz): real-betis, benfica
+- Rovérsio Rodrigues de Barros (brezilya): real-betis, osasuna, gil-vicente
+- Andoni Cedrún (ispanya): athletic-bilbao, cadiz
+- Igor Martínez (ispanya): athletic-bilbao, alaves
+- Bolo (ispanya): athletic-bilbao, osasuna, rayo-vallecano
+- Bittor Alkiza (ispanya): athletic-bilbao, real-sociedad
+- Borja Viguera (ispanya): athletic-bilbao, real-sociedad, alaves
+- Ismael López (ispanya): athletic-bilbao, osasuna, omonia
+- Aritz López Garai (ispanya): athletic-bilbao, celta-vigo
+- Eneko Bóveda (ispanya): athletic-bilbao, deportivo
+- Iñigo Ruiz de Galarreta (ispanya): athletic-bilbao, mallorca, leganes
+- Aitor Fernández Abarisketa (ispanya): athletic-bilbao, osasuna, levante
+- Unai López (ispanya): athletic-bilbao, real-sociedad, leganes, rayo-vallecano
+- Ager Aketxe (ispanya): athletic-bilbao, deportivo, cadiz
+- Alejandro Berenguer Remiro (ispanya): athletic-bilbao, osasuna, torino
+- Javier Eraso (ispanya): athletic-bilbao, osasuna, leganes
+- Unai Bustinza (ispanya): athletic-bilbao, malaga, leganes
+- Jon Ander Serantes (ispanya): athletic-bilbao, leganes
+- Urtzi Iriondo (ispanya): athletic-bilbao, granada, union-sg
+- Alejandro Remiro (ispanya): athletic-bilbao, real-sociedad, levante
+- Gorka Santamaría (ispanya): athletic-bilbao, deportivo, cadiz
+- Mikel Vesga (ispanya): athletic-bilbao, leganes
+- Asier Villalibre (ispanya): athletic-bilbao, alaves
+- Sabin Merino (ispanya): athletic-bilbao, deportivo, leganes
+- Iñigo Córdoba (ispanya): athletic-bilbao, alaves
+- Cristian Ganea (ispanya): athletic-bilbao, mallorca, panathinaikos
+- Mikel Rico Moreno (ispanya): athletic-bilbao, granada
+- Mario Bermejo (ispanya): athletic-bilbao, celta-vigo
+- Santiago Urquiaga (ispanya): athletic-bilbao, espanyol
+- Jonás Ramalho (ispanya): athletic-bilbao, girona, osasuna, malaga
+- Urko Vera (ispanya): athletic-bilbao, osasuna
+- Iñigo Pérez (ispanya): athletic-bilbao, osasuna, mallorca
+- Borja Ekiza (ispanya): athletic-bilbao, omonia
+- David Villabona (ispanya): athletic-bilbao, real-sociedad
+- Andoni Imaz (ispanya): athletic-bilbao, real-sociedad
+- Mikel Arruabarrena Aranbide (ispanya): athletic-bilbao, leganes
+- Patxi Salinas (ispanya): athletic-bilbao, celta-vigo
+- Mikel Balenziaga (ispanya): athletic-bilbao, real-sociedad, deportivo
+- Bixente Lizarazu (fransa): athletic-bilbao, bayern, psg, bordeaux
+- Ander Iturraspe (ispanya): athletic-bilbao, espanyol
+- Francisco Yeste (ispanya): athletic-bilbao, olympiacos
+- Igor Gabilondo (ispanya): athletic-bilbao, real-sociedad
+- Gaizka Toquero (ispanya): athletic-bilbao, real-sociedad, alaves
+- Jon Aurtenetxe (ispanya): athletic-bilbao, celta-vigo
+- Tiko (ispanya): athletic-bilbao, osasuna
+- Ander Murillo (ispanya): athletic-bilbao, celta-vigo
+- Iñaki Lafuente (ispanya): athletic-bilbao, espanyol
+- Luis Prieto Zalbidegoitia (ispanya): athletic-bilbao, alaves
+- Gorka Elustondo (ispanya): athletic-bilbao, real-sociedad, rayo-vallecano, atletico-nacional
+- Xabier Castillo (ispanya): athletic-bilbao, real-sociedad, alaves
+- Xabier Etxeita (ispanya): athletic-bilbao, getafe
+- Lorenzo Juarros García (ispanya): athletic-bilbao, real-sociedad
+- Armando Ribeiro de Aguiar (ispanya): athletic-bilbao, alaves, cadiz
+- Unai Expósito (ispanya): athletic-bilbao, osasuna
+- Josu Sarriegi (ispanya): athletic-bilbao, alaves, panathinaikos
+- José Ángel Ziganda (ispanya): athletic-bilbao, osasuna
+- Iñigo Díaz de Cerio (ispanya): athletic-bilbao, real-sociedad
+- Jesús María Lacruz (ispanya): athletic-bilbao, osasuna, espanyol
+- Gaizka Garitano Aguirre (ispanya): athletic-bilbao, real-sociedad, alaves
+- Raúl Fernández-Cavada Mateos (ispanya): athletic-bilbao, alaves, granada, levante, leganes
+- Sergio Corino (ispanya): athletic-bilbao, real-sociedad, espanyol, rayo-vallecano
+- Unai Gómez (ispanya): athletic-bilbao, udinese
+- Ibai Gómez (ispanya): athletic-bilbao, alaves, deportivo
+- Javi Martínez (ispanya): athletic-bilbao, osasuna, bayern
+- Iban Zubiaurre (ispanya): athletic-bilbao, real-sociedad
+- Gorka Iraizoz (ispanya): athletic-bilbao, girona, espanyol
+- Óscar de Marcos (ispanya): athletic-bilbao, alaves
+- Joseba Etxeberria (ispanya): athletic-bilbao, real-sociedad
+- Iker Muníain (ispanya): athletic-bilbao
+- Andoni Iraola (ispanya): athletic-bilbao
+- Pablo Orbaiz (ispanya): athletic-bilbao, osasuna, olympiacos
+- Markel Susaeta (ispanya): athletic-bilbao
+- Ion Vélez (ispanya): athletic-bilbao, girona, alaves
+- Javier Casas (ispanya): athletic-bilbao, alaves
+- Iñaki Muñoz (ispanya): athletic-bilbao, osasuna
+- Joseba Garmendia (ispanya): athletic-bilbao, girona
+- Imanol Agirretxe (ispanya): athletic-bilbao, real-sociedad
+- José Ramón Gallego (ispanya): athletic-bilbao, alaves
+- Anaitz Arbilla (ispanya): athletic-bilbao, espanyol, rayo-vallecano
+- Asier Garitano (ispanya): athletic-bilbao, cadiz
+- Erik Morán (ispanya): athletic-bilbao, malaga, leganes, aek
+- Iker Undabarrena (ispanya): athletic-bilbao, leganes
+- Oier Zarraga (ispanya): athletic-bilbao, udinese
+- Álvaro Djaló (ispanya): athletic-bilbao, braga
+- Andoni Gorosabel (ispanya): athletic-bilbao, real-sociedad, espanyol, alaves
+- Peru Nolaskoain (ispanya): athletic-bilbao, deportivo
+- Daniel Vivian (ispanya): athletic-bilbao, alaves
+- Jesús Areso (ispanya): athletic-bilbao, osasuna
+- Oihan Sancet (ispanya): athletic-bilbao, osasuna
+- Unai Vencedor (ispanya): athletic-bilbao, levante
+- Unai Albizua (ispanya): athletic-bilbao, leganes
+- Guillermo Fernández Hierro (ispanya): athletic-bilbao, leganes
+- Ander Capa (ispanya): athletic-bilbao, levante
+- Daniel García Carrillo (ispanya): athletic-bilbao, real-sociedad, olympiacos
+- Unai Medina (ispanya): athletic-bilbao, alaves
+- Aritz Elustondo (ispanya): real-sociedad, paok
+- Jon Bautista (ispanya): real-sociedad, leganes
+- Martin Merquelanz (ispanya): real-sociedad, rayo-vallecano
+- Luca Sangalli (ispanya): real-sociedad, malaga
+- Brais Méndez (ispanya): real-sociedad, celta-vigo
+- Ander Guevara (ispanya): real-sociedad, alaves
+- Sebastián Abreu (uruguay): real-sociedad, deportivo, river-plate, gremio, defensor
+- Unai Emery (ispanya): real-sociedad, leganes
+- Raúl Tamudo (ispanya): real-sociedad, espanyol, alaves, rayo-vallecano
+- Darko Kovačević (sırbistan): real-sociedad, juventus, lazio, olympiacos
+- Héctor Moreno (meksika): real-sociedad, espanyol, roma, psv, az
+- McDonald Mariga (kenya): real-sociedad, inter, parma
+- Lee Chun-soo (güney kore): real-sociedad, feyenoord, al-nassr
+- Dalibor Stevanović (slovenya): real-sociedad, alaves, vitesse
+- Edgaras Jankauskas (litvanya): real-sociedad, nice, porto, benfica, club-brugge, cska-moscow
+- Ricardo Sá Pinto (portekiz): real-sociedad, sporting, standard-liege
+- Gonzalo Castro Irizábal (ispanya): real-sociedad, mallorca, malaga
+- Carlos Bueno (uruguay): real-sociedad, psg, sporting, boca-juniors, belgrano
+- Dmitri Khokhlov (rusya): real-sociedad, psv, cska-moscow, lokomotiv-moscow, dynamo-moscow
+- Asier Riesgo (ispanya): real-sociedad, girona, osasuna, leganes
+- Vadim Demidov (norveç): real-sociedad, celta-vigo, frankfurt, anzhi, rosenborg
+- Víctor Bonilla (kolombiya): real-sociedad, toulouse, nantes
+- Igor Cvitanović (hırvatistan): real-sociedad, dinamo-zagreb, osijek
+- Mikel Labaka (ispanya): real-sociedad, rayo-vallecano
+- Alberto de la Bella (ispanya): real-sociedad, olympiacos
+- Dietmar Kühbauer (avusturya): real-sociedad, wolfsburg, rapid-wien
+- Jeffrey Sarpong (hollanda): real-sociedad, ajax, nec
+- Boukary Dramé (senegal): real-sociedad, atalanta, psg, sochaux
+- Ion Ansotegi (ispanya): real-sociedad, mallorca
+- Germán Herrera (arjantin): real-sociedad, corinthians, gremio, vasco
+- Daniel Estrada Agirrezabalaga (ispanya): real-sociedad, alaves
+- Markel Bergara (ispanya): real-sociedad, getafe
+- Giovanni Sio (fransa): real-sociedad, wolfsburg, augsburg, rennes, bastia, sochaux, basel
+- Giorgi Demetradze (gürcistan): real-sociedad, feyenoord, dynamo-kyiv, lokomotiv-moscow
+- Oceano da Cruz (portekiz): real-sociedad, toulouse, sporting
+- Víctor Casadesús (ispanya): real-sociedad, mallorca, levante
+- José Javier Barkero (ispanya): real-sociedad, levante, toulouse
+- Liassine Cadamuro (cezayir): real-sociedad, osasuna, mallorca
+- Luiz Alberto da Silva Oliveira (brezilya): real-sociedad, saint-etienne, boca-juniors, flamengo, santos, atletico-mineiro, atletico-paranaense, fluminense
+- Roberto Olabe Aranzábal (ispanya): real-sociedad, alaves
+- Jonathas de Jesus (brezilya): real-sociedad, torino, hannover, az, cruzeiro
+- Néstor Susaeta (ispanya): real-sociedad, rayo-vallecano
+- José Luis Ribera (ispanya): real-sociedad, deportivo
+- Javier Ros (ispanya): real-sociedad, mallorca
+- Juan Jesús Gutiérrez Robles (ispanya): real-sociedad, malaga, alaves
+- Manuel Alejandro García Sánchez (ispanya): real-sociedad, alaves
+- Pablo Hervías (ispanya): real-sociedad, osasuna, malaga
+- Joseba Zaldua (ispanya): real-sociedad, cadiz, leganes
+- Hamary Traoré (mali): real-sociedad, rennes
+- Marco Sangalli (ispanya): real-sociedad, alaves
+- Imanol Idiakez (ispanya): real-sociedad, girona
+- Alfreð Finnbogason (izlanda): real-sociedad, augsburg, heerenveen, olympiacos
+- Jérémie Bréchet (fransa): real-sociedad, inter, lyon, bordeaux, troyes, sochaux, psv
+- Diego Ifrán (uruguay): real-sociedad, deportivo, danubio
+- Gabriel Schürrer (arjantin): real-sociedad, malaga, deportivo, olympiacos
+- Jesús Owono (ekvator ginesi): real-sociedad, alaves
+- Roberto López (ispanya): real-sociedad, leganes
+- Alex Sola (ispanya): real-sociedad, getafe, alaves, granada
+- Javi López (ispanya): real-sociedad, alaves, feyenoord
+- Jon Pacheco (ispanya): real-sociedad, alaves
+- Arsen Zakharyan (rusya): real-sociedad, dynamo-moscow
+- Jon Karrikaburu (ispanya): real-sociedad, alaves, leganes
+- Jon Ander Olasagasti (ispanya): real-sociedad, levante
+- Orri Óskarsson (izlanda): real-sociedad, copenhagen
+- Wesley Gassova (brezilya): real-sociedad, corinthians, cruzeiro, al-nassr
+- Stjepan Andrijašević (hırvatistan): celta-vigo, rayo-vallecano, monaco
+- Claudio Beauvue (guadeloupe): celta-vigo, deportivo, leganes, lyon, bastia, troyes, guingamp
+- Franco Cervi (arjantin): celta-vigo, benfica
+- Pape Cheikh Diop (ispanya): celta-vigo, lyon
+- Federico Varela (arjantin): celta-vigo, porto
+- Fernando Baiano (brezilya): celta-vigo, malaga, wolfsburg, flamengo, corinthians, al-ittihad, al-jazira
+- Florian Maurice (fransa): celta-vigo, psg, marseille, lyon, bastia
+- Capucho (portekiz): celta-vigo, porto, sporting, vitoria-guimaraes, gil-vicente, rangers
+- Rick Hoogendorp (hollanda): celta-vigo, wolfsburg
+- Fiodor Smolov (rusya): celta-vigo, feyenoord, lokomotiv-moscow, dynamo-moscow, anzhi
+- Mauricio Pinilla (şili): celta-vigo, inter, atalanta, genoa, cagliari, palermo, sporting, vasco
+- Matías Vecino (uruguay): celta-vigo, inter, lazio, fiorentina, cagliari, empoli
+- Jorge Cadete (portekiz): celta-vigo, benfica, sporting, celtic
+- Gonçalo Paciência (portekiz): celta-vigo, frankfurt, schalke, bochum, porto, rio-ave, olympiacos
+- Eduardo Berizzo (arjantin): celta-vigo, cadiz, marseille, river-plate
+- Danijel Pranjić (hırvatistan): celta-vigo, bayern, heerenveen, sporting, dinamo-zagreb, osijek, panathinaikos
+- Zisis Vryzas (yunanistan): celta-vigo, fiorentina, torino, paok
+- Habib Bamogo (fransa): celta-vigo, marseille, nice, nantes
+- Marko Pantelić (sırbistan): celta-vigo, hertha, psg, ajax, olympiacos
+- Zvonimir Boban (hırvatistan): celta-vigo, ac-milan, bari, dinamo-zagreb
+- Pablo Contreras (şili): celta-vigo, osasuna, monaco, sporting, braga, olympiacos, paok
+- Aleksandr Mostovoi (rusya): celta-vigo, alaves, strasbourg, benfica, spartak-moscow
+- Diego Placente (arjantin): celta-vigo, leverkusen, bordeaux, river-plate
+- Daniel Fernandes (portekiz): celta-vigo, bochum, twente, porto, panathinaikos, paok, zenit
+- Dan Eggen (norveç): celta-vigo, alaves, le-mans, rangers
+- Vladimir Manchev (bulgaristan): celta-vigo, levante, lille
+- Facundo Roncaglia (arjantin): celta-vigo, espanyol, fiorentina, genoa, boca-juniors
+- Mathías Olivera (uruguay): getafe, napoli
+- Álvaro Pereira (uruguay): getafe, inter, porto, sao-paulo
+- Vitorino Antunes (portekiz): getafe, malaga, roma, sporting, dynamo-kyiv
+- Fabio Celestini (isviçre): getafe, levante, marseille, troyes
+- Aníbal Matellán (arjantin): getafe, schalke, boca-juniors
+- David Abraham (arjantin): getafe, frankfurt, hoffenheim, basel
+- Lisandro Ezequiel López (arjantin): getafe, inter, boca-juniors
+- Michelangelo Albertazzi (italya): getafe, ac-milan, bologna, hellas-verona
+- Júlio César Jacobi (brezilya): getafe, granada, benfica, fluminense
+- Stefan Šćepović (sırbistan): getafe, malaga, sampdoria, club-brugge, celtic, partizan
+- Stefan Mitrović (sırbistan): getafe, freiburg, strasbourg, benfica, partizan
+- Naldo (brezilya): getafe, espanyol, granada, bologna, udinese, sporting, cruzeiro, gremio
+- Samuele Longo (italya): girona, espanyol, deportivo, rayo-vallecano, inter, genoa, cagliari, venezia, hellas-verona
+- Miguel Ángel Sánchez Muñoz (ispanya): girona, malaga, rayo-vallecano, ajax
+- Artem Dovbyk (ukrayna): girona, roma, bologna, midtjylland
+- Viktor Tsyhankov (ukrayna): girona, ajax, dynamo-kyiv
+- Azzedine Ounahi (fas): girona, marseille, angers, panathinaikos
+- David López Silva (ispanya): girona, espanyol, leganes, napoli
+- Adrià Carmona (ispanya): girona, espanyol, ac-milan
+- Lucas Torró (ispanya): osasuna, frankfurt
+- Romain Del Castillo (fransa): osasuna, lyon, rennes
+- Jaroslav Plašil (çekya): osasuna, monaco, bordeaux
+- Anthony Annan (gana): osasuna, schalke, 1860-munich, vitesse, rosenborg
+- Nuno Espírito Santo (portekiz): osasuna, deportivo, porto, vitoria-guimaraes, dynamo-moscow
+- Christian Manfredini (fildişi sahili): osasuna, juventus, lazio, fiorentina, genoa
+- Andrés Fernández Moreno (ispanya): osasuna, granada, porto
+- Daniel Montenegro (arjantin): osasuna, marseille, river-plate
+- Luís Martins (portekiz): osasuna, granada, benfica, gil-vicente
+- Timon Wellenreuther (almanya): mallorca, schalke, karlsruher
+- Tino Kadewere (zimbabve): mallorca, lyon, le-havre
+- Nemanja Radonjić (sırbistan): mallorca, roma, torino, hertha, marseille, benfica
+- Dominik Greif (slovakya): mallorca, lyon
+- Mateu Morey (ispanya): mallorca, dortmund
+- Lampros Choutos (yunanistan): mallorca, inter, roma, atalanta, reggina, olympiacos, paok
+- Alessandro Potenza (italya): mallorca, inter, fiorentina, genoa, parma
+- Arnold Bruggink (hollanda): mallorca, hannover, psv, twente, heerenveen
+- Fernando Tissone (arjantin): mallorca, malaga, atalanta, sampdoria, udinese
+- Hassan Nader (fas): mallorca, benfica
+- Nikola Gulan (sırbistan): mallorca, fiorentina, sampdoria, empoli, 1860-munich, partizan
+- Paíto (mozambik): mallorca, sporting, braga, vitoria-guimaraes
+- Leonardo Pisculichi (arjantin): mallorca, psg
+- Rodrigo Battaglia (arjantin): mallorca, alaves, sporting, braga, atletico-mineiro
+- Sergi Darder (ispanya): mallorca, malaga, espanyol, lyon
+- Miguel Garcia (portekiz): mallorca, reggina, sporting, braga
+- Dušan Petković (sırbistan): mallorca, wolfsburg, spartak-moscow
+- Mauricio Pineda (arjantin): mallorca, napoli, cagliari, udinese, boca-juniors
+- Michael Obiku (nijerya): mallorca, feyenoord, az
+- Diogo Salomão (portekiz): mallorca, deportivo, sporting
+- Eduardo Nicolás Tuzzio (italya): mallorca, marseille, river-plate, tigre
+- Petar Mihtarski (bulgaristan): mallorca, wolfsburg, porto, famalicao
+- Clément Grenier (fransa): mallorca, roma, lyon, rennes, guingamp
+- Yoshito Okubo (japonya): mallorca, wolfsburg, vissel-kobe, kawasaki-frontale
+- Patrick Müller (isviçre): mallorca, lyon, monaco, basel
+- Luka Romero (arjantin): mallorca, ac-milan, lazio
+- Cristiano Doni (italya): mallorca, atalanta, bologna, sampdoria
+- Mark Iuliano (italya): mallorca, juventus, bologna, sampdoria
+- Hachim Mastour (italya): malaga, ac-milan, reggina
+- Pablo Calandria (arjantin): malaga, leganes, marseille, lens
+- Eliseu (portekiz): malaga, lazio, benfica
+- Zdravko Kuzmanović (sırbistan): malaga, inter, fiorentina, udinese, stuttgart, basel
+- Joris Mathijsen (hollanda): malaga, hamburg, feyenoord, az
+- Márcio Amoroso (brezilya): malaga, ac-milan, parma, udinese, dortmund, flamengo, sao-paulo, corinthians, gremio
+- Arthur Boka (fildişi sahili): malaga, stuttgart, strasbourg
+- Gustavo Munúa (uruguay): malaga, deportivo, levante, fiorentina
+- Patrick Mtiliga (danimarka): malaga, feyenoord, nordsjaelland
+- Jorge Ribeiro (portekiz): malaga, granada, benfica, vitoria-guimaraes, gil-vicente, boavista, dynamo-moscow
+- Julio Dely Valdés (panama): malaga, cagliari, psg
+- Jérémy Toulalan (fransa): malaga, lyon, monaco, bordeaux, nantes
+- Selim Benachour (tunus): malaga, psg, troyes, vitoria-guimaraes
+- Oleksandr Yakovenko (ukrayna): malaga, fiorentina, anderlecht, genk, dynamo-kyiv
+- Maxime Lestienne (belçika): malaga, genoa, psv, club-brugge
+- Hélder Rosário (portekiz): malaga, sporting, boavista
+- Koke (ispanya): malaga, rayo-vallecano, marseille, sporting
+- Alain Boghossian (fransa): espanyol, napoli, parma, sampdoria, marseille
+- Moreno Torricelli (italya): espanyol, juventus, fiorentina
+- Jesús Dátolo (arjantin): espanyol, napoli, olympiacos, boca-juniors, atletico-mineiro
+- Michaël Ciani (fransa): espanyol, lazio, bordeaux, lorient, sporting, charleroi, la-galaxy
+- Francesco Bardi (italya): espanyol, inter
+- Ewerthon (brezilya): espanyol, dortmund, stuttgart, palmeiras, corinthians
+- Nicolas Ouédec (fransa): espanyol, psg, nantes
+- Antonio Pacheco D'Agosti (uruguay): espanyol, alaves, inter
+- Shunsuke Nakamura (japonya): espanyol, reggina, celtic
+- Eduardo Costa (brezilya): espanyol, marseille, monaco, bordeaux, sao-paulo, gremio, vasco
+- Paulo Sousa (portekiz): espanyol, inter, juventus, parma, dortmund, benfica, sporting, panathinaikos
+- Hugo Ibarra (arjantin): espanyol, monaco, porto, boca-juniors
+- Pascal Olmeta (fransa): espanyol, marseille, lyon, bastia
+- José Cobos (fransa): espanyol, psg, nice, toulouse, strasbourg
+- Wolfram Wuttke (almanya): espanyol, schalke, gladbach, hamburg
+- César Peixoto (portekiz): espanyol, porto, benfica, braga, vitoria-guimaraes, gil-vicente
+- Kevin Bobson (hollanda): espanyol, ajax, nec, salzburg
+- Luis Pedro Cavanda (belçika): espanyol, lazio, torino, bari
+- Irvin Cardona (fransa): espanyol, augsburg, monaco, saint-etienne
+- Marash Kumbulla (arnavutluk): espanyol, roma, sassuolo, hellas-verona
+- Walid Cheddira (fas): espanyol, napoli, parma, sassuolo, bari
+- Ronael Pierre-Gabriel (fransa): espanyol, mainz, monaco, strasbourg, nantes, saint-etienne, dinamo-zagreb
+- Landry Dimata (belçika): espanyol, wolfsburg, anderlecht
+- Pol Lirola (ispanya): espanyol, juventus, sassuolo
+- Marc Roca Junqué (ispanya): espanyol, bayern
+- Gabriel Moscardo (brezilya): espanyol, psg, braga, corinthians
+- Ermedin Demirović (bosna hersek): alaves, stuttgart, freiburg, hamburg, augsburg, sochaux
+- Tomás Tavares (portekiz): alaves, benfica, spartak-moscow, basel
+- Nicolás Valentini (arjantin): alaves, fiorentina, hellas-verona, boca-juniors
+- Stéphane Porato (fransa): alaves, marseille, monaco
+- Luis Helguera (ispanya): alaves, fiorentina, udinese, vicenza
+- Christopher Kanu (nijerya): alaves, inter, ajax, sparta-rotterdam
+- Pablo Sánchez (arjantin): alaves, feyenoord
+- Ivan Tomić (yugoslavya): alaves, rayo-vallecano, roma, partizan
+- Ljubomir Fejsa (sırbistan): alaves, benfica, olympiacos, partizan, al-ahli
+- Pablo Insua (ispanya): deportivo, leganes, schalke
+- Luis Fariña (arjantin): deportivo, rayo-vallecano, benfica
+- André André (portekiz): deportivo, porto, vitoria-guimaraes, al-ittihad
+- Borja López (ispanya): deportivo, rayo-vallecano, monaco
+- Jonathan Rodríguez (uruguay): deportivo, benfica
+- Bruno Gama (portekiz): deportivo, porto, braga, rio-ave
+- Jonathan Urretaviscaya (uruguay): deportivo, benfica, vitoria-guimaraes
+- Salaheddine Bassir (fas): deportivo, lille, al-hilal
+- Luís Carlos Correia Pinto (portekiz): deportivo, benfica, rio-ave
+- Raudnei Anversa Freire (brezilya): deportivo, porto, gil-vicente, bahia
+- Roy Makaay (hollanda): deportivo, bayern, feyenoord, vitesse
+- Pauleta (portekiz): deportivo, psg, bordeaux
+- Przemysław Tytoń (polonya): deportivo, stuttgart, ajax, psv, twente
+- Jorge Andrade (portekiz): deportivo, juventus, porto
+- Lassad Nouioui (tunus): deportivo, celtic
+- Evaldo Fabiano (brezilya): deportivo, porto, sporting, braga, gil-vicente, atletico-paranaense
+- Domingos Duarte (portekiz): deportivo, sporting
+- Michele Somma (italya): deportivo, juventus, roma, empoli
+- Ismael Díaz (panama): deportivo, porto
+- Luís Maximiano (portekiz): granada, sporting, braga
+- Eddy Silvestre Pascual Israfilov (azerbaycan): granada, cadiz, ac-milan
+- Jeison Murillo (kolombiya): granada, cadiz, inter, udinese
+- Rene Krhin (slovenya): granada, inter, bologna, nantes
+- Hassan Yebda (cezayir): granada, napoli, udinese, le-mans, benfica
+- Carlos Jorge Neto Martins (portekiz): granada, benfica, sporting
+- Adrián Ramos (kolombiya): granada, dortmund, hertha
+- Antonio Floro Flores (italya): granada, napoli, genoa, sampdoria, udinese, sassuolo
+- Mehdi Carcela-González (belçika): granada, benfica, standard-liege, olympiacos, anzhi
+- Franco Jara (arjantin): granada, benfica, olympiacos, belgrano
+- Yacine Brahimi (cezayir): granada, rennes, clermont, porto
+- Cristiano Biraghi (italya): granada, inter, atalanta, fiorentina, torino
+- Ezequiel Ponce (arjantin): granada, roma, lille, aek, spartak-moscow
+- Panagiotis Kone (yunanistan): granada, fiorentina, bologna, udinese, aek
+- Daniel Candeias (portekiz): granada, metz, porto, benfica, rio-ave
+- Nicolás López (uruguay): granada, roma, udinese, hellas-verona
+- Dória (brezilya): granada, marseille, sao-paulo
+- Mitchell Langerak (avustralya): levante, dortmund, stuttgart
+- Sylvain N'Diaye (fransa): levante, marseille, monaco, lille, bordeaux, toulouse
+- Jeremy Toljan (almanya): levante, sassuolo, dortmund, hoffenheim, celtic
+- Sérgio Pinto (almanya): levante, schalke, hannover, fortuna-dusseldorf
+- Christopher Oualembo (demokratik kongo cumhuriyeti): levante, psg
+- Christian Lell (almanya): levante, bayern, koln, hertha
+- Giampaolo Pazzini (italya): levante, inter, ac-milan, atalanta, fiorentina, sampdoria, hellas-verona
+- Marco Storari (italya): levante, ac-milan, juventus, roma, napoli, fiorentina, sampdoria, cagliari
+- Abdelkader Ghezzal (cezayir): levante, parma, como, bari, lyon
+- Peguy Luyindula (fransa): levante, psg, marseille, lyon, strasbourg
+- Johan Mjällby (isveç): levante, celtic
+- Robert Acquafresca (polonya): levante, inter, atalanta, torino, bologna, genoa, cagliari
+- Bruno Cirillo (italya): levante, inter, reggina, metz, paok, aek
+- Christian Riganò (italya): levante, fiorentina, empoli
+- Moses Simon (nijerya): levante, nantes, ajax
+- Petar Ratkov (sırbistan): levante, lazio, salzburg
+- Álex Valle (ispanya): levante, como, celtic
+- Mário Silva (portekiz): cadiz, nantes, porto, boavista
+- Gabriel Appelt Pires (brezilya): leganes, juventus
+- Alberto Brignoli (italya): leganes, juventus, sampdoria, empoli, palermo, panathinaikos, aek
+- Amadou Diawara (gine): leganes, roma, napoli, bologna, anderlecht
+- Licá (portekiz): rayo-vallecano, porto, vitoria-guimaraes
+- Dave van den Bergh (hollanda): rayo-vallecano, ajax
+- Gláucio de Jesus Carvalho (brezilya): rayo-vallecano, feyenoord, flamengo
+- Diego Klimowicz (arjantin): rayo-vallecano, dortmund, wolfsburg, bochum
+- Benoît Cauet (fransa): inter, torino, como, psg, marseille, nantes, bastia
+- Daniele Adani (italya): inter, lazio, fiorentina, empoli
+- Enrico Alfonso (italya): inter, venezia, vicenza
+- Francesco Bolzoni (italya): inter, genoa, palermo
+- Alen Stevanović (sırbistan): inter, torino, palermo, bari, partizan
+- Luca Caldirola (italya): inter, werder-bremen, vitesse
+- Luciano Siqueira de Oliveira (brezilya): inter, bologna, palmeiras
+- Ishak Belfodil (cezayir): inter, bologna, parma, lyon, clermont
+- Alessio Scarpi (italya): inter, genoa, cagliari, reggina
+- Riccardo Meggiorini (italya): inter, torino, bologna, genoa, hellas-verona, bari
+- Juary (brezilya): inter, porto, boavista, santos
+- Tommaso Rocchi (italya): inter, juventus, lazio, empoli, venezia, como
+- Diego Milito (arjantin): inter, genoa
+- Marco Benassi (italya): inter, fiorentina, torino
+- Alfred Duncan (gana): inter, fiorentina, sampdoria, cagliari, sassuolo, venezia
+- Karl-Heinz Rummenigge (almanya): inter, bayern
+- Andreas Brehme (almanya): inter, bayern
+- Éder (italya): inter, sampdoria, empoli, sao-paulo, jiangsu-suning
+- Dejan Stanković (sırbistan): inter, lazio
+- Álvaro Recoba (uruguay): inter, torino, venezia, danubio
+- Nicolás Burdisso (arjantin): inter, roma, torino, genoa, boca-juniors
+- Walter Gargano (uruguay): inter, napoli, parma, danubio
+- Cristian Chivu (romanya): inter, roma, ajax
+- Zé Elias (brezilya): inter, bologna, genoa, leverkusen, olympiacos, omonia, santos, corinthians
+- David Suazo (honduras): inter, genoa, cagliari, benfica
+- Samir Handanovič (slovenya): inter, lazio, udinese
+- Enzo Scifo (belçika): inter, torino, monaco, bordeaux, anderlecht, charleroi
+- Riccardo Ferri (italya): inter, sampdoria
+- Fabio Grosso (italya): inter, juventus, palermo, lyon
+- Iván Córdoba (kolombiya): inter, atletico-nacional
+- Francesco Toldo (italya): inter, ac-milan, fiorentina, hellas-verona
+- Giuseppe Bergomi (italya): inter
+- Dario Šimić (hırvatistan): inter, ac-milan, monaco, dinamo-zagreb
+- Marco Delvecchio (italya): inter, roma, parma, udinese, venezia
+- Attila Filkor (macaristan): inter, ac-milan, sassuolo, bari
+- Francesco Acerbi (italya): inter, ac-milan, lazio, genoa, sassuolo, reggina
+- Jaime Valdés (şili): inter, atalanta, fiorentina, parma, bari, werder-bremen, sporting
+- Salvatore Bagni (italya): inter, napoli
+- Igor Shalimov (rusya): inter, napoli, bologna, udinese, spartak-moscow
+- Gianni De Biasi (italya): inter, palermo, vicenza
+- Roberto Tricella (italya): inter, juventus, bologna, hellas-verona
+- Francesco Moriero (italya): inter, ac-milan, roma, napoli, cagliari
+- Samuel Ipoua (kamerun): inter, torino, mainz, 1860-munich, nice, toulouse, rapid-wien
+- Giovanni Pasquale (italya): inter, juventus, torino, parma, udinese
+- Marko Livaja (hırvatistan): inter, atalanta, empoli, aek
+- Maurizio Iorio (italya): inter, roma, fiorentina, torino, genoa, hellas-verona, bari
+- Caio Ribeiro (brezilya): inter, napoli, flamengo, sao-paulo, santos, gremio, fluminense
+- Felipe dal Belo (brezilya): inter, fiorentina, parma, udinese
+- Lorenzo Crisetig (italya): inter, bologna, parma, cagliari
+- Tommaso Berni (italya): inter, lazio, fiorentina, torino, sampdoria, braga
+- Lucio Filomeno (arjantin): inter, udinese, paok
+- Giulio Donati (almanya): inter, leverkusen, mainz
+- Christoph Knasmüllner (avusturya): inter, austria-wien
+- Franco Semioli (italya): inter, fiorentina, torino, sampdoria, vicenza
+- Maurizio Ganz (italya): inter, ac-milan, atalanta, fiorentina, parma, sampdoria, venezia
+- César Aparecido Rodrigues (brezilya): inter, lazio, bologna, corinthians
+- Luigi De Agostini (italya): inter, juventus, udinese, hellas-verona, reggina
+- Simone Benedetti (italya): inter, torino, cagliari, bari
+- Herbert Prohaska (avusturya): inter, roma, austria-wien
+- Giuseppe Favalli (italya): inter, ac-milan, lazio
+- Fabio Galante (italya): inter, torino, genoa, empoli
+- Walter Zenga (italya): inter, sampdoria
+- Siniša Mihajlović (yugoslavya): inter, roma, lazio, sampdoria
+- Angelo Peruzzi (italya): inter, juventus, roma, lazio, hellas-verona
+- Salvatore Schillaci (italya): inter, juventus
+- Mancini (brezilya): inter, ac-milan, roma, venezia, atletico-mineiro, bahia
+- Julio Ricardo Cruz (arjantin): inter, lazio, bologna, feyenoord, river-plate
+- Kwadwo Asamoah (gana): inter, juventus, torino, cagliari, udinese
+- Rolando (portekiz): inter, napoli, marseille, porto, braga, anderlecht
+- Rodrigo Palacio (arjantin): inter, bologna, genoa, boca-juniors
+- Angelo Palombo (italya): inter, fiorentina, sampdoria
+- Aron Winter (hollanda): inter, lazio, ajax, sparta-rotterdam
+- Darko Pančev (kuzey makedonya): inter, fortuna-dusseldorf
+- Cristian Brocchi (italya): inter, ac-milan, lazio, fiorentina, hellas-verona
+- Cristiano Zanetti (italya): inter, juventus, roma, fiorentina, cagliari, venezia, reggina
+- Gianluca Pagliuca (italya): inter, bologna, sampdoria
+- Hernanes (brezilya): inter, juventus, lazio, sao-paulo, hebei
+- Kerlon Moura Souza (brezilya): inter, ajax, cruzeiro
+- Luigi Di Biagio (italya): inter, roma, lazio
+- Sérgio Conceição (portekiz): inter, lazio, parma, porto, standard-liege, paok
+- Fredy Guarín (kolombiya): inter, saint-etienne, porto, boca-juniors, vasco
+- Luca Castellazzi (italya): inter, torino, sampdoria, reggina
+- Domenico Morfeo (italya): inter, ac-milan, atalanta, fiorentina, parma, cagliari, hellas-verona
+- Giuseppe Signori (italya): inter, lazio, bologna, sampdoria
+- Juan Pablo Carrizo (arjantin): inter, lazio, cagliari, river-plate
+- Aco Stojkov (kuzey makedonya): inter, partizan
+- Ramón Díaz (arjantin): inter, napoli, fiorentina, monaco, river-plate
+- Houssine Kharja (fransa): inter, roma, fiorentina, genoa, psg, sochaux, sporting
+- Wim Jonk (hollanda): inter, ajax, psv
+- Paolo Orlandoni (italya): inter, lazio, bologna, reggina
+- Carl Valeri (avustralya): inter, sassuolo
+- Fulvio Collovati (italya): inter, ac-milan, roma, genoa, udinese
+- Luc Castaignos (hollanda): inter, frankfurt, feyenoord, twente, vitesse, sporting
+- Nelson Rivas (kolombiya): inter, river-plate
+- Jonathan Biabiany (fransa): inter, ac-milan, parma, sampdoria
+- Ciriaco Sforza (isviçre): inter, bayern
+- Stefano Tacconi (italya): inter, juventus, genoa
+- Mariano González (arjantin): inter, palermo, porto
+- Mattia Destro (italya): inter, ac-milan, roma, bologna, genoa, empoli
+- Fabián Carini (uruguay): inter, juventus, cagliari, standard-liege, atletico-mineiro, danubio
+- Matías Silvestre (arjantin): inter, ac-milan, sampdoria, empoli, palermo, boca-juniors
+- Gaby Mudingayi (belçika): inter, lazio, torino, bologna, union-sg
+- Marco Ballotta (italya): inter, lazio, bologna, parma, reggina
+- Juan Jesus (brezilya): inter, roma, napoli, venezia
+- Aldo Serena (italya): inter, ac-milan, juventus, torino, como, bari
+- Rubén Sosa (uruguay): inter, lazio, dortmund, danubio
+- Mohamed Kallon (sierra leone): inter, bologna, genoa, cagliari, reggina, vicenza, monaco, aek, al-hilal, al-ittihad
+- Ianis Zicu (romanya): inter, parma
+- Andrea Mandorlini (italya): inter, atalanta, torino, udinese
+- Davide Fontolan (italya): inter, bologna, genoa, parma, cagliari, udinese
+- Hugo Campagnaro (arjantin): inter, napoli, sampdoria
+- Ezequiel Schelotto (italya): inter, atalanta, parma, sassuolo, sporting
+- Jonathan Moreira (brezilya): inter, parma, santos, cruzeiro, fluminense
+- Radja Nainggolan (belçika): inter, roma, cagliari, antwerp
+- Gionatha Spinesi (italya): inter, bari
+- Salvatore Fresi (italya): inter, juventus, napoli, fiorentina, bologna
+- Federico Piovaccari (italya): inter, sampdoria
+- Esteban Staniscia (arjantin): inter, boca-juniors, river-plate
+- Sergio Battistini (italya): inter, ac-milan, fiorentina
+- Evaristo Beccalossi (italya): inter, sampdoria
+- Nathan Coe (avustralya): inter, psv, copenhagen
+- Sixto Peralta (arjantin): inter, torino, river-plate
+- Ludo Coeck (belçika): inter, anderlecht
+- Graziano Bini (italya): inter, genoa
+- Gianni Comandini (italya): inter, ac-milan, atalanta, genoa, vicenza
+- Alex Cordaz (italya): inter, parma
+- Luigi Sartor (italya): inter, juventus, roma, genoa, parma, hellas-verona, vicenza
+- Vampeta (brezilya): inter, psg, psv, flamengo, corinthians, fluminense
+- Gilmar Rinaldi (brezilya): inter, flamengo, sao-paulo
+- Ibrahima Mbaye (senegal): inter, bologna
+- Massimo Paganin (italya): inter, atalanta, fiorentina, bologna, sampdoria, vicenza
+- Pierino Fanna (italya): inter, juventus, atalanta, udinese, venezia, hellas-verona
+- Stefano Desideri (italya): inter, roma, udinese
+- Gianluca Caprari (italya): inter, roma, sampdoria
+- José Rodolfo Pires Ribeiro (brezilya): inter, roma, sampdoria, corinthians, bahia
+- Marco Ferrante (italya): inter, napoli, torino, bologna, parma, hellas-verona
+- Nwankwo Obiora (nijerya): inter, parma
+- Dimitar Makriev (bulgaristan): inter, dijon
+- Luca Siligardi (italya): inter, bologna, parma, hellas-verona, bari
+- Andrés Guglielminpietro (arjantin): inter, ac-milan, bologna, boca-juniors
+- Grigoris Georgatos (yunanistan): inter, olympiacos, aek
+- Isah Eliakwu (nijerya): inter, parma, anzhi
+- Massimo Marazzina (italya): inter, roma, torino, bologna, sampdoria, reggina
+- Sebastián Rivas (uruguay): inter, genoa, monaco, strasbourg, dijon, sporting, river-plate
+- Desmond N'Ze (italya): inter, hellas-verona
+- Sabri Lamouchi (fransa): inter, genoa, parma, marseille, lyon, monaco
+- Gaetano Monachello (italya): inter, atalanta, palermo, monaco
+- Antonio Candreva (italya): inter, juventus, lazio, parma, sampdoria, udinese
+- Mika Aaltonen (finlandiya): inter, bologna, hertha, hapoel-beer-sheva
+- Matthias Sammer (almanya): inter, dortmund, stuttgart
+- Rincón (brezilya): inter, empoli, troyes
+- Hansi Müller (almanya): inter, como, stuttgart
+- Francesco Colonnese (italya): inter, roma, napoli, lazio
+- Danilo D'Ambrosio (italya): inter, fiorentina, torino
+- Trent Sainsbury (avustralya): inter, psv, jiangsu-suning
+- Diego Falcinelli (italya): inter, fiorentina, sassuolo
+- Eddie Salcedo (italya): inter, genoa, hellas-verona
+- Zinho Vanheusden (belçika): inter, standard-liege
+- Andreaw Gravillon (guadeloupe): inter, sassuolo, lorient
+- Davide Frattesi (italya): inter, lazio, empoli, sassuolo
+- Carlos Augusto (brezilya): inter, corinthians
+- Sebastiano Esposito (italya): inter, sampdoria, cagliari, empoli, venezia, bari, anderlecht, basel
+- Lorenzo Pirola (italya): inter, olympiacos
+- Georgios Vagiannidis (yunanistan): inter, sporting, panathinaikos
+- Pasquale Padalino (italya): inter, fiorentina, bologna, como
+- Rubén Botta (arjantin): inter, tigre
+- Matteo Bianchetti (italya): inter, empoli, como, hellas-verona
+- Matteo Politano (italya): inter, roma, napoli, sassuolo
+- Diego Walter (italya): inter, ac-milan, torino, bologna, genoa, empoli, celtic, dynamo-moscow, defensor
+- Patrick Olsen (danimarka): inter, lens
+- Gabriel Barbosa (brezilya): inter, benfica, flamengo, santos, cruzeiro
+- Robin Gosens (almanya): inter, atalanta, fiorentina, schalke, union-berlin, vitesse
+- Roberto Gagliardini (italya): inter, atalanta, vicenza
+- Federico Bonazzoli (italya): inter, sampdoria
+- Ivica Ivušić (hırvatistan): inter, olympiacos
+- Rey Manaj (arnavutluk): inter, sampdoria
+- Assane Demoya Gnoukouri (fildişi sahili): inter, udinese
+- Dalbert (brezilya): inter, flamengo
+- Andrea Pinamonti (italya): inter, lazio, genoa, empoli, sassuolo
+- Marcelo Brozović (hırvatistan): inter, dinamo-zagreb, al-nassr, al-sadd
+- Antar Yahia (cezayir): inter, bochum, nice, angers, bastia, sochaux, al-nassr
+- Alessandro Altobelli (italya): inter, juventus
+- Kristjan Asllani (arnavutluk): inter, empoli
+- Aleksandar Stanković (sırbistan): inter, club-brugge
+- Giuseppe Galderisi (italya): ac-milan, juventus, lazio, hellas-verona
+- Francesco Antonioli (italya): ac-milan, roma, bologna, sampdoria
+- Pietro Paolo Virdis (italya): ac-milan, juventus, cagliari, udinese
+- Matteo Contini (italya): ac-milan, napoli, atalanta, parma, bari
+- Gianluigi Lentini (italya): ac-milan, atalanta, torino
+- Giacomo Bonaventura (italya): ac-milan, atalanta, fiorentina, al-shabab
+- Luigi Sala (italya): ac-milan, atalanta, sampdoria, udinese, como, bari
+- Maurizio Domizzi (italya): ac-milan, napoli, lazio, sampdoria, udinese, venezia
+- Franco Tancredi (italya): ac-milan, roma, torino
+- Alessio Romagnoli (italya): ac-milan, roma, lazio, sampdoria, al-sadd
+- Nicola Pozzi (italya): ac-milan, napoli, parma, sampdoria, empoli, vicenza
+- Sergio Porrini (italya): ac-milan, juventus, atalanta, rangers
+- Cristian Zenoni (italya): ac-milan, juventus, atalanta, bologna, sampdoria
+- Samir Beloufa (cezayir): ac-milan, bastia
+- Gabriel (brezilya): ac-milan, napoli, cagliari, empoli, cruzeiro
+- Marcus Diniz (brezilya): ac-milan, parma, como
+- Diego Fuser (italya): ac-milan, roma, lazio, fiorentina, torino, parma
+- Ferdinando Coppola (italya): ac-milan, napoli, atalanta, torino, bologna, hellas-verona, reggina
+- Francesco Romano (italya): ac-milan, napoli, torino, venezia
+- Ruben Buriani (italya): ac-milan, roma, napoli
+- Mattia Valoti (italya): ac-milan, hellas-verona
+- Giacomo Beretta (italya): ac-milan, genoa
+- Gustavo Gómez (paraguay): ac-milan
+- Yoann Gourcuff (fransa): ac-milan, lyon, rennes, bordeaux, dijon
+- Massimo Oddo (italya): ac-milan, napoli, lazio, hellas-verona, bayern
+- Dejan Savićević (yugoslavya): ac-milan, rapid-wien
+- Fabrizio Miccoli (italya): ac-milan, juventus, fiorentina, palermo, benfica
+- Oliver Bierhoff (almanya): ac-milan, udinese, gladbach, hamburg, monaco, salzburg
+- Riccardo Montolivo (italya): ac-milan, atalanta, fiorentina
+- Cristian Zaccardo (italya): ac-milan, bologna, parma, palermo, vicenza, wolfsburg
+- Carlo Ancelotti (italya): ac-milan, roma, parma
+- Paolo Rossi (italya): ac-milan, juventus, como, hellas-verona, vicenza
+- Alberto Gilardino (italya): ac-milan, fiorentina, bologna, genoa, parma, empoli, hellas-verona, palermo
+- Massimo Ambrosini (italya): ac-milan, roma, fiorentina, vicenza
+- Franco Baresi (italya): ac-milan
+- Rui Costa (portekiz): ac-milan, fiorentina, benfica
+- Kakha Kaladze (gürcistan): ac-milan, genoa, dynamo-kyiv
+- Marek Jankulovski (çekya): ac-milan, napoli, udinese
+- Keisuke Honda (japonya): ac-milan, vitesse, cska-moscow
+- Zizi Roberts (liberya): ac-milan, olympiacos
+- Ignazio Abate (italya): ac-milan, napoli, torino, empoli
+- Valter Birsa (slovenya): ac-milan, torino, genoa, cagliari, sochaux
+- Alessandro Costacurta (italya): ac-milan
+- André Cruz (brezilya): ac-milan, napoli, torino, sporting, standard-liege, flamengo
+- Flavio Roma (italya): ac-milan, lazio, venezia, monaco
+- Roberto Donadoni (italya): ac-milan, atalanta, al-ittihad
+- Vikash Dhorasoo (fransa): ac-milan, psg, lyon, bordeaux, le-havre
+- Luca Antonini (italya): ac-milan, genoa, sampdoria, empoli
+- Mario Yepes (kolombiya): ac-milan, atalanta, psg, nantes, river-plate
+- Dominic Adiyiah (gana): ac-milan, reggina, partizan
+- Nicola Legrottaglie (italya): ac-milan, juventus, bologna, reggina, bari
+- Serginho (brezilya): ac-milan, flamengo, sao-paulo, bahia, cruzeiro
+- Mauro Tassotti (italya): ac-milan, lazio
+- Ivan Strinić (hırvatistan): ac-milan, napoli, sampdoria, le-mans
+- Salvatore Bocchetti (italya): ac-milan, genoa, hellas-verona, spartak-moscow
+- Valerio Fiori (italya): ac-milan, lazio, fiorentina, cagliari
+- Djamel Mesbah (cezayir): ac-milan, parma, sampdoria, lorient, basel
+- Marco Donadel (italya): ac-milan, napoli, fiorentina, parma, sampdoria, hellas-verona
+- Digão (brezilya): ac-milan, sampdoria, standard-liege
+- Gianluca Pessotto (italya): ac-milan, juventus, torino, bologna, hellas-verona
+- Francesco Cozza (italya): ac-milan, torino, genoa, cagliari, reggina, vicenza
+- Max Tonetto (italya): ac-milan, roma, bologna, sampdoria, empoli
+- Gianmarco Zigoni (italya): ac-milan, genoa
+- Pietro Vierchowod (italya): ac-milan, juventus, roma, fiorentina, sampdoria, como
+- Daniele Massaro (italya): ac-milan, roma, fiorentina
+- Giovanni Galli (italya): ac-milan, napoli, fiorentina, torino, parma
+- Mattia De Sciglio (italya): ac-milan, juventus, empoli, lyon
+- Bruno Montelongo (uruguay): ac-milan, bologna
+- Agostino Di Bartolomei (italya): ac-milan, roma, vicenza
+- Andrea Petagna (italya): ac-milan, atalanta, sampdoria, vicenza
+- Simone Romagnoli (italya): ac-milan, empoli
+- Luca Antonelli (italya): ac-milan, genoa, parma, empoli, bari
+- Marco Simone (italya): ac-milan, como, psg, monaco, nice
+- Willy Aubameyang (gabon): ac-milan, dortmund, saint-etienne
+- Mathías Cardaccio (uruguay): ac-milan, defensor
+- Vitali Kutuzov (belarus): ac-milan, parma, sampdoria, bari, sporting
+- Davide Astori (italya): ac-milan, roma, fiorentina, cagliari
+- Alberico Evani (italya): ac-milan, sampdoria, reggina
+- Davide Di Gennaro (italya): ac-milan, lazio, bologna, genoa, cagliari, reggina, palermo, vicenza
+- Andrea Caracciolo (italya): ac-milan, genoa, sampdoria, como, palermo
+- Claudio Borghi (arjantin): ac-milan, como, river-plate, flamengo
+- Paulo Vitor Barreto De Souza (brezilya): ac-milan, torino, udinese, venezia, bari
+- Sebastiano Rossi (italya): ac-milan, empoli
+- Angelo Colombo (italya): ac-milan, udinese, bari
+- Massimo Gobbi (italya): ac-milan, fiorentina, parma, cagliari
+- Massimo Donati (italya): ac-milan, atalanta, torino, parma, sampdoria, hellas-verona, palermo, bari, celtic
+- Dimitris Eleftheropoulos (yunanistan): ac-milan, roma, olympiacos
+- Stefano Borgonovo (italya): ac-milan, fiorentina, udinese, como
+- Giuseppe Pancaro (italya): ac-milan, lazio, fiorentina, torino, cagliari
+- Roberto Mussi (italya): ac-milan, torino, parma
+- Fernando De Napoli (italya): ac-milan, napoli, cagliari
+- Pasquale Foggia (italya): ac-milan, lazio, sampdoria, cagliari, empoli, reggina
+- Nnamdi Oduamadi (nijerya): ac-milan, torino, genoa
+- Roberto D'Aversa (italya): ac-milan, sampdoria
+- Tomas Locatelli (italya): ac-milan, atalanta, bologna, udinese
+- Antonio Mirante (italya): ac-milan, juventus, roma, bologna, parma, sampdoria
+- Ciprian Tătărușanu (romanya): ac-milan, fiorentina, lyon, nantes
+- Philippe Mexès (fransa): ac-milan, roma
+- Stephan El Shaarawy (italya): ac-milan, roma, genoa, monaco
+- Jean-Pierre Papin (fransa): ac-milan, bayern, marseille, bordeaux, guingamp, valenciennes, club-brugge
+- Alessandro Matri (italya): ac-milan, juventus, lazio, fiorentina, genoa, cagliari, sassuolo
+- Rodney Strasser (sierra leone): ac-milan, genoa, parma, reggina
+- Giovane Élber (brezilya): ac-milan, bayern, stuttgart, gladbach, lyon, cruzeiro
+- Roberto Colombo (italya): ac-milan, napoli, bologna, cagliari
+- Andrea Pazzagli (italya): ac-milan, roma, fiorentina, bologna, udinese
+- Pelé (portekiz): ac-milan, genoa, benfica
+- Roberto De Zerbi (italya): ac-milan, napoli, como
+- Rodrigo Ely (italya): ac-milan, reggina
+- Soualiho Meïté (fransa): ac-milan, lille
+- José Mauri (italya): ac-milan, parma, empoli
+- Mattia Caldara (italya): ac-milan, juventus, atalanta, venezia
+- Pierre Kalulu (fransa): ac-milan, juventus
+- Ardon Jashari (isviçre): ac-milan, club-brugge
+- Koni De Winter (belçika): ac-milan, juventus, genoa, empoli
+- Giuseppe Zappella (italya): ac-milan, como
+- Steinar Nilsen (norveç): ac-milan, napoli
+- Alessandro Melli (italya): ac-milan, parma, sampdoria
+- Lino Marzorati (italya): ac-milan, cagliari, empoli, sassuolo
+- Dario Smoje (hırvatistan): ac-milan, dinamo-zagreb
+- Bartosz Salamon (polonya): ac-milan, sampdoria, cagliari
+- Giovanni Stroppa (italya): ac-milan, lazio, genoa, udinese
+- Paolo Sammarco (italya): ac-milan, sampdoria, udinese
+- Riccardo Saponara (italya): ac-milan, fiorentina, genoa, sampdoria, empoli, hellas-verona
+- Stefano Nava (italya): ac-milan, parma, sampdoria
+- Alessandro Orlando (italya): ac-milan, juventus, fiorentina, parma, sampdoria, cagliari, udinese
+- Davide Calabria (italya): ac-milan, bologna, panathinaikos
+- Andrea Conti (italya): ac-milan, atalanta, parma, sampdoria
+- Matteo Pessina (italya): ac-milan
+- Jens Petter Hauge (norveç): ac-milan, bodo-glimt
+- Santiago Giménez (meksika): ac-milan, feyenoord, porto
+- Alexis Saelemaekers (belçika): ac-milan, roma, bologna, anderlecht
+- Samuel Chukwueze (nijerya): ac-milan
+- Strahinja Pavlović (sırbistan): ac-milan, monaco, salzburg, basel, partizan
+- Lorenzo Colombo (italya): ac-milan, genoa
+- Junior Messias (brezilya): ac-milan, genoa
+- Dario Bonetti (italya): ac-milan, juventus, roma, sampdoria, hellas-verona
+- Angelo Carbone (italya): ac-milan, napoli, atalanta, fiorentina, bari
+- Leandro Grimi (arjantin): ac-milan, sporting, genk
+- Simone Verdi (italya): ac-milan, napoli, torino, empoli
+- Jherson Vergara (kolombiya): ac-milan, parma, cagliari
+- Ricardo Ferreira (kanada): ac-milan, empoli, braga
+- Luciano Favero (italya): juventus, hellas-verona
+- Gladstone Pereira della Valentina (brezilya): juventus, hellas-verona, sporting, gil-vicente, palmeiras, cruzeiro
+- Simone Loria (italya): juventus, roma, atalanta, torino, bologna, cagliari
+- Massimo Mauro (italya): juventus, napoli, udinese
+- Simone Bentivoglio (italya): juventus, sampdoria, bari
+- Gabriele Pin (italya): juventus, lazio, parma
+- Massimo Briaschi (italya): juventus, genoa, cagliari, vicenza
+- Fabrizio Cacciatore (italya): juventus, torino, sampdoria, hellas-verona, reggina
+- Gonçalo Brandão (portekiz): juventus, parma
+- Gian Piero Gasperini (italya): juventus, palermo
+- Nicola Caricola (italya): juventus, torino, genoa, bari
+- Albin Ekdal (isveç): juventus, bologna, sampdoria, cagliari, hamburg
+- Antonio Chimenti (italya): juventus, roma, cagliari, udinese
+- Sergio Bernardo Almirón (arjantin): juventus, fiorentina, empoli, udinese, hellas-verona, bari, monaco
+- Alberto Masi (italya): juventus, sampdoria
+- Renato Buso (italya): juventus, napoli, lazio, fiorentina, sampdoria, cagliari
+- Sunday Oliseh (nijerya): juventus, dortmund, koln, bochum, ajax, genk
+- Manuele Blasi (italya): juventus, roma, napoli, fiorentina, parma, palermo
+- Marcelo Estigarribia (paraguay): juventus, atalanta, sampdoria, le-mans
+- Lorenzo Ariaudo (italya): juventus, genoa, cagliari, empoli, sassuolo
+- Daniel Fonseca (uruguay): juventus, roma, napoli, cagliari, como, river-plate
+- Giuseppe Sculli (italya): juventus, lazio, genoa
+- Leandro Rinaudo (italya): juventus, napoli, palermo, bari, vicenza
+- Salvatore Aronica (italya): juventus, napoli, fiorentina, reggina, palermo
+- Andrea Fortunato (italya): juventus, genoa, como
+- Andrea Gasbarroni (italya): juventus, torino, genoa, parma, sampdoria, palermo
+- Andrea Masiello (italya): juventus, atalanta, genoa, bari
+- Michele Paolucci (italya): juventus, atalanta, udinese, palermo, vicenza
+- Eugenio Corini (italya): juventus, napoli, torino, sampdoria, hellas-verona, palermo
+- Athirson Mazzoli e Oliveira (brezilya): juventus, leverkusen, cska-moscow, flamengo, santos, cruzeiro
+- Stefano Sorrentino (italya): juventus, lazio, torino, palermo, aek
+- Emanuele Belardi (italya): juventus, napoli, udinese, reggina
+- Matteo Paro (italya): juventus, genoa, bari, vicenza
+- Alex Sandro (brezilya): juventus, porto, flamengo, santos, atletico-paranaense
+- Andrés Felipe Tello Muñoz (kolombiya): juventus, cagliari, empoli
+- Emil Audero Mulyadi (italya): juventus, sampdoria, palermo
+- Rolando Mandragora (italya): juventus, genoa, udinese
+- Jakub Hromada (slovakya): juventus, sampdoria
+- Tasos Donis (yunanistan): juventus, sassuolo, stuttgart, nice
+- Matheus Pereira (brezilya): juventus, corinthians
+- Jhon Lucumí (kolombiya): juventus, bologna, genk
+- Filippo Romagna (italya): juventus, cagliari
+- Francesco Cassata (italya): juventus, genoa, empoli, sassuolo
+- Riccardo Orsolini (italya): juventus, atalanta, bologna
+- Christian Makoun (venezuela): juventus, inter-miami
+- Timothy Weah (abd): juventus, psg, marseille, lille, celtic
+- Sebastian Giovinco (italya): juventus, parma, sampdoria, empoli, al-hilal
+- Domenico Criscito (italya): juventus, genoa, zenit
+- Cesare Prandelli (italya): juventus, atalanta
+- Mattia Cassani (italya): juventus, fiorentina, genoa, parma, sampdoria, hellas-verona, palermo
+- Simone Perrotta (italya): juventus, roma, reggina, bari
+- Robert Kovač (hırvatistan): juventus, bayern, dortmund, leverkusen, dinamo-zagreb
+- Igor Tudor (hırvatistan): juventus
+- Raffaele Palladino (italya): juventus, genoa, parma
+- Federico Balzaretti (italya): juventus, roma, fiorentina, torino, palermo
+- Marcelo Salas (şili): juventus, lazio, river-plate
+- Jürgen Kohler (almanya): juventus, bayern, dortmund, koln
+- Jonathan Zebina (fransa): juventus, roma, cagliari, toulouse
+- Ciro Ferrara (italya): juventus, napoli
+- Cristian Molinaro (italya): juventus, torino, parma, stuttgart
+- Paolo De Ceglie (italya): juventus, genoa, parma, marseille
+- Stefan Reuter (almanya): juventus, bayern, dortmund
+- Paolo Montero (uruguay): juventus, atalanta
+- Domenico Berardi (italya): juventus, sassuolo
+- Simone Padoin (italya): juventus, atalanta, cagliari
+- Sergei Aleinikov (belarus): juventus
+- Matteo Brighi (italya): juventus, roma, atalanta, torino, bologna, parma, empoli, sassuolo
+- Alessandro Birindelli (italya): juventus, empoli
+- Zbigniew Boniek (polonya): juventus, roma
+- Massimo Bonini (san marino): juventus, bologna
+- Antonio Cabrini (italya): juventus, atalanta, bologna
+- Davide Chiumiento (isviçre): juventus, le-mans
+- Angelo Di Livio (italya): juventus, roma, fiorentina, reggina
+- Benedikt Höwedes (almanya): juventus, schalke, lokomotiv-moscow
+- Hasan Salihamidžić (bosna hersek): juventus, bayern, wolfsburg, hamburg
+- Thomas Häßler (almanya): juventus, roma, dortmund, koln, 1860-munich, karlsruher, salzburg
+- Andreas Möller (almanya): juventus, dortmund, frankfurt, schalke
+- Marco Marchionni (italya): juventus, fiorentina, parma, sampdoria, empoli
+- Claudio Marchisio (italya): juventus, empoli, zenit
+- David Trezeguet (fransa): juventus, monaco, river-plate
+- Luca Toni (italya): juventus, roma, fiorentina, genoa, empoli, hellas-verona, palermo, vicenza, bayern
+- Mauro Camoranesi (italya): juventus, hellas-verona, stuttgart
+- Vincenzo Iaquinta (italya): juventus, udinese
+- Mirko Vučinić (karadağ): juventus, roma, al-jazira
+- Nicola Leali (italya): juventus, genoa, hellas-verona, olympiacos
+- Simone Pepe (italya): juventus, roma, cagliari, udinese, palermo
+- Tomás Rincón (venezuela): juventus, torino, genoa, sampdoria, hamburg, santos
+- Marco Rigoni (italya): juventus, genoa
+- Marcel Büchel (avusturya): juventus, bologna, empoli, hellas-verona
+- Roberto Galia (italya): juventus, sampdoria, como, hellas-verona
+- Daniele Gastaldello (italya): juventus, bologna, sampdoria
+- Omar Milanetto (italya): juventus, genoa, como
+- Rômulo (italya): juventus, lazio, fiorentina, hellas-verona, atletico-paranaense, cruzeiro
+- Fausto Rossi (italya): juventus, vicenza
+- Hörður Björgvin Magnússon (izlanda): juventus, panathinaikos, cska-moscow
+- Blaise Matuidi (fransa): juventus, psg, saint-etienne, troyes, inter-miami
+- Michel Platini (fransa): juventus, saint-etienne
+- Antonio Conte (italya): juventus
+- Landry Bonnefoi (fransa): juventus, metz, amiens, bastia, dijon
+- Fabio Quagliarella (italya): juventus, napoli, fiorentina, torino, sampdoria, udinese
+- Angelo Alessio (italya): juventus, bologna, bari
+- Amauri (brezilya): juventus, napoli, fiorentina, torino, parma, empoli, palermo
+- Nicola Amoruso (italya): juventus, napoli, atalanta, torino, parma, sampdoria, como, reggina
+- Fabio Pecchia (italya): juventus, napoli, torino, bologna, sampdoria, como
+- Nikolai Baden Frederiksen (danimarka): juventus, vitesse, nordsjaelland
+- Tiago Djaló (portekiz): juventus, lille, porto
+- Kamil Grabara (polonya): juventus, wolfsburg, copenhagen
+- Kaio Jorge (brezilya): juventus, santos
+- Franco Israel (uruguay): juventus, torino, sporting
+- Manolo Portanova (italya): juventus, genoa
+- Samuel Mbangula (belçika): juventus, bologna, werder-bremen
+- Jeff Ekhator (italya): juventus, genoa
+- Max Vieri (italya): juventus, napoli, hellas-verona
+- Júlio César (brezilya): juventus, dortmund, werder-bremen, panathinaikos
+- Giancarlo Marocchi (italya): juventus, bologna
+- Rubinho (brezilya): juventus, torino, genoa, hellas-verona, palermo, corinthians
+- Lionello Manfredonia (italya): juventus, roma, lazio
+- Jocelyn Blanchard (fransa): juventus, lens, metz, austria-wien
+- Luca Marrone (italya): juventus, sassuolo, hellas-verona
+- Giuliano Giannichedda (italya): juventus, lazio, udinese
+- Fabián O'Neill (uruguay): juventus, cagliari
+- Ruben Pereira (uruguay): juventus, lazio, boca-juniors, danubio
+- Richmond Boakye (gana): juventus, atalanta, genoa, sassuolo
+- Massimo Carrera (italya): juventus, napoli, atalanta, bari, spartak-moscow
+- Jonathan Bachini (italya): juventus, parma, udinese
+- Davide Baiocco (italya): juventus, reggina
+- Luca Fusi (italya): juventus, napoli, torino, sampdoria, como
+- Domenico Marocchino (italya): juventus, atalanta, bologna, sampdoria
+- Oleksandr Zavarov (ukrayna): juventus, dynamo-kyiv
+- Rui Barros (portekiz): juventus, marseille, monaco, porto
+- Beniamino Vignola (italya): juventus, empoli, hellas-verona
+- Mattia Perin (italya): juventus, genoa, palermo
+- Stefano Pioli (italya): juventus, fiorentina, parma, hellas-verona
+- Federico Peluso (italya): juventus, lazio, atalanta, sassuolo
+- Vincenzo Fiorillo (italya): juventus, sampdoria, reggina
+- Cristian Pasquato (italya): juventus, torino, bologna, empoli, udinese
+- Ilyos Zeytulayev (özbekistan): juventus, torino, genoa, hellas-verona, reggina, vicenza
+- Gianluca Lapadula (italya): juventus, napoli, parma
+- Laurențiu Brănescu (romanya): juventus, omonia
+- Leonardo Spinazzola (italya): juventus, roma, napoli, atalanta, empoli
+- Raman Chibsah (gana): juventus, parma, sassuolo
+- Stefano Beltrame (italya): juventus, sampdoria, bari
+- Alberto Cerri (italya): juventus, parma, hellas-verona
+- Marko Pjaca (hırvatistan): juventus, fiorentina, torino, genoa, empoli, schalke, twente, anderlecht, dinamo-zagreb
+- Federico Bernardeschi (italya): juventus, fiorentina, bologna
+- Daniele Rugani (italya): juventus, fiorentina, cagliari, empoli, rennes, ajax
+- Valerio Rosseti (italya): juventus, atalanta
+- Jacob Barrett Laursen (danimarka): juventus, standard-liege
+- Federico Mattiello (italya): juventus, atalanta
+- Guido nahuel Vadalá (arjantin): juventus, boca-juniors
+- Carlo Pinsoglio (italya): juventus, vicenza
+- Abdoulaye Bamba (fildişi sahili): juventus, dijon
+- Frederik Sørensen (danimarka): juventus, bologna, hellas-verona, koln
+- Guglielmo Stendardo (italya): juventus, napoli, lazio, atalanta, sampdoria
+- Davide Lanzafame (italya): juventus, parma, palermo, bari
+- Domenico Maietta (italya): juventus, bologna, empoli, hellas-verona
+- Kerim Alajbegović (bosna hersek): juventus, salzburg
+- Júlio Sérgio Bertagnoli (brezilya): roma, santos
+- Fábio Simplício (brezilya): roma, parma, palermo, sao-paulo, vissel-kobe
+- Andrea Carnevale (italya): roma, napoli, cagliari, udinese
+- Daniele Galloppa (italya): roma, parma
+- Roberto Pruzzo (italya): roma, fiorentina, genoa
+- Dmitri Alenichev (rusya): roma, porto, spartak-moscow, lokomotiv-moscow
+- Jonas Thern (isveç): roma, napoli, benfica, rangers
+- Aleandro Rosi (italya): roma, lazio, fiorentina, genoa, parma, sassuolo
+- Toninho Cerezo (brezilya): roma, sampdoria, sao-paulo, atletico-mineiro, cruzeiro
+- Klaus Berggreen (danimarka): roma, torino
+- Ruggiero Rizzitelli (italya): roma, torino, bayern
+- Stefano Guberti (italya): roma, torino, sampdoria, bari
+- Kostas Manolas (yunanistan): roma, napoli, olympiacos, aek
+- Michael Konsel (avusturya): roma, venezia, rapid-wien
+- Sergei Gurenko (belarus): roma, parma, lokomotiv-moscow
+- Souleymane Diamoutene (italya): roma, bari
+- Carlo Zotti (italya): roma, sampdoria
+- Fábio Júnior (brezilya): roma, bochum, vitoria-guimaraes, palmeiras, corinthians, atletico-mineiro, bahia, cruzeiro
+- Iván Piris (italya): roma, udinese, sporting, sao-paulo
+- Ubaldo Righetti (italya): roma, udinese
+- Vasilis Torosidis (yunanistan): roma, bologna, olympiacos
+- Juan (brezilya): roma, leverkusen, flamengo
+- Cristiano Lupatelli (italya): roma, fiorentina, bologna, genoa, parma, cagliari, palermo
+- Bogdan Lobonț (romanya): roma, fiorentina, ajax
+- Claudio Caniggia (arjantin): roma, atalanta, hellas-verona, benfica, rangers, boca-juniors, river-plate
+- Javier Pastore (arjantin): roma, palermo, psg
+- Maurizio Lanzaro (italya): roma, genoa, empoli, hellas-verona, reggina, palermo
+- Mauro Goicoechea (uruguay): roma, toulouse, danubio
+- Rudi Völler (almanya): roma, leverkusen, werder-bremen, 1860-munich, marseille
+- Daniele Verde (italya): roma, hellas-verona, aek
+- Valmir Berisha (isveç): roma, panathinaikos
+- Eldor Shomurodov (özbekistan): roma
+- Marco Tumminello (italya): roma, atalanta
+- Elio Capradossi (italya): roma, lazio
+- Gianluca Mancini (italya): roma, atalanta, fiorentina
+- Mohamed Camara (gine): roma, olympiacos, paok
+- Leonardo Balerdi (arjantin): roma, dortmund, marseille, boca-juniors
+- Saud Abdulhamid (suudi arabistan): roma, lens, al-hilal, al-ittihad
+- Anass Salah-Eddine (hollanda): roma, ajax
+- Samuel Dahl (isveç): roma, benfica
+- Neil El Aynaoui (fas): roma, rb-leipzig, lens
+- Santiago Castro (arjantin): roma, bologna
+- Tommaso Baldanzi (italya): roma, genoa, empoli
+- Konstantinos Koulierakis (yunanistan): roma, wolfsburg, paok
+- Cristian Volpato (italya): roma, sassuolo
+- Benjamin Tahirović (bosna hersek): roma, ajax
+- Rodrigo Mora (portekiz): roma, porto
+- Aldair (brezilya): roma, genoa, benfica, flamengo
+- Rodrigo Taddei (brezilya): roma, palmeiras
+- Kevin Strootman (hollanda): roma, genoa, cagliari, marseille, psv, sparta-rotterdam
+- Michel Bastos (brezilya): roma, schalke, lyon, lille, feyenoord, palmeiras, sao-paulo, atletico-paranaense, gremio
+- Leandro Cufré (arjantin): roma, hertha, monaco, dinamo-zagreb
+- Paulo Sérgio (brezilya): roma, bayern, leverkusen, corinthians, bahia, vasco
+- Abel Balbo (arjantin): roma, fiorentina, parma, udinese, boca-juniors, river-plate
+- Édgar Álvarez (honduras): roma, cagliari, palermo, bari
+- Gianluca Curci (italya): roma, bologna, sampdoria, mainz
+- Bruno Conti (italya): roma, genoa
+- Mauro Esposito (italya): roma, cagliari, udinese
+- Cesare Bovo (italya): roma, torino, genoa, parma, palermo
+- Gilberto Martínez (kosta rika): roma, sampdoria
+- Gaetano D'Agostino (italya): roma, fiorentina, udinese, palermo, bari
+- Eusebio Di Francesco (italya): roma, empoli
+- Giuseppe Giannini (italya): roma, napoli
+- Moreno Ferrario (italya): roma, napoli
+- Alberto Di Chiara (italya): roma, fiorentina, parma
+- Roberto Trotta (arjantin): roma, river-plate
+- Marco Baroni (italya): roma, napoli, fiorentina, bologna, udinese, hellas-verona
+- Adrian Stoian (romanya): roma, genoa, bari
+- Ervin Zukanović (bosna hersek): roma, napoli, atalanta, sampdoria, zeljeznicar
+- Gianluca Comotto (italya): roma, fiorentina, torino, reggina, vicenza
+- Damiano Ferronetti (italya): roma, torino, genoa, parma, udinese
+- Omari Tetradze (rusya): roma, paok, dynamo-moscow, anzhi
+- Loïc Nego (macaristan): roma, nantes, standard-liege
+- Marco Lanna (italya): roma, sampdoria
+- Fausto Salsano (italya): roma, parma, sampdoria, empoli
+- Marco Antônio de Mattos Filho (brezilya): roma, udinese, hellas-verona, palmeiras, fluminense, al-ittihad, al-ahli
+- Federico Viviani (italya): roma, hellas-verona
+- Andrade (brezilya): roma, flamengo, atletico-paranaense, vasco
+- William Vainqueur (fransa): roma, nantes, standard-liege, dynamo-moscow
+- Alessandro Crescenzi (italya): roma, hellas-verona, bari
+- Marco D'Alessandro (italya): roma, lazio, atalanta, udinese, hellas-verona, bari
+- Daniele Portanova (italya): roma, napoli, bologna, genoa, palermo
+- Daniele Conti (italya): roma, cagliari
+- Leandro Greco (italya): roma, genoa, hellas-verona, bari, olympiacos
+- Samuel Kuffour (gana): roma, torino, bayern, ajax
+- Gianni Guigou (uruguay): roma, fiorentina
+- Sebastiano Nela (italya): roma, napoli, genoa
+- Luca Antei (italya): roma, sassuolo
+- Sebastiano Siviglia (italya): roma, lazio, atalanta, parma, hellas-verona, reggina
+- Renato Gaúcho (brezilya): roma, flamengo, atletico-mineiro, cruzeiro, gremio, fluminense
+- Madjer (portekiz): roma, sporting, sao-paulo
+- Rafael Tolói (italya): roma, atalanta, sao-paulo
+- Thomas Jaguaribe (brezilya): roma, flamengo
+- Valerio Verre (italya): roma, genoa, sampdoria, udinese, palermo
+- Andrea Belotti (italya): roma, fiorentina, torino, cagliari, como, palermo, benfica
+- Grégoire Defrel (fransa): roma, parma, sampdoria, sassuolo
+- Ante Ćorić (hırvatistan): roma, dinamo-zagreb
+- Luca Mazzitelli (italya): roma, genoa, sassuolo
+- Rick Karsdorp (hollanda): roma, feyenoord
+- Gerson Santos Putin (brezilya): roma, fiorentina, marseille, zenit, flamengo, cruzeiro, fluminense
+- Roberto Muzzi (italya): roma, lazio, torino, cagliari, udinese
+- Antonino Bernardini (italya): roma, atalanta, torino, vicenza
+- Leandro Castán (brezilya): roma, torino, sampdoria, cagliari, corinthians, atletico-mineiro, vasco
+- Sardar Azmoun (iran): roma, leverkusen, zenit
+- Jonathan Silváa (arjantin): roma, sporting, boca-juniors
+- Stefano Sabelli (italya): roma, genoa, bari
+- Tin Jedvaj (hırvatistan): roma, leverkusen, augsburg, dinamo-zagreb, panathinaikos, lokomotiv-moscow, al-shabab
+- Łukasz Skorupski (polonya): roma, bologna, empoli
+- Norbert Gyömbér (slovakya): roma, bari
+- Mário Rui (portekiz): roma, napoli, parma, empoli, benfica
+- Mile Svilar (belçika): roma, benfica, anderlecht
+- Wesley França (brezilya): roma, flamengo
+- Ivan Pelizzoli (italya): roma, atalanta, cagliari, reggina, vicenza, lokomotiv-moscow
+- Nikola Maksimović (sırbistan): napoli, torino, genoa, spartak-moscow
+- Roberto Insigne (italya): napoli, parma, reggina
+- Fábio César Montezine (brezilya): napoli, udinese, sao-paulo
+- Gennaro Iezzo (italya): napoli, cagliari, hellas-verona
+- Igor Protti (italya): napoli, lazio, bari
+- Claudio Husaín (arjantin): napoli, parma, river-plate, defensor
+- Mario Cvitanović (hırvatistan): napoli, genoa, venezia, hellas-verona, dinamo-zagreb
+- Matteo Gianello (italya): napoli, sampdoria, hellas-verona
+- Claudio Terzi (italya): napoli, bologna, palermo
+- Cristian Bucchi (italya): napoli, bologna, cagliari, vicenza
+- Diego Sinagra (italya): napoli, genoa
+- Piá (brezilya): napoli, atalanta, torino
+- Hrvoje Milić (hırvatistan): napoli, fiorentina, olympiacos
+- Lorenzo Tonelli (italya): napoli, sampdoria, empoli
+- Gonzalo Martínez (kolombiya): napoli, udinese, reggina
+- Omar El Kaddouri (fas): napoli, torino, empoli, paok
+- Andrea Russotto (italya): napoli, lazio
+- Faouzi Ghoulam (fransa): napoli, angers, saint-etienne
+- Fabio Rossitto (italya): napoli, fiorentina, udinese, venezia
+- Ignacio Fideleff (arjantin): napoli, parma, tigre
+- Raffaele Maiello (italya): napoli, empoli
+- Abdelilah Saber (fas): napoli, torino, sporting
+- Rabiu Afolabi (nijerya): napoli, monaco, sochaux, standard-liege, salzburg, austria-wien
+- Joubert Araújo Martins (brezilya): napoli, flamengo, sao-paulo, gremio, vasco, fluminense
+- Christian Maggio (italya): napoli, fiorentina, sampdoria
+- Eraldo Pecci (italya): napoli, fiorentina, torino, bologna, vicenza
+- Ezequiel Lavezzi (arjantin): napoli, genoa, psg, hebei
+- Paolo Cannavaro (italya): napoli, parma, sassuolo, hellas-verona
+- Alessandro Gamberini (italya): napoli, fiorentina, bologna, genoa, hellas-verona
+- Mariano Andújar (arjantin): napoli, palermo
+- Careca (brezilya): napoli, sao-paulo, santos
+- Carlos Pavón (honduras): napoli, udinese, la-galaxy
+- Massimiliano Allegri (italya): napoli, cagliari
+- Germán Denis (arjantin): napoli, atalanta, udinese
+- György Garics (avusturya): napoli, atalanta, bologna, rapid-wien
+- Bertrand Crasson (belçika): napoli, anderlecht
+- Matuzalém (brezilya): napoli, lazio, bologna, genoa, parma, hellas-verona, shakhtar
+- Fabio Liverani (italya): napoli, lazio, fiorentina, cagliari, palermo
+- Giandomenico Mesto (italya): napoli, genoa, udinese, reggina, panathinaikos
+- Edmundo (brezilya): napoli, fiorentina, flamengo, palmeiras, santos, corinthians, cruzeiro, vasco, fluminense
+- Erwin Hoffer (avusturya): napoli, frankfurt, fortuna-dusseldorf, karlsruher, rapid-wien
+- Vasco Regini (italya): napoli, sampdoria, empoli
+- Antonio Donnarumma (italya): napoli, genoa, bari
+- Elseid Hysaj (arnavutluk): napoli, lazio, empoli
+- Giovanni Simeone (arjantin): napoli, fiorentina, torino, genoa, cagliari, hellas-verona, river-plate
+- Kévin Malcuit (fransa): napoli, monaco, saint-etienne
+- Luigi Sepe (italya): napoli, fiorentina, parma, empoli
+- Jesper Lindstrøm (danimarka): napoli, frankfurt
+- Lorenzo Lucca (italya): napoli, udinese, palermo, ajax
+- Emílson Cribari (brezilya): napoli, lazio, empoli, udinese, rangers, cruzeiro
+- Amin Younes (almanya): napoli, gladbach
+- Antonio Rosati (italya): napoli, fiorentina, sassuolo
+- Luca Bucci (italya): napoli, torino, parma, empoli
+- Mario Santana (arjantin): napoli, torino, genoa, venezia, palermo, belgrano
+- Giuliano Giuliani (italya): napoli, udinese, como, hellas-verona
+- Daniele Mannini (italya): napoli, sampdoria
+- Claudio Garella (italya): napoli, lazio, torino, sampdoria, udinese, hellas-verona
+- Giuseppe Mascara (italya): napoli, genoa, palermo
+- Duván Zapata (kolombiya): napoli, atalanta, torino, sampdoria, udinese
+- Diego Demme (almanya): napoli, rb-leipzig, hertha
+- Reynald Pedros (fransa): napoli, parma, marseille, lyon, toulouse, nantes, bastia
+- Bruno Giordano (italya): napoli, lazio, bologna
+- Rafael Cabral (brezilya): napoli, sampdoria, santos
+- Massimo Crippa (italya): napoli, torino, parma
+- Fabiano Santacroce (brezilya): napoli, parma, como
+- Mariano Bogliacino (uruguay): napoli, bari
+- Luigi Vitale (italya): napoli, bologna
+- José Luís Vidigal (portekiz): napoli, udinese, sporting
+- Emanuele Calaiò (italya): napoli, torino, genoa, parma
+- Mirko Valdifiori (italya): napoli, lazio, empoli
+- Leonardo Pavoletti (italya): napoli, genoa, cagliari, sassuolo
+- Amir Rrahmani (arnavutluk): napoli, hellas-verona, dinamo-zagreb
+- Armando Izzo (italya): napoli, torino, genoa
+- Hirving Lozano (meksika): napoli, psv, la-galaxy
+- Alberto Grassi (italya): napoli, atalanta, parma
+- Sebastiano Luperto (italya): napoli, empoli
+- Adam Ounas (cezayir): napoli, nice, bordeaux
+- Alex Meret (italya): napoli, udinese
+- David Neres (brezilya): napoli, ajax, benfica, shakhtar, sao-paulo
+- Elia Caprile (italya): napoli, cagliari, empoli, bari
+- Gianluca Gaetano (italya): napoli, cagliari
+- Giovanni Francini (italya): napoli, torino, genoa
+- Nicolás Amodio (uruguay): napoli, defensor
+- Facundo Hernán Quiroga (arjantin): napoli, wolfsburg, sporting, river-plate
+- Giancarlo Corradini (italya): napoli, torino, genoa, sassuolo
+- Michael Folorunsho (italya): napoli, cagliari
+- Bruno Pereirinha (portekiz): lazio, sporting, vitoria-guimaraes, atletico-paranaense
+- Diego Martín Rodríguez (uruguay): lazio, udinese, defensor
+- Lucas Castromán (arjantin): lazio, udinese, boca-juniors
+- Roberto Cravero (italya): lazio, torino
+- Rubén da Silva (uruguay): lazio, boca-juniors, river-plate, danubio
+- Brayan Perea (kolombiya): lazio, troyes
+- André Dias (brezilya): lazio, flamengo, sao-paulo
+- Federico Marchetti (italya): lazio, torino, genoa, cagliari
+- Edson Braafheid (hollanda): lazio, bayern, hoffenheim, twente, celtic
+- Silvio Proto (belçika): lazio, anderlecht, olympiacos
+- João Batista da Silva (brezilya): lazio, palmeiras, gremio
+- Mark Bresciano (italya): lazio, parma, empoli, palermo
+- Simone Inzaghi (italya): lazio, atalanta, sampdoria
+- Cristian Daniel Ledesma (italya): lazio, panathinaikos, santos
+- Stefano Mauri (italya): lazio, udinese
+- Enrico Chiesa (italya): lazio, fiorentina, parma, sampdoria
+- Thomas Doll (almanya): lazio, bari, frankfurt, hamburg
+- Roberto Sensini (arjantin): lazio, parma, udinese
+- Milan Badelj (hırvatistan): lazio, fiorentina, genoa, hamburg, dinamo-zagreb
+- Luca Marchegiani (italya): lazio, torino
+- Fabio Firmani (italya): lazio, bologna, venezia, reggina, vicenza
+- Lorenzo De Silvestri (italya): lazio, fiorentina, sampdoria
+- Giuseppe Biava (italya): lazio, atalanta, genoa, palermo
+- Senad Lulić (bosna hersek): lazio
+- Ederson Honorato Campos (brezilya): lazio, lyon, nice, flamengo
+- Dušan Basta (sırbistan): lazio, udinese
+- Igli Tare (arnavutluk): lazio, bologna, fortuna-dusseldorf, karlsruher
+- Mourad Meghni (fransa): lazio, bologna, sochaux, al-duhail
+- Pedro Troglio (arjantin): lazio, hellas-verona, river-plate
+- Roberto Baronio (italya): lazio, atalanta, fiorentina, udinese, reggina, vicenza
+- Luciano Zauri (italya): lazio, atalanta, fiorentina, sampdoria
+- Milan Biševac (sırbistan): lazio, psg, lyon, lens, metz, valenciennes
+- Giampiero Pinzi (italya): lazio, udinese
+- Simone Del Nero (italya): lazio, empoli, palermo
+- Paolo Negro (italya): lazio, bologna
+- Nelson Gutiérrez (uruguay): lazio, hellas-verona, river-plate, atletico-nacional, defensor
+- Antonio Filippini (italya): lazio, parma, palermo
+- Massimo Mutarelli (italya): lazio, atalanta, bologna, genoa, cagliari, palermo
+- Diego Novaretti (arjantin): lazio, belgrano
+- Stephen Makinwa (nijerya): lazio, atalanta, genoa, como, reggina, palermo
+- Stefano Morrone (italya): lazio, parma, empoli, venezia, palermo
+- Sergio Floccari (italya): lazio, atalanta, bologna, genoa, parma, sassuolo
+- Fabio Bazzani (italya): lazio, bologna, sampdoria, venezia
+- Marco Parolo (italya): lazio, parma, como, hellas-verona
+- Gustavo Dezotti (arjantin): lazio, defensor
+- Ivan Vargić (hırvatistan): lazio, osijek
+- Josip Elez (hırvatistan): lazio, hannover
+- Maurício dos Santos Nascimento (brezilya): lazio, sporting, palmeiras, gremio
+- Vasil Shkurti (yunanistan): lazio, ajax
+- Denis Vavro (slovakya): lazio, wolfsburg, copenhagen
+- Wallace Fortuna dos Santos (brezilya): lazio, monaco, braga, cruzeiro
+- Gustav Isaksen (danimarka): lazio, midtjylland
+- Raúl Moro (ispanya): lazio, ajax
+- Marco Pisano (italya): lazio, torino, parma, sampdoria, venezia, palermo, bari, vicenza
+- Matteo Sereni (italya): lazio, torino, sampdoria, empoli
+- Alessandro Gazzi (italya): lazio, torino, reggina, palermo, bari
+- Alessandro Grandoni (italya): lazio, torino, sampdoria
+- Álvaro Rafael González (uruguay): lazio, torino, boca-juniors, defensor
+- Filip Đorđević (sırbistan): lazio, nantes
+- Etrit Berisha (arnavutluk): lazio, atalanta, torino, empoli
+- Ricardo Kishna (hollanda): lazio, lille, ajax
+- Joseph Minala (kamerun): lazio, bari
+- Mohamed Farès (fransa): lazio, hellas-verona
+- Chris Ikonomidis (avustralya): lazio, atalanta
+- Albert Guðmundsson (izlanda): lazio, fiorentina, genoa, psv, az
+- Bruno Jordão (portekiz): lazio, braga
+- Mattia Zaccagni (italya): lazio, venezia, hellas-verona
+- Kenneth Taylor (hollanda): lazio, ajax
+- Nicolò Cherubin (italya): atalanta, bologna, hellas-verona, reggina
+- José Oscar Herrera (uruguay): atalanta, cagliari
+- Andrea Consigli (italya): atalanta, sassuolo
+- Jasmin Kurtić (slovenya): atalanta, fiorentina, torino, parma, sassuolo, palermo, paok
+- Michele Marcolini (italya): atalanta, torino, bari, vicenza
+- Antonio Langella (italya): atalanta, cagliari, udinese, bari
+- Evair Aparecido Paulino (brezilya): atalanta, palmeiras, sao-paulo, atletico-mineiro, vasco
+- Zlatan Muslimović (bosna hersek): atalanta, parma, udinese, paok
+- Édgar Barreto (paraguay): atalanta, sampdoria, reggina, palermo, nec
+- Piermario Morosini (italya): atalanta, bologna, udinese, reggina, vicenza
+- Carlos Carmona (şili): atalanta, reggina
+- Adriano Pereira da Silva (brezilya): atalanta, palermo, monaco, gremio
+- Igor Budan (hırvatistan): atalanta, parma, empoli, venezia, palermo
+- Anthony Mounier (fransa): atalanta, bologna, lyon, nice, panathinaikos
+- Vlada Avramov (sırbistan): atalanta, fiorentina, torino, cagliari, vicenza
+- Josip Iličić (slovenya): atalanta, fiorentina, palermo
+- Franck Sauzée (fransa): atalanta, marseille, monaco, strasbourg, sochaux
+- Nelson Abeijón (uruguay): atalanta, cagliari, como
+- Glenn Strömberg (isveç): atalanta, benfica
+- Michele Canini (italya): atalanta, genoa, parma, cagliari
+- Thomas Manfredini (italya): atalanta, fiorentina, bologna, genoa, udinese, sassuolo, vicenza
+- Davide Biondini (italya): atalanta, genoa, cagliari, sassuolo, reggina, vicenza
+- Serge Gakpé (togo): atalanta, genoa, monaco, nantes, amiens, standard-liege
+- Davide Brivio (italya): atalanta, fiorentina, genoa, hellas-verona, vicenza
+- Ivan Radovanović (sırbistan): atalanta, bologna, partizan
+- Damiano Zenoni (italya): atalanta, parma, udinese
+- Cristian Raimondi (italya): atalanta, palermo, vicenza
+- Ciro Polito (italya): atalanta, sassuolo
+- Gennaro Delvecchio (italya): atalanta, sampdoria, bari
+- Giulio Migliaccio (italya): atalanta, fiorentina, palermo, bari
+- Leonardo Rodríguez (arjantin): atalanta, dortmund, marseille
+- Cesare Natali (italya): atalanta, fiorentina, torino, bologna, udinese, sassuolo
+- Andrea Lazzari (italya): atalanta, fiorentina, cagliari, udinese, bari
+- José Luis Palomino (arjantin): atalanta, metz
+- Claudio Rivalta (italya): atalanta, torino, vicenza
+- Guido Marilungo (italya): atalanta, sampdoria, empoli
+- Cristiano Del Grosso (italya): atalanta, cagliari, bari
+- Marco Sportiello (italya): atalanta, fiorentina
+- João Schmidt (brezilya): atalanta, sao-paulo
+- Aleksei Miranchuk (rusya): atalanta, torino, lokomotiv-moscow
+- Hans Hateboer (hollanda): atalanta, groningen
+- Luca Rizzo (italya): atalanta, bologna, sampdoria
+- Isnik Alimi (kuzey makedonya): atalanta, vicenza
+- Viktor Kovalenko (ukrayna): atalanta, empoli, shakhtar
+- Bryan Cabezas (ekvador): atalanta, panathinaikos
+- Ákos Kecskés (macaristan): atalanta, lask
+- Adrien Tameze (kamerun): atalanta, hellas-verona, nice, valenciennes
+- Joakim Mæhle (danimarka): atalanta, wolfsburg, genk
+- Saša Bjelanović (hırvatistan): atalanta, torino, genoa, como, hellas-verona, vicenza, dinamo-zagreb
+- Sergio Volpi (italya): atalanta, bologna, sampdoria, venezia, reggina, bari
+- Stefano Lucchini (italya): atalanta, sampdoria, empoli
+- Robert Prytz (isveç): atalanta, hellas-verona, rangers
+- Kewullay Conteh (sierra leone): atalanta, venezia, palermo
+- Franco Brienza (italya): atalanta, bologna, reggina, palermo
+- Paolo Bianco (italya): atalanta, cagliari, sassuolo
+- Walter Bressan (italya): atalanta, sassuolo
+- Migjen Basha (arnavutluk): atalanta, torino, como, bari
+- Paolo Zanetti (italya): atalanta, torino, empoli, vicenza
+- Daniele Capelli (italya): atalanta, reggina
+- Mitchel Bakker (hollanda): atalanta, leverkusen, psg, lille, nec
+- Roger Ibañez (brezilya): atalanta, fluminense
+- Lennart Czyborra (almanya): atalanta, genoa
+- Michel Adopo (fransa): atalanta, torino, cagliari
+- Ebrima Colley (gambiya): atalanta, hellas-verona
+- Roberto Piccoli (italya): atalanta, genoa, cagliari, empoli, hellas-verona
+- Daniele Baselli (italya): atalanta, torino
+- Ruben Bentancourt (uruguay): atalanta, bologna, psv, danubio, defensor
+- Emiliano Rigoni (arjantin): atalanta, zenit, belgrano
+- Ezequiel González (arjantin): fiorentina, panathinaikos, boca-juniors, fluminense
+- Daniele Cacia (italya): fiorentina, bologna, hellas-verona, reggina
+- Marco Rossi (italya): fiorentina, genoa, como
+- Diego Aguirre (uruguay): fiorentina, olympiacos, river-plate, sao-paulo, danubio
+- Emiliano Bonazzoli (italya): fiorentina, parma, sampdoria, hellas-verona, reggina
+- Reginaldo Ferreira da Silva (brezilya): fiorentina, parma, vasco
+- julio tronco de león (honduras): fiorentina, torino, genoa, parma, reggina
+- Marcelo Larrondo (şili): fiorentina, torino, river-plate, tigre
+- Antonio Di Gennaro (italya): fiorentina, hellas-verona, bari
+- Antonio Mohamed (arjantin): fiorentina, boca-juniors
+- Giuseppe Iachini (italya): fiorentina, venezia, como, hellas-verona, palermo
+- Alessandro Lucarelli (italya): fiorentina, genoa, parma, reggina, palermo
+- Ondřej Mazuch (çekya): fiorentina, anderlecht, sparta-prague
+- Santiago Silva (uruguay): fiorentina, boca-juniors, corinthians, defensor
+- Luis Oliveira (belçika): fiorentina, bologna, cagliari, venezia, como, anderlecht
+- Giovanni Tedesco (italya): fiorentina, genoa, reggina, palermo
+- Giulio Falcone (italya): fiorentina, torino, bologna, parma, sampdoria
+- Luboš Kubík (çekya): fiorentina, metz
+- Sandro Cois (italya): fiorentina, torino, sampdoria
+- Marvin Compper (fransa): fiorentina, rb-leipzig, stuttgart, gladbach, hoffenheim, celtic
+- Amidu Salifu (gana): fiorentina, vicenza
+- Manuel Pasqual (italya): fiorentina, empoli, reggina
+- Dunga (brezilya): fiorentina, stuttgart, santos, corinthians, vasco
+- Mario Bolatti (arjantin): fiorentina, porto, belgrano
+- Martin Jørgensen (danimarka): fiorentina, udinese
+- Rafał Wolski (polonya): fiorentina, bari
+- Anthony Vanden Borre (belçika): fiorentina, genoa, anderlecht, genk
+- Walter Mazzarri (italya): fiorentina, cagliari, empoli
+- Jörg Heinrich (almanya): fiorentina, dortmund, freiburg, union-berlin, koln
+- Dario Dainelli (italya): fiorentina, genoa, empoli, hellas-verona
+- Khouma Babacar (senegal): fiorentina, copenhagen
+- Christian Obodo (nijerya): fiorentina, torino, udinese
+- Joshua Brillante (avustralya): fiorentina, empoli, como
+- Cyril Théréau (fransa): fiorentina, udinese, angers, anderlecht, charleroi
+- Sebastian De Maio (fransa): fiorentina, genoa
+- Francesco Della Rocca (italya): fiorentina, bologna, sassuolo, palermo
+- Nenad Tomović (sırbistan): fiorentina, genoa
+- Alessandro Pierini (italya): fiorentina, parma, udinese, reggina
+- Daniele Paponi (italya): fiorentina, bologna, parma
+- Patrizio Sala (italya): fiorentina, torino, parma, sampdoria
+- Francesco Magnanelli (italya): fiorentina, parma, sassuolo
+- Aleksandr Kokorin (rusya): fiorentina, zenit, spartak-moscow, dynamo-moscow
+- Stefan Effenberg (almanya): fiorentina, bayern, wolfsburg, gladbach
+- Christian Nørgaard (danimarka): fiorentina, hamburg
+- Vincent Laurini (fransa): fiorentina, empoli
+- Ryder Matos (brezilya): fiorentina, udinese, hellas-verona, palmeiras, bahia
+- Leonardo Capezzi (italya): fiorentina, sampdoria, empoli
+- Gilberto Moraes Junior (brezilya): fiorentina, hellas-verona
+- Jaime Báez (ispanya): fiorentina, defensor
+- Kevin Diks (endonezya): fiorentina, vitesse, copenhagen
+- Bartłomiej Drągowski (polonya): fiorentina, empoli, panathinaikos
+- Luca Lezzerini (italya): fiorentina, venezia
+- Lucas Martínez Quarta (arjantin): fiorentina, river-plate
+- Amir Richardson (fas): fiorentina, le-havre, copenhagen
+- Diego Latorre (arjantin): fiorentina, sampdoria
+- Valentin Eysseric (fransa): fiorentina, monaco, nice, saint-etienne
+- Paolo Vanoli (italya): fiorentina, bologna, parma, venezia, hellas-verona, vicenza, rangers
+- Jacopo Fazzini (italya): fiorentina, empoli
+- Marko Bakić (karadağ): fiorentina, torino
+- Márcio Roberto dos Santos (brezilya): fiorentina, bordeaux, ajax, flamengo, sao-paulo, santos, atletico-mineiro
+- Michele Camporese (italya): fiorentina, empoli, bari
+- Jonathan Ikoné (fransa): fiorentina, como, psg, lille
+- Alban Lafont (fransa): fiorentina, toulouse, nantes, panathinaikos
+- Domilson Cordeiro dos Santos (brezilya): fiorentina, vitoria-guimaraes, shakhtar
+- Maxime Lopez (fransa): fiorentina, sassuolo, marseille
+- Szymon Żurkowski (polonya): fiorentina, empoli
+- Oliver Christensen (danimarka): fiorentina, hertha
+- Danilo Avelar (brezilya): torino, cagliari, schalke
+- Enzo Francescoli (uruguay): torino, cagliari, marseille, river-plate
+- Abedi Pele (gana): torino, 1860-munich, marseille, lyon, lille, al-sadd
+- Wim Kieft (hollanda): torino, bordeaux, ajax, psv
+- Dominique Malonga (fransa): torino, vicenza, monaco
+- Edu Marangon (brezilya): torino, porto, flamengo, palmeiras, santos
+- Kamil Glik (polonya): torino, palermo, bari, monaco
+- Marco Rossi (macaristan): torino, sampdoria, frankfurt
+- Zakaria Aboukhlal (hollanda): torino, toulouse, psv, az
+- Jean-Pierre Cyprien (fransa): torino, marseille, rennes, saint-etienne, le-havre
+- Alexander Farnerud (isveç): torino, stuttgart, strasbourg
+- Michel van de Korput (hollanda): torino, koln, feyenoord
+- Walter Casagrande (brezilya): torino, porto, flamengo, sao-paulo, corinthians
+- Fernando de Abreu Ferreira (brezilya): torino, porto
+- Ibson (brezilya): bologna, porto, spartak-moscow, flamengo, santos, corinthians
+- Lajos Détári (macaristan): bologna, genoa, frankfurt, olympiacos
+- Andrea Raggi (italya): bologna, sampdoria, empoli, palermo, bari, monaco
+- Stéphane Demol (belçika): bologna, toulouse, porto, braga, anderlecht, standard-liege
+- Diego Pérez (uruguay): bologna, monaco, defensor
+- Adaílton Martins Bolzan (brezilya): bologna, genoa, parma, hellas-verona, psg
+- Jerdy Schouten (hollanda): bologna, psv
+- Arthur Theate (belçika): bologna, frankfurt, rennes
+- Klas Ingesson (isveç): bologna, bari, marseille, psv
+- Oscar Hiljemark (isveç): genoa, palermo, psv, panathinaikos, dynamo-moscow
+- Rafinha (brezilya): genoa, bayern, schalke, olympiacos, flamengo, sao-paulo, gremio
+- Miguel Veloso (portekiz): genoa, hellas-verona, sporting, dynamo-kyiv
+- Lasse Schöne (danimarka): genoa, ajax, heerenveen, nec
+- Marciano Vink (hollanda): genoa, ajax, psv
+- Stefan Ilsanker (avusturya): genoa, rb-leipzig, frankfurt, salzburg
+- Alberto Zapater (ispanya): genoa, sporting, lokomotiv-moscow
+- Giuseppe Gemiti (almanya): genoa, udinese, bari, frankfurt
+- Tomáš Skuhravý (çekya): genoa, sporting, sparta-prague
+- John van 't Schip (hollanda): genoa, ajax
+- Vítor Oliveira (portekiz): genoa, marseille, braga
+- Gastón Pereiro (uruguay): genoa, cagliari, psv
+- Nadiem Amiri (almanya): genoa, leverkusen, hoffenheim, mainz
+- Pietro Pellegri (italya): genoa, monaco
+- Justin Bijlow (hollanda): genoa, feyenoord
+- José Eduardo de Araújo (brezilya): parma, empoli, ajax, cruzeiro
+- Johan Micoud (fransa): parma, werder-bremen, bordeaux
+- Daniel Bravo (fransa): parma, psg, marseille, lyon, monaco, nice
+- Evanílson Aparecido Ferreira (brezilya): parma, dortmund, koln, atletico-mineiro, atletico-paranaense, cruzeiro
+- Danilo Pereira (portekiz): parma, psg, porto, al-ittihad
+- Antonio Čolak (hırvatistan): parma, hoffenheim, karlsruher, rangers, paok
+- Dennis Man (romanya): parma, psv
+- Pierre Laigle (fransa): sampdoria, lyon, lens
+- Paulo Silas (brezilya): sampdoria, sporting, sao-paulo, atletico-paranaense, vasco
+- Niklas Moisander (finlandiya): sampdoria, werder-bremen, ajax, az
+- Srečko Katanec (slovenya): sampdoria, stuttgart, dinamo-zagreb, partizan
+- Simon Poulsen (danimarka): sampdoria, psv, az, midtjylland
+- Oleksiy Mykhaylychenko (ukrayna): sampdoria, rangers, dynamo-kyiv
+- Vladimir Koman (ukrayna): sampdoria, bari, monaco
+- Stefan Hierländer (avusturya): sampdoria, rb-leipzig, salzburg
+- François Omam-Biyik (kamerun): sampdoria, marseille, rennes, lens
+- Jeff Chabot (almanya): sampdoria, stuttgart, koln, sparta-rotterdam, groningen
+- Michaël Cuisance (fransa): sampdoria, venezia, bayern, gladbach, hertha, marseille, lens
+- Răzvan Marin (romanya): cagliari, empoli, ajax, standard-liege, aek
+- Alejandro Cichero (venezuela): cagliari, benfica
+- Federico Barba (italya): empoli, stuttgart
+- Jacob Rasmussen (danimarka): empoli, schalke, st-pauli, rosenborg
+- Adil Ramzi (fas): udinese, psv, az, twente
+- Carsten Jancker (almanya): udinese, bayern, koln, rapid-wien
+- Niki Zimling (danimarka): udinese, mainz, ajax, nec, club-brugge
+- Naldo (brezilya): udinese, wolfsburg, schalke, werder-bremen, monaco
+- Marcos Paulo (brezilya): udinese, sporting, cruzeiro, gremio
+- Jurgen Ekkelenkamp (hollanda): udinese, hertha, ajax, antwerp
+- Ryan Flamingo (hollanda): sassuolo, psv, vitesse
+- Tanner Tessmann (abd): venezia, lyon
+- Dan Corneliusson (isveç): como, stuttgart
+- Jean-Paul van Gastel (hollanda): como, feyenoord
+- Dragan Stojković (yugoslavya): hellas-verona, marseille
+- Mounir Obbadi (fas): hellas-verona, psg, monaco, lille, angers, troyes
+- Liam Henderson (iskoçya): hellas-verona, celtic, rosenborg
+- Panagiotis Retsos (yunanistan): hellas-verona, leverkusen, olympiacos
+- Carlos Paredes (paraguay): reggina, porto, sporting
+- Toni Šunjić (bosna hersek): palermo, stuttgart, dynamo-moscow
+- Eran Zahavi (israil): palermo, psv
+- Santiago García (arjantin): palermo, werder-bremen
+- Dorin Goian (romanya): palermo, rangers
+- Túlio de Melo (brezilya): palermo, lille, le-mans, atletico-mineiro
+- Ernesto Farías Caicedo (arjantin): palermo, porto, river-plate, cruzeiro, danubio
+- Mauro Cetto (arjantin): palermo, lille, toulouse, nantes
+- Frank Farina (avustralya): bari, lille, strasbourg, club-brugge
+- Marcelo Lipatín (uruguay): bari, psg, gremio, defensor
+- Mauro Airez (arjantin): bari, benfica
+- Michael Rummenigge (almanya): bayern, dortmund
+- Mazinho Oliveira (brezilya): bayern, flamengo, santos, atletico-paranaense, kawasaki-frontale
+- Mitchell Weiser (almanya): bayern, leverkusen, werder-bremen, koln, hertha
+- Tobias Rau (almanya): bayern, wolfsburg
+- Harald Cerny (avusturya): bayern, 1860-munich
+- Steffen Hofmann (almanya): bayern, 1860-munich, rapid-wien
+- Pablo Thiam (almanya): bayern, stuttgart, wolfsburg, koln
+- Stephan Fürstner (almanya): bayern, union-berlin
+- Rouven Sattelmaier (almanya): bayern, stuttgart
+- Miloš Pantović (sırbistan): bayern, union-berlin, bochum
+- Marco Friedl (avusturya): bayern, werder-bremen
+- Jeong Woo-yeong (güney kore): bayern, freiburg
+- Fiete Arp (almanya): bayern, hamburg
+- Adrian Fein (almanya): bayern, hamburg
+- Malik Tillman (abd): bayern, leverkusen, psv, rangers
+- Ismael Saibari (fas): bayern, psv
+- Benedict Hollerbach (almanya): bayern, stuttgart, union-berlin, 1860-munich
+- Paul Wanner (avusturya): bayern, psv
+- Gabriel Vidović (hırvatistan): bayern, vitesse, dinamo-zagreb
+- Tom Bischof (almanya): bayern, hoffenheim
+- Frans Krätzig (almanya): bayern, austria-wien
+- Mario Basler (almanya): bayern, werder-bremen, hertha
+- Olaf Thon (almanya): bayern, schalke
+- Takashi Usami (japonya): bayern, hoffenheim, augsburg, fortuna-dusseldorf
+- Julio dos Santos (ispanya): bayern, wolfsburg, atletico-paranaense, gremio, vasco
+- Alexander Baumjohann (almanya): bayern, schalke, gladbach, hertha
+- Søren Lerby (danimarka): bayern, monaco, ajax, psv
+- Alexander Zickler (almanya): bayern, salzburg, lask
+- Stephan Beckenbauer (almanya): bayern, 1860-munich
+- Antonio Di Salvo (almanya): bayern, 1860-munich
+- Roland Grahammer (almanya): bayern, augsburg
+- Alain Sutter (isviçre): bayern, freiburg
+- Andrew Sinkala (zambiya): bayern, koln, augsburg
+- Sandro Wagner (almanya): bayern, werder-bremen, hoffenheim, hertha
+- Bernd Dreher (almanya): bayern, leverkusen
+- Markus Feulner (almanya): bayern, dortmund, koln, mainz, augsburg
+- Marcel Witeczek (almanya): bayern, gladbach
+- Thorsten Fink (almanya): bayern, karlsruher
+- Walter Junghans (almanya): bayern, leverkusen, schalke, hertha
+- Hansi Flick (almanya): bayern, koln
+- Patrick Ochs (almanya): bayern, frankfurt, wolfsburg, hoffenheim
+- Reinhold Mathy (almanya): bayern, hannover
+- Sebastian Rode (almanya): bayern, dortmund, frankfurt
+- Christian Nerlinger (almanya): bayern, dortmund, rangers
+- Michael Wiesinger (almanya): bayern, 1860-munich
+- Roland Wohlfarth (almanya): bayern, bochum, saint-etienne
+- Hans-Jörg Butt (almanya): bayern, leverkusen, hamburg, benfica
+- Marcell Jansen (almanya): bayern, gladbach, hamburg
+- Mehmet Scholl (almanya): bayern, karlsruher
+- Niko Kovač (hırvatistan): bayern, leverkusen, hamburg, hertha, salzburg
+- Diego Contento (almanya): bayern, fortuna-dusseldorf, bordeaux
+- David Jarolím (çekya): bayern, hamburg
+- Paolo Guerrero (peru): bayern, hamburg, flamengo, corinthians
+- Nils Petersen (almanya): bayern, werder-bremen, freiburg
+- Ali Daei (iran): bayern, hertha, al-sadd
+- Klaus Augenthaler (almanya): bayern
+- Sebastian Deisler (almanya): bayern, gladbach, hertha
+- Andreas Herzog (avusturya): bayern, werder-bremen, rapid-wien, la-galaxy
+- Thomas Linke (almanya): bayern, schalke, salzburg
+- Jorginho (brezilya): bayern, leverkusen, flamengo, sao-paulo, vasco, fluminense
+- Jens Jeremies (almanya): bayern, 1860-munich
+- Andreas Görlitz (almanya): bayern, 1860-munich, karlsruher
+- Bernardo Fernandes da Silva (brezilya): bayern, sao-paulo, santos, corinthians, atletico-paranaense, vasco
+- Ali Karimi (iran): bayern, schalke
+- Ásgeir Sigurvinsson (izlanda): bayern, stuttgart, standard-liege
+- Jan Wouters (hollanda): bayern, ajax, psv, feyenoord
+- Vahid Hashemian (iran): bayern, hamburg, hannover, bochum
+- Tom Starke (almanya): bayern, leverkusen, hoffenheim, hamburg
+- Jan Schlaudraff (almanya): bayern, gladbach, hannover
+- Oliver Kreuzer (almanya): bayern, karlsruher, basel
+- Max Grün (almanya): bayern, wolfsburg
+- Markus Weinzierl (almanya): bayern, augsburg
+- Anatolii Tymoshchuk (ukrayna): bayern, shakhtar, zenit
+- Willy Sagnol (fransa): bayern, monaco, saint-etienne
+- Andreas Ottl (almanya): bayern, augsburg, hertha
+- Breno Borges (brezilya): bayern, sao-paulo
+- Thomas Kraft (almanya): bayern, hertha
+- Bruno Labbadia (almanya): bayern, werder-bremen, koln, hamburg, karlsruher
+- Sebastian Rudy (almanya): bayern, stuttgart, schalke, hoffenheim
+- Sven Ulreich (almanya): bayern, stuttgart, hamburg
+- Thomas Strunz (almanya): bayern, stuttgart
+- Georg Niedermeier (almanya): bayern, stuttgart
+- Bernd Förster (almanya): bayern, stuttgart
+- Bouna Sarr (senegal): bayern, marseille, metz
+- Niklas Süle (almanya): bayern, dortmund, hoffenheim
+- Julian Green (abd): bayern, stuttgart, hamburg
+- Corentin Tolisso (fransa): bayern, lyon
+- Ylli Sallahi (almanya): bayern, karlsruher
+- Alessandro Schöpf (avusturya): bayern, schalke, lask
+- Konrad Laimer (avusturya): bayern, rb-leipzig, salzburg
+- Tim Borowski (almanya): bayern, werder-bremen
+- Dante (brezilya): bayern, wolfsburg, gladbach, lille, nice, standard-liege, charleroi
+- Bernd Martin (almanya): bayern, stuttgart
+- Torsten Frings (almanya): bayern, dortmund, werder-bremen
+- Radmilo Mihajlović (yugoslavya): bayern, frankfurt, schalke, dinamo-zagreb, zeljeznicar
+- Ivica Olić (hırvatistan): bayern, wolfsburg, hamburg, 1860-munich, dinamo-zagreb, cska-moscow
+- Michael Rensing (almanya): bayern, leverkusen, koln, fortuna-dusseldorf
+- Stefano Celozzi (almanya): bayern, stuttgart, frankfurt, bochum, karlsruher
+- Ludwig Kögl (almanya): bayern, stuttgart, 1860-munich
+- Karl Del'Haye (almanya): bayern, gladbach, fortuna-dusseldorf
+- Julian Weigl (almanya): dortmund, gladbach, 1860-munich, benfica, al-qadsiah
+- Maximilian Philipp (almanya): dortmund, wolfsburg, werder-bremen, freiburg, dynamo-moscow
+- Ramy Bensebaini (cezayir): dortmund, gladbach, rennes
+- Pascal Stenzel (almanya): dortmund, stuttgart, freiburg
+- Marius Wolf (almanya): dortmund, frankfurt, koln, hannover, augsburg, 1860-munich, hertha
+- Abdou Diallo (fransa): dortmund, rb-leipzig, mainz, psg, monaco, al-duhail
+- Steffen Tigges (almanya): dortmund, koln
+- Jacob Bruun Larsen (danimarka): dortmund, stuttgart
+- Dženis Burnić (bosna hersek): dortmund, stuttgart, karlsruher
+- Joey Veerman (hollanda): dortmund, psv, heerenveen
+- Julian Ryerson (norveç): dortmund, union-berlin
+- Hamadi Al Ghaddioui (almanya): dortmund, stuttgart
+- Jan-Niklas Beste (almanya): dortmund, werder-bremen, freiburg, benfica
+- Youssoufa Moukoko (almanya): dortmund, nice, copenhagen
+- Atakan Karazor (almanya): dortmund, stuttgart
+- Lennard Maloney (abd): dortmund, union-berlin
+- Ansgar Knauff (almanya): dortmund, frankfurt
+- Giannis Konstantelias (yunanistan): dortmund, paok
+- Heiko Herrlich (almanya): dortmund, leverkusen, gladbach, freiburg
+- Leonardo Bittencourt (almanya): dortmund, werder-bremen, koln, hoffenheim, hannover
+- Marwin Hitz (isviçre): dortmund, wolfsburg, augsburg, basel
+- Julian Koch (almanya): dortmund, mainz, st-pauli, fortuna-dusseldorf
+- Martin Amedick (almanya): dortmund, frankfurt
+- Wolfgang Feiersinger (avusturya): dortmund, salzburg, lask
+- Damien Le Tallec (fransa): dortmund, rennes, nantes, sochaux, aek
+- Stefan Klos (almanya): dortmund, rangers
+- Scott Booth (iskoçya): dortmund, twente, vitesse
+- Joe Gyau (abd): dortmund, hoffenheim, st-pauli
+- Marvin Bakalorz (almanya): dortmund, frankfurt, hannover
+- Jonas Hofmann (almanya): dortmund, leverkusen, gladbach, hoffenheim, mainz
+- Erik Durm (almanya): dortmund, frankfurt
+- Daniel Ginczek (almanya): dortmund, stuttgart, bochum, st-pauli
+- Lukas Kruse (almanya): dortmund, augsburg
+- Vladimir But (rusya): dortmund, freiburg, hannover
+- Dennis Gentenaar (hollanda): dortmund, ajax, nec
+- Mark Strudal (danimarka): dortmund, copenhagen
+- Conor Casey (abd): dortmund, mainz, hannover, karlsruher
+- Nico Schulz (almanya): dortmund, gladbach, hoffenheim, hertha
+- René Tretschok (almanya): dortmund, koln, hertha
+- Gerhard Kleppinger (almanya): dortmund, schalke, hannover, karlsruher
+- Sahr Senesie (almanya): dortmund, hoffenheim
+- Daniel Gordon (almanya): dortmund, karlsruher
+- Christopher Nöthe (almanya): dortmund, st-pauli
+- Marco Stiepermann (almanya): dortmund, union-berlin
+- Mahir Sağlık (almanya): dortmund, wolfsburg, bochum, st-pauli, karlsruher
+- Tamás Hajnal (macaristan): dortmund, stuttgart, schalke, karlsruher
+- Ahmed Reda Madouni (fransa): dortmund, leverkusen, union-berlin, nantes, clermont
+- Sergej Barbarez (bosna hersek): dortmund, leverkusen, union-berlin, hamburg, hannover
+- Bachirou Salou (almanya): dortmund, frankfurt, gladbach
+- Knut Reinhardt (almanya): dortmund, leverkusen
+- Otto Addo (gana): dortmund, hamburg, mainz, hannover
+- Lasse Sobiech (almanya): dortmund, koln, hamburg, st-pauli
+- André Bergdølmo (norveç): dortmund, ajax, copenhagen, rosenborg
+- Felipe Santana (brezilya): dortmund, schalke, olympiacos, atletico-mineiro, vasco
+- Roman Bürki (isviçre): dortmund, freiburg
+- Tinga (brezilya): dortmund, sporting, cruzeiro, gremio, kawasaki-frontale
+- Bernd Meier (almanya): dortmund, gladbach, 1860-munich
+- Ibrahim Tanko (almanya): dortmund, freiburg
+- Frank Mill (almanya): dortmund, gladbach, fortuna-dusseldorf
+- Martin Kree (almanya): dortmund, leverkusen, bochum
+- René Schneider (almanya): dortmund, hamburg
+- Manfred Binz (almanya): dortmund, frankfurt
+- Michael Schulz (almanya): dortmund, werder-bremen
+- Bernd Storck (almanya): dortmund, bochum
+- Gonzalo Castro (almanya): dortmund, leverkusen, stuttgart
+- Oliver Kirch (almanya): dortmund, gladbach
+- Karsten Baumann (almanya): dortmund, koln
+- Julian Schieber (almanya): dortmund, stuttgart, augsburg, hertha
+- Delron Buckley (güney afrika): dortmund, mainz, bochum, karlsruher, basel
+- Murdo MacLeod (iskoçya): dortmund, celtic
+- Giovanni Federico (almanya): dortmund, koln, bochum, karlsruher
+- Kevin Kampl (almanya): dortmund, leverkusen, rb-leipzig, salzburg
+- Jeremy Dudziak (tunus): dortmund, hamburg, hertha, st-pauli
+- Julian Brandt (almanya): dortmund, leverkusen, ajax
+- Hendrik Bonmann (almanya): dortmund, 1860-munich
+- Antônio da Silva (brezilya): dortmund, stuttgart, frankfurt, mainz, karlsruher, basel, flamengo
+- Marco Kurz (almanya): dortmund, stuttgart, schalke, 1860-munich
+- Ronny Teuber (almanya): dortmund, union-berlin, koln
+- Marc Arnold (almanya): dortmund, hertha, karlsruher
+- Manuel Friedrich (almanya): dortmund, leverkusen, werder-bremen, mainz
+- Bernd Krauss (almanya): dortmund, gladbach, rapid-wien
+- Matthias Ginter (almanya): dortmund, gladbach, freiburg
+- Sebastian Kehl (almanya): dortmund, freiburg, hannover
+- Jan Koller (çekya): dortmund, monaco, anderlecht, sparta-prague
+- Marco Reus (almanya): dortmund, gladbach, la-galaxy
+- Łukasz Piszczek (polonya): dortmund, hertha
+- Marcel Schmelzer (almanya): dortmund
+- Roman Weidenfeller (almanya): dortmund
+- Lucas Barrios (paraguay): dortmund, spartak-moscow, tigre, palmeiras, gremio
+- Neven Subotić (sırbistan): dortmund, union-berlin, koln, mainz, saint-etienne
+- Sven Bender (almanya): dortmund, leverkusen, 1860-munich
+- Christian Wörns (almanya): dortmund, leverkusen, psg
+- Patrick Owomoyela (almanya): dortmund, werder-bremen, hamburg
+- Alexander Frei (isviçre): dortmund, rennes, basel
+- Sergei Gorlukovich (rusya): dortmund, spartak-moscow, lokomotiv-moscow
+- Jan-Derek Sørensen (norveç): dortmund, bodo-glimt, rosenborg, lyn
+- Park Joo-ho (güney kore): dortmund, mainz, basel
+- Paul Lambert (iskoçya): dortmund, celtic
+- Kosi Saka (demokratik kongo cumhuriyeti): dortmund, hamburg
+- Florian Kringe (almanya): dortmund, koln, hertha, st-pauli
+- Ingo Anderbrügge (almanya): dortmund, schalke
+- Levin Öztunalı (almanya): leverkusen, werder-bremen, union-berlin, hamburg, mainz
+- Wendell Nascimento Borges (brezilya): leverkusen, porto, sao-paulo, gremio
+- Robert Andrich (almanya): leverkusen, union-berlin, hertha
+- Benjamin Henrichs (almanya): leverkusen, rb-leipzig, monaco
+- Patrick Pentz (avusturya): leverkusen, austria-wien
+- Anderson Lucoqui (almanya): leverkusen, koln, mainz, hertha, fortuna-dusseldorf
+- Paulinho (brezilya): leverkusen, vasco
+- Adam Hložek (çekya): leverkusen, hoffenheim, sparta-prague
+- Ezequiel Fernández (arjantin): leverkusen, boca-juniors, tigre, al-qadsiah
+- Cebrail Makreckis (almanya): leverkusen, qarabag
+- Sascha Dum (almanya): leverkusen, fortuna-dusseldorf
+- Ralf Falkenmayer (almanya): leverkusen, frankfurt
+- Ioannis Masmanidis (almanya): leverkusen, wolfsburg, karlsruher
+- Minas Hantzidis (yunanistan): leverkusen, bochum, olympiacos
+- Holger Fach (almanya): leverkusen, gladbach, 1860-munich, fortuna-dusseldorf
+- Marcel Risse (almanya): leverkusen, koln, mainz
+- Fabian Giefer (almanya): leverkusen, schalke, fortuna-dusseldorf
+- Thomas Dooley (abd): leverkusen, schalke
+- Paulo Rink (almanya): leverkusen, vitesse, omonia, santos, atletico-mineiro, atletico-paranaense
+- Julian Baumgartlinger (avusturya): leverkusen, mainz, 1860-munich, austria-wien
+- Françoaldo Sena de Souza (brezilya): leverkusen, sao-paulo
+- Lukas Hradecky (finlandiya): leverkusen, frankfurt, monaco
+- Frank Juric (avustralya): leverkusen, hannover, fortuna-dusseldorf
+- Bent Skammelsrud (norveç): leverkusen, rosenborg
+- Robson Ponte (almanya): leverkusen, wolfsburg
+- Boris Živković (hırvatistan): leverkusen, stuttgart, koln
+- Nicolai Jørgensen (danimarka): leverkusen, feyenoord, copenhagen
+- Dario Krešić (hırvatistan): leverkusen, stuttgart, mainz, paok, omonia, lokomotiv-moscow
+- Frankie Hejduk (abd): leverkusen, la-galaxy
+- Andrzej Buncol (polonya): leverkusen, fortuna-dusseldorf
+- Jan Šimák (çekya): leverkusen, stuttgart, mainz, hannover, sparta-prague
+- Júnior Fernándes (brezilya): leverkusen, dinamo-zagreb
+- Christoph Kramer (almanya): leverkusen, gladbach, bochum
+- Dominick Drexler (almanya): leverkusen, koln, midtjylland
+- Tita (brezilya): leverkusen, flamengo, gremio, vasco
+- Robbie Kruse (avustralya): leverkusen, stuttgart, bochum, fortuna-dusseldorf
+- Mehdi Pashazadeh (iran): leverkusen, rapid-wien
+- Martin Frýdek (çekya): leverkusen, sparta-prague
+- Franco Foda (almanya): leverkusen, stuttgart, basel
+- Daniel Bierofka (almanya): leverkusen, stuttgart, 1860-munich
+- Wolfgang Rolff (almanya): leverkusen, koln, hamburg, karlsruher, strasbourg
+- Anderson Bamba (brezilya): leverkusen, frankfurt, gladbach, fortuna-dusseldorf, flamengo
+- Pirmin Schwegler (isviçre): leverkusen, frankfurt, hoffenheim, hannover
+- Jonas Meffert (almanya): leverkusen, freiburg, karlsruher
+- Stefan Kießling (almanya): leverkusen
+- Aggelos Charisteas (yunanistan): leverkusen, schalke, werder-bremen, ajax, feyenoord, al-nassr
+- Kevin Volland (almanya): leverkusen, union-berlin, hoffenheim, 1860-munich, monaco
+- Bernd Schneider (almanya): leverkusen, frankfurt
+- Lars Bender (almanya): leverkusen, 1860-munich
+- Oliver Neuville (almanya): leverkusen, gladbach
+- René Adler (almanya): leverkusen, hamburg, mainz
+- Sebastian Boenisch (almanya): leverkusen, schalke, werder-bremen, 1860-munich
+- Jens Nowotny (almanya): leverkusen, karlsruher, dinamo-zagreb
+- Patrick Helmes (almanya): leverkusen, wolfsburg, koln
+- Simon Rolfes (almanya): leverkusen, werder-bremen
+- Clemens Fritz (almanya): leverkusen, werder-bremen, karlsruher
+- Daniel Schwaab (almanya): leverkusen, stuttgart, freiburg
+- Zoltán Sebescen (almanya): leverkusen, wolfsburg
+- Ramon Menezes (brezilya): leverkusen, atletico-mineiro, atletico-paranaense, bahia, cruzeiro, vasco, fluminense
+- Tranquillo Barnetta (isviçre): leverkusen, frankfurt, schalke, hannover
+- Zoran Mamić (hırvatistan): leverkusen, bochum, dinamo-zagreb
+- Zvonko Pamić (hırvatistan): leverkusen, freiburg, dinamo-zagreb
+- Paul Freier (almanya): leverkusen, bochum
+- Jacek Krzynówek (polonya): leverkusen, wolfsburg, hannover
+- Rachid Tiberkanine (belçika): leverkusen, ajax
+- Jan-Ingwer Callsen-Bracker (almanya): leverkusen, gladbach, augsburg
+- Ulf Kirsten (almanya): leverkusen
+- Kyriakos Papadopoulos (yunanistan): leverkusen, rb-leipzig, schalke, hamburg, olympiacos, al-fayha
+- Cha Du-ri (güney kore): leverkusen, frankfurt, freiburg, mainz, fortuna-dusseldorf, celtic
+- Danko Lazović (sırbistan): leverkusen, psv, feyenoord, vitesse, zenit, partizan
+- Hans Sarpei (gana): leverkusen, wolfsburg, schalke
+- Pascal Ojigwe (nijerya): leverkusen, gladbach, koln, 1860-munich
+- Klaus Täuber (almanya): leverkusen, schalke
+- Renato Augusto (brezilya): leverkusen, flamengo, corinthians, fluminense
+- Karim Haggui (tunus): leverkusen, stuttgart, hannover, fortuna-dusseldorf, strasbourg
+- Stefan Reinartz (almanya): leverkusen, frankfurt
+- Hanno Balitsch (almanya): leverkusen, koln, mainz, hannover
+- Fredrik Stenman (isveç): leverkusen, groningen, club-brugge
+- Carsten Ramelow (almanya): leverkusen, hertha
+- Dominik Kohr (almanya): leverkusen, frankfurt, augsburg
+- Jan Heintze (danimarka): leverkusen, psv
+- Dmitri Bulykin (rusya): leverkusen, fortuna-dusseldorf, ajax, twente, anderlecht, lokomotiv-moscow, dynamo-moscow
+- Christian Schreier (almanya): leverkusen, bochum, fortuna-dusseldorf
+- Andreas Thom (almanya): leverkusen, hertha, celtic
+- Richard Sukuta-Pasu (almanya): leverkusen, bochum, st-pauli
+- Constant Djakpa (fildişi sahili): leverkusen, frankfurt, hannover
+- André Ramalho (brezilya): leverkusen, salzburg
+- Bastian Oczipka (almanya): leverkusen, frankfurt, schalke, union-berlin, st-pauli
+- Heiko Scholz (almanya): leverkusen, werder-bremen
+- Thomas Kleine (almanya): leverkusen, gladbach, hannover
+- Jens Hegeler (almanya): leverkusen, augsburg, hertha
+- Pierre-Michel Lasogga (almanya): leverkusen, wolfsburg, schalke, hamburg, hertha
+- Christoph Preuß (almanya): leverkusen, frankfurt, bochum
+- Lukas Sinkiewicz (almanya): leverkusen, koln, augsburg, bochum
+- Thomas Brdarić (almanya): leverkusen, stuttgart, wolfsburg, hannover, fortuna-dusseldorf
+- Adam Ledwoń (almanya): leverkusen, austria-wien
+- Guéla Doué (fildişi sahili): leverkusen, rennes, strasbourg
+- Kennet Eichhorn (almanya): leverkusen, hertha
+- Andrey Lunyov (rusya): leverkusen, zenit, dynamo-moscow, qarabag
+- Pavel Hapal (çekya): leverkusen, sparta-prague
+- Yahiro Kazama (japonya): leverkusen
+- Vladlen Yurchenko (ukrayna): leverkusen, shakhtar
+- Lucas Alario (arjantin): leverkusen, frankfurt, river-plate
+- Rani Khedira (almanya): rb-leipzig, stuttgart
+- Dominik Kaiser (almanya): rb-leipzig, hoffenheim
+- Denis Thomalla (almanya): rb-leipzig, hoffenheim
+- Tim Sebastian (almanya): rb-leipzig, karlsruher
+- Georg Teigl (avusturya): rb-leipzig, salzburg
+- Anthony Jung (almanya): rb-leipzig, frankfurt
+- Pekka Lagerblom (finlandiya): rb-leipzig, stuttgart, werder-bremen, koln
+- Roman Wallner (avusturya): rb-leipzig, hannover, salzburg, rapid-wien, austria-wien, lask
+- Yussuf Poulsen (danimarka): rb-leipzig, hamburg
+- Nils Quaschner (almanya): rb-leipzig, salzburg
+- Marcel Halstenberg (almanya): rb-leipzig, hannover, st-pauli
+- Philipp Tschauner (almanya): rb-leipzig, hannover, 1860-munich, st-pauli
+- Rodnei (brezilya): rb-leipzig, 1860-munich, hertha, salzburg
+- Yordy Reyna (peru): rb-leipzig, salzburg
+- Omer Damari (israil): rb-leipzig, salzburg, austria-wien
+- Massimo Bruno (belçika): rb-leipzig, anderlecht, charleroi, salzburg
+- Emil Forsberg (isveç): rb-leipzig
+- Antonio Nusa (norveç): rb-leipzig, club-brugge
+- Conrad Harder (danimarka): rb-leipzig, strasbourg, sporting, nordsjaelland
+- Thomas Dähne (almanya): rb-leipzig, salzburg
+- Yvon Mvogo (isviçre): rb-leipzig, lorient, psv
+- Zsolt Kalmár (macaristan): rb-leipzig, salzburg
+- Lukas Klostermann (almanya): rb-leipzig, bochum
+- Fabian Bredlow (almanya): rb-leipzig, stuttgart
+- Marius Müller (almanya): rb-leipzig, wolfsburg, schalke
+- Benno Schmitz (almanya): rb-leipzig, koln, salzburg
+- Smail Prevljak (bosna hersek): rb-leipzig, salzburg
+- Alexander Schlager (avusturya): rb-leipzig, werder-bremen, salzburg, lask
+- Bernardo Fernandes da Silva Junior (brezilya): rb-leipzig, salzburg
+- Hannes Wolf (avusturya): rb-leipzig, salzburg
+- Amadou Haidara (mali): rb-leipzig, salzburg
+- Justin Kluivert (fransa): rb-leipzig
+- Christopher Lenz (almanya): rb-leipzig, frankfurt, union-berlin
+- Christoph Baumgartner (avusturya): rb-leipzig, hoffenheim
+- Philipp Köhn (isviçre): rb-leipzig, salzburg
+- Mohamed Simakan (fransa): rb-leipzig, strasbourg
+- Nicolas Seiwald (avusturya): rb-leipzig, salzburg
+- Krisztián Lisztes (macaristan): stuttgart, werder-bremen, gladbach
+- Lukas Rupp (almanya): stuttgart, gladbach, karlsruher
+- Mario Carević (hırvatistan): stuttgart, al-ittihad
+- Konstantin Rausch (rusya): stuttgart, koln, hannover
+- Steven Zuber (isviçre): stuttgart, frankfurt, hoffenheim, aek, cska-moscow
+- Matthias Lehmann (almanya): stuttgart, frankfurt, koln, 1860-munich, st-pauli
+- Matthias Jaissle (almanya): stuttgart, hoffenheim
+- Florian Klein (avusturya): stuttgart, salzburg, austria-wien, lask
+- Albert Streit (almanya): stuttgart, frankfurt, wolfsburg, schalke, koln, hamburg
+- Jonathan Akpoborie (almanya): stuttgart, wolfsburg
+- Heiko Butscher (almanya): stuttgart, frankfurt, freiburg, bochum, karlsruher
+- Ibrahima Traoré (fransa): stuttgart, gladbach, augsburg, hertha
+- Tobias Werner (almanya): stuttgart, augsburg
+- Genki Haraguchi (japonya): stuttgart, union-berlin, hannover, hertha, fortuna-dusseldorf
+- Felipe Aliste Lopes (brezilya): stuttgart, wolfsburg, anderlecht
+- Sven Schipplock (almanya): stuttgart, hoffenheim, hamburg
+- Marco Haber (almanya): stuttgart, omonia
+- Julian Schuster (almanya): stuttgart, freiburg
+- Jens Todt (almanya): stuttgart, werder-bremen, freiburg
+- Sercan Sararer (almanya): stuttgart, fortuna-dusseldorf
+- Patrick Funk (almanya): stuttgart, st-pauli
+- Torsten Kracht (almanya): stuttgart, frankfurt, bochum, karlsruher
+- Andreas Müller (almanya): stuttgart, schalke, hannover
+- Ermin Bičakčić (bosna hersek): stuttgart, hoffenheim, zeljeznicar
+- Guido Buchwald (almanya): stuttgart, karlsruher
+- Daniel Didavi (almanya): stuttgart, wolfsburg
+- Christian Tiffert (almanya): stuttgart, bochum, salzburg
+- Alexander Stolz (almanya): stuttgart, hoffenheim, karlsruher
+- Michael Langer (avusturya): stuttgart, schalke, freiburg
+- Martin Stranzl (avusturya): stuttgart, gladbach, 1860-munich, spartak-moscow
+- Raphael Holzhauser (avusturya): stuttgart, augsburg, rapid-wien, austria-wien
+- Bernd Nehrig (almanya): stuttgart, st-pauli
+- Joachim Löw (batı almanya): stuttgart, frankfurt, freiburg, karlsruher
+- Cacau (almanya): stuttgart
+- Ralf Rangnick (almanya): stuttgart
+- Christian Träsch (almanya): stuttgart, wolfsburg
+- Martin Harnik (almanya): stuttgart, werder-bremen, hamburg, hannover, fortuna-dusseldorf
+- Christian Gentner (almanya): stuttgart, wolfsburg, union-berlin
+- Martin Lanig (almanya): stuttgart, frankfurt, koln, hoffenheim
+- Raphael Schäfer (almanya): stuttgart, hannover
+- Philip Heise (almanya): stuttgart, fortuna-dusseldorf
+- Hiroki Itō (japonya): stuttgart
+- Chris Führich (almanya): stuttgart, koln
+- Enzo Millot (fransa): stuttgart, monaco, al-ahli
+- Joe Addo (gana): stuttgart, sparta-rotterdam
+- Carlos Mané (gine-bissau): stuttgart, sporting
+- Phillipp Mwene (avusturya): stuttgart, austria-wien
+- Carlos Gruezo (ekvador): stuttgart, augsburg
+- Miloš Degenek (sırbistan): stuttgart, 1860-munich, al-hilal
+- Besar Halimi (almanya): stuttgart, mainz
+- Jens Grahl (almanya): stuttgart, hoffenheim
+- Erik Thommy (almanya): stuttgart, augsburg, la-galaxy
+- Caniggia Elva (saint lucia): stuttgart, strasbourg
+- Ailton Ferreira Silva (brezilya): stuttgart, fluminense
+- Grischa Prömel (almanya): stuttgart, union-berlin, hoffenheim, karlsruher
+- Jérôme Onguéné (kamerun): stuttgart, sochaux
+- Maximilian Mittelstädt (almanya): stuttgart, hertha
+- Santiago Ascacíbar (arjantin): stuttgart, hertha, boca-juniors
+- Berkay Özcan (türkiye): stuttgart, karlsruher
+- Orel Mangala (belçika): stuttgart, anderlecht
+- Jürgen Kramny (almanya): stuttgart, mainz
+- Marco Streller (isviçre): stuttgart, koln, basel
+- Ludovic Magnin (isviçre): stuttgart, werder-bremen
+- Diego Benaglio (isviçre): stuttgart, wolfsburg, monaco
+- Jerome Kiesewetter (abd): stuttgart, fortuna-dusseldorf, inter-miami
+- Thomas Reis (almanya): stuttgart, frankfurt, augsburg, bochum
+- Borys Tashchy (ukrayna): stuttgart, dynamo-moscow
+- Angelo Stiller (almanya): stuttgart, hoffenheim
+- Leo Sauer (slovakya): stuttgart, feyenoord
+- Timo Gebhart (almanya): stuttgart, 1860-munich
+- Karlheinz Förster (almanya): stuttgart, marseille
+- Benjamin Lauth (almanya): stuttgart, hamburg, hannover, 1860-munich
+- Jens Keller (almanya): stuttgart, frankfurt, wolfsburg, koln, 1860-munich
+- Horst Heldt (almanya): stuttgart, frankfurt, koln, 1860-munich
+- Franz Wohlfahrt (avusturya): stuttgart, austria-wien
+- José Basualdo (arjantin): stuttgart, boca-juniors
+- Predrag Pašić (bosna hersek): stuttgart, 1860-munich
+- Marco Caligiuri (almanya): stuttgart, mainz
+- Gōtoku Sakai (japonya): stuttgart, hamburg, vissel-kobe
+- Imre Szabics (macaristan): stuttgart, koln, mainz, augsburg
+- Artem Kravets (ukrayna): stuttgart, dynamo-kyiv
+- Mamadou Bah (gine): stuttgart, strasbourg
+- Christian Streich (almanya): stuttgart, freiburg
+- Michél Mazingu-Dinzey (almanya): stuttgart, hannover, 1860-munich, hertha, st-pauli
+- Matthieu Delpierre (fransa): stuttgart, hoffenheim, lille
+- Christian Maicon Hening (brezilya): stuttgart, frankfurt, wolfsburg, hoffenheim, st-pauli
+- Kevin Kurányi (almanya): stuttgart, schalke, hoffenheim, dynamo-moscow
+- Dennis Aogo (almanya): stuttgart, schalke, freiburg, hamburg, hannover
+- Vedad Ibišević (bosna hersek): stuttgart, schalke, hoffenheim, hertha, psg, dijon
+- Boris Vukčević (almanya): stuttgart, hoffenheim
+- Marc Oliver Kempf (almanya): stuttgart, frankfurt, freiburg
+- Francisco Javier Rodríguez (meksika): stuttgart, psv
+- Zvonimir Soldo (hırvatistan): stuttgart, dinamo-zagreb
+- Élson (brezilya): stuttgart, hannover, palmeiras, cruzeiro
+- Matthias Zimmermann (almanya): stuttgart, gladbach, karlsruher
+- Abdelaziz Ahanfouf (almanya): stuttgart, mainz
+- Krasimir Balakov (bulgaristan): stuttgart, sporting
+- Giannis Amanatidis (yunanistan): stuttgart, frankfurt
+- Marcin Kamiński (polonya): stuttgart, schalke, fortuna-dusseldorf
+- Thorsten Kirschbaum (almanya): stuttgart, hoffenheim
+- Simon Terodde (almanya): stuttgart, union-berlin, koln, bochum, fortuna-dusseldorf
+- Mohammed Abdellaoue (norveç): stuttgart, hannover
+- Adhemar Ferreira de Camargo Neto (brezilya): stuttgart, corinthians
+- Marcelo Bordon (brezilya): stuttgart, schalke, sao-paulo
+- Samuel Okwaraji (nijerya): stuttgart, dinamo-zagreb
+- Danijel Ljuboja (sırbistan): stuttgart, wolfsburg, hamburg, psg, nice, lens, strasbourg, sochaux
+- Panagiotis Vlachodimos (almanya): stuttgart, augsburg, olympiacos, panathinaikos
+- Tobias Weis (almanya): stuttgart, frankfurt, hoffenheim, bochum
+- Bradley Carnell (güney afrika): stuttgart, gladbach, karlsruher
+- Uwe Rahn (almanya): frankfurt, gladbach, koln, hertha, fortuna-dusseldorf
+- Änis Ben-Hatira (almanya): frankfurt, hamburg
+- Willian Pacho (ekvador): frankfurt, psg, antwerp
+- Igor Matanović (hırvatistan): frankfurt, freiburg, st-pauli, karlsruher
+- Francisco Geraldes (portekiz): frankfurt, sporting, rio-ave, aek
+- Emil Balayev (azerbaycan): frankfurt, qarabag
+- Mijat Gaćinović (sırbistan): frankfurt, hoffenheim, panathinaikos, aek
+- Philipp Max (almanya): frankfurt, schalke, augsburg, karlsruher, psv, panathinaikos
+- Almamy Touré (mali): frankfurt, monaco
+- Ritsu Dōan (japonya): frankfurt, freiburg, psv, groningen
+- Ellyes Skhiri (fransa): frankfurt, koln
+- Ragnar Ache (almanya): frankfurt, koln, sparta-rotterdam
+- Dejan Joveljić (sırbistan): frankfurt, la-galaxy
+- Jonathan Burkardt (almanya): frankfurt, mainz
+- Lucas Silva Melo (brezilya): frankfurt, sao-paulo
+- Lilian Brassier (fransa): frankfurt, marseille, rennes, valenciennes
+- Branimir Hrgota (isveç): frankfurt, gladbach
+- Aleksandar Ignjovski (almanya): frankfurt, werder-bremen, 1860-munich
+- Vangelis Mantzios (yunanistan): frankfurt, panathinaikos
+- Chadli Amri (fransa): frankfurt, mainz
+- Chérif Touré Mamam (togo): frankfurt, hannover, marseille, metz, al-jazira
+- Jan Furtok (polonya): frankfurt, hamburg
+- Slobodan Medojević (sırbistan): frankfurt, wolfsburg
+- Petar Hubchev (bulgaristan): frankfurt, hamburg
+- Jørn Andersen (norveç): frankfurt, hamburg, fortuna-dusseldorf
+- Stephan Schröck (almanya): frankfurt, hoffenheim
+- Sebastian Jung (almanya): frankfurt, wolfsburg, hannover
+- Sonny Kittel (almanya): frankfurt, hamburg
+- Jürgen Klopp (almanya): frankfurt, mainz
+- Kevin Trapp (almanya): frankfurt, psg
+- Jan Rosenthal (almanya): frankfurt, freiburg, hannover
+- Johannes Flum (almanya): frankfurt, freiburg
+- Rob Friend (kanada): frankfurt, gladbach, 1860-munich, hertha, heerenveen, molde, la-galaxy
+- Matheus Coradini Vivian (brezilya): frankfurt, nantes, metz, guingamp, sochaux, paok, gremio
+- Andreas Köpke (almanya): frankfurt, hertha, marseille
+- Makoto Hasebe (japonya): frankfurt, wolfsburg
+- Zlatan Bajramović (almanya): frankfurt, schalke, freiburg, st-pauli
+- Stefan Bell (almanya): frankfurt, mainz, 1860-munich
+- Alexander Meier (almanya): frankfurt, hamburg, st-pauli
+- Nikos Liberopoulos (yunanistan): frankfurt, panathinaikos, aek
+- Karim Matmour (cezayir): frankfurt, gladbach, freiburg, 1860-munich
+- Mehdi Mahdavikia (iran): frankfurt, hamburg, bochum
+- Alexander Madlung (almanya): frankfurt, wolfsburg, hertha, fortuna-dusseldorf
+- Benjamin Köhler (almanya): frankfurt, union-berlin
+- Stefan Aigner (almanya): frankfurt, 1860-munich
+- Thomas Kessler (almanya): frankfurt, koln, st-pauli
+- Heinz Lindner (avusturya): frankfurt, union-sg, austria-wien, basel
+- Martin Hinteregger (avusturya): frankfurt, gladbach, augsburg, salzburg
+- Slobodan Komljenović (almanya): frankfurt, 1860-munich
+- Rudi Bommer (almanya): frankfurt, fortuna-dusseldorf
+- Daniel Haas (almanya): frankfurt, union-berlin, hoffenheim, hannover
+- Markus Weissenberger (avusturya): frankfurt, 1860-munich, lask
+- Markus Pröll (almanya): frankfurt, koln
+- Maik Franz (almanya): frankfurt, wolfsburg, hertha, karlsruher
+- Jörg Böhme (almanya): frankfurt, schalke, gladbach, 1860-munich
+- Faton Toski (almanya): frankfurt, bochum
+- Marco Russ (almanya): frankfurt, wolfsburg
+- Yang Chen (çin): frankfurt, st-pauli
+- Ervin Skela (arnavutluk): frankfurt, union-berlin
+- Václav Kadlec (çekya): frankfurt, midtjylland, sparta-prague
+- Caio Alves (brezilya): frankfurt, palmeiras, bahia
+- Felix Wiedwald (almanya): frankfurt, werder-bremen
+- David Wagner (abd): frankfurt, schalke, mainz
+- Frederik Rønnow (danimarka): frankfurt, schalke
+- Benjamin Huggel (isviçre): frankfurt, basel
+- Naohiro Takahara (japonya): frankfurt, hamburg, boca-juniors
+- Włodzimierz Smolarek (polonya): frankfurt, feyenoord
+- Bas Dost (hollanda): frankfurt, wolfsburg, heerenveen, nec, sporting, club-brugge
+- Habib Bellaïd (fransa): frankfurt, strasbourg
+- Michael Thurk (almanya): frankfurt, mainz, augsburg
+- Carlos Zambrano (peru): frankfurt, schalke, st-pauli
+- Bruno Pezzey (avusturya): frankfurt, werder-bremen
+- Uwe Bein (almanya): frankfurt, koln, hamburg
+- Mohammadou Idrissou (kamerun): frankfurt, gladbach, freiburg, hannover
+- Szabolcs Huszti (macaristan): frankfurt, hannover, metz, zenit
+- Olaf Janßen (almanya): frankfurt, koln
+- Srđan Lakić (hırvatistan): frankfurt, wolfsburg, hoffenheim, hertha
+- Armin Görtz (almanya): frankfurt, koln, hertha
+- Marko Rehmer (almanya): frankfurt, union-berlin, hertha
+- Christopher Reinhard (almanya): frankfurt, karlsruher
+- Renato Steffen (isviçre): wolfsburg, basel
+- Bruno Henrique (brezilya): wolfsburg, cruzeiro
+- João Victor Santos Sá (brezilya): wolfsburg, palmeiras
+- Leandro Putaro (almanya): wolfsburg, hannover
+- Lovro Majer (hırvatistan): wolfsburg, rennes, dinamo-zagreb, aek
+- Jonas Wind (danimarka): wolfsburg, copenhagen
+- Kevin Behrens (almanya): wolfsburg, union-berlin
+- Patrick Wimmer (avusturya): wolfsburg, hoffenheim, austria-wien
+- Moritz Jenz (almanya): wolfsburg, schalke, mainz, lorient, celtic
+- Mohamed Amoura (cezayir): wolfsburg, nice, union-sg
+- Dieter Hecking (almanya): wolfsburg, gladbach, hannover
+- Robin Knoche (almanya): wolfsburg, union-berlin
+- Mike Hanke (almanya): wolfsburg, schalke, gladbach, freiburg, hannover
+- Tomislav Marić (almanya): wolfsburg, gladbach, hoffenheim, karlsruher
+- Daniel Caligiuri (almanya): wolfsburg, schalke, freiburg, augsburg
+- Grafite (brezilya): wolfsburg, le-mans, sao-paulo, atletico-paranaense, gremio, al-sadd
+- Aaron Hunt (almanya): wolfsburg, werder-bremen, hamburg
+- Josué Anunciado de Oliveira (brezilya): wolfsburg, sao-paulo, atletico-mineiro
+- Václav Pilař (çekya): wolfsburg, freiburg
+- Petr Jiráček (çekya): wolfsburg, hamburg, sparta-prague
+- Marcel Schäfer (almanya): wolfsburg, 1860-munich
+- Simon Jentzsch (almanya): wolfsburg, augsburg, 1860-munich, karlsruher
+- Chad Deering (abd): wolfsburg, schalke, werder-bremen, st-pauli, rosenborg
+- Alexander Esswein (almanya): wolfsburg, augsburg
+- John Brooks (abd): wolfsburg, hoffenheim, hertha, benfica
+- Bojan Neziri (sırbistan): wolfsburg, shakhtar
+- Paul Verhaegh (hollanda): wolfsburg, augsburg, psv, twente, vitesse
+- Fagner (brezilya): wolfsburg, psv, corinthians, cruzeiro, vasco
+- Marko Topić (bosna hersek): wolfsburg, dinamo-zagreb, austria-wien
+- Cícero Santos (brezilya): wolfsburg, hertha, sao-paulo, santos, bahia, fluminense
+- Isaac Boakye (gana): wolfsburg, mainz
+- Oscar Ahumada (arjantin): wolfsburg, river-plate
+- Levan Tskitishvili (gürcistan): wolfsburg, freiburg
+- Pavel Novotný (çekya): wolfsburg, sparta-prague
+- Réver Humberto Alves Araújo (brezilya): wolfsburg, flamengo, atletico-mineiro, gremio
+- Arne Friedrich (almanya): wolfsburg, hertha
+- Peter Van der Heyden (belçika): wolfsburg, mainz, club-brugge
+- Koen Casteels (belçika): wolfsburg, werder-bremen, hoffenheim, genk, al-qadsiah
+- Onel Hernández (almanya): wolfsburg, werder-bremen
+- Steffen Baumgart (almanya): wolfsburg, union-berlin
+- Junior Malanda (belçika): wolfsburg, lille
+- Nenad Lalatović (sırbistan): wolfsburg, shakhtar
+- Yannick Gerhardt (almanya): wolfsburg, koln
+- Marcel Tisserand (fransa): wolfsburg, monaco, lens, toulouse
+- Sebastian Schindzielorz (almanya): wolfsburg, koln, bochum
+- Tolga Ciğerci (almanya): wolfsburg, gladbach, hertha
+- Tommie van der Leegte (hollanda): wolfsburg, psv, twente
+- Kevin Hofland (hollanda): wolfsburg, psv, feyenoord
+- Jan Polák (çekya): wolfsburg, anderlecht
+- Joshua Kennedy (avustralya): wolfsburg, koln, karlsruher
+- Andrés D'Alessandro (arjantin): wolfsburg, river-plate
+- Jesper Christiansen (danimarka): wolfsburg, rangers, copenhagen
+- Bruno Akrapović (bosna hersek): wolfsburg, mainz
+- Koo Ja-cheol (güney kore): wolfsburg, mainz, augsburg
+- Adaílson Pereira Coelho (brezilya): wolfsburg, corinthians, vasco
+- Vieirinha (portekiz): wolfsburg, porto, paok
+- Dorinel Munteanu (romanya): wolfsburg, koln
+- Florian Hartherz (almanya): wolfsburg, werder-bremen, fortuna-dusseldorf
+- Andrzej Juskowiak (polonya): wolfsburg, gladbach, sporting, olympiacos
+- André Breitenreiter (almanya): wolfsburg, hamburg, hannover
+- Jan Šimůnek (çekya): wolfsburg, bochum, sparta-prague
+- Fabian Johnson (abd): wolfsburg, gladbach, hoffenheim, 1860-munich
+- Daniel Baier (almanya): wolfsburg, augsburg, 1860-munich
+- Caiuby (brezilya): wolfsburg, augsburg, sao-paulo, corinthians
+- Mirko Hrgović (bosna hersek): wolfsburg, dinamo-zagreb
+- Marcel Maltritz (almanya): wolfsburg, hamburg, bochum
+- Krzysztof Nowak (polonya): wolfsburg, atletico-paranaense
+- Valdet Rama (almanya): wolfsburg, hannover, 1860-munich
+- Christian Wück (almanya): wolfsburg, karlsruher
+- Daniel Adlung (almanya): wolfsburg, 1860-munich
+- Rodrigo Alvim (brezilya): wolfsburg, flamengo, gremio
+- Matthias Langkamp (almanya): wolfsburg, karlsruher
+- Gerald Asamoah (almanya): schalke, hannover, st-pauli
+- Marco Höger (almanya): schalke, koln
+- Erik Jendrišek (slovakya): schalke, freiburg, hannover
+- Lars Unnerstall (almanya): schalke, fortuna-dusseldorf
+- Levan Kobiashvili (gürcistan): schalke, freiburg, hertha
+- Frank Rost (almanya): schalke, werder-bremen, hamburg
+- Christian Pander (almanya): schalke, hannover
+- Mladen Krstajić (sırbistan): schalke, werder-bremen, partizan
+- Lukas Schmitz (almanya): schalke, werder-bremen, fortuna-dusseldorf
+- Jefferson Farfán (peru): schalke, psv, lokomotiv-moscow, al-jazira
+- Atsuto Uchida (japonya): schalke, union-berlin
+- Søren Larsen (danimarka): schalke, toulouse, feyenoord
+- Christian Clemens (almanya): schalke, koln, mainz
+- Marc Wilmots (belçika): schalke, bordeaux, standard-liege
+- Jere Uronen (finlandiya): schalke, genk
+- Tore Reginiussen (norveç): schalke, rosenborg
+- Aleksandr Borodyuk (rusya): schalke, freiburg, hannover, lokomotiv-moscow, dynamo-moscow
+- Mathias Schober (almanya): schalke, hamburg
+- Jan Morávek (çekya): schalke, augsburg
+- Vicente Sánchez (uruguay): schalke, defensor
+- Levan Kenia (gürcistan): schalke, fortuna-dusseldorf
+- Raffael (brezilya): schalke, gladbach, hertha, dynamo-kyiv
+- Wilfried Hannes (almanya): schalke, gladbach
+- Christian Wetklo (almanya): schalke, mainz
+- Michael Delura (almanya): schalke, gladbach, hannover, bochum
+- Niko Bungert (almanya): schalke, mainz
+- Charles Takyi (almanya): schalke, hamburg, st-pauli
+- Mike Büskens (almanya): schalke, fortuna-dusseldorf
+- Christoph Moritz (almanya): schalke, mainz
+- René Eijkelkamp (hollanda): schalke, psv, groningen, club-brugge
+- Niels Oude Kamphuis (hollanda): schalke, gladbach, twente
+- Mimoun Azaouagh (almanya): schalke, mainz, bochum
+- Vasilios Pliatsikas (yunanistan): schalke, aek
+- Mathias Abel (almanya): schalke, hamburg, mainz
+- Carlos Grossmüller (uruguay): schalke, danubio
+- Michael Gspurning (avusturya): schalke, union-berlin, paok, austria-wien
+- Mohamed Amsif (almanya): schalke, union-berlin, augsburg
+- Mark Uth (almanya): schalke, koln, hoffenheim, heerenveen
+- Éder Álvarez Balanta (kolombiya): schalke, club-brugge, basel, river-plate
+- Júnior Caiçara (brezilya): schalke, gil-vicente
+- Breel Embolo (isviçre): schalke, gladbach, monaco, rennes, basel
+- Marvin Friedrich (almanya): schalke, augsburg
+- Marlon Ritter (almanya): schalke, gladbach, fortuna-dusseldorf
+- Cedric Teuchert (almanya): schalke, union-berlin, hannover
+- Marcel Sobottka (almanya): schalke, fortuna-dusseldorf
+- Fabian Reese (almanya): schalke, hertha, karlsruher
+- Thomas Ouwejan (hollanda): schalke, az, nec
+- Amine Harit (fas): schalke, marseille, nantes
+- Nikola Katić (hırvatistan): schalke, rangers
+- Dejan Ljubičić (avusturya): schalke, koln, dinamo-zagreb, rapid-wien
+- Matthias Herget (almanya): schalke, bochum
+- Simon Cziommer (almanya): schalke, az, twente, vitesse, salzburg
+- Michael Gregoritsch (avusturya): schalke, freiburg, hoffenheim, hamburg, augsburg, bochum, st-pauli
+- Peer Kluge (almanya): schalke, gladbach, hertha
+- Oliver Reck (almanya): schalke, werder-bremen
+- Martin Max (almanya): schalke, gladbach, 1860-munich
+- José Roberto de Oliveira (brezilya): schalke, benfica, flamengo, bahia, cruzeiro, vasco
+- Orlando Engelaar (hollanda): schalke, psv, twente, genk
+- Danny Latza (almanya): schalke, mainz, bochum
+- Tomasz Wałdoch (polonya): schalke, bochum
+- Mirko Slomka (almanya): schalke, hannover
+- Christofer Heimeroth (almanya): schalke, gladbach
+- Satoshi Tanaka (japonya): schalke, fortuna-dusseldorf
+- Youri Mulder (hollanda): schalke, ajax, twente
+- Johan de Kock (hollanda): schalke, groningen
+- Jiří Němec (çekya): schalke, sparta-prague
+- Sven Vermant (belçika): schalke, club-brugge
+- Nico Van Kerckhoven (belçika): schalke, gladbach
+- Filip Trojan (çekya): schalke, mainz, bochum, st-pauli
+- Jannik Vestergaard (danimarka): werder-bremen, gladbach, hoffenheim
+- Assani Lukimya-Mulongoti (almanya): werder-bremen, hertha, fortuna-dusseldorf
+- Tim Wiese (almanya): werder-bremen, hoffenheim
+- Petri Pasanen (finlandiya): werder-bremen, ajax, salzburg
+- Klaus Allofs (almanya): werder-bremen, koln, fortuna-dusseldorf, marseille, bordeaux
+- Andreas Reinke (almanya): werder-bremen, hamburg, st-pauli
+- Fabrice Begeorgi (fransa): werder-bremen, marseille, amiens
+- Yuya Osako (japonya): werder-bremen, koln, 1860-munich, vissel-kobe
+- Christian Vander (almanya): werder-bremen, bochum
+- Zlatko Junuzović (avusturya): werder-bremen, salzburg, austria-wien
+- Felix Kroos (almanya): werder-bremen, union-berlin
+- Theodor Gebre Selassie (çekya): werder-bremen
+- Daniel Jensen (danimarka): werder-bremen, heerenveen, copenhagen
+- Boubacar Sanogo (fildişi sahili): werder-bremen, hoffenheim, hamburg, saint-etienne
+- Júnior Baiano (brezilya): werder-bremen, flamengo, palmeiras, sao-paulo, vasco
+- Peter Niemeyer (almanya): werder-bremen, hertha, twente
+- Christian Schulz (almanya): werder-bremen, hannover
+- Rune Bratseth (norveç): werder-bremen, rosenborg
+- Ivica Banović (hırvatistan): werder-bremen, freiburg
+- Manfred Bockenfeld (almanya): werder-bremen, fortuna-dusseldorf
+- Bernd Hobsch (almanya): werder-bremen, 1860-munich, rennes
+- Lennart Thy (almanya): werder-bremen, st-pauli
+- Timo Schultz (almanya): werder-bremen, st-pauli
+- Sebastian Mielitz (almanya): werder-bremen, freiburg
+- Said Husejinović (bosna hersek): werder-bremen, dinamo-zagreb
+- Norbert Meier (almanya): werder-bremen, gladbach
+- Andreas Wolf (almanya): werder-bremen, monaco
+- Ulrich Borowka (almanya): werder-bremen, gladbach, hannover
+- Kevin Schindler (almanya): werder-bremen, augsburg, st-pauli
+- Alexander Walke (almanya): werder-bremen, freiburg, salzburg
+- Raphael Wolf (almanya): werder-bremen, hamburg
+- Dennis Diekmeier (almanya): werder-bremen, hamburg
+- Gustavo Nery de Sá da Silva (brezilya): werder-bremen, sao-paulo, santos, corinthians, fluminense
+- Uwe Reinders (almanya): werder-bremen, rennes, bordeaux
+- Fin Bartels (almanya): werder-bremen, st-pauli
+- Frank Fahrenhorst (almanya): werder-bremen, hannover, bochum
+- Gunnar Sauer (almanya): werder-bremen, hertha
+- Tom Trybull (almanya): werder-bremen, st-pauli
+- Michael Lang (isviçre): werder-bremen, gladbach, basel
+- Günter Hermann (almanya): werder-bremen, hannover
+- Heimo Pfeifenberger (avusturya): werder-bremen, salzburg, rapid-wien
+- Carlos Alberto (brezilya): werder-bremen, porto, sao-paulo, corinthians, bahia, gremio, vasco, fluminense
+- Denni Avdić (isveç): werder-bremen, az
+- Wesley Lopes Beltrame (brezilya): werder-bremen, palmeiras, sao-paulo, santos, atletico-paranaense
+- Rodolfo Esteban Cardoso (arjantin): werder-bremen, freiburg, hamburg, boca-juniors
+- Yuriy Maksymov (ukrayna): werder-bremen, dynamo-kyiv
+- Lamine Sané (senegal): werder-bremen, bordeaux
+- Frank Ordenewitz (almanya): werder-bremen, koln, hamburg
+- Aron Jóhannsson (abd): werder-bremen, az
+- Florian Kainz (avusturya): werder-bremen, koln, rapid-wien
+- Hermanni Vuorinen (finlandiya): werder-bremen, charleroi
+- Levent Ayçiçek (almanya): werder-bremen, 1860-munich
+- Niklas Stark (almanya): werder-bremen, hertha
+- Richard Strebinger (avusturya): werder-bremen, hertha, rapid-wien
+- László Kleinheisler (macaristan): werder-bremen, osijek, panathinaikos
+- Marnon Busch (almanya): werder-bremen, 1860-munich
+- Janek Sternberg (almanya): werder-bremen, hamburg
+- Maximilian Eggestein (almanya): werder-bremen, freiburg
+- Florian Grillitsch (avusturya): werder-bremen, hoffenheim, ajax, braga
+- Cedric Itten (isviçre): werder-bremen, fortuna-dusseldorf, basel
+- Romano Schmid (avusturya): werder-bremen, salzburg
+- Senne Lynen (belçika): werder-bremen, club-brugge, union-sg
+- Anthony Ujah (nijerya): werder-bremen, union-berlin, koln, mainz
+- Alassane Pléa (fransa): gladbach, lyon, nice, psv
+- Nando Rafael (almanya): gladbach, augsburg, bochum, hertha, fortuna-dusseldorf, ajax
+- Logan Bailly (belçika): gladbach, genk, standard-liege, celtic
+- Hubert Fournier (fransa): gladbach, lyon, guingamp
+- Marcel Meeuwis (hollanda): gladbach, feyenoord
+- Patrick Paauwe (hollanda): gladbach, valenciennes, psv, feyenoord
+- Tomáš Galásek (çekya): gladbach, ajax
+- Hassan El Fakiri (norveç): gladbach, monaco, rosenborg, lyn
+- Robby Langers (lüksemburg): gladbach, marseille, nice, metz, guingamp
+- Mehdi Ben Slimane (tunus): gladbach, freiburg, marseille, al-nassr
+- Wesley Sonck (belçika): gladbach, ajax, club-brugge, genk
+- Kasper Bøgelund (danimarka): gladbach, psv
+- Jörg Albertz (almanya): gladbach, hamburg, fortuna-dusseldorf, rangers
+- Guus Til (hollanda): freiburg, psv, feyenoord, az, spartak-moscow
+- Michael Lumb (danimarka): freiburg, bochum, feyenoord, zenit
+- Miran Pavlin (slovenya): freiburg, karlsruher, porto
+- Budimir Vujačić (yugoslavya): freiburg, sporting, partizan, vissel-kobe
+- Christopher Jullien (fransa): freiburg, toulouse, dijon, celtic
+- Youssef El Akchaoui (hollanda): union-berlin, augsburg, feyenoord, heerenveen, nec
+- Danilho Doekhi (surinam): union-berlin, ajax, vitesse
+- Sheraldo Becker (hollanda): union-berlin, ajax
+- Petit (portekiz): koln, benfica, gil-vicente, boavista
+- Anthony Lurling (hollanda): koln, feyenoord, heerenveen
+- Dariusz Dziekanowski (polonya): koln, celtic
+- Filip Šebo (slovakya): koln, valenciennes, rangers, austria-wien
+- Terem Moffi (nijerya): hamburg, nice, lorient, porto
+- Lucas Perrin (fransa): hamburg, marseille, strasbourg
+- Marcus Berg (isveç): hamburg, psv, groningen, panathinaikos
+- Romeo Castelen (hollanda): hamburg, feyenoord
+- Jean-Paul Boëtius (hollanda): mainz, hertha, feyenoord, genk, basel
+- Marius Niculae (romanya): mainz, sporting, standard-liege
+- Jimmy Briand (fransa): hannover, lyon, rennes, bordeaux, guingamp
+- Hiroki Sakai (japonya): hannover, marseille
+- Marcel de Jong (kanada): augsburg, psv
+- Froylán Ledezma (kosta rika): augsburg, ajax
+- Ricardo Pepi (abd): augsburg, psv, groningen
+- Franjo Ivanović (hırvatistan): augsburg, benfica, union-sg
+- Leonardo Santiago (brezilya): 1860-munich, ajax, feyenoord, salzburg
+- Gerald Vanenburg (hollanda): 1860-munich, ajax, psv
+- Vidar Riseth (norveç): 1860-munich, celtic, lask, rosenborg
+- Daylon Claasen (güney afrika): 1860-munich, ajax
+- Shinji Ono (japonya): bochum, feyenoord
+- Sergei Yuran (rusya): bochum, fortuna-dusseldorf, porto, benfica, dynamo-kyiv, spartak-moscow
+- Vangelis Pavlidis (yunanistan): bochum, az, benfica
+- Maikel Aerts (hollanda): hertha, feyenoord
+- Javairô Dilrosun (hollanda): hertha, feyenoord, lafc
+- Hany Mukhtar (almanya): hertha, benfica, salzburg
+- Bart Goor (belçika): hertha, feyenoord, anderlecht, genk
+- Ronny Heberson Furtado de Araújo (brezilya): hertha, sporting, corinthians
+- Fábio Camilo de Brito (brezilya): hertha, sporting, corinthians, bahia, gremio
+- Christian Eduardo Giménez (arjantin): hertha, marseille, basel, boca-juniors
+- Cory Gibbs (abd): st-pauli, feyenoord
+- James Lawrence (galler): st-pauli, ajax, sparta-rotterdam, anderlecht
+- Georg Koch (almanya): fortuna-dusseldorf, psv, dinamo-zagreb, rapid-wien
+- Zvonko Živković (yugoslavya): fortuna-dusseldorf, dijon, benfica, partizan
+- Edvin Murati (arnavutluk): fortuna-dusseldorf, psg, lille
+- Ricardo van Rhijn (hollanda): karlsruher, ajax, az, heerenveen, club-brugge
+- Douglas Sequeira (kosta rika): karlsruher, feyenoord
+- Florian Kamberi (isviçre): karlsruher, rangers
+- Ahmed Kantari (fas): psg, lens, strasbourg, valenciennes
+- Jean-Christophe Bahebeck (fransa): psg, saint-etienne, troyes, valenciennes, partizan
+- Hervin Ongenda (fransa): psg, bastia
+- Jordan Ikoko (demokratik kongo cumhuriyeti): psg, lens, le-havre
+- Sessi D'Almeida (benin): psg, bordeaux
+- Romain Habran (fransa): psg, sochaux
+- Ismaël Gharbi (ispanya): psg, braga
+- Maghnes Akliouche (fransa): psg, monaco
+- Désiré Doué (fransa): psg, rennes
+- Mika Godts (belçika): psg, ajax, genk
+- Yoram Zague (fransa): psg, copenhagen
+- Noham Kamara (fransa): psg, lyon
+- Siaka Tiéné (fildişi sahili): psg, saint-etienne, valenciennes
+- Nicolas Douchez (fransa): psg, rennes, toulouse, le-havre
+- Bonaventure Kalou (fildişi sahili): psg, lens, feyenoord, heerenveen, al-jazira
+- Sylvain Armand (fransa): psg, rennes, nantes, clermont
+- Jean-Luc Vasseur (fransa): psg, rennes, saint-etienne
+- Dominique Rocheteau (fransa): psg, toulouse, saint-etienne
+- Ricardo Gomes (brezilya): psg, benfica, fluminense
+- Christophe Jallet (fransa): psg, lyon, nice, amiens, lorient
+- Modeste Mbami (kamerun): psg, marseille, le-havre, al-ittihad
+- Amara Diané (fransa): psg, strasbourg
+- Sammy Traoré (fransa): psg, nice
+- Clément Chantôme (fransa): psg, rennes, bordeaux, toulouse
+- Patrice Loko (fransa): psg, lyon, nantes, troyes, lorient
+- Denilson Martins Nascimento (brezilya): psg, feyenoord
+- Ceará (brezilya): psg, santos, cruzeiro
+- Grégory Bourillon (fransa): psg, rennes, angers, lorient
+- Jérémy Clément (fransa): psg, lyon, saint-etienne, rangers
+- José-Karl Pierre-Fanfan (fransa): psg, monaco, lens, rangers
+- Antoine Kombouaré (fransa): psg, nantes
+- Fabrice Abriel (fransa): psg, marseille, nice, amiens, guingamp, lorient, valenciennes
+- Willamis de Souza Silva (brezilya): psg, sao-paulo, cruzeiro, gremio, fluminense
+- Michel Bibard (fransa): psg, nantes
+- Branko Bošković (karadağ): psg, troyes, rapid-wien
+- David Hellebuyck (fransa): psg, lyon, nice, saint-etienne, guingamp
+- Ronan Le Crom (fransa): psg, lens, saint-etienne, troyes, guingamp
+- Pierre-Alain Frau (fransa): psg, lyon, lille, lens, sochaux
+- Joël Bats (fransa): psg, sochaux
+- Valdo (brezilya): psg, benfica, santos, atletico-mineiro, cruzeiro, gremio
+- Yvon Le Roux (fransa): psg, marseille, monaco, nantes
+- Godwin Okpara (nijerya): psg, strasbourg, standard-liege
+- Jean-Luc Sassus (fransa): psg, lyon, toulouse, saint-etienne
+- Jules Bocandé (fransa): psg, nice, lens, metz
+- Jean-Eudes Maurice (fransa): psg, lens, le-mans
+- Yannick Boli (fildişi sahili): psg, le-havre, anzhi
+- Laurent Fournier (fransa): psg, marseille, lyon, bordeaux, saint-etienne, bastia
+- Younousse Sankharé (fransa): psg, lille, bordeaux, guingamp, dijon, valenciennes, panathinaikos
+- François Brisson (fransa): psg, marseille, lyon, lille, lens, strasbourg
+- Jérôme Alonzo (fransa): psg, marseille, nice, nantes, saint-etienne
+- William Ayache (fransa): psg, marseille, nice, bordeaux, nantes
+- Alain Couriol (fransa): psg, monaco
+- Loris Arnaud (fransa): psg, angers, clermont
+- Christophe Revault (fransa): psg, rennes, toulouse, le-havre
+- Igor Yanovskiy (rusya): psg, cska-moscow
+- Luc Borrelli (fransa): psg, lyon
+- Mickaël Landreau (fransa): psg, lille, nantes, bastia
+- Éverton Santos (brezilya): psg, corinthians, fluminense
+- Reinaldo (brezilya): psg, flamengo, sao-paulo, santos, bahia, al-ittihad
+- Zlatko Vujović (bosna hersek): psg, nice, bordeaux, sochaux
+- Christophe Landrin (fransa): psg, lille, saint-etienne
+- Paul Le Guen (fransa): psg, nantes
+- Marcelo Gallardo (arjantin): psg, monaco, river-plate
+- Mathieu Bodmer (fransa): psg, lyon, lille, nice, saint-etienne
+- Éric Rabésandratana (madagaskar): psg, aek
+- Franck Dja Djédjé (fransa): psg, nice, strasbourg
+- Sergei Semak (rusya): psg, zenit, cska-moscow
+- Raí (brezilya): psg, sao-paulo
+- Guillaume Hoarau (fransa): psg, bordeaux, le-havre
+- Lionel Letizi (fransa): psg, nice, metz, rangers
+- Jérôme Leroy (fransa): psg, marseille, rennes, lens, le-havre, guingamp, sochaux
+- Aloísio Chulapa (brezilya): psg, saint-etienne, flamengo, sao-paulo, atletico-paranaense, vasco
+- Daniel Xuereb (fransa): psg, marseille, lyon, lens
+- André Luiz Moreira (brezilya): psg, marseille, sao-paulo, santos, corinthians, cruzeiro, fluminense
+- Christian Perez (fransa): psg, monaco, lille
+- Romain Rocchi (fransa): psg, metz, bastia
+- Stéphane N'Guéma (gabon): psg, rennes, lorient
+- Matvey Safonov (rusya): psg
+- Stanley Nsoki (fransa): psg, nice
+- Yacine Adli (fransa): psg, bordeaux
+- Antoine Bernède (fransa): psg, salzburg
+- Marcin Bułka (polonya): psg, nice
+- Moussa Sissako (mali): psg, standard-liege
+- Thierry Laurey (fransa): psg, marseille, saint-etienne, sochaux, valenciennes
+- Yann Lachuer (fransa): psg, bastia, troyes
+- Alexandre Letellier (fransa): psg, angers
+- Axel Ngando (fransa): psg, rennes, angers, bastia
+- Lucas Chevalier (fransa): psg, lille, valenciennes
+- Bruno Germain (fransa): psg, marseille, angers
+- Paulo César Arruda Parente (brezilya): psg, toulouse, flamengo, santos, vasco, fluminense
+- Mamadou Samassa (fransa): marseille, le-mans, valenciennes
+- Olivier Echouafni (fransa): marseille, rennes, nice, strasbourg
+- Philippe Vercruysse (fransa): marseille, lens, bordeaux, metz, al-nassr, al-hilal
+- Leonardo de Matos Cruz (brezilya): marseille, paok, flamengo, vasco
+- Jean-Louis Zanon (fransa): marseille, metz, saint-etienne
+- Jocelyn Gourvennec (fransa): marseille, rennes, nantes, angers, clermont, bastia, lorient
+- Jean-Philippe Sabo (fransa): marseille, strasbourg
+- Gilles Rousset (fransa): marseille, lyon, rennes, sochaux
+- Jean-Philippe Durand (fransa): marseille, lyon, bordeaux, toulouse
+- Lucas Mendes (katar): marseille, al-duhail
+- Florian Raspentino (fransa): marseille, nantes, bastia, dijon, valenciennes
+- Brahim Hemdani (fransa): marseille, strasbourg, rangers
+- Fernandão (brezilya): marseille, toulouse, sao-paulo
+- Wilfried Dalmat (fransa): marseille, nantes, club-brugge, standard-liege
+- Elinton Andrade (portekiz): marseille, flamengo, vasco, fluminense
+- Camel Meriem (fransa): marseille, monaco, nice, bordeaux, sochaux
+- Julien Rodriguez (fransa): marseille, monaco, rangers
+- Laurent Batlles (fransa): marseille, rennes, bordeaux, toulouse, saint-etienne, bastia
+- Lucas Bernardi (arjantin): marseille, monaco
+- Jean-Marc Ferreri (fransa): marseille, bordeaux
+- Carlos Mozer (brezilya): marseille, benfica, flamengo
+- André Luís Garcia (brezilya): marseille, benfica, sao-paulo, santos, cruzeiro, fluminense
+- Salim Arrache (cezayir): marseille, toulouse, strasbourg, bastia
+- Gennaro Bracigliano (fransa): marseille, angers
+- Damien Gregorini (fransa): marseille, nice
+- Adriano Gabiru (brezilya): marseille, atletico-paranaense, cruzeiro
+- Romain Alessandrini (fransa): marseille, rennes, clermont, la-galaxy
+- Tschen La Ling (hollanda): marseille, ajax, feyenoord, panathinaikos
+- Jean-François Domergue (fransa): marseille, lyon, lille, bordeaux, toulouse
+- Michel De Wolf (belçika): marseille, anderlecht
+- Kenneth Brylle Larsen (danimarka): marseille, psv, club-brugge, anderlecht
+- Manuel Dos Santos (fransa): marseille, monaco, strasbourg, benfica
+- Jean Castaneda (fransa): marseille, saint-etienne
+- Jean-Jacques Eydelie (fransa): marseille, nantes, bastia, benfica
+- Benoît Pedretti (fransa): marseille, lyon, lille, sochaux
+- Rod Fanni (fransa): marseille, rennes, nice, lens
+- Souleymane Diawara (senegal): marseille, nice, bordeaux, le-havre, sochaux
+- Manuel Amoros (fransa): marseille, lyon, monaco
+- Hassoun Camara (fransa): marseille, bastia
+- Jacques Abardonado (fransa): marseille, nice, lorient, valenciennes
+- Koji Nakata (japonya): marseille, basel
+- Štěpán Vachoušek (çekya): marseille, austria-wien, sparta-prague
+- Cédric Mensah (togo): marseille, le-mans
+- Bernard Genghini (fransa): marseille, monaco, bordeaux, saint-etienne, sochaux
+- Jérémy Morel (madagaskar): marseille, lyon, rennes, lorient
+- Charles Kaboré (burkina faso): marseille, dynamo-moscow
+- Laurent Bonnart (fransa): marseille, monaco, lille, le-mans
+- Alaixys Romao (togo): marseille, toulouse, guingamp, lorient, olympiacos
+- Rudy Riou (fransa): marseille, lens, toulouse, nantes, charleroi
+- Franck Jurietti (fransa): marseille, lyon, monaco, bordeaux, bastia
+- Basile Boli (fransa): marseille, monaco, rangers
+- Bobo Baldé (fransa): marseille, toulouse, valenciennes, celtic
+- Pascal Baills (fransa): marseille, strasbourg
+- Vitorino Hilton (brezilya): marseille, lens, bastia
+- Blaž Slišković (bosna hersek): marseille, rennes, lens
+- Alain Casanova (fransa): marseille, toulouse, le-havre
+- Christophe Galtier (fransa): marseille, lille, toulouse, angers
+- Mickaël Pagis (fransa): marseille, rennes, strasbourg, sochaux
+- Brandão (brezilya): marseille, saint-etienne, bastia, shakhtar, cruzeiro, gremio
+- Lucho González (arjantin): marseille, porto, river-plate, atletico-paranaense
+- Matt Moussilou (fransa): marseille, lille, nice, saint-etienne, amiens
+- Andrés Mendoza (peru): marseille, club-brugge, dynamo-moscow
+- Éric Di Meco (fransa): marseille, monaco
+- Jean Tigana (fransa): marseille, lyon, bordeaux
+- Dmitri Sychev (rusya): marseille, spartak-moscow, lokomotiv-moscow
+- Bakari Koné (fildişi sahili): marseille, nice, lorient, al-ittihad, al-duhail
+- Benoît Cheyrou (fransa): marseille, lille
+- Rafidine Abdullah (komorlar): marseille, lorient
+- André-Pierre Gignac (fransa): marseille, toulouse, lorient
+- Toifilou Maoulida (fransa): marseille, monaco, rennes, lens, metz, bastia
+- Kanga Akalé (fildişi sahili): marseille, lens, al-duhail
+- Fabien Camus (fransa): marseille, troyes, genk, charleroi
+- Yohann Pelé (fransa): marseille, toulouse, le-mans, sochaux
+- Marcel Dib (fransa): marseille, monaco, bordeaux
+- Henri Stambouli (fransa): marseille, monaco
+- Valère Germain (fransa): marseille, monaco, nice
+- Stevy Nzambe (gabon): marseille, troyes
+- Bill Tuiloma (yeni zelanda): marseille, strasbourg
+- Larry Azouni (fransa): marseille, lorient
+- Baptiste Aloé (fransa): marseille, valenciennes
+- Laurent Abergel (fransa): marseille, lorient
+- Alef Dos Santos Saldanha (brezilya): marseille, braga, aek
+- Valentin Rongier (fransa): marseille, rennes, nantes
+- Gaël Andonian (ermenistan): marseille, dijon
+- Facundo Medina (arjantin): marseille, lens
+- Derek Cornelius (kanada): marseille, rangers
+- Amine Gouiri (cezayir): marseille, lyon, rennes, nice
+- Jonathan Clauss (fransa): marseille, nice, lens
+- Faris Pemi Moumbagna (kamerun): marseille, bodo-glimt
+- Sidney Govou (fransa): lyon, panathinaikos
+- Rémy Vercoutre (fransa): lyon, strasbourg
+- Mathieu Gorgelin (fransa): lyon, le-havre
+- Julian Palmieri (fransa): lyon, lille, metz, bastia
+- Mohamed Yattara (fransa): lyon, angers, troyes, standard-liege
+- Yoann Court (fransa): lyon, troyes
+- Thomas Fontaine (fransa): lyon, clermont, lorient
+- Harry Novillo (fransa): lyon, clermont, le-havre
+- Damien Da Silva (fransa): lyon, rennes, clermont
+- Djameleddine Benlamri (cezayir): lyon, al-shabab
+- Mehdi Zeffane (cezayir): lyon, rennes
+- Kenny Tete (hollanda): lyon, ajax
+- Farès Bahlouli (fransa): lyon, monaco
+- Henrique Silva Milagres (brezilya): lyon, vasco
+- Emanuel Mammana (arjantin): lyon, zenit, river-plate
+- Gaël Danic (fransa): lyon, rennes, bastia, troyes, guingamp, lorient, valenciennes
+- Jean-Marc Furlan (fransa): lyon, lens, bordeaux, bastia
+- Juninho Pernambucano (brezilya): lyon, vasco
+- Eric Carrière (fransa): lyon, lens, nantes, dijon
+- Lisandro López (arjantin): lyon, porto
+- François Clerc (fransa): lyon, nice, toulouse, saint-etienne
+- Fred (brezilya): lyon, atletico-mineiro, cruzeiro, fluminense
+- Jacek Bąk (polonya): lyon, lens, austria-wien
+- Maciej Rybus (polonya): lyon, spartak-moscow, lokomotiv-moscow
+- Nadir Belhadj (fransa): lyon, lens, al-sadd
+- Jérémy Pied (fransa): lyon, nice, metz, guingamp
+- Tony Vairelles (fransa): lyon, rennes, lens, bordeaux, bastia
+- Maor Buzaglo (israil): lyon, standard-liege, hapoel-beer-sheva
+- Olivier Rouyer (fransa): lyon, strasbourg
+- Fábio dos Santos Barbosa (brezilya): lyon, sao-paulo, cruzeiro, fluminense
+- Anthony Lopes (portekiz): lyon, nantes, angers
+- Florent Balmont (fransa): lyon, lille, nice, toulouse, dijon
+- Mouhamadou-Naby Sarr (fransa): lyon, sporting
+- Roberto Cabañas (paraguay): lyon, boca-juniors
+- Frédéric Née (fransa): lyon, bastia
+- Henri Bedimo (kamerun): lyon, lens, toulouse, le-havre
+- Eugène Kabongo (demokratik kongo cumhuriyeti): lyon, bastia, anderlecht
+- Pierrick Valdivia (fransa): lyon, lens
+- Alain Gouaméné (fildişi sahili): lyon, toulouse
+- Marcelo Djian (brezilya): lyon, corinthians, atletico-mineiro, cruzeiro
+- Halim Benmabrouk (cezayir): lyon, bordeaux
+- Bruno Génésio (fransa): lyon, nice
+- Anderson Cléber Beraldo (brezilya): lyon, benfica, sao-paulo, corinthians, cruzeiro
+- Yannis Tafer (fransa): lyon, toulouse
+- Jérémy Berthod (fransa): lyon, monaco
+- Marco Grassi (isviçre): lyon, monaco, rennes, nice
+- Arnold Mvuemba (fransa): lyon, rennes, lorient
+- Éric Deflandre (belçika): lyon, club-brugge, standard-liege
+- Lamine Gassama (senegal): lyon, lorient
+- Stéphane Paille (fransa): lyon, bordeaux, sochaux, porto
+- Franck Durix (fransa): lyon, sochaux
+- Cédric Bardon (fransa): lyon, rennes, le-havre, guingamp
+- Rémy Riou (fransa): lyon, toulouse, nantes, lorient
+- Bryan Bergougnoux (fransa): lyon, toulouse, omonia
+- Sylvain Monsoreau (fransa): lyon, monaco, saint-etienne, troyes, sochaux
+- Enzo Reale (fransa): lyon, clermont, lorient
+- Gueïda Fofana (fransa): lyon, le-havre
+- Demba Touré (fransa): lyon, dynamo-kyiv
+- Mathieu Valverde (fransa): lyon, bordeaux, toulouse
+- Karim Maroc (cezayir): lyon, angers
+- Christopher Martins (lüksemburg): lyon, troyes, spartak-moscow
+- Éric Assadourian (ermenistan): lyon, lille, toulouse, guingamp
+- Lindsay Rose (mauritius): lyon, bastia, lorient, valenciennes
+- Lucas Tousart (fransa): lyon, valenciennes
+- Aldo Kalulu (fransa): lyon, rennes, sochaux
+- Jordy Gaspar (fransa): lyon, monaco
+- Martin Terrier (fransa): lyon, lille
+- Myziane Maolida (komorlar): lyon, nice
+- Samuel Moutoussamy (demokratik kongo cumhuriyeti): lyon, nantes
+- Willem Geubbels (fransa): lyon, monaco, nantes
+- Keito Nakamura (japonya): lyon, twente, lask
+- Elisha Owusu (gana): lyon, sochaux
+- Wagneau Eloi (fransa): monaco, lens, guingamp
+- Fábio Santos (portekiz): monaco, sao-paulo, santos, corinthians, atletico-mineiro, cruzeiro, gremio
+- Luís Henrique Pereira dos Santos (brezilya): monaco, flamengo, palmeiras, bahia, fluminense, al-jazira
+- Frédéric Bulot (fransa): monaco, standard-liege
+- Thomas Mangani (fransa): monaco, angers
+- Abdellah Liegeon (cezayir): monaco, strasbourg
+- Philippe Anziani (fransa): monaco, nantes, sochaux
+- Benjamin Moukandjo (kamerun): monaco, rennes, lens, lorient, valenciennes, jiangsu-suning
+- Edgar Salli (kamerun): monaco, lens
+- Lukman Haruna (nijerya): monaco, dynamo-kyiv, anzhi
+- Pascal Feindouno (fransa): monaco, bordeaux, saint-etienne, lorient, al-nassr, al-sadd
+- Danijel Subašić (hırvatistan): monaco
+- Elderson Echiéjilé (nijerya): monaco, rennes, braga
+- Nikola Pokrivač (hırvatistan): monaco, dinamo-zagreb, salzburg
+- Igor Lolo (fildişi sahili): monaco, genk
+- Akis Zikos (yunanistan): monaco, aek
+- Patrick Battiston (fransa): monaco, bordeaux, metz, saint-etienne
+- Stéphane Ruffier (fransa): monaco, saint-etienne
+- Moussa Maâzou (nijer): monaco, lens, bordeaux, le-mans, vitoria-guimaraes, cska-moscow
+- Marama Vahirua (tahiti): monaco, nice, nantes, lorient
+- Pontus Farnerud (isveç): monaco, strasbourg, sporting
+- Rémy Vogel (fransa): monaco, strasbourg
+- Philippe Léonard (belçika): monaco, nice, feyenoord, standard-liege
+- Nenad Stojković (yugoslavya): monaco, amiens, partizan
+- Alejandro Alonso (arjantin): monaco, bordeaux, saint-etienne
+- Gonzalo Vargas (uruguay): monaco, sochaux, defensor
+- Dado Pršo (hırvatistan): monaco, rangers
+- Petter Hansson (isveç): monaco, rennes, heerenveen
+- Sani Kaita (nijerya): monaco, sparta-rotterdam, lokomotiv-moscow
+- Jakob Poulsen (danimarka): monaco, heerenveen, midtjylland
+- Emir Bajrami (isveç): monaco, twente, panathinaikos
+- Youssouf Falikou Fofana (fildişi sahili): monaco, bordeaux, al-nassr
+- David Gigliotti (fransa): monaco, saint-etienne, le-havre, troyes
+- Nicolas Maurice-Belay (fransa): monaco, bordeaux, sochaux
+- José Touré (fransa): monaco, bordeaux, nantes
+- Olivier Sorlin (fransa): monaco, rennes, paok
+- Yohann Thuram-Ulien (fransa): monaco, troyes, standard-liege
+- Youssef Aït Bennasser (fas): monaco, saint-etienne
+- Rúben Vinagre (portekiz): monaco, olympiacos
+- Kevin N'Doram (fransa): monaco, metz
+- Samuel Grandsir (fransa): monaco, strasbourg, troyes, la-galaxy
+- Jean-Eudes Aholou (fildişi sahili): monaco, lille, strasbourg
+- Jordan Teze (hollanda): monaco, psv
+- Sofiane Diop (fas): monaco, sochaux
+- Gérald Passi (fransa): monaco, toulouse, saint-etienne
+- Souleymane Camara (senegal): monaco, nice, guingamp
+- Juan Simón (arjantin): monaco, strasbourg, boca-juniors
+- Fabien Audard (fransa): monaco, toulouse, bastia, lorient
+- Mathieu Coutadeur (fransa): monaco, le-mans, lorient
+- Japhet N'Doram (fransa): monaco, nantes
+- Chris Malonga (kongo): monaco, vitoria-guimaraes
+- Dominique Bijotat (fransa): monaco, bordeaux
+- Bolívar (brezilya): monaco, gremio
+- Jean-Philippe Rohr (fransa): monaco, nice, metz
+- Benjamin Lecomte (fransa): monaco, dijon, lorient
+- Corentin Jean (fransa): monaco, troyes, inter-miami
+- Dennis Appiah (fransa): monaco, nantes, anderlecht
+- Aleksandr Golovin (rusya): monaco, cska-moscow
+- Jessy Pi (fransa): monaco, troyes
+- Jemerson (brezilya): monaco, metz, corinthians, atletico-mineiro, gremio
+- Gabriel Boschilia (brezilya): monaco, standard-liege, sao-paulo
+- Adama Traoré (mali): monaco, lille
+- Hicham Aboucherouane (fas): lille, al-nassr, al-ittihad
+- Benoît Angbwa (kamerun): lille, anzhi
+- Franck Béria (fransa): lille, metz
+- Adick Koot (hollanda): lille, psv
+- Benjamin André (fransa): lille, rennes
+- Victor Klonaridis (yunanistan): lille, lens, panathinaikos, aek
+- Marvin Martin (fransa): lille, dijon, sochaux
+- Matthieu Chalmé (fransa): lille, bordeaux
+- Geoffrey Dernis (fransa): lille, saint-etienne
+- Baptiste Guillaume (belçika): lille, lens, angers, valenciennes
+- Mohamed Bayo (gine): lille, clermont
+- Bafodé Diakité (fransa): lille, toulouse
+- Ayase Ueda (japonya): lille, feyenoord
+- Cheikh Niasse (senegal): lille, panathinaikos
+- Aguibou Camara (gine): lille, olympiacos
+- Nathan Ngoy (belçika): lille, standard-liege
+- Nicolas Fauvergue (fransa): lille, strasbourg, metz
+- José Saez (fransa): lille, angers, valenciennes
+- Vincent Enyeama (israil): lille
+- Erwin Vandenbergh (belçika): lille, anderlecht
+- Daniel Gygax (isviçre): lille, metz
+- Teddy Richert (fransa): lille, bordeaux, toulouse, sochaux
+- Adekanmi Olufadé (togo): lille, nice, charleroi
+- Lenny Nangis (fransa): lille, bastia, valenciennes
+- René Marsiglia (fransa): lille, nice, lens, amiens
+- Nolan Roux (fransa): lille, lens, metz, saint-etienne, guingamp
+- Marko Baša (karadağ): lille, le-mans, lokomotiv-moscow
+- Guy Lacombe (fransa): lille, rennes, lens, toulouse, nantes
+- Benoît Costil (fransa): lille, rennes, bordeaux
+- Stéphane Van Der Heyden (belçika): lille, club-brugge
+- Ronny Rodelin (fransa): lille, nantes, troyes, guingamp
+- Gianni Bruno (belçika): lille, bastia, lorient
+- Abdelkrim Merry (fas): lille, toulouse, strasbourg, metz, saint-etienne, bastia, le-havre
+- Philippe Desmet (belçika): lille, charleroi
+- Alexandre Oukidja (cezayir): lille, strasbourg, metz
+- Emil Lyng (danimarka): lille, nordsjaelland
+- Stoppila Sunzu (zambiya): lille, sochaux
+- Éric Bauthéac (fransa): lille, nice, dijon
+- Héctor Tapia (şili): lille, cruzeiro
+- Olivier Bonnes (nijer): lille, nantes
+- Arnaud Souquet (fransa): lille, dijon
+- Yannis Salibur (fransa): lille, clermont, guingamp
+- Yaw Yeboah (gana): lille, twente, lafc
+- Naïm Sliti (fransa): lille, dijon
+- Lebo Mothiba (güney afrika): lille, valenciennes
+- Mexer (mozambik): rennes, bordeaux, sporting
+- Juan Fernando Quintero (kolombiya): rennes, porto, river-plate, atletico-nacional
+- Kermit Erasmus (güney afrika): rennes, feyenoord
+- Makhtar N'Diaye (senegal): rennes, rangers
+- László Sepsi (romanya): rennes, benfica
+- Darío Cvitanich (arjantin): nice, ajax, boca-juniors
+- Luigi Bruins (hollanda): nice, feyenoord, salzburg
+- Carlos Eduardo de Oliveira Alves (brezilya): nice, porto, fluminense, al-hilal
+- Calvin Stengs (hollanda): nice, feyenoord, az, antwerp
+- Loris Benito (isviçre): bordeaux, benfica
+- Joseph Enakarhire (nijerya): bordeaux, sporting, standard-liege, panathinaikos, dynamo-moscow
+- Stanley Menzo (hollanda): bordeaux, ajax, psv
+- Ažbe Jug (slovenya): bordeaux, sporting
+- Fernando Chalana (portekiz): bordeaux, benfica
+- Beto (portekiz): bordeaux, sporting, gil-vicente
+- Alberto Acosta (arjantin): toulouse, sporting, boca-juniors
+- Yannick Djaló (portekiz): toulouse, benfica, sporting
+- Paulo Machado (portekiz): toulouse, saint-etienne, porto, dinamo-zagreb, olympiacos
+- Odsonne Édouard (fransa): toulouse, celtic
+- Ibrahim Sangaré (fildişi sahili): toulouse, psv
+- Branco van den Boomen (hollanda): toulouse, angers, ajax, heerenveen
+- Wason Rentería (kolombiya): strasbourg, porto, braga, santos, atletico-mineiro, atletico-nacional
+- Alejandro Bedoya (abd): nantes, rangers
+- Stefan Babović (sırbistan): nantes, feyenoord, partizan
+- Marco Zoro (fildişi sahili): angers, benfica
+- Bilel Mohsni (tunus): angers, rangers
+- Amido Baldé (portekiz): metz, sporting, vitoria-guimaraes, celtic
+- Richard Daddy Owubokiri (nijerya): metz, benfica, boavista, al-hilal
+- Roudolphe Douala (fransa): saint-etienne, sporting, gil-vicente, boavista
+- Rob Witschge (hollanda): saint-etienne, ajax, feyenoord, al-ittihad
+- Ľubomír Moravčík (slovakya): saint-etienne, bastia, celtic
+- Oussama Tannane (hollanda): saint-etienne, ajax, heerenveen
+- Moussa Marega (mali): amiens, porto
+- Weldon (brezilya): troyes, sochaux, benfica, santos, cruzeiro, al-nassr
+- Jhonder Cádiz (venezuela): dijon, benfica
+- Rudi Vata (arnavutluk): le-mans, celtic
+- João Paulo Andrade (portekiz): le-mans, porto, sporting, vitoria-guimaraes, omonia
+- Lucas Mareque (arjantin): lorient, porto, river-plate
+- Sekou Cissé (fildişi sahili): sochaux, feyenoord, genk
+- Moïse Adilehou (fransa): valenciennes, porto
+- Rydell Poepon (hollanda): valenciennes, ajax, sparta-rotterdam, qarabag
+- Derk Boerrigter (hollanda): ajax, celtic
+- Kenneth Vermeer (hollanda): ajax, feyenoord, club-brugge, lafc
+- Lorenzo Ebecilio (hollanda): ajax, anzhi
+- Nicolai Boilesen (danimarka): ajax, copenhagen
+- Mats Rits (belçika): ajax, club-brugge
+- Miralem Sulejmani (sırbistan): ajax, heerenveen, benfica, partizan
+- Dico Koppers (hollanda): ajax, twente
+- Mitchell Dijks (hollanda): ajax, heerenveen
+- Lorenzo Burnet (hollanda): ajax, groningen
+- Johan Kappelhof (hollanda): ajax, groningen
+- Pius Ikedia (nijerya): ajax, az, groningen
+- Nick Viergever (hollanda): ajax, az, sparta-rotterdam
+- Kostas Lamprou (yunanistan): ajax, feyenoord, vitesse
+- Erik Heijblok (hollanda): ajax, az
+- Dennis Rommedahl (danimarka): ajax, psv, nec, olympiacos
+- Andriy Demchenko (ukrayna): ajax, cska-moscow
+- Giannis Anastasiou (yunanistan): ajax, sparta-rotterdam, anderlecht
+- Gastón Sangoy (arjantin): ajax, boca-juniors
+- Edo Ophof (hollanda): ajax, az, nec
+- Stanley Aborah (belçika): ajax, vitesse
+- Dean Gorré (hollanda): ajax, feyenoord, groningen
+- Demy de Zeeuw (hollanda): ajax, az, anderlecht, spartak-moscow
+- Jason Culina (avustralya): ajax, psv, twente
+- John Goossens (hollanda): ajax, feyenoord, nec
+- Sander Boschker (hollanda): ajax, twente
+- Nicolás Lodeiro (uruguay): ajax, boca-juniors, corinthians
+- Henk Timmer (hollanda): ajax, feyenoord, az, heerenveen
+- Tim de Cler (hollanda): ajax, feyenoord, az
+- Lerin Duarte (yeşil burun adaları): ajax, heerenveen, sparta-rotterdam
+- Marko Vejinović (hollanda): ajax, feyenoord, az, vitesse
+- Mauro Rosales (arjantin): ajax, river-plate
+- Geoffrey Castillion (hollanda): ajax, nec
+- Remko Pasveer (hollanda): ajax, psv, twente, vitesse
+- Danny Blind (hollanda): ajax, sparta-rotterdam
+- Rasmus Lindgren (isveç): ajax, groningen, salzburg
+- Kennedy Bakırcıoğlu (isveç): ajax, twente
+- Joey Didulica (hırvatistan): ajax, az, austria-wien
+- Evander Sno (hollanda): ajax, feyenoord, nec, celtic
+- Gerald Sibon (hollanda): ajax, psv, twente, heerenveen
+- Kenneth Perez (danimarka): ajax, psv, az, twente, copenhagen
+- Bruno Silva (uruguay): ajax, groningen, danubio
+- Henny Meijer (hollanda): ajax, heerenveen, groningen
+- Felix Gasselich (avusturya): ajax, austria-wien, lask
+- Jan-Arie van der Heijden (hollanda): ajax, feyenoord, vitesse
+- Michael Mols (hollanda): ajax, feyenoord, twente, rangers
+- John Bosman (hollanda): ajax, psv, az, twente, anderlecht
+- David Mendes da Silva (hollanda): ajax, az, sparta-rotterdam, panathinaikos, salzburg
+- Theo Janssen (hollanda): ajax, twente, vitesse, genk
+- Mike Zonneveld (hollanda): ajax, psv, nec, groningen
+- John Veldman (hollanda): ajax, psv, sparta-rotterdam, vitesse
+- Robbert Schilder (hollanda): ajax, twente
+- Pál Fischer (macaristan): ajax, osijek
+- Victor Sikora (hollanda): ajax, heerenveen, vitesse
+- Darryl Lachman (curaçao): ajax, twente, groningen
+- Youssouf Hersi (hollanda): ajax, twente, heerenveen, nec, vitesse, aek
+- Fred Benson (hollanda): ajax, vitesse
+- Rodney Sneijder (hollanda): ajax, dundee-united
+- John van Loen (hollanda): ajax, feyenoord, anderlecht
+- Simon Tahamata (hollanda): ajax, feyenoord, standard-liege
+- Florian Jozefzoon (surinam): ajax, psv
+- Glynor Plet (hollanda): ajax, twente, genk, hapoel-beer-sheva
+- Sergio Padt (hollanda): ajax, groningen
+- Richard Knopper (hollanda): ajax, heerenveen, vitesse
+- Abubakari Yakubu (gana): ajax, vitesse
+- Wamberto de Jesus Sousa Campos (belçika): ajax, standard-liege
+- Jan Sørensen (danimarka): ajax, feyenoord, twente, club-brugge
+- Arnold Scholten (hollanda): ajax, feyenoord
+- Warner Hahn (surinam): ajax, feyenoord, heerenveen, anderlecht
+- Bas Kuipers (hollanda): ajax, nec
+- Daley Sinkgraven (hollanda): ajax, heerenveen
+- Hans Vonk (güney afrika): ajax, heerenveen
+- Luis Manuel Orejuela (kolombiya): ajax, sao-paulo, atletico-paranaense, cruzeiro, gremio
+- Jorge Sánchez Ramos (meksika): ajax, porto, paok
+- Rasmus Kristensen (danimarka): ajax, midtjylland
+- Dominik Kotarski (hırvatistan): ajax, paok
+- Marcos Leonardo (brezilya): ajax, benfica, santos, al-hilal
+- Sepp De Roover (belçika): psv, sparta-rotterdam, groningen
+- Funso Ojo (belçika): psv, antwerp
+- Rabiu Ibrahim (nijerya): psv, sporting, celtic
+- Nick Olij (hollanda): psv, az, sparta-rotterdam
+- Mitchell van der Gaag (hollanda): psv, nec, sparta-rotterdam, al-nassr
+- Jorrit Hendrix (hollanda): psv, spartak-moscow
+- Jeroen Zoet (hollanda): psv, az
+- Timothy Derijck (belçika): psv, feyenoord
+- Jerry de Jong (hollanda): psv, heerenveen, groningen
+- Bas Roorda (hollanda): psv, nec, groningen
+- Eloy Room (curaçao): psv, vitesse
+- Cássio Bramitos (brezilya): psv, sparta-rotterdam, corinthians, cruzeiro, gremio
+- René van der Gijp (hollanda): psv, heerenveen, sparta-rotterdam
+- Marcelo Ramos (brezilya): psv, palmeiras, sao-paulo, corinthians, atletico-paranaense, bahia, cruzeiro, atletico-nacional
+- Stef Nijland (hollanda): psv, nec, groningen
+- Theo Lucius (hollanda): psv, feyenoord, groningen
+- Stan Valckx (hollanda): psv, sporting
+- Jelle ten Rouwelaar (hollanda): psv, twente, groningen, austria-wien
+- John de Jong (hollanda): psv, heerenveen
+- Youness Mokhtar (hollanda): psv, twente, al-nassr
+- Piet Wildschut (hollanda): psv, twente, groningen, antwerp
+- Stijn Wuytens (belçika): psv, az
+- Hans Gillhaus (hollanda): psv, az, vitesse
+- Ernest Faber (hollanda): psv, nec, sparta-rotterdam, groningen
+- Patrick Lodewijks (hollanda): psv, feyenoord, groningen
+- Hendrie Krüzen (hollanda): psv, az
+- Osmar Ferreyra (arjantin): psv, cska-moscow, river-plate
+- Ramon-Pascal Lundqvist (isveç): psv, panathinaikos
+- Dante Rigo (belçika): psv, sparta-rotterdam
+- Armando Obispo (hollanda): psv, vitesse
+- Mathias Kjølø (norveç): psv, twente, rosenborg
+- Kodai Sano (japonya): psv, nec
+- Donny Gorter (hollanda): psv, az
+- Dirk Marcellis (hollanda): psv, az
+- Adam Maher (hollanda): psv, az
+- Gino Coutinho (hollanda): psv, az, vitesse
+- Abel Tamata (demokratik kongo cumhuriyeti): psv, groningen
+- Stijn Schaars (hollanda): psv, az, heerenveen, vitesse, sporting
+- Ivica Kralj (yugoslavya): psv, porto, partizan
+- Adri van Tiggelen (hollanda): psv, sparta-rotterdam, groningen, anderlecht
+- Johan Vonlanthen (isviçre): psv, salzburg
+- Ton Lokhoff (hollanda): psv, feyenoord
+- Erwin Koeman (hollanda): psv, groningen
+- Édison Méndez (ekvador): psv, atletico-mineiro
+- Edno (brezilya): psv, corinthians, atletico-paranaense
+- Timmy Simons (belçika): psv, club-brugge
+- Eric Addo (gana): psv, club-brugge
+- Danny Koevermans (hollanda): psv, az, sparta-rotterdam
+- Arthur Numan (hollanda): psv, twente, rangers
+- Rens van Eijden (hollanda): psv, nec, dynamo-moscow
+- Otman Bakkal (hollanda): psv, feyenoord, twente, dynamo-moscow
+- Yuriy Nikiforov (rusya): psv, dynamo-kyiv, spartak-moscow
+- Jozef Chovanec (çekoslovakya): psv, sparta-prague
+- Michael Jakobsen (danimarka): psv, copenhagen, nordsjaelland
+- Jonathan Reis (brezilya): psv, vitesse, bahia
+- Ivan Nielsen (danimarka): psv, feyenoord, copenhagen
+- Jan Poortvliet (hollanda): psv, antwerp
+- Berry van Aerle (hollanda): psv, antwerp
+- Marc Degryse (belçika): psv, club-brugge, anderlecht
+- Sun Xiang (çin): psv, austria-wien, shanghai-port
+- Rob van Dijk (hollanda): psv, feyenoord, heerenveen
+- Hallvar Thoresen (norveç): psv, twente
+- Eric Viscaal (hollanda): psv, genk
+- Lee Nguyen (abd): psv, inter-miami, lafc
+- Jerson Cabral (yeşil burun adaları): feyenoord, twente
+- Samuel Armenteros (isveç): feyenoord, heerenveen, anderlecht, qarabag
+- Peter Houtman (hollanda): feyenoord, sparta-rotterdam, groningen, sporting, club-brugge
+- Kelvin Leerdam (surinam): feyenoord, vitesse, inter-miami, la-galaxy
+- Thomas Buffel (belçika): feyenoord, genk, rangers
+- Eric Fernando Botteghin (brezilya): feyenoord, groningen
+- Erwin Mulder (hollanda): feyenoord, heerenveen
+- Ruud Vormer (belçika): feyenoord, az, club-brugge
+- Wesley Verhoek (hollanda): feyenoord, twente
+- Kaj Ramsteijn (hollanda): feyenoord, sparta-rotterdam
+- Kamohelo Mokotjo (güney afrika): feyenoord, twente
+- Harmeet Singh (norveç): feyenoord, midtjylland, molde
+- Mitchell te Vrede (hollanda): feyenoord, az, heerenveen
+- Jeppe Curth (danimarka): feyenoord, midtjylland
+- Bilal Başacıkoğlu (türkiye): feyenoord, heerenveen
+- Lucas Woudenberg (hollanda): feyenoord, nec
+- Calvin Verdonk (endonezya): feyenoord, nec
+- Hwang In-beom (güney kore): feyenoord, porto, olympiacos
+- Fredrik Aursnes (norveç): feyenoord, benfica, molde
+- Bart Nieuwkoop (hollanda): feyenoord, union-sg
+- Tsuyoshi Watanabe (japonya): feyenoord
+- Ali Boussaboun (fas): feyenoord, groningen
+- Henk Fraser (hollanda): feyenoord, sparta-rotterdam
+- Gill Swerts (belçika): feyenoord, az, vitesse
+- Tomasz Rząsa (polonya): feyenoord, heerenveen, partizan
+- Stanislav Griga (çekoslovakya): feyenoord, rapid-wien, sparta-prague
+- Martien Vreijsen (hollanda): feyenoord, twente
+- Gernot Trauner (avusturya): feyenoord, lask
+- Ibrahim Kargbo (sierra leone): feyenoord, charleroi
+- Regi Blinker (hollanda): feyenoord, sparta-rotterdam, celtic
+- Nick Marsman (hollanda): feyenoord, twente, inter-miami
+- Alfred Schreuder (hollanda): feyenoord, twente, vitesse
+- Bart Schenkeveld (hollanda): feyenoord, panathinaikos
+- Robin Nelisse (hollanda antilleri): feyenoord, az, salzburg
+- Alex Brosque (avustralya): feyenoord
+- Song Chong-gug (güney kore): feyenoord, al-shabab
+- Aurelio Vidmar (avustralya): feyenoord, standard-liege
+- Gábor Babos (macaristan): feyenoord, nec
+- Pétur Pétursson (izlanda): feyenoord, anderlecht, antwerp
+- Stephen Laybutt (avustralya): feyenoord, lyn
+- Gérson Magrão (brezilya): feyenoord, sporting, dynamo-kyiv, flamengo, santos, cruzeiro
+- Ivan Bandalovski (bulgaristan): feyenoord, partizan
+- Fernando Picun (uruguay): feyenoord, danubio, defensor
+- Yassin Ayoub (fas): feyenoord, panathinaikos
+- Anass Achahbar (hollanda): feyenoord, nec
+- Jordy Buijs (hollanda): feyenoord, heerenveen
+- Mario Been (hollanda): feyenoord, heerenveen
+- Mauricio Aros (şili): feyenoord, al-hilal
+- Kees van Wonderen (hollanda): feyenoord, nec
+- Gaston Taument (hollanda): feyenoord, benfica, anderlecht, rapid-wien
+- Alessandro Nunes (brezilya): feyenoord, flamengo, atletico-mineiro, bahia, cruzeiro, vasco, fluminense
+- Nicky Hofs (hollanda): feyenoord, vitesse
+- Danny Buijs (hollanda): feyenoord, sparta-rotterdam, groningen
+- Bert Konterman (hollanda): feyenoord, vitesse, rangers
+- Nana Akwasi Asare (gana): feyenoord, antwerp
+- Serginho Greene (hollanda): feyenoord, vitesse
+- Saïd Boutahar (hollanda): feyenoord, nec
+- Peter Bosz (hollanda): feyenoord, vitesse
+- Tarik Sektioui (fas): az, porto
+- Abdelkrim El Hadrioui (fas): az, benfica, charleroi
+- Fernando Ricksen (hollanda): az, rangers, zenit
+- Theo Snelders (hollanda): twente, rangers, dundee-united
+- Daniel Majstorović (isveç): twente, celtic, aek, basel
+- Tyronne Ebuehi (nijerya): twente, benfica
+- Pieter Huistra (hollanda): twente, groningen, rangers
+- Souffian El Karouani (fas): nec, benfica, al-qadsiah
+- Sebastian Tounekti (tunus): groningen, celtic, bodo-glimt
+- Everton Nogueira (brezilya): porto, sao-paulo, corinthians, atletico-mineiro
+- Galeno (brezilya): porto, braga
+- Zaidu Sanusi (portekiz): porto, gil-vicente
+- Gabriel Veron (brezilya): porto, palmeiras
+- André Silva (portekiz): porto, famalicao, boavista
+- Adriano Vieira Louzada (brezilya): porto, braga, palmeiras, cruzeiro
+- Basarab Panduru (romanya): porto, benfica
+- Jorge Costa (portekiz): porto, standard-liege
+- André Monteiro (portekiz): porto, braga, rio-ave
+- Leandro Lima (brezilya): porto, cruzeiro
+- Paulo Santos (portekiz): porto, benfica, braga, rio-ave
+- Walter (brezilya): porto, atletico-paranaense, cruzeiro, fluminense
+- Maicon Pereira Roque (brezilya): porto, sao-paulo, cruzeiro
+- António Conceição da Silva Oliveira (portekiz): porto, braga
+- António André (portekiz): porto, rio-ave
+- António Sousa (portekiz): porto, sporting, gil-vicente
+- David Addy (gana): porto, vitoria-guimaraes
+- Evandro (brezilya): porto, palmeiras, atletico-mineiro, atletico-paranaense
+- Arnold Wetl (avusturya): porto, rapid-wien
+- Derlei (brezilya): porto, benfica, sporting, dynamo-moscow
+- Tonel (portekiz): porto, sporting, feirense, dinamo-zagreb
+- Sergei Ovchinnikov (rusya): porto, benfica, cska-moscow, lokomotiv-moscow, dynamo-moscow
+- Antônio Carlos Santos (brezilya): porto, fluminense
+- Tomo Šokota (hırvatistan): porto, benfica, dinamo-zagreb
+- Bruno Moraes (brezilya): porto, gil-vicente, rio-ave, santos
+- Eduardo Luís (portekiz): porto, benfica, rio-ave
+- Mikel Agu (nijerya): porto, club-brugge
+- Paulo Fonseca (portekiz): porto, vitoria-guimaraes
+- Joris Kayembe (demokratik kongo cumhuriyeti): porto, rio-ave, genk
+- Rui Pedro Couto Ramalho (portekiz): porto, gil-vicente
+- Edevaldo de Freitas (brezilya): porto, vasco, fluminense
+- Jorge Fucile (uruguay): porto, santos
+- Kléber Laube Pinheiro (brezilya): porto, palmeiras, atletico-mineiro
+- Paulinho McLaren (brezilya): porto, santos, atletico-mineiro, atletico-paranaense, cruzeiro, fluminense
+- Miklós Fehér (macaristan): porto, benfica, braga
+- Russell Latapy (trinidad ve tobago): porto, boavista, rangers, dundee-united
+- Grzegorz Mielcarski (polonya): porto, aek
+- José Carlos Ferreira Filho (brezilya): porto, corinthians, cruzeiro
+- Liédson (portekiz): porto, sporting, flamengo, corinthians
+- Maxi Pereira (uruguay): porto, benfica, defensor
+- Marat Izmailov (rusya): porto, sporting, lokomotiv-moscow
+- Helton (brezilya): porto, vasco
+- Fernando Gomes (portekiz): porto, sporting
+- António Folha (portekiz): porto, braga, gil-vicente, standard-liege, aek
+- Luis Aguiar (italya): porto, sporting, braga, dynamo-moscow
+- Diogo Viana (portekiz): porto, braga, gil-vicente
+- Augusto Inácio (portekiz): porto, sporting
+- Paulinho Cascavel (brezilya): porto, sporting, vitoria-guimaraes, gil-vicente, fluminense
+- Carlos Eduardo Ventura (brezilya): porto, benfica, rio-ave, boavista
+- Eliézio Santos Santana (brezilya): porto, cruzeiro
+- Marco Paixão (portekiz): porto, sparta-prague
+- António Morato (portekiz): porto, sporting, gil-vicente
+- Steven Vitória (kanada): porto, benfica
+- José Marcelo Januário de Araújo (brezilya): porto, corinthians, bahia, fluminense
+- Otávio (portekiz): porto, vitoria-guimaraes, al-nassr, al-qadsiah
+- André Almeida Pinto (portekiz): porto, sporting, braga, panathinaikos
+- Ljubinko Drulović (yugoslavya): porto, benfica, gil-vicente, partizan
+- Pedro Emanuel (portekiz): porto, boavista
+- Pedro Barbosa (portekiz): porto, sporting, vitoria-guimaraes
+- Lars Eriksson (isveç): porto, charleroi
+- Rui Jorge (portekiz): porto, sporting, rio-ave
+- Rui Águas (portekiz): porto, benfica
+- Paweł Kieszek (polonya): porto, braga
+- Alan Osório da Costa Silva (brezilya): porto, braga, vitoria-guimaraes
+- Carlos Carvalhal (portekiz): porto, braga
+- Jaime Pacheco (portekiz): porto, sporting, braga, rio-ave
+- Eurico Gomes (portekiz): porto, benfica, sporting
+- Pedro Espinha (portekiz): porto, vitoria-guimaraes
+- Serginho Baiano (brezilya): porto, boavista, bahia
+- Paulinho Santos (portekiz): porto, rio-ave
+- Marcos António Elias Santos (brezilya): porto, gil-vicente, paok
+- Léo Lima (brezilya): porto, flamengo, palmeiras, sao-paulo, santos, gremio, vasco
+- Kelvin Mateus de Oliveira (brezilya): porto, rio-ave, palmeiras, sao-paulo
+- Lino (brezilya): porto, paok, sao-paulo, corinthians, bahia, fluminense
+- Vasili Kulkov (rusya): porto, benfica, zenit, spartak-moscow
+- Argel Fuchs (brezilya): porto, benfica, palmeiras, santos, cruzeiro
+- Edson Tavares (brezilya): porto, braga, vasco
+- Hernâni Jorge Santos Fortes (portekiz): porto, vitoria-guimaraes, olympiacos
+- José Sá (portekiz): porto, olympiacos
+- Sebá (brezilya): porto, olympiacos, cruzeiro, al-shabab
+- Tiago Rodrigues (portekiz): porto, vitoria-guimaraes
+- Silvino Louro (portekiz): porto, benfica, vitoria-guimaraes
+- Vermelhinho (portekiz): porto, braga
+- David Lopes (brezilya): porto, osijek, la-galaxy, atletico-paranaense
+- Andrija Živković (sırbistan): benfica, paok, partizan
+- Marcelo Meli (arjantin): benfica, boca-juniors
+- André Horta (portekiz): benfica, braga, olympiacos, lafc
+- Ricardo Rojas (paraguay): benfica, river-plate, belgrano
+- Ruben Amorim (portekiz): benfica, braga
+- Airton Ribeiro Santos (brezilya): benfica, flamengo
+- Elzo Coelho (brezilya): benfica, palmeiras, atletico-mineiro
+- Edílson (brezilya): benfica, flamengo, palmeiras, corinthians, bahia, cruzeiro, vasco
+- Takis Fyssas (yunanistan): benfica, panathinaikos
+- Andrei Karyaka (ukrayna): benfica, dynamo-moscow
+- Uroš Matić (sırbistan): benfica, austria-wien, copenhagen, kosice
+- Bruno César (brezilya): benfica, sporting, palmeiras, corinthians, bahia, gremio, al-ahli
+- Frederico Rosa (portekiz): benfica, vitoria-guimaraes, boavista
+- Gustavo Manduca (brezilya): benfica, aek, gremio
+- Abdel Sattar Sabry (mısır): benfica, paok
+- Roger Galera Flores (brezilya): benfica, flamengo, corinthians, cruzeiro, gremio, fluminense
+- Erwin Sánchez (bolivya): benfica, boavista
+- Cláudio Adão (brezilya): benfica, austria-wien, flamengo, santos, corinthians, bahia, cruzeiro, vasco, fluminense
+- Paulo Madeira (portekiz): benfica, fluminense
+- César Martins de Oliveira (brezilya): benfica, palmeiras, gremio
+- Diego Souza (brezilya): benfica, flamengo, palmeiras, atletico-mineiro, cruzeiro, gremio, vasco, fluminense, al-ittihad
+- Leonardo Lourenço Bastos (brezilya): benfica, palmeiras, santos
+- Bruno Cortez (brezilya): benfica, sao-paulo, gremio
+- Derlis González (paraguay): benfica, dynamo-kyiv, basel
+- Jorge Bermúdez (kolombiya): benfica, olympiacos, boca-juniors
+- Carlos Bossio (arjantin): benfica, belgrano
+- Vítor Paneira (portekiz): benfica, vitoria-guimaraes, famalicao
+- Paulo Nunes (brezilya): benfica, flamengo, palmeiras, corinthians, gremio, al-nassr
+- Marcelo Moretto (brezilya): benfica, aek
+- Gianni Rodríguez (uruguay): benfica, danubio
+- Geraldo Alves (portekiz): benfica, gil-vicente, aek
+- Marcel Augusto Ortolan (brezilya): benfica, braga, sao-paulo, santos, cruzeiro, gremio, vasco, vissel-kobe
+- Quim (portekiz): benfica, braga
+- Luisão (brezilya): benfica, cruzeiro
+- Kostas Katsouranis (yunanistan): benfica, panathinaikos, paok, aek
+- Manú (portekiz): benfica, aek
+- Éder Bonfim (brezilya): benfica, braga
+- Michel Preud'homme (belçika): benfica, standard-liege
+- Paulo Bento (portekiz): benfica, sporting, vitoria-guimaraes
+- Andreas Samaris (yunanistan): benfica, rio-ave, olympiacos
+- Yony González (kolombiya): benfica, la-galaxy, corinthians, fluminense
+- Lucas Veríssimo (brezilya): benfica, santos, corinthians, al-duhail
+- Georgiy Sudakov (ukrayna): benfica, shakhtar
+- Nuno Assis (portekiz): benfica, sporting, vitoria-guimaraes, gil-vicente, omonia, al-ittihad
+- Alan Kardec (brezilya): benfica, palmeiras, sao-paulo, santos, vasco
+- Osmar Donizete Cândido (brezilya): benfica, palmeiras, corinthians, cruzeiro, vasco
+- Victor Andrade (brezilya): benfica, vitoria-guimaraes, santos
+- Ivan Dudić (yugoslavya): benfica, sporting
+- Lima (brezilya): benfica, braga, santos
+- Edcarlos (brezilya): benfica, sao-paulo, atletico-mineiro, cruzeiro, gremio, fluminense
+- Lorenzo Melgarejo (paraguay): benfica, spartak-moscow
+- Rodrigo Mora (uruguay): benfica, river-plate, defensor, al-nassr
+- Anderson Roberto da Silva Luiz (brezilya): benfica, corinthians
+- Michael Simões Domingues (portekiz): benfica, boavista
+- David Simão (portekiz): benfica, boavista, antwerp, aek, hapoel-beer-sheva
+- Jardel Nivaldo Vieira (brezilya): benfica, santos
+- Diamantino Miranda (portekiz): benfica, gil-vicente, boavista
+- Carlos Manuel (portekiz): benfica, sporting, boavista
+- Paulo Lopes (portekiz): benfica, gil-vicente, feirense
+- Richard Ríos (kolombiya): benfica, flamengo, palmeiras, al-ittihad
+- Neno (portekiz): benfica, vitoria-guimaraes
+- Anatoliy Trubin (ukrayna): benfica, shakhtar
+- Josip Mišić (hırvatistan): sporting, dinamo-zagreb, osijek, paok
+- João Alves (portekiz): sporting, braga, vitoria-guimaraes, omonia
+- Ânderson Polga (brezilya): sporting, corinthians, gremio
+- Danny (portekiz): sporting, zenit, dynamo-moscow
+- Abel Ferreira (portekiz): sporting, braga, vitoria-guimaraes
+- Hans Eskilsson (isveç): sporting, braga
+- César Ramírez (paraguay): sporting, flamengo
+- Mário Sérgio (portekiz): sporting, vitoria-guimaraes
+- Fabián Rinaudo papá de Almafria de Las Rosas (arjantin): sporting, boca-juniors
+- André Martins (portekiz): sporting, olympiacos, hapoel-beer-sheva
+- Ahmed Ouattara (fildişi sahili): sporting, basel
+- Rodrigo Tiuí (brezilya): sporting, santos, atletico-paranaense, fluminense
+- Marcelo Labarthe (brezilya): sporting, gremio
+- Alan Ruiz (arjantin): sporting, gremio
+- Ewerton José Almeida Santos (brezilya): sporting, braga, anzhi
+- Jefferson Nascimento (brezilya): sporting, palmeiras, fluminense
+- Rodolfo Rodríguez (uruguay): sporting, santos, bahia
+- Petar Krpan (hırvatistan): sporting, osijek, jiangsu-suning
+- Tomislav Ivković (hırvatistan): sporting, genk, dinamo-zagreb, zeljeznicar
+- Alberto Rodriguez (peru): sporting, braga, rio-ave
+- Xandão (brezilya): sporting, anzhi, sao-paulo, atletico-paranaense, fluminense
+- Marco Torsiglieri (italya): sporting, boca-juniors
+- Roberto de Assis Moreira (brezilya): sporting, corinthians, gremio, vasco, fluminense
+- Serhiy Shcherbakov (ukrayna): sporting, shakhtar
+- Marián Had (slovakya): sporting, lokomotiv-moscow, sparta-prague
+- Hernán Barcos (arjantin): sporting, palmeiras, gremio
+- Junya Tanaka (japonya): sporting, vissel-kobe
+- Carlos Fumo Gonçalves (mozambik): sporting, gil-vicente
+- Filip De Wilde (belçika): sporting, anderlecht
+- Luizinho (brezilya): sporting, atletico-mineiro, cruzeiro
+- Rogério Fidélis Régis (brezilya): sporting, palmeiras, corinthians, fluminense
+- Shikabala (mısır): sporting, paok
+- Alecsandro (brezilya): sporting, flamengo, palmeiras, atletico-mineiro, cruzeiro, vasco
+- Héldon Ramos (yeşil burun adaları): sporting, rio-ave
+- Wilson Eduardo (portekiz): sporting, braga, dinamo-zagreb
+- Paulo Oliveira (portekiz): sporting, vitoria-guimaraes
+- Ryan Gauld (iskoçya): sporting, dundee-united
+- Matheus Pereira (brezilya): sporting, cruzeiro
+- Jovane Cabral (yeşil burun adaları): sporting, olympiacos
+- Fotis Ioannidis (yunanistan): sporting, panathinaikos
+- Gonzalo Plata (ekvador): sporting, dynamo-moscow, flamengo, al-sadd
+- Geny Catamo (mozambik): sporting, vitoria-guimaraes
+- Zeno Debast (belçika): sporting, anderlecht
+- Joos Valgaeren (belçika): club-brugge, celtic
+- Kouassi Eboue (fildişi sahili): genk, celtic
+- Rami Gershon (israil): standard-liege, celtic
+- Nicolas Raskin (belçika): standard-liege, rangers
+- Vakoun Issouf Bayo (fildişi sahili): charleroi, celtic
+- Michael McGovern (kuzey irlanda): celtic, dundee-united
+- Maciej Żurawski (polonya): celtic, omonia
+- Mikael Lustig (isveç): celtic, rosenborg
+- Emilio Izaguirre (honduras): celtic, al-fayha
+- Michael McGlinchey (yeni zelanda): celtic
+- Łukasz Załuska (polonya): celtic, dundee-united
+- Badr El Kaddouri (fas): celtic, dynamo-kyiv
+- Koki Mizuno (japonya): celtic
+- Du Wei (çin): celtic, hebei
+- Cillian Sheridan (irlanda): celtic, omonia
+- Erik Sviatchenko (danimarka): celtic, midtjylland
+- Harald Brattbakk (norveç): celtic, copenhagen, bodo-glimt, rosenborg
+- Mark Wilson (iskoçya): celtic, dundee-united
+- Jozo Šimunović (hırvatistan): celtic, dinamo-zagreb
+- Lewis Morgan (iskoçya): celtic, inter-miami
+- Luis Palma (honduras): celtic, olympiacos
+- Shin Yamada (japonya): celtic, kawasaki-frontale
+- Giorgos Giakoumakis (yunanistan): celtic, paok, aek
+- Vasilis Barkas (yunanistan): celtic, aek
+- Greg Taylor (iskoçya): celtic, paok
+- Daizen Maeda (japonya): celtic
+- Yuki Kobayashi (japonya): celtic, vissel-kobe
+- Reo Hatate (japonya): celtic, kawasaki-frontale
+- Kasper Høgh (danimarka): celtic, bodo-glimt
+- Oleh Kuznetsov (ukrayna): rangers, dynamo-kyiv
+- Andrius Velička (litvanya): rangers, anzhi
+- Saša Papac (bosna hersek): rangers, austria-wien
+- Matías Abelairas (arjantin): rangers, river-plate, vasco
+- Jim Bett (iskoçya): rangers, dundee-united
+- Libor Sionko (çekya): rangers, austria-wien, copenhagen, sparta-prague
+- Madjid Bougherra (cezayir): rangers, al-duhail
+- José Cifuentes (ekvador): rangers, lafc, cruzeiro
+- Cyriel Dessers (nijerya): rangers, panathinaikos
+
+## Mevcut oyunculara eklenen takımlar
+
+- Günay Güvenç: + adanaspor, mersin-idmanyurdu
+- Sérgio Oliveira: + nantes, olympiacos
+- Taylan Antalyalı: + kayseri-erciyesspor, bucaspor
+- Kaan Ayhan: + frankfurt
+- Fredrik Midtsjø: + rosenborg
+- Garry Rodrigues: + sivasspor, olympiacos
+- Younès Belhanda: + schalke, dynamo-kyiv
+- Faryd Mondragón: + metz
+- Adrian Ilie: + besiktas
+- Steven Nzonzi: + konyaspor, blackburn, stoke, amiens
+- Cassio Lincoln: + atletico-mineiro, bahia
+- Stjepan Tomas: + gaziantepspor, bucaspor
+- Elvir Bolić: + genclerbirligi, gaziantepspor, istanbulspor
+- Mehmet Yozgatlı: + adanaspor, genclerbirligi, gaziantepspor
+- Engin Baytar: + rizespor, eskisehirspor
+- Elvir Baljić: + ankaragucu, istanbulspor
+- Giovani dos Santos: + mallorca, la-galaxy
+- Dany Nounkeu: + granada, toulouse, metz
+- Olcan Adın: + fenerbahce, antalyaspor
+- Ryan Donk: + west-brom
+- Barış Özbek: + union-berlin
+- Lukas Podolski: + vissel-kobe
+- Mauro Icardi: + sampdoria
+- Radamel Falcao: + rayo-vallecano, river-plate
+- Zvjezdan Misimović: + bochum, dynamo-moscow
+- Juan Mata: + vissel-kobe
+- Ryan Babel: + kasimpasa, eyupspor, fulham, deportivo, hoffenheim
+- Nigel de Jong: + hamburg, mainz, la-galaxy
+- Emmanuel Eboue: + sunderland
+- Felipe Melo: + mallorca, juventus, fiorentina, flamengo, palmeiras, cruzeiro, gremio, fluminense
+- Elano Blumer: + flamengo, santos, gremio
+- Albert Riera: + manchester-city, watford, mallorca, udinese, bordeaux
+- Rigobert Song: + koln, metz
+- Tomas Ujfalusi: + hamburg, sparta-prague
+- Goran Pandev: + parma
+- Johan Elmander: + bolton, toulouse
+- Blerim Džemaili: + bolton, torino, genoa
+- Haris Seferovic: + celta-vigo
+- Cláudio Taffarel: + empoli, reggina, atletico-mineiro
+- Abdul Kader Keïta: + lille, al-sadd
+- Lorik Cana: + sunderland, psg, nantes
+- Ümit Davala: + istanbulspor
+- Kostas Mitroglou: + gladbach, psv
+- Colin Kazim-Richards: + karagumruk, bursaspor, sheffield-united, blackburn, derby, toulouse, celtic, corinthians
+- Tobias Linderoth: + feyenoord
+- Gheorghe Popescu: + hannover
+- Hasan Şaş: + adana-demirspor
+- Patrick van Aanholt: + sunderland, wigan, coventry, sparta-rotterdam, vitesse
+- Mario Jardel: + alaves, gremio, vasco
+- Abdülkerim Bardakcı: + adana-demirspor
+- Aurélien Chedjou: + adana-demirspor, villarreal
+- Hakim Ziyech: + twente, al-duhail
+- Ümit Karan: + ankaraspor, osmanlispor
+- Sofiane Feghouli: + west-ham
+- Servet Çetin: + eskisehirspor, mersin-idmanyurdu
+- Sercan Yıldırım: + sivasspor, balikesirspor
+- Necati Ateş: + basaksehir, kayseri-erciyesspor, adanaspor, ankaraspor, osmanlispor
+- Bruma: + gaziantepspor, real-sociedad, benfica, olympiacos
+- Emre Çolak: + goztepe, karagumruk, deportivo
+- Semih Kaya: + gaziantepspor
+- Hakan Ünsal: + rizespor, karabukspor
+- Sergen Yalçın: + eskisehirspor
+- Angeliño: + girona, mallorca, deportivo, hoffenheim, psv
+- Milot Rashica: + werder-bremen, vitesse
+- Emre Mor: + nec, olympiacos, nordsjaelland
+- Marcao: + rio-ave, atletico-paranaense
+- Noa Lang: + ajax, twente, club-brugge
+- Rafael Leão: + galatasaray
+- Kerem Demirbay: + fortuna-dusseldorf
+- Cédric Bakambu: + sochaux, olympiacos
+- Caner Erkin: + cska-moscow
+- Umut Bulut: + ankaragucu
+- Badou Ndiaye: + adana-demirspor, ankaraspor, gaziantep-fk, pendikspor, bodo-glimt
+- Mario Lemina: + southampton, marseille, lorient
+- Alex Telles: + gremio
+- Mbaye Diagne: + juventus, club-brugge, al-shabab
+- Lucas Torreira: + atletico-madrid, fiorentina, sampdoria
+- Jason Denayer: + sunderland
+- Roland Sallai: + palermo
+- Florin Andone: + deportivo, cadiz
+- Jean Michael Seri: + hull-city, bordeaux
+- DeAndre Yedlin: + sunderland
+- Franck Ribéry: + metz
+- Bafétimbi Gomis: + saint-etienne, troyes, kawasaki-frontale
+- Burak Yılmaz: + eskisehirspor
+- Mariano: + bordeaux, cruzeiro, fluminense
+- Álvaro Morata: + galatasaray, leganes, como
+- Didier Drogba: + guingamp, le-mans
+- Serge Aurier: + nottingham-forest, lens
+- Sacha Boey: + dijon
+- Iñaki Peña: + panathinaikos
+- Kerem Aktürkoğlu: + basaksehir, bodrum-fk
+- Joseph Yobo: + norwich
+- Edin Džeko: + schalke, zeljeznicar
+- Raul Meireles: + boavista
+- Bruno Alves: + vitoria-guimaraes, aek
+- Gregory van der Wiel: + cagliari
+- Mateja Kežman: + zenit, partizan
+- Leonardo Bonucci: + genoa, bari
+- Carlos Kameni: + espanyol, saint-etienne, le-havre
+- Filip Kostić: + hamburg, psv
+- Dirk Kuyt: + feyenoord
+- Michal Kadlec: + sparta-prague
+- Victor Moses: + wigan, stoke, spartak-moscow
+- Mauricio Isla: + qpr, cagliari, flamengo
+- Ariel Ortega: + valencia, sampdoria, river-plate
+- Miroslav Stoch: + twente, paok
+- Özer Hurmacı: + osmanlispor, kecioerengucu
+- Tuncay Şanlı: + middlesbrough, stoke
+- André Santos: + flamengo, corinthians, atletico-mineiro, gremio
+- Pierre van Hooijdonk: + vitesse, benfica
+- Romelu Lukaku: + fenerbahce, west-brom, anderlecht
+- Pierre Webo: + ankaraspor, osmanlispor, gaziantep-fk, leganes
+- Ali Güneş: + bucaspor
+- Luiz Gustavo: + sao-paulo, atletico-paranaense
+- Umit Ozat: + kecioerengucu, bursaspor
+- Kennet Andersson: + lille
+- Mehmet Aurelio: + flamengo
+- Diego Lugano: + sao-paulo
+- Şener Özbayraklı: + kecioerengucu
+- Enner Valencia: + boca-juniors
+- Mbwana Samatta: + le-havre, antwerp
+- Filip Novák: + al-jazira
+- Roberto Carlos: + atletico-mineiro
+- Joshua King: + hull-city, preston, gladbach
+- Diego Perotti: + boca-juniors
+- Mevlüt Erdinç: + antalyaspor, kocaelispor
+- Okan Alkan: + bucaspor, balikesirspor
+- Nani: + valencia, lazio, venezia
+- Alex de Souza: + parma, flamengo
+- Andre Ayew: + west-ham, nottingham-forest, swansea, le-havre, lorient, al-sadd
+- Jeremain Lens: + sunderland, psv, az, nec, dynamo-kyiv
+- Salih Uçan: + bucaspor, empoli
+- Serdar Kesimal: + kayserispor
+- Sezer Öztürk: + basaksehir
+- Jay-Jay Okocha: + bolton
+- Fabio Luciano: + flamengo, corinthians
+- Serhat Akın: + konyaspor
+- Deniz Barış: + st-pauli
+- Giuliano: + santos, corinthians, atletico-paranaense, gremio
+- Dušan Tadić: + southampton, twente, nec, groningen
+- Mert Nobre: + kayserispor, genclerbirligi, cruzeiro
+- Gökhan Gönül: + genclerbirligi
+- Oktay Derelioğlu: + karagumruk, gaziantepspor, istanbulspor, siirtspor
+- Volkan Şen: + trabzonspor
+- Bekir İrtegün: + gaziantep-fk
+- Emmanuel Emenike: + olympiacos
+- Henri Bienvenu: + troyes
+- Mehmet Topuz: + kayseri-erciyesspor
+- Fred: + atletico-mineiro
+- Egemen Korkmaz: + balikesirspor
+- Josef de Souza: + sao-paulo, gremio, vasco
+- Nathan Aké: + fenerbahce, reading
+- Willian Arão: + flamengo, santos, corinthians
+- Volkan Babacan: + istanbulspor
+- Adil Rami: + troyes, boavista
+- Nicolas Anelka: + bolton, west-brom
+- Daniel Güiza: + barcelona, cadiz
+- Reto Ziegler: + wigan, juventus, sampdoria, sassuolo, hamburg
+- Cenk Tosun: + kasimpasa, karagumruk
+- Mame Thiam: + inter, paok
+- Talisca: + bahia, al-jazira
+- Allan Saint-Maximin: + hannover, monaco, nice, lens, saint-etienne, bastia
+- Vedat Muriqi: + genclerbirligi, lazio
+- Marco Asensio: + aston-villa, espanyol
+- Rade Krunić: + hellas-verona
+- N'Golo Kanté: + al-ittihad
+- Ederson: + rio-ave
+- Alexander Djiku: + spartak-moscow
+- Dominik Livaković: + barcelona
+- Sofyan Amrabat: + hellas-verona, ajax, feyenoord, club-brugge
+- Cengiz Ünder: + besiktas, lafc
+- Elijf Elmas: + atalanta, torino
+- Sebastian Szymanski: + rennes
+- Youssef En-Nesyri: + malaga, leganes, al-ittihad
+- Matteo Guendouzi: + hertha, marseille, lorient
+- Miguel Crespo: + rayo-vallecano
+- Altay Bayındır: + celta-vigo
+- Mason Greenwood: + fenerbahce
+- Jhon Durán: + benfica, zenit
+- Wout Weghorst: + twente
+- Ante Rebić: + hellas-verona
+- Mohamed Elneny: + al-jazira
+- João Mário: + west-ham, aek, lokomotiv-moscow
+- Leandro Trossard: + genk
+- Dusko Tosic: + qpr, real-betis, sochaux
+- Víctor Ruiz: + espanyol
+- Ahmet Dursun: + adanaspor, ankaragucu, eyupspor, istanbulspor
+- Oğuzhan Özyakup: + az
+- Kerim Frei: + birmingham, cardiff
+- Marcelo Guedes: + hannover, santos
+- Olcay Şahan: + gladbach
+- Pascal Nouma: + lille, strasbourg
+- Gökhan Töre: + hamburg
+- Dele Alli: + everton, como
+- Omar Colley: + sampdoria, al-fayha
+- Gabriel Paulista: + corinthians
+- Arthur Masuaku: + konyaspor, sunderland, lens
+- Cyle Larin: + mallorca
+- Wilfred Ndidi: + genk
+- Alexander Nübel: + stuttgart, monaco
+- Amir Hadžiahmetović: + zeljeznicar
+- Dušan Vlahović: + besiktas, partizan
+- Tammy Abraham: + swansea
+- Amir Murillo: + anderlecht
+- Tayyip Talha Sanuç: + adana-demirspor, karabukspor
+- Jean Onana: + genoa
+- Adriano Correia: + atletico-paranaense
+- Hugo Almeida: + werder-bremen, hannover, boavista, aek, anzhi
+- Vincent Aboubakar: + bodrum-fk, lorient
+- Miralem Pjanić: + lyon, metz, cska-moscow
+- Kevin-Prince Boateng: + genoa, sassuolo, dortmund
+- Aílton: + hamburg
+- Fabian Ernst: + hamburg, hannover
+- Ricardo Quaresma: + vitoria-guimaraes
+- John Carew: + stoke, rosenborg
+- Alex Oxlade-Chamberlain: + southampton, celtic
+- Simao Sabrosa: + espanyol, sporting
+- Álvaro Negredo: + middlesbrough, real-madrid, cadiz, rayo-vallecano
+- Ersan Gülüm: + hebei
+- Vágner Love: + midtjylland, flamengo, palmeiras, corinthians
+- Demba Ba: + west-ham
+- Manuel Fernandes: + lokomotiv-moscow
+- Tomáš Sivok: + udinese, sparta-prague
+- Kléberson: + flamengo, bahia
+- Domagoj Vida: + dynamo-kyiv, dinamo-zagreb, osijek
+- Adem Ljajic: + partizan
+- İlhan Mansız: + ankaragucu, vissel-kobe
+- Filip Hološko: + basaksehir
+- Gary Medel: + cardiff, sevilla, bologna, boca-juniors, vasco
+- Loris Karius: + union-berlin
+- İbrahim Toraman: + gaziantep-fk
+- İbrahim Üzülmez: + karabukspor
+- Andreas Cornelius: + cardiff, atalanta, parma, bordeaux
+- John Obi Mikel: + middlesbrough, stoke
+- João Pereira: + hannover, gil-vicente
+- Didier Zokora: + akhisarspor, saint-etienne, genk
+- José Bosingwa: + qpr, boavista
+- Stefan Savić: + partizan
+- Daniel Sturridge: + bolton
+- Hugo Rodallega: + bahia
+- Marc Bartra: + espanyol
+- Juraj Kucka: + genoa, parma, sparta-prague
+- Shota Arveladze: + levante
+- Dame N'Doye: + sunderland, panathinaikos, al-sadd
+- Carl Medjani: + liverpool, levante, leganes, metz, saint-etienne, lorient, valenciennes, olympiacos
+- Mohamed Salah: + trabzonspor
+- Okay Yokuşlu: + kayserispor
+- Thomas Meunier: + sunderland, club-brugge
+- Dimitrios Kourbelis: + karagumruk
+- Fabinho: + trabzonspor, real-madrid, rio-ave, fluminense, al-ittihad
+- Edgar Ié: + nantes
+- Soner Aydoğdu: + akhisarspor
+- Alexander Sørloth: + crystal-palace, groningen, midtjylland, bodo-glimt, rosenborg
+- Florent Malouda: + metz, guingamp
+- Caleb Ekuban: + hellas-verona
+- Vitor Hugo: + palmeiras, atletico-mineiro, bahia
+- Borna Barišić: + leganes, dinamo-zagreb
+- Simon Banza: + famalicao, paok, al-jazira
+- Abdülkadir Ömür: + antalyaspor, rizespor
+- Denis Drăguș: + eyupspor, genoa, standard-liege
+- Krzysztof Piątek: + genoa, al-duhail
+- Lucas Biglia: + karagumruk
+- Bertrand Traoré: + wolves, sunderland, vitesse
+- Theofanis Gekas: + sivasspor, eskisehirspor, levante, frankfurt, bochum, hertha
+- Samuel Eto'o: + konyaspor, antalyaspor, everton, mallorca, espanyol, leganes, sampdoria, anzhi
+- Samir Nasri: + west-ham, sevilla, anderlecht
+- Jeremy Menez: + reggina, bari, bordeaux, sochaux
+- Emre Akbaba: + antalyaspor
+- Haji Wright: + antalyaspor, coventry
+- Bobo: + corinthians, cruzeiro, gremio
+- Arouna Kone: + wigan, levante, hannover
+- Tayfur Bingöl: + adana-demirspor, genclerbirligi
+- Mario Balotelli: + genoa, marseille, nice
+- Fabio Borini: + parma
+- Serdar Dursun: + eskisehirspor, hannover
+- Merih Demiral: + sporting
+- Enes Ünal: + twente, genk
+- Zeki Çelik: + bursaspor
+- Petr Čech: + rennes, sparta-prague
+- Granit Xhaka: + sunderland
+- Raheem Sterling: + feyenoord
+- Emiliano Martínez: + chelsea, wolves, reading, getafe
+- Jorginho: + hellas-verona, flamengo
+- Olivier Giroud: + lille, lafc
+- Pierre-Emerick Aubameyang: + deportivo, saint-etienne, dijon, al-qadsiah
+- Serge Gnabry: + west-brom, werder-bremen
+- Gabriel Magalhães: + troyes, dinamo-zagreb
+- Eberechi Eze: + qpr
+- Viktor Gyökeres: + st-pauli
+- William Saliba: + saint-etienne
+- Bruno Guimarães: + arsenal, atletico-paranaense
+- Gabriel Martinelli: + al-hilal
+- Noni Madueke: + river-plate
+- Martin Ødegaard: + heerenveen, vitesse
+- Oleksandr Zinchenko: + nottingham-forest, ajax
+- Gabriel Jesus: + barcelona, palmeiras
+- Takehiro Tomiyasu: + crystal-palace, bologna, ajax
+- Willian: + fulham, shakhtar, olympiacos, anzhi, corinthians, gremio
+- Ashley Cole: + crystal-palace, derby, la-galaxy
+- Kolo Toure: + celtic
+- Alexis Sanchez: + sevilla, udinese, river-plate
+- Wojciech Szczęsny: + brentford
+- David Luiz: + flamengo, sao-paulo
+- Thomas Partey: + villarreal, mallorca, al-shabab
+- Kalvin Phillips: + west-ham, leeds, sheffield-united
+- Rodri: + barcelona
+- Jerome Boateng: + hertha, lask
+- David Silva: + valencia, celta-vigo
+- Maicon: + cruzeiro
+- Nicolás Otamendi: + river-plate, atletico-mineiro
+- Yaya Touré: + olympiacos
+- Vincent Kompany: + anderlecht
+- Mateo Kovačić: + dinamo-zagreb
+- Kieran Trippier: + wolves, burnley
+- John Stones: + inter
+- Claudio Bravo: + real-betis
+- Kevin De Bruyne: + werder-bremen, genk
+- Danilo: + flamengo, santos
+- Fernandinho: + atletico-paranaense
+- Frank Lampard: + swansea
+- Douglas Luiz: + girona, vasco
+- Tijjani Reijnders: + al-qadsiah
+- Pedro Porro: + barcelona
+- Ferran Torres: + manchester-city
+- Antoine Semenyo: + sunderland
+- Julián Álvarez: + river-plate
+- Morgan Rogers: + manchester-city, chelsea, bournemouth, west-brom
+- Joško Gvardiol: + dinamo-zagreb
+- Enzo Fernández: + manchester-city, river-plate
+- Savinho: + tottenham, troyes
+- Roméo Lavia: + manchester-city
+- Carlos Tevez: + west-ham, boca-juniors, corinthians
+- Kyle Walker: + burnley, qpr, ac-milan
+- Jack Grealish: + everton
+- Riyad Mahrez: + le-havre
+- Bernardo Silva: + real-madrid
+- Marcel Sabitzer: + salzburg
+- Edwin van der Sar: + fulham, ajax
+- Rio Ferdinand: + west-ham, leeds, bournemouth, qpr
+- Raphaël Varane: + lens
+- Luke Shaw: + southampton
+- Michael Owen: + stoke
+- Daley Blind: + groningen
+- Javier Hernandez: + west-ham, sevilla, la-galaxy
+- Edinson Cavani: + valencia, palermo, danubio
+- Wayne Rooney: + derby
+- Christian Eriksen: + brentford, wolfsburg
+- Nemanja Matic: + sassuolo, vitesse
+- Casemiro: + inter-miami, sao-paulo
+- Bruno Fernandes: + sampdoria, udinese
+- David Beckham: + preston
+- Ashley Young: + watford
+- Matteo Darmian: + bologna, palermo
+- Ruud van Nistelrooy: + malaga, hamburg, heerenveen
+- Zlatan Ibrahimović: + la-galaxy
+- Victor Valdes: + middlesbrough, standard-liege
+- Youri Tielemans: + manchester-united
+- Alejandro Garnacho: + aston-villa
+- Memphis Depay: + corinthians
+- Patrice Evra: + nice
+- Marcus Rashford: + aston-villa
+- Manuel Ugarte: + famalicao
+- Angel Gomes: + wolves, marseille, lille, boavista
+- Matheus Cunha: + hertha
+- Bryan Mbeumo: + troyes
+- Antony: + real-betis, sao-paulo
+- Benjamin Šeško: + salzburg
+- Rasmus Højlund: + atalanta, copenhagen
+- Facundo Pellistri: + alaves, granada, panathinaikos
+- Amad Diallo: + sunderland
+- Thibaut Courtois: + genk
+- John Terry: + nottingham-forest
+- Alexandre Pato: + sao-paulo, corinthians
+- Hernan Crespo: + lazio, genoa, parma, river-plate
+- Ruud Gullit: + sampdoria
+- Branislav Ivanovic: + lokomotiv-moscow
+- Claude Makélélé: + celta-vigo, nantes
+- Ramires: + palmeiras, cruzeiro, jiangsu-suning
+- Thiago Silva: + porto, dynamo-moscow, fluminense
+- César Azpilicueta: + sevilla, osasuna, marseille
+- Gonzalo Higuaín: + river-plate
+- Juan Cuadrado: + udinese
+- Ricardo Carvalho: + shanghai-port
+- Deco: + benfica, corinthians, fluminense
+- Gianfranco Zola: + cagliari
+- Oscar: + sao-paulo
+- Fernando Torres: + ac-milan
+- Arjen Robben: + psv, groningen
+- Ruben Loftus-Cheek: + fulham
+- Estêvão: + palmeiras
+- Ben Chilwell: + crystal-palace, strasbourg
+- Marc Cucurella: + real-madrid, espanyol
+- Fikayo Tomori: + brighton, hull-city, derby
+- João Félix: + ac-milan, al-nassr
+- Conor Gallagher: + tottenham, west-brom, swansea
+- Mykhailo Mudryk: + tottenham
+- Ian Maatsen: + coventry
+- Nicolas Jackson: + aston-villa
+- Javier Mascherano: + west-ham, river-plate, corinthians, hebei
+- Xabi Alonso: + real-sociedad
+- Sadio Mané: + southampton, metz, salzburg
+- Xherdan Shaqiri: + stoke, basel
+- Philippe Coutinho: + espanyol, santos, vasco, al-duhail
+- Luis Suárez: + ajax, groningen, inter-miami, gremio
+- Christian Benteke: + genk, standard-liege
+- Ryan Kent: + coventry
+- Federico Chiesa: + fiorentina
+- Ibrahima Konaté: + real-madrid, sochaux
+- Alexis Mac Allister: + boca-juniors
+- Darwin Núñez: + al-hilal
+- Harvey Elliott: + aston-villa, valencia
+- Curtis Jones: + inter
+- Jeremie Frimpong: + celtic
+- Jarell Quansah: + leverkusen
+- Georginio Wijnaldum: + al-ittihad
+- Alex Teixeira: + liverpool
+- Roberto Firmino: + hoffenheim, al-sadd
+- Takumi Minamino: + southampton, monaco, salzburg
+- Bradley Barcola: + liverpool
+- Andrew Robertson: + tottenham
+- João Palhinha: + benfica
+- James Maddison: + norwich, coventry
+- Richarlison: + everton, watford, fluminense
+- Rafael van der Vaart: + real-betis, hamburg, midtjylland
+- Gareth Bale: + southampton, lafc
+- Cristian Romero: + atletico-madrid, juventus
+- Sandro Tonali: + tottenham
+- Guglielmo Vicario: + juventus, udinese
+- Mohammed Kudus: + nordsjaelland
+- Mathys Tel: + tottenham
+- Harry Kane: + leicester, norwich
+- Eric Dier: + monaco
+- Hugo Lloris: + lafc
+- Lucas Moura: + sao-paulo
+- Son Heung-min: + hamburg, lafc
+- Luka Modrić: + ac-milan
+- Ollie Watkins: + al-hilal
+- Leon Bailey: + roma, olympiacos
+- Donyell Malen: + roma
+- Pau Torres: + malaga
+- Leon Goretzka: + aston-villa, bochum
+- Joselu: + stoke, celta-vigo, espanyol, alaves, deportivo, frankfurt, hoffenheim, hannover
+- Patrick Kluivert: + newcastle, valencia, lille, ajax, psv
+- Fabian Schär: + deportivo
+- Harvey Barnes: + west-brom
+- Anthony Gordon: + barcelona
+- Ivan Toney: + wigan
+- Malick Thiaw: + newcastle
+- Alphonse Areola: + west-ham, fulham, villarreal, lens, bastia
+- Niclas Füllkrug: + ac-milan, hannover
+- Lucas Paquetá: + flamengo
+- Marco Materazzi: + everton, lazio
+- James Rodriguez: + everton, rayo-vallecano, olympiacos, sao-paulo, atletico-nacional
+- Jordan Pickford: + sunderland, preston
+- Ademola Lookman: + leicester, atletico-madrid
+- Esteban Cambiasso: + olympiacos, river-plate
+- Deniz Undav: + union-sg
+- Quinten Timber: + crystal-palace, marseille
+- Raul Jimenez: + fulham, wolves
+- Frank Anguissa: + villarreal
+- Keylor Navas: + nottingham-forest, levante
+- Gonzalo Montiel: + river-plate
+- Romain Saiss: + clermont, al-sadd
+- Francisco Trincão: + braga, al-ahli
+- Pedro Gonçalves: + fiorentina
+- Raphinha: + vitoria-guimaraes
+- Dean Huijsen: + malaga
+- João Pedro Galvão: + hull-city, palermo, vitoria-guimaraes, santos, atletico-mineiro
+- Brian Brobbey: + sunderland
+- Marten de Roon: + roma
+- Renato Sanches: + swansea, panathinaikos
+- Julio Cesar: + qpr, flamengo
+- Zinedine Zidane: + bordeaux
+- Karim Benzema: + al-hilal
+- David Alaba: + udinese, austria-wien
+- Marcelo: + fluminense
+- Sami Khedira: + hertha
+- Franco Mastantuono: + fiorentina, river-plate
+- Denzel Dumfries: + heerenveen, sparta-rotterdam
+- Éder Militão: + sao-paulo
+- Aurélien Tchouaméni: + bordeaux
+- Clarence Seedorf: + sampdoria
+- Nacho Fernández: + al-qadsiah
+- Dani Carvajal: + getafe
+- Ronaldo Nazário: + corinthians, cruzeiro
+- Kaká: + inter, flamengo, sao-paulo
+- Luka Jovic: + aek
+- David Villa: + vissel-kobe
+- Ivan Rakitić: + al-shabab
+- Marc-André ter Stegen: + girona, ajax
+- Dani Alves: + sao-paulo, bahia
+- Romario: + ajax, vasco, fluminense, al-sadd
+- Arturo Vidal: + atletico-paranaense
+- Ronald Araújo: + aek, boca-juniors, tigre
+- Iñigo Martínez: + al-nassr
+- Rivaldo: + deportivo, olympiacos, aek, palmeiras, sao-paulo, corinthians, cruzeiro
+- Alejandro Balde: + espanyol
+- Marc Casadó: + deportivo
+- Pau Cubarsí: + girona
+- Ronaldinho: + flamengo, atletico-mineiro, gremio, fluminense
+- Dani Olmo: + espanyol, dinamo-zagreb
+- Karim Adeyemi: + barcelona
+- Nicolás González: + atletico-madrid
+- Jonathan David: + atletico-madrid
+- Samuel Lino: + flamengo
+- Álex Baena: + villarreal, girona
+- Arthur Vermeeren: + antwerp
+- Axel Witsel: + girona, nice, standard-liege
+- Christian Vieri: + atalanta, torino, venezia
+- Jan Oblak: + rio-ave
+- Alejandro Grimaldo: + atletico-madrid
+- Nahuel Molina: + roma, udinese, boca-juniors
+- Yannick Carrasco: + al-shabab
+- José María Giménez: + deportivo
+- Lee Kang-in: + atletico-madrid, valencia, mallorca
+- Youssouf Fofana: + sevilla
+- Nico Williams: + osasuna
+- Bryan Zaragoza: + celta-vigo, osasuna, espanyol, granada, roma
+- Roberto Baggio: + vicenza
+- Lucio: + palmeiras, sao-paulo
+- Gabriel Batistuta: + fiorentina, boca-juniors, river-plate
+- Adriano: + parma, flamengo, sao-paulo, corinthians, atletico-paranaense
+- Stefan de Vrij: + panathinaikos
+- Yann Sommer: + club-brugge
+- Hakan Çalhanoğlu: + karlsruher
+- Andrea Pirlo: + reggina
+- Nicolò Zaniolo: + fiorentina
+- Raoul Bellanova: + ac-milan, cagliari, bordeaux
+- Benjamin Pavard: + stuttgart, marseille, lille
+- Marcus Thuram: + guingamp, sochaux
+- Nicolò Barella: + cagliari
+- Federico Dimarco: + empoli, hellas-verona
+- Valentín Carboni: + genoa
+- Filippo Inzaghi: + parma, hellas-verona, reggina
+- Cafu: + palmeiras, sao-paulo
+- Dida: + corinthians, cruzeiro, gremio
+- Adrien Rabiot: + ac-milan, marseille, toulouse
+- Manuel Locatelli: + sassuolo
+- Rodrigo Becão: + ac-milan
+- Gonçalo Ramos: + ac-milan
+- Bryan Cristante: + palermo
+- Douglas Costa: + shakhtar, la-galaxy, gremio, fluminense
+- Gleison Bremer: + atletico-mineiro
+- Giorgio Chiellini: + roma, lafc
+- Andrea Barzagli: + palermo
+- Arkadiusz Milik: + augsburg
+- Paulo Dybala: + palermo
+- Pavel Nedvěd: + sparta-prague
+- Loïs Openda: + lyon, vitesse
+- Leandro Paredes: + empoli, zenit, boca-juniors
+- Daniele De Rossi: + boca-juniors
+- Marquinhos: + corinthians
+- Lorenzo Pellegrini: + sassuolo
+- Manu Koné: + gladbach, toulouse
+- Bruno Peres: + sao-paulo, santos
+- Patrik Schick: + sampdoria, sparta-prague
+- Lorenzo Insigne: + sampdoria
+- Giacomo Raspadori: + sassuolo
+- Khvicha Kvaratskhelia: + lokomotiv-moscow
+- Mërgim Berisha: + lazio, fortuna-dusseldorf
+- Sergej Milinković-Savić: + genk, al-hilal
+- Raphaël Guerreiro: + lorient
+- Jonathan Tah: + hamburg, fortuna-dusseldorf
+- Oliver Kahn: + karlsruher
+- Dayot Upamecano: + salzburg
+- Serhou Guirassy: + koln
+- Gregor Kobel: + augsburg
+- Nico Schlotterbeck: + union-berlin
+- Maximilian Beier: + hannover
+- Victor Boniface: + werder-bremen
+- Amine Adli: + toulouse
+- Derrick Köhn: + leverkusen, schalke, koln, bochum, nice
+- David Raum: + hoffenheim
+- Kenan Karaman: + hoffenheim
+- Marco Verratti: + al-duhail
+- António Silva: + psg, nice, bordeaux
+- Nicolas Isimat-Mirin: + monaco, valenciennes
+- Hulk: + atletico-mineiro, fluminense, kawasaki-frontale, shanghai-port
+- Tetê: + gremio
+
+## Bizde olup Wikidata'da görünmeyen kayıtlar (silinmedi, kontrol edin)
+
+- Taylan Antalyalı: ankaragucu, bodrum-fk, erzurumspor, samsunspor
+- Fredrik Midtsjø: az, pendikspor
+- Yasin Öztekin: goztepe, sivasspor
+- Colin Kazim-Richards: crystal-palace
+- Patrick van Aanholt: chelsea
+- Semih Kaya: sparta-prague, yeni-malatyaspor
+- Henry Onyekuru: anderlecht, monaco
+- Caner Erkin: basaksehir
+- Umut Bulut: kayserispor
+- Mbaye Diagne: karagumruk, west-brom
+- Özer Hurmacı: bursaspor
+- Moussa Sow: al-ahli
+- Şener Özbayraklı: basaksehir, galatasaray
+- Okan Alkan: goztepe
+- Salih Uçan: alanyaspor, besiktas
+- Serdar Kesimal: akhisarspor, alanyaspor
+- Alper Potuk: ankaragucu, rizespor
+- Serhat Akın: bucaspor
+- Mert Nobre: erzurumspor
+- Gökhan Gönül: rizespor
+- Egemen Korkmaz: alanyaspor
+- Josef de Souza: al-ahli, basaksehir, besiktas
+- Hasan Ali Kaldırım: ankaragucu, basaksehir
+- Cengiz Ünder: hoffenheim
+- Bright Osayi-Samuel: birmingham, club-brugge
+- İrfan Can Eğribayat: samsunspor
+- Attila Szalai: freiburg, hoffenheim
+- Arda Güler: genclerbirligi
+- Oğuz Aydın: bucaspor
+- Abdoulay Diaby: pendikspor
+- Daniel Amartey: kasimpasa
+- İsmail Köybaşı: fenerbahce, goztepe, trabzonspor
+- Víctor Ruiz: real-betis
+- Kerim Frei: basaksehir, karagumruk
+- Olcay Şahan: trabzonspor
+- Mustafa Pektemek: basaksehir, kasimpasa, kayserispor
+- Cyle Larin: club-brugge
+- Tayyip Talha Sanuç: rizespor
+- Ernest Muçi: trabzonspor
+- Güven Yalçın: genoa, leverkusen
+- Rıdvan Yılmaz: rangers
+- Jean Onana: lens, lille, marseille
+- Tolgay Arslan: fenerbahce, udinese
+- Okay Yokuşlu: getafe, west-brom
+- Yusuf Erdoğan: bursaspor, kasimpasa
+- Anthony Nwakaeme: al-fayha
+- Soner Aydoğdu: antalyaspor, basaksehir, goztepe, samsunspor
+- Mehmet Ekici: fenerbahce
+- Enis Bardhi: levante
+- Vitor Hugo: goztepe
+- Edin Višća: trabzonspor
+- Eren Elmalı: galatasaray, trabzonspor
+- Emre Akbaba: adana-demirspor, galatasaray
+- Haji Wright: alanyaspor
+- Bobo: besiktas
+- Aatif Chahechouhe: antalyaspor, fenerbahce, karagumruk, rizespor
+- Fousseni Diabaté: trabzonspor
+- Tayfur Bingöl: besiktas, kocaelispor
+- Serdar Dursun: alanyaspor, fenerbahce, kocaelispor
+- Rayyan Baniya: palermo, trabzonspor
+- Umut Güneş: stuttgart, trabzonspor
+- Umut Meraş: besiktas, eyupspor
+- Berat Özdemir: trabzonspor
+- Dorukhan Toköz: adana-demirspor, besiktas, trabzonspor
+- Roméo Lavia: anderlecht
+- Kelechi Iheanacho: sevilla
+- Noussair Mazraoui: bayern
+- Jadon Sancho: manchester-city
+- Antony: real-sociedad
+- Jamie Gittens: manchester-city
+- Fikayo Tomori: newcastle
+- Billy Gilmour: brighton
+- Ryan Kent: fenerbahce, rangers
+- Alex Teixeira: besiktas, jiangsu-suning
+- Florian Wirtz: koln
+- Davinson Sánchez: ajax, galatasaray
+- Papiss Cissé: alanyaspor, fenerbahce
+- John Lundstram: rangers, sheffield-united, trabzonspor
+- Quinten Timber: ajax
+- Romain Saiss: besiktas
+- Halil Dervişoğlu: burnley, galatasaray
+- João Pedro Galvão: fenerbahce, gremio
+- Fabio Cannavaro: al-ahli
+- Arturo Vidal: leverkusen
+- Javi Montero: besiktas, hamburg
+- Alejandro Grimaldo: barcelona
+- Bernard Mensah: al-tai, besiktas, kasimpasa, kayserispor
+- Nicolò Zaniolo: aston-villa, galatasaray, roma
+- Mike Maignan: psg
+- Rodrigo Becão: fenerbahce, udinese
+- Bruno Peres: torino, trabzonspor
+- Carlos Vinícius: benfica, fulham, galatasaray, monaco, psv, tottenham
+- Mërgim Berisha: augsburg, fenerbahce, hoffenheim
+- Wilfried Singo: galatasaray
+- Erick Pulgar: fiorentina, flamengo, galatasaray
+- Holger Badstuber: fenerbahce
+- Derrick Köhn: bayern, galatasaray
+- Waldemar Anton: dortmund
+- Felix Uduokhai: 1860-munich, augsburg, besiktas
+- Julian Draxler: al-ahli
+- Ismail Jakobs: galatasaray
+- Kenan Karaman: besiktas, schalke
+- Warren Zaïre-Emery: manchester-united
+- Yassine Benzia: fenerbahce
+- Rachid Ghezzal: besiktas, fiorentina, leicester
+- Léo Dubois: basaksehir, eyupspor, galatasaray
+- Nicolas Isimat-Mirin: besiktas, toulouse
+- Valentin Rosier: besiktas, leganes, nice
+- Umut Bozok: eyupspor, kasimpasa, trabzonspor, troyes
+- Stefano Denswil: bologna, trabzonspor
+- Rúben Neves: al-hilal, wolves
+- Gedson Fernandes: besiktas, galatasaray, rizespor, tottenham
+- Jackson Muleka: besiktas, kasimpasa
+- Tetê: galatasaray, leicester, lyon
+- Victor Nelsson: galatasaray
+- Elias Jelert: galatasaray
+
+## Eklenen ülkeler
+
+- yugoslavya
+- izlanda
+- litvanya
+- bulgaristan
+- güney afrika
+- peru
+- tunus
+- belarus
+- kongo
+- namibya
+- gine-bissau
+- sierra leone
+- venezuela
+- malezya
+- kuzey irlanda
+- ırak
+- finlandiya
+- çad
+- moritanya
+- irlanda
+- liberya
+- faroe adaları
+- estonya
+- brunei
+- guadeloupe
+- bermuda
+- tayland
+- zimbabve
+- yeni zelanda
+- batı almanya
+- cebelitarık
+- trinidad ve tobago
+- honduras
+- curaçao
+- letonya
+- antigua ve barbuda
+- guyana
+- zambiya
+- mozambik
+- kenya
+- benin
+- bolivya
+- endonezya
+- ekvator ginesi
+- andorra
+- dominik cumhuriyeti
+- filipinler
+- orta afrika cumhuriyeti
+- sovyet sosyalist cumhuriyetler birliği
+- san marino
+- saint lucia
+- lüksemburg
+- madagaskar
+- komorlar
+- mauritius
+- nijer
+- tahiti
+- çekoslovakya
+- hollanda antilleri
+
+## Uyruğu bulunamadığı için eklenmeyen oyuncular (8)
+
+- Djalma Campos
+- Manucho
+- Hélder Costa
+- Rui Marques
+- Joaquim Alberto Silva
+- Bruno Gaspar
+- Mateus Galiano da Costa
+- Gelson Dala
+
