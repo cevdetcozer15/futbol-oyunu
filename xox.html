@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XOX: Futbol Online</title>
+    <link rel="stylesheet" href="style.css?v=8">
+    <link rel="stylesheet" href="xox.css?v=1">
+</head>
+<body class="xox-body">
+    <!-- Lobi -->
+    <div id="xox-lobby" class="screen active">
+        <h1>XOX</h1>
+        <p class="xox-sub">3 satır, 3 sütun. Kesişimdeki futbolcuyu bil, kareyi al. Üçünü yan yana, alt alta ya da çapraz dizen kazanır.</p>
+        <input type="text" id="xox-name" placeholder="Adını Yaz (Max 12 Harf)" maxlength="12">
+
+        <div class="mode-container">
+            <h3>Oda Kur</h3>
+            <button id="xox-create-teams" class="mode-btn">⚽ Takım × Takım</button>
+            <button id="xox-create-country" class="mode-btn" style="background-color:#8e44ad;">🌍 Takım × Ülke</button>
+        </div>
+
+        <div class="join-section" style="margin-top:20px;">
+            <input type="text" id="xox-code" placeholder="Oda Kodu Gir" inputmode="numeric">
+            <button id="xox-join">Katıl</button>
+        </div>
+        <div id="xox-lobby-msg" class="xox-error"></div>
+        <a href="/" class="xox-back">⬅️ Ana Menü</a>
+    </div>
+
+    <!-- Bekleme -->
+    <div id="xox-waiting" class="screen">
+        <h2>Oda Kuruldu!</h2>
+        <p id="xox-wait-mode"></p>
+        <p>Rakibinin girmesi gereken kod:</p>
+        <div class="room-code-display" id="xox-wait-code">----</div>
+        <p>Rakip bekleniyor...</p>
+        <button id="xox-wait-exit" class="cancel-btn" style="max-width:200px;">🚪 Çıkış</button>
+    </div>
+
+    <!-- Oyun -->
+    <div id="xox-game" class="screen">
+        <div class="xox-scoreboard">
+            <div class="xox-player p0" id="xox-p0"><span class="dot"></span><span class="nm">-</span><b class="sc">0</b></div>
+            <div class="xox-mid"><div id="xox-timer">30</div><div class="xox-code-small">Oda <span id="xox-code-small">----</span></div></div>
+            <div class="xox-player p1" id="xox-p1"><b class="sc">0</b><span class="nm">-</span><span class="dot"></span></div>
+        </div>
+
+        <div id="xox-turn" class="xox-turn"></div>
+
+        <div class="xox-grid" id="xox-grid"></div>
+
+        <div class="xox-input" id="xox-input">
+            <div id="xox-selected" class="xox-selected">Bir kare seç</div>
+            <div class="xox-input-row">
+                <input type="text" id="xox-answer" placeholder="Futbolcu adını yaz..." autocomplete="off" disabled>
+                <button id="xox-send" disabled>Gönder</button>
+            </div>
+            <button id="xox-pass" class="xox-pass-btn" disabled>Pas Geç ⏭️</button>
+        </div>
+
+        <div id="xox-message" class="xox-message"></div>
+
+        <div class="xox-controls">
+            <button id="xox-new" style="display:none;">🔄 Yeni Tablo</button>
+            <button id="xox-exit">🚪 Çıkış</button>
+        </div>
+    </div>
+
+    <div id="xox-toast" class="xox-toast"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="xox-app.js?v=1"></script>
+</body>
+</html>

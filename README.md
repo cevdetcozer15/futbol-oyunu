@@ -27,3 +27,14 @@ Ayarlar `update-data.js` başındaki `CFG` bölümünde (ör. yeni oyuncu için 
 - Yanlış eşleşen takım: `teams.csv` içinde o satırın `wikidata` sütununa doğru Q kodunu yazın
   (Q kodu wikidata.org'da kulüp sayfasının başlığında yazar).
 - Yeni takım: `teams.csv`'ye satır ekleyin, `wikidata` boş kalırsa betik kendisi bulur.
+
+## XOX (3×3 tablo)
+Giriş ekranında **XOX** kutusu `xox.html` sayfasını açar. İki kişilik, oda kodu ile oynanır.
+- Mod: **Takım × Takım** ya da **Takım × Ülke** (satırlar takım, sütunlar uyruk).
+- Sırası gelen bir kare seçer ve iki tarafa da uyan bir futbolcu yazar. Doğruysa kare onun olur
+  (1. oyuncu yeşil/X, 2. oyuncu kırmızı/O), yanlışsa sıra rakibe geçer. Hamle süresi 30 sn.
+- Bir futbolcu aynı oyunda yalnızca bir kez kullanılabilir.
+- Yatay, dikey ya da çapraz 3 kare alan kazanır. Tablo dolarsa ya da iki taraf üst üste ikişer pas geçerse berabere.
+- Tablolar elit/büyük takımlardan, her karede en az 2 doğru cevap olacak şekilde üretilir (`xox.js`).
+
+Dosyalar: `xox.js` (sunucu), `xox.html`, `xox-app.js`, `xox.css` (tarayıcı).

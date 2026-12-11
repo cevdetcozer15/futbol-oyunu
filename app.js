@@ -137,6 +137,20 @@ function hidePlayStyleSelection() {
 }
 function showModeSelection() { playStyleSelection.style.display = 'none'; modeSelection.style.display = 'flex'; }
 
+// --- OYUN SEÇİMİ (321 / XOX) ---
+$('pick321').addEventListener('click', () => {
+    $('game-picker').style.display = 'none';
+    document.querySelector('.lobby-actions').style.display = 'flex';
+});
+$('pickXox').addEventListener('click', () => {
+    try { sessionStorage.setItem('kesisimName', $('playerName').value.trim()); } catch (e) {}
+    window.location.href = 'xox.html';
+});
+$('backToPicker').addEventListener('click', () => {
+    document.querySelector('.lobby-actions').style.display = 'none';
+    $('game-picker').style.display = 'flex';
+});
+
 $('singlePlayerBtn').addEventListener('click', () => showPlayStyleSelection('single'));
 $('createRoomBtn').addEventListener('click', () => showPlayStyleSelection('multi'));
 $('cancelStyleBtn').addEventListener('click', hidePlayStyleSelection);

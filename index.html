@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kesişim: Futbol Online</title>
-    <link rel="stylesheet" href="style.css?v=7">
+    <link rel="stylesheet" href="style.css?v=8">
     <style>
         .custom-team-box { background: #34495e; padding: 15px; border-radius: 8px; margin: 15px 0; text-align: center; }
         .input-group { display: flex; justify-content: center; gap: 5px; margin-bottom: 10px; }
@@ -21,7 +21,20 @@
         <h1>Ortak Futbolcuyu Bul!</h1>
         <input type="text" id="playerName" placeholder="Adını Yaz (Max 12 Harf)" maxlength="12">
 
-        <div class="lobby-actions">
+        <!-- Oyun seçimi -->
+        <div id="game-picker" class="game-picker">
+            <button id="pick321" class="game-card">
+                <span class="game-card-title">321</span>
+                <span class="game-card-desc">İki takımın ortak futbolcusunu ilk sen bul</span>
+            </button>
+            <button id="pickXox" class="game-card game-card-xox">
+                <span class="game-card-title">XOX</span>
+                <span class="game-card-desc">3×3 tabloda kareleri kap, üçünü diz</span>
+            </button>
+        </div>
+
+        <div class="lobby-actions" style="display: none;">
+            <button id="backToPicker" class="cancel-btn" style="max-width: 300px;">⬅️ Oyun Seç</button>
             <button id="singlePlayerBtn">Tek Oyuncu (Süreli)</button>
             <button id="createRoomBtn">Oda Kur (Çoklu)</button>
             
@@ -122,6 +135,6 @@
 
     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
     <script src="/socket.io/socket.io.js"></script>
-    <script src="app.js?v=21"></script>
+    <script src="app.js?v=22"></script>
 </body>
 </html>

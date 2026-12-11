@@ -17,6 +17,9 @@ const DATA = loadData();
 console.log('Veri yüklendi:', DATA.stats());
 if (DATA.errors.length) console.warn('Veri uyarıları:\n' + DATA.errors.join('\n'));
 
+// XOX oyunu (3x3 tablo) kendi socket olaylarıyla aynı sunucuda çalışır
+require('./xox')(io, DATA);
+
 // ---------- ayarlar ----------
 const WIN_SCORE = 5;
 const MULTI_ROUND_MS = 33000;     // 3 sn geri sayım + 30 sn süre
