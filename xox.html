@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>XOX: Futbol Online</title>
     <link rel="stylesheet" href="style.css?v=8">
-    <link rel="stylesheet" href="xox.css?v=1">
+    <link rel="stylesheet" href="xox.css?v=2">
 </head>
 <body class="xox-body">
     <!-- Lobi -->
@@ -59,9 +59,18 @@
             <button id="xox-pass" class="xox-pass-btn" disabled>Pas Geç ⏭️</button>
         </div>
 
+        <div id="xox-offer" class="xox-offer" style="display:none;">
+            <div id="xox-offer-text"></div>
+            <div class="xox-offer-btns">
+                <button id="xox-offer-yes">✔ Kabul Et</button>
+                <button id="xox-offer-no" class="cancel-btn">✖ Devam</button>
+            </div>
+        </div>
+
         <div id="xox-message" class="xox-message"></div>
 
         <div class="xox-controls">
+            <button id="xox-end">🏳️ Oyunu Bitir</button>
             <button id="xox-new" style="display:none;">🔄 Yeni Tablo</button>
             <button id="xox-exit">🚪 Çıkış</button>
         </div>
@@ -71,6 +80,6 @@
 
     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
     <script src="/socket.io/socket.io.js"></script>
-    <script src="xox-app.js?v=1"></script>
+    <script src="xox-app.js?v=2"></script>
 </body>
 </html>

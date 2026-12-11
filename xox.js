@@ -101,6 +101,7 @@ module.exports = function attachXox(io, DATA) {
                 reveal: over && c.owner === null ? DATA.answerNames(c.answers, 3) : null,
             }))) : [],
             winner: room.winner, winLine: room.winLine, message: room.message,
+            endOffer: room.endOffer === undefined ? null : room.endOffer,
         };
     }
     function broadcast(room) {
@@ -119,10 +120,8 @@ module.exports = function attachXox(io, DATA) {
         }, TURN_MS);
         broadcast(room);
     }
+    // Pas sınırı yok: oyun ancak biri kazanınca, tablo dolunca ya da iki oyuncu anlaşınca biter
     function passTurn(room, message) {
-        room.passes++;
-        // İki oyuncu da üst üste ikişer kez pas geçerse oyun berabere biter
-        if (room.passes >= 4) return finish(room, null, null, 'İki taraf da pas geçti, oyun berabere.');
         startTurn(room, 1 - room.turn, message);
     }
 
@@ -130,7 +129,7 @@ module.exports = function attachXox(io, DATA) {
         room.grid = makeGrid(room.mode);
         room.used = new Set();
         room.status = 'playing';
-        room.winner = null; room.winLine = null; room.passes = 0;
+        room.winner = null; room.winLine = null; room.endOffer = null;
         room.starter = room.starter === undefined ? 0 : 1 - room.starter; // her yeni oyunda başlayan değişir
         startTurn(room, room.starter, `Oyun başladı! İlk hamle ${room.players[room.starter].name} (${room.starter === 0 ? 'yeşil' : 'kırmızı'}).`);
     }
@@ -138,6 +137,7 @@ module.exports = function attachXox(io, DATA) {
     function finish(room, winner, line, message) {
         clearTurnTimer(room);
         room.status = 'over';
+        room.endOffer = null;
         room.winner = winner; room.winLine = line;
         if (winner === 0 || winner === 1) room.wins[winner]++;
         else room.draws++;
@@ -210,14 +210,12 @@ module.exports = function attachXox(io, DATA) {
             if (!matched) {
                 const usedMatch = DATA.matchAnswer(cell.answers.filter(id => room.used.has(id)), text);
                 const why = usedMatch ? `${usedMatch.name} bu oyunda zaten kullanıldı` : `"${text}" yanlış`;
-                room.passes = 0;
                 socket.emit('xox:wrong');
                 startTurn(room, 1 - idx, `${name}: ${where} için ${why}. Sıra geçti.`);
                 return;
             }
             cell.owner = idx; cell.player = matched.name;
             room.used.add(matched.id);
-            room.passes = 0;
             const line = checkWin(room.grid.cells, idx);
             if (line) return finish(room, idx, line, `🏆 ${name} kazandı! (${matched.name})`);
             if (room.grid.cells.every(r => r.every(c => c.owner !== null))) return finish(room, null, null, 'Tablo doldu, berabere!');
@@ -228,6 +226,33 @@ module.exports = function attachXox(io, DATA) {
             const room = findRoom(code);
             if (!room || room.status !== 'playing' || myIndex(room) !== room.turn) return;
             passTurn(room, `${room.players[room.turn].name} pas geçti.`);
+        });
+
+        // Oyunu bitirme: bir oyuncu teklif eder, diğeri kabul ederse berabere biter
+        socket.on('xox:offerEnd', ({ code } = {}) => {
+            const room = findRoom(code);
+            const idx = room ? myIndex(room) : -1;
+            if (!room || room.status !== 'playing' || idx < 0) return;
+            if (room.endOffer === 1 - idx) return finish(room, null, null, 'Oyuncular anlaştı, oyun berabere bitti.');
+            room.endOffer = idx;
+            room.message = `${room.players[idx].name} oyunu bitirmeyi teklif etti.`;
+            broadcast(room);
+        });
+        socket.on('xox:respondEnd', ({ code, accept } = {}) => {
+            const room = findRoom(code);
+            const idx = room ? myIndex(room) : -1;
+            if (!room || room.status !== 'playing' || idx < 0 || room.endOffer !== 1 - idx) return;
+            if (accept) return finish(room, null, null, 'Oyuncular anlaştı, oyun berabere bitti.');
+            room.endOffer = null;
+            room.message = `${room.players[idx].name} devam etmek istiyor.`;
+            broadcast(room);
+        });
+        socket.on('xox:cancelEnd', ({ code } = {}) => {
+            const room = findRoom(code);
+            const idx = room ? myIndex(room) : -1;
+            if (!room || room.endOffer !== idx) return;
+            room.endOffer = null; room.message = 'Bitirme teklifi geri çekildi.';
+            broadcast(room);
         });
 
         socket.on('xox:newGame', ({ code } = {}) => {

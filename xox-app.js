@@ -78,6 +78,13 @@ function leave() {
 $('xox-wait-exit').addEventListener('click', leave);
 $('xox-exit').addEventListener('click', leave);
 $('xox-new').addEventListener('click', () => socket.emit('xox:newGame', { code: roomCode }));
+$('xox-end').addEventListener('click', () => {
+    if (!state) return;
+    if (state.endOffer === state.you) socket.emit('xox:cancelEnd', { code: roomCode });
+    else socket.emit('xox:offerEnd', { code: roomCode });
+});
+$('xox-offer-yes').addEventListener('click', () => socket.emit('xox:respondEnd', { code: roomCode, accept: true }));
+$('xox-offer-no').addEventListener('click', () => socket.emit('xox:respondEnd', { code: roomCode, accept: false }));
 
 // ---------- oyun ----------
 function headCell(item, isCountry) {
@@ -208,6 +215,14 @@ socket.on('xox:state', (s) => {
 
     $('xox-message').textContent = s.message || '';
     $('xox-new').style.display = s.status === 'over' ? 'inline-block' : 'none';
+    // oyunu bitirme teklifi
+    const playing = s.status === 'playing';
+    const endBtn = $('xox-end');
+    endBtn.style.display = playing ? 'inline-block' : 'none';
+    endBtn.textContent = s.endOffer === s.you ? '↩️ Teklifi Geri Çek' : '🏳️ Oyunu Bitir';
+    const incoming = playing && s.endOffer !== null && s.endOffer !== s.you;
+    $('xox-offer').style.display = incoming ? 'flex' : 'none';
+    if (incoming) $('xox-offer-text').textContent = `${s.players[s.endOffer].name} oyunu berabere bitirmek istiyor.`;
     renderGrid();
     runTimer();
 

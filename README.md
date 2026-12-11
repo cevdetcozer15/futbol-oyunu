@@ -34,7 +34,7 @@ Giriş ekranında **XOX** kutusu `xox.html` sayfasını açar. İki kişilik, od
 - Sırası gelen bir kare seçer ve iki tarafa da uyan bir futbolcu yazar. Doğruysa kare onun olur
   (1. oyuncu yeşil/X, 2. oyuncu kırmızı/O), yanlışsa sıra rakibe geçer. Hamle süresi 30 sn.
 - Bir futbolcu aynı oyunda yalnızca bir kez kullanılabilir.
-- Yatay, dikey ya da çapraz 3 kare alan kazanır. Tablo dolarsa ya da iki taraf üst üste ikişer pas geçerse berabere.
+- Yatay, dikey ya da çapraz 3 kare alan kazanır. Tablo dolarsa berabere. Pas sınırı yoktur; oyuncular istediğinde "Oyunu Bitir" ile teklif eder, rakip kabul ederse oyun berabere biter.
 - Tablolar elit/büyük takımlardan, her karede en az 2 doğru cevap olacak şekilde üretilir (`xox.js`).
 
 Dosyalar: `xox.js` (sunucu), `xox.html`, `xox-app.js`, `xox.css` (tarayıcı).
