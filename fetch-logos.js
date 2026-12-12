@@ -73,6 +73,16 @@ const filePath = (file, width = 120) =>
 (async () => {
     const teamsFile = path.join(DIR, 'teams.csv');
     const T = parseCSV(fs.readFileSync(teamsFile, 'utf8'));
+    // Wikidata kodu eksik takımlar: İngilizce Wikipedia sayfa adından kodu bul
+    const TITLE_HINTS = { 'Karşıyaka': 'Karşıyaka S.K.' };
+    for (const r of T.rows.filter(r => !/^Q\d+$/.test(r.wikidata))) {
+        const tries = [TITLE_HINTS[r.name], `${r.name} S.K.`, `${r.name} F.C.`].filter(Boolean);
+        for (const title of tries) {
+            const d = await getJSON('https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=info&sites=enwiki&normalize=1&titles=' + encodeURIComponent(title));
+            const q = Object.keys(d.entities || {}).find(k => /^Q\d+$/.test(k));
+            if (q) { r.wikidata = q; console.log(`Wikidata kodu bulundu: ${r.name} → ${q} (${title})`); break; }
+        }
+    }
     const todo = T.rows.filter(r => /^Q\d+$/.test(r.wikidata) && (ALL || !r.logo.trim()));
     console.log(`Logosu eksik takım: ${todo.length} / ${T.rows.length}`);
 
@@ -114,7 +124,7 @@ const filePath = (file, width = 120) =>
         }
     }
     // Fotoğraflar jpg olur; armalar svg/png/gif. Eski logo, bayrak ve yazı logoları istenmez.
-    const BAD = /former|old[ _]|eski|antiguo|vecchio|ehemalig|logo[ _]19\d\d|19\d\d[ _-]+(19|20)\d\d|flag|bandera|bandeira|wordmark|stadium|stadion|estadio|est[aá]dio|walk|contre|\bvs\b/i;
+    const BAD = /former|old[ _]|eski[ _]logo|antiguo|vecchio|ehemalig|logo[ _]19\d\d|19\d\d[ _-]+(19|20)\d\d|flag|bandera|bandeira|wordmark|stadium|stadion|estadio|est[aá]dio|walk|contre|\bvs\b/i;
     const looksLikeLogo = name => /\.(svg|png|gif)$/i.test(name) && !BAD.test(name);
 
     // 3) Adresleri seç ve doğrula
