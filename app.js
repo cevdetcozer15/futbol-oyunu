@@ -86,7 +86,7 @@ function renderTeam(box, team) {
     box.textContent = '';
     const wrap = document.createElement('div');
     wrap.className = 'team-inner';
-    const imgSrc = team.logo || (team.flag ? `https://flagcdn.com/w80/${team.flag}.png` : '');
+    const imgSrc = team.logo || (team.flag ? (/^https?:/.test(team.flag) ? team.flag : `https://flagcdn.com/w80/${team.flag}.png`) : '');
     const span = document.createElement('span');
     span.textContent = team.name.toLocaleUpperCase('tr-TR');
     if (imgSrc) {

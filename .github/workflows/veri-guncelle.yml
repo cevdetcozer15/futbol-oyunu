@@ -23,6 +23,9 @@ jobs:
       - name: Wikidata'dan veriyi çek
         run: node update-data.js
 
+      - name: Yeni takımların eksik logolarını tamamla
+        run: node fetch-logos.js || echo "Logo adımı atlandı"
+
       - name: Değişiklikleri pull request olarak aç
         uses: peter-evans/create-pull-request@v7
         with:
@@ -34,3 +37,4 @@ jobs:
           add-paths: |
             *.csv
             GUNCELLEME_RAPORU.md
+            LOGO_RAPORU.md

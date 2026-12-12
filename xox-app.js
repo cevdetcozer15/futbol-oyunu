@@ -147,7 +147,7 @@ function renderOffer() {
 function headCell(item, isCountry) {
     const div = document.createElement('div');
     div.className = 'xox-head';
-    const src = item.logo || (item.flag ? `https://flagcdn.com/w80/${item.flag}.png` : '');
+    const src = item.logo || (item.flag ? (/^https?:/.test(item.flag) ? item.flag : `https://flagcdn.com/w80/${item.flag}.png`) : '');
     if (src) {
         const img = document.createElement('img');
         img.src = src; img.alt = ''; if (isCountry) img.className = 'flag';
