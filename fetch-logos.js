@@ -51,6 +51,7 @@ async function getJSON(url, opts = {}) {
             return await res.json();
         } catch (e) { if (i === 3) throw e; await sleep(2000 * (i + 1)); }
     }
+    throw new Error('Sunucu yanıt vermedi: ' + url.slice(0, 120));
 }
 // Adres gerçekten resim döndürüyor mu?
 async function isImage(url) {
@@ -77,8 +78,8 @@ const filePath = (file, width = 120) =>
 
     // 1) Wikidata: logo (P154) ve İngilizce Wikipedia başlığı
     const info = new Map();
-    for (let i = 0; i < todo.length; i += 80) {
-        const chunk = todo.slice(i, i + 80);
+    for (let i = 0; i < todo.length; i += 20) {
+        const chunk = todo.slice(i, i + 20);
         const query = `SELECT ?item ?logo ?wiki ?title WHERE {
           VALUES ?item { ${chunk.map(r => 'wd:' + r.wikidata).join(' ')} }
           { ?item wdt:P154 ?logo }
@@ -101,7 +102,7 @@ const filePath = (file, width = 120) =>
             if (b.title) cur.titles[b.wiki.value.split('//')[1].split('.')[0]] = b.title.value;
             info.set(q, cur);
         }
-        await sleep(1000);
+        await sleep(1500);
     }
 
     // 2) Wikipedia sayfa görselleri (her dil için toplu sorgu)
@@ -125,7 +126,7 @@ const filePath = (file, width = 120) =>
         }
     }
     // Fotoğraflar jpg olur; armalar svg/png/gif. Eski logo, bayrak ve yazı logoları istenmez.
-    const BAD = /former|old[ _]|eski|antiguo|vecchio|ehemalig|\(\d{4}\)|logo[ _]19\d\d|19\d\d[ _-]+(19|20)\d\d|flag|bandera|bandeira|wordmark|stadium|stadion|estadio|est[aá]dio|walk|contre|\bvs\b/i;
+    const BAD = /former|old[ _]|eski|antiguo|vecchio|ehemalig|logo[ _]19\d\d|19\d\d[ _-]+(19|20)\d\d|flag|bandera|bandeira|wordmark|stadium|stadion|estadio|est[aá]dio|walk|contre|\bvs\b/i;
     const looksLikeLogo = name => /\.(svg|png|gif)$/i.test(name) && !BAD.test(name);
 
     // 3) Adresleri seç ve doğrula
