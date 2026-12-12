@@ -242,8 +242,7 @@ socket.on('xox:state', (s) => {
     roomCode = s.code;
     clockOffset = s.serverNow - Date.now();
     show('xox-game');
-    $('xox-code-small').parentElement.innerHTML = s.local ? '📱 Aynı telefon' : 'Oda <span id="xox-code-small"></span>';
-    if (!s.local) $('xox-code-small').textContent = s.code;
+    document.querySelector('.xox-code-small').textContent = s.local ? '📱 Aynı telefon' : 'Oda ' + s.code;
 
     [0, 1].forEach(i => {
         const el = $('xox-p' + i), p = s.players[i];
@@ -256,7 +255,7 @@ socket.on('xox:state', (s) => {
     const myTurn = s.status === 'playing' && s.turn === s.you;
     if (s.status === 'playing') {
         const color = s.turn === 0 ? '#2ecc71' : '#e74c3c';
-        $('xox-turn').textContent = s.local ? `Sıra: ${s.players[s.turn].name} — bir kare seç.`
+        $('xox-turn').textContent = s.local ? `Sıra: ${s.players[s.turn].name}`
             : (myTurn ? 'Sıra sende! Bir kare seç.' : `Sıra ${s.players[s.turn].name} oyuncusunda...`);
         $('xox-turn').style.color = color;
     } else if (s.status === 'over') {
