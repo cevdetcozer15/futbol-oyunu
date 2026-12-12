@@ -165,7 +165,6 @@ function renderGrid() {
     grid.textContent = '';
     const corner = document.createElement('div');
     corner.className = 'xox-head xox-corner';
-    corner.textContent = 'XOX';
     grid.appendChild(corner);
     state.cols.forEach(c => grid.appendChild(headCell(c, state.mode === 'country')));
 
@@ -242,7 +241,6 @@ socket.on('xox:state', (s) => {
     roomCode = s.code;
     clockOffset = s.serverNow - Date.now();
     show('xox-game');
-    document.querySelector('.xox-code-small').textContent = s.local ? '📱 Aynı telefon' : 'Oda ' + s.code;
 
     [0, 1].forEach(i => {
         const el = $('xox-p' + i), p = s.players[i];
@@ -272,7 +270,7 @@ socket.on('xox:state', (s) => {
     $('xox-send').disabled = !myTurn || !selected;
     $('xox-selected').textContent = myTurn ? (selected ? `${s.rows[selected[0]].name} × ${s.cols[selected[1]].name}` : 'Bir kare seç') : '';
 
-    $('xox-message').textContent = s.message || '';
+    $('xox-message').textContent = ''; // oyun içi bilgi satırı gösterilmiyor
     $('xox-new').style.display = s.status === 'over' ? 'inline-block' : 'none';
     // oyunu bitirme teklifi
     renderOffer();
