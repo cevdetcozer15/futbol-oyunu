@@ -5,25 +5,46 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>XOX: Futbol Online</title>
     <link rel="stylesheet" href="style.css?v=8">
-    <link rel="stylesheet" href="xox.css?v=2">
+    <link rel="stylesheet" href="xox.css?v=3">
 </head>
 <body class="xox-body">
     <!-- Lobi -->
     <div id="xox-lobby" class="screen active">
         <h1>XOX</h1>
         <p class="xox-sub">3 satır, 3 sütun. Kesişimdeki futbolcuyu bil, kareyi al. Üçünü yan yana, alt alta ya da çapraz dizen kazanır.</p>
-        <input type="text" id="xox-name" placeholder="Adını Yaz (Max 12 Harf)" maxlength="12">
-
-        <div class="mode-container">
-            <h3>Oda Kur</h3>
-            <button id="xox-create-teams" class="mode-btn">⚽ Takım × Takım</button>
-            <button id="xox-create-country" class="mode-btn" style="background-color:#8e44ad;">🌍 Takım × Ülke</button>
+        <div class="xox-tabs">
+            <button id="xox-tab-online" class="xox-tab active">🌐 Online</button>
+            <button id="xox-tab-local" class="xox-tab">📱 Aynı Telefonda</button>
         </div>
 
-        <div class="join-section" style="margin-top:20px;">
-            <input type="text" id="xox-code" placeholder="Oda Kodu Gir" inputmode="numeric">
-            <button id="xox-join">Katıl</button>
+        <!-- Online: iki ayrı cihaz, oda kodu -->
+        <div id="xox-online-panel" class="xox-panel active">
+            <input type="text" id="xox-name" placeholder="Adını Yaz (Max 12 Harf)" maxlength="12">
+            <div class="mode-container">
+                <h3>Oda Kur</h3>
+                <button id="xox-create-teams" class="mode-btn">⚽ Takım × Takım</button>
+                <button id="xox-create-country" class="mode-btn" style="background-color:#8e44ad;">🌍 Takım × Ülke</button>
+            </div>
+            <div class="join-section" style="margin-top:20px;">
+                <input type="text" id="xox-code" placeholder="Oda Kodu Gir" inputmode="numeric">
+                <button id="xox-join">Katıl</button>
+            </div>
         </div>
+
+        <!-- Aynı telefonda iki kişi -->
+        <div id="xox-local-panel" class="xox-panel">
+            <p class="xox-sub">Tek telefonda sırayla oynayın. Sıra kimdeyse telefonu o alır.</p>
+            <label class="xox-name-label p0"><span class="dot"></span>
+                <input type="text" id="xox-local-name0" placeholder="1. Oyuncu (Yeşil)" maxlength="12"></label>
+            <label class="xox-name-label p1"><span class="dot"></span>
+                <input type="text" id="xox-local-name1" placeholder="2. Oyuncu (Kırmızı)" maxlength="12"></label>
+            <div class="mode-container">
+                <h3>Oyunu Başlat</h3>
+                <button id="xox-local-teams" class="mode-btn">⚽ Takım × Takım</button>
+                <button id="xox-local-country" class="mode-btn" style="background-color:#8e44ad;">🌍 Takım × Ülke</button>
+            </div>
+        </div>
+
         <div id="xox-lobby-msg" class="xox-error"></div>
         <a href="/" class="xox-back">⬅️ Ana Menü</a>
     </div>
@@ -80,6 +101,6 @@
 
     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
     <script src="/socket.io/socket.io.js"></script>
-    <script src="xox-app.js?v=2"></script>
+    <script src="xox-app.js?v=3"></script>
 </body>
 </html>

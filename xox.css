@@ -87,3 +87,18 @@ button:disabled { background-color: #7f8c8d !important; cursor: not-allowed; tra
 .xox-offer-btns button { margin: 0; font-size: 0.95rem; padding: 8px 16px; width: auto; }
 #xox-end { background-color: #7f8c8d; }
 #xox-end:hover { background-color: #95a5a6; }
+
+/* lobi sekmeleri: online / aynı telefonda */
+.xox-tabs { display: flex; gap: 8px; margin: 6px 0 14px; width: 100%; max-width: 380px; }
+.xox-tab { flex: 1; margin: 0; padding: 10px 8px; font-size: 0.95rem; background-color: rgba(255,255,255,0.12); border: 2px solid transparent; }
+.xox-tab:hover { background-color: rgba(255,255,255,0.2); }
+.xox-tab.active, .xox-tab.active:hover { background-color: #f1c40f; color: #111; border-color: #f1c40f; }
+.xox-panel { display: none; flex-direction: column; align-items: center; width: 100%; }
+.xox-panel.active { display: flex; }
+.xox-name-label { display: flex; align-items: center; gap: 8px; width: 100%; max-width: 320px; margin: 4px 0; }
+.xox-name-label input { flex: 1; margin: 0; max-width: none; }
+.xox-name-label .dot { width: 16px; height: 16px; border-radius: 50%; flex-shrink: 0; }
+.xox-name-label.p0 .dot { background: #2ecc71; box-shadow: 0 0 8px #2ecc71; }
+.xox-name-label.p1 .dot { background: #e74c3c; box-shadow: 0 0 8px #e74c3c; }
+.xox-name-label.p0 input { border: 2px solid #2ecc71; }
+.xox-name-label.p1 input { border: 2px solid #e74c3c; }

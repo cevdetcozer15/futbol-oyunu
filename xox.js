@@ -1,5 +1,5 @@
 // =====================================================================
-//  XOX — 3x3 futbol tablosu (online, iki oyuncu)
+//  XOX — 3x3 futbol tablosu (iki oyuncu: online ya da aynı telefonda)
 //  Satırlarda 3 takım, sütunlarda 3 takım (ya da 3 ülke).
 //  Kesişimdeki kareyi almak için iki tarafta da oynamış bir futbolcu yazılır.
 //  Yatay, dikey ya da çapraz 3 kare alan kazanır.
@@ -91,7 +91,8 @@ module.exports = function attachXox(io, DATA) {
     function stateFor(room, idx) {
         const over = room.status === 'over';
         return {
-            code: room.code, mode: room.mode, you: idx, status: room.status,
+            code: room.code, mode: room.mode, status: room.status, local: !!room.local,
+            you: room.local ? room.turn : idx, // aynı telefonda: ekranı kullanan, sırası gelen oyuncudur
             players: room.players.map(p => ({ name: p.name, connected: !p.disconnectedAt })),
             wins: room.wins, draws: room.draws, turn: room.turn,
             turnEndsAt: room.turnEndsAt, serverNow: Date.now(),
@@ -105,6 +106,7 @@ module.exports = function attachXox(io, DATA) {
         };
     }
     function broadcast(room) {
+        if (room.local) { io.to(room.players[0].socketId).emit('xox:state', stateFor(room, room.turn)); return; }
         room.players.forEach((p, i) => io.to(p.socketId).emit('xox:state', stateFor(room, i)));
     }
 
@@ -159,7 +161,11 @@ module.exports = function attachXox(io, DATA) {
 
     io.on('connection', (socket) => {
         const findRoom = code => rooms[code];
-        const myIndex = room => room.players.findIndex(p => p.socketId === socket.id);
+        // Aynı telefon modunda iki koltuk da bu cihazdadır; hamleyi sırası gelen oyuncu yapar
+        const myIndex = room => {
+            if (room.local) return room.players[0].socketId === socket.id ? room.turn : -1;
+            return room.players.findIndex(p => p.socketId === socket.id);
+        };
 
         socket.on('xox:create', ({ name, mode, clientId } = {}) => {
             const code = newCode();
@@ -172,9 +178,22 @@ module.exports = function attachXox(io, DATA) {
             socket.emit('xox:created', { code, mode: rooms[code].mode });
         });
 
+        // Tek telefonda iki kişi: oda kodu yok, oyun hemen başlar
+        socket.on('xox:createLocal', ({ names, mode, clientId } = {}) => {
+            const code = 'L' + newCode();
+            const nm = (i) => String((names && names[i]) || `Oyuncu ${i + 1}`).trim().slice(0, 12) || `Oyuncu ${i + 1}`;
+            rooms[code] = {
+                code, local: true, mode: mode === 'country' ? 'country' : 'teams', status: 'waiting',
+                players: [0, 1].map(i => ({ socketId: socket.id, clientId, name: nm(i) })),
+                wins: [0, 0], draws: 0, grid: null, turn: 0, message: '',
+            };
+            socket.join(ioRoom(code));
+            startGame(rooms[code]);
+        });
+
         socket.on('xox:join', ({ code, name, clientId } = {}) => {
             const room = findRoom(String(code || '').trim());
-            if (!room || room.players.length !== 1) { socket.emit('xox:error', 'Oda bulunamadı veya dolu.'); return; }
+            if (!room || room.local || room.players.length !== 1) { socket.emit('xox:error', 'Oda bulunamadı veya dolu.'); return; }
             room.players.push({ socketId: socket.id, clientId, name: String(name || 'Oyuncu 2').slice(0, 12) });
             socket.join(ioRoom(room.code));
             startGame(room);
@@ -185,8 +204,8 @@ module.exports = function attachXox(io, DATA) {
             if (!room) { socket.emit('xox:closed', 'Oda artık yok.'); return; }
             const idx = room.players.findIndex(p => p.clientId && p.clientId === clientId);
             if (idx < 0) return;
-            room.players[idx].socketId = socket.id;
-            room.players[idx].disconnectedAt = null;
+            const seats = room.local ? room.players : [room.players[idx]];
+            seats.forEach(p => { p.socketId = socket.id; p.disconnectedAt = null; });
             socket.join(ioRoom(code));
             if (room.status === 'waiting') socket.emit('xox:created', { code, mode: room.mode });
             else broadcast(room);
@@ -236,6 +255,8 @@ module.exports = function attachXox(io, DATA) {
             const room = findRoom(code);
             const idx = room ? myIndex(room) : -1;
             if (!room || room.status !== 'playing' || idx < 0) return;
+            // Aynı telefonda onay ekranda alındı, doğrudan bitir
+            if (room.local) return finish(room, null, null, 'Oyun berabere bitirildi.');
             if (room.endOffer === 1 - idx) return finish(room, null, null, 'Oyuncular anlaştı, oyun berabere bitti.');
             room.endOffer = idx;
             room.message = `${room.players[idx].name} oyunu bitirmeyi teklif etti.`;
@@ -273,12 +294,13 @@ module.exports = function attachXox(io, DATA) {
 
         socket.on('disconnect', () => {
             for (const [code, room] of Object.entries(rooms)) {
-                const p = room.players.find(pl => pl.socketId === socket.id);
-                if (!p) continue;
-                p.disconnectedAt = Date.now();
+                const mine = room.players.filter(pl => pl.socketId === socket.id);
+                if (!mine.length) continue;
+                const p = mine[0];
+                mine.forEach(pl => { pl.disconnectedAt = Date.now(); });
                 if (room.status !== 'waiting') broadcast(room);
                 setTimeout(() => {
-                    if (!rooms[code] || !p.disconnectedAt || Date.now() - p.disconnectedAt < RECONNECT_GRACE_MS) return;
+                    if (!rooms[code] || rooms[code] !== room || !p.disconnectedAt || Date.now() - p.disconnectedAt < RECONNECT_GRACE_MS) return;
                     io.to(ioRoom(code)).emit('xox:closed', 'Rakibin bağlantısı koptu, oda kapandı.');
                     removeRoom(code);
                 }, RECONNECT_GRACE_MS + 500);

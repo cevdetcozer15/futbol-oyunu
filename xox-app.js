@@ -9,6 +9,7 @@ if (!clientId) {
     try { sessionStorage.setItem('kesisimClientId', clientId); } catch (e) {}
 }
 try { const n = sessionStorage.getItem('kesisimName'); if (n) $('xox-name').value = n; } catch (e) {}
+try { [0, 1].forEach(i => { const n = localStorage.getItem('xoxLocalName' + i); if (n) $('xox-local-name' + i).value = n; }); } catch (e) {}
 
 let roomCode = '';
 let state = null;
@@ -29,6 +30,34 @@ const playerName = () => {
 };
 
 // ---------- lobi ----------
+function setTab(local) {
+    $('xox-tab-online').classList.toggle('active', !local);
+    $('xox-tab-local').classList.toggle('active', local);
+    $('xox-online-panel').classList.toggle('active', !local);
+    $('xox-local-panel').classList.toggle('active', local);
+    $('xox-lobby-msg').textContent = '';
+}
+$('xox-tab-online').addEventListener('click', () => setTab(false));
+$('xox-tab-local').addEventListener('click', () => setTab(true));
+
+// Aynı telefonda iki kişi
+function createLocal(mode) {
+    const names = [0, 1].map(i => {
+        const n = $('xox-local-name' + i).value.trim();
+        try { if (n) localStorage.setItem('xoxLocalName' + i, n); } catch (e) {}
+        return n || (i === 0 ? 'Yeşil' : 'Kırmızı');
+    });
+    if (names[0].toLocaleLowerCase('tr') === names[1].toLocaleLowerCase('tr')) {
+        $('xox-lobby-msg').textContent = 'İki oyuncuya farklı isim yazın.'; return;
+    }
+    socket.emit('xox:createLocal', { names, mode, clientId });
+}
+$('xox-local-teams').addEventListener('click', () => createLocal('teams'));
+$('xox-local-country').addEventListener('click', () => createLocal('country'));
+[0, 1].forEach(i => $('xox-local-name' + i).addEventListener('keydown', e => {
+    if (e.key === 'Enter') (i === 0 ? $('xox-local-name1') : $('xox-local-teams')).focus();
+}));
+
 function create(mode) { socket.emit('xox:create', { name: playerName() || 'Oyuncu 1', mode, clientId }); }
 $('xox-create-teams').addEventListener('click', () => create('teams'));
 $('xox-create-country').addEventListener('click', () => create('country'));
@@ -78,13 +107,41 @@ function leave() {
 $('xox-wait-exit').addEventListener('click', leave);
 $('xox-exit').addEventListener('click', leave);
 $('xox-new').addEventListener('click', () => socket.emit('xox:newGame', { code: roomCode }));
+let localConfirm = false; // aynı telefonda "bitirelim mi?" onayı ekranda
 $('xox-end').addEventListener('click', () => {
     if (!state) return;
+    if (state.local) { localConfirm = !localConfirm; renderOffer(); return; }
     if (state.endOffer === state.you) socket.emit('xox:cancelEnd', { code: roomCode });
     else socket.emit('xox:offerEnd', { code: roomCode });
 });
-$('xox-offer-yes').addEventListener('click', () => socket.emit('xox:respondEnd', { code: roomCode, accept: true }));
-$('xox-offer-no').addEventListener('click', () => socket.emit('xox:respondEnd', { code: roomCode, accept: false }));
+$('xox-offer-yes').addEventListener('click', () => {
+    if (state && state.local) { localConfirm = false; socket.emit('xox:offerEnd', { code: roomCode }); return; }
+    socket.emit('xox:respondEnd', { code: roomCode, accept: true });
+});
+$('xox-offer-no').addEventListener('click', () => {
+    if (state && state.local) { localConfirm = false; renderOffer(); return; }
+    socket.emit('xox:respondEnd', { code: roomCode, accept: false });
+});
+
+function renderOffer() {
+    const s = state; if (!s) return;
+    const playing = s.status === 'playing';
+    const endBtn = $('xox-end');
+    endBtn.style.display = playing ? 'inline-block' : 'none';
+    if (s.local) {
+        if (!playing) localConfirm = false;
+        endBtn.textContent = localConfirm ? '↩️ Vazgeç' : '🏳️ Oyunu Bitir';
+        $('xox-offer').style.display = playing && localConfirm ? 'flex' : 'none';
+        $('xox-offer-text').textContent = 'Oyunu berabere bitirmek istiyor musunuz?';
+        $('xox-offer-yes').textContent = '✔ Bitir';
+        return;
+    }
+    endBtn.textContent = s.endOffer === s.you ? '↩️ Teklifi Geri Çek' : '🏳️ Oyunu Bitir';
+    const incoming = playing && s.endOffer !== null && s.endOffer !== s.you;
+    $('xox-offer').style.display = incoming ? 'flex' : 'none';
+    $('xox-offer-yes').textContent = '✔ Kabul Et';
+    if (incoming) $('xox-offer-text').textContent = `${s.players[s.endOffer].name} oyunu berabere bitirmek istiyor.`;
+}
 
 // ---------- oyun ----------
 function headCell(item, isCountry) {
@@ -185,11 +242,12 @@ socket.on('xox:state', (s) => {
     roomCode = s.code;
     clockOffset = s.serverNow - Date.now();
     show('xox-game');
-    $('xox-code-small').textContent = s.code;
+    $('xox-code-small').parentElement.innerHTML = s.local ? '📱 Aynı telefon' : 'Oda <span id="xox-code-small"></span>';
+    if (!s.local) $('xox-code-small').textContent = s.code;
 
     [0, 1].forEach(i => {
         const el = $('xox-p' + i), p = s.players[i];
-        el.querySelector('.nm').textContent = p ? p.name + (i === s.you ? ' (sen)' : '') : '-';
+        el.querySelector('.nm').textContent = p ? p.name + (!s.local && i === s.you ? ' (sen)' : '') : '-';
         el.querySelector('.sc').textContent = s.wins[i];
         el.classList.toggle('active', s.status === 'playing' && s.turn === i);
         el.classList.toggle('offline', !!(p && !p.connected));
@@ -198,10 +256,12 @@ socket.on('xox:state', (s) => {
     const myTurn = s.status === 'playing' && s.turn === s.you;
     if (s.status === 'playing') {
         const color = s.turn === 0 ? '#2ecc71' : '#e74c3c';
-        $('xox-turn').textContent = myTurn ? 'Sıra sende! Bir kare seç.' : `Sıra ${s.players[s.turn].name} oyuncusunda...`;
+        $('xox-turn').textContent = s.local ? `Sıra: ${s.players[s.turn].name} — bir kare seç.`
+            : (myTurn ? 'Sıra sende! Bir kare seç.' : `Sıra ${s.players[s.turn].name} oyuncusunda...`);
         $('xox-turn').style.color = color;
     } else if (s.status === 'over') {
-        $('xox-turn').textContent = s.winner === null ? 'Berabere' : (s.winner === s.you ? 'Kazandın! 🎉' : 'Kaybettin');
+        $('xox-turn').textContent = s.winner === null ? 'Berabere'
+            : (s.local ? `${s.players[s.winner].name} kazandı! 🎉` : (s.winner === s.you ? 'Kazandın! 🎉' : 'Kaybettin'));
         $('xox-turn').style.color = s.winner === null ? '#f1c40f' : (s.winner === 0 ? '#2ecc71' : '#e74c3c');
     }
 
@@ -216,17 +276,11 @@ socket.on('xox:state', (s) => {
     $('xox-message').textContent = s.message || '';
     $('xox-new').style.display = s.status === 'over' ? 'inline-block' : 'none';
     // oyunu bitirme teklifi
-    const playing = s.status === 'playing';
-    const endBtn = $('xox-end');
-    endBtn.style.display = playing ? 'inline-block' : 'none';
-    endBtn.textContent = s.endOffer === s.you ? '↩️ Teklifi Geri Çek' : '🏳️ Oyunu Bitir';
-    const incoming = playing && s.endOffer !== null && s.endOffer !== s.you;
-    $('xox-offer').style.display = incoming ? 'flex' : 'none';
-    if (incoming) $('xox-offer-text').textContent = `${s.players[s.endOffer].name} oyunu berabere bitirmek istiyor.`;
+    renderOffer();
     renderGrid();
     runTimer();
 
-    if (s.status === 'over' && prevStatus === 'playing' && s.winner === s.you && typeof confetti === 'function') {
+    if (s.status === 'over' && prevStatus === 'playing' && s.winner !== null && (s.local || s.winner === s.you) && typeof confetti === 'function') {
         const end = Date.now() + 2500;
         (function frame() {
             confetti({ particleCount: 5, angle: 60, spread: 55, origin: { x: 0 } });

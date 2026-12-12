@@ -29,7 +29,9 @@ Ayarlar `update-data.js` başındaki `CFG` bölümünde (ör. yeni oyuncu için 
 - Yeni takım: `teams.csv`'ye satır ekleyin, `wikidata` boş kalırsa betik kendisi bulur.
 
 ## XOX (3×3 tablo)
-Giriş ekranında **XOX** kutusu `xox.html` sayfasını açar. İki kişilik, oda kodu ile oynanır.
+Giriş ekranında **XOX** kutusu `xox.html` sayfasını açar. İki kişiliktir ve iki şekilde oynanır:
+- **🌐 Online:** iki ayrı cihaz, 4 haneli oda kodu ile.
+- **📱 Aynı Telefonda:** tek cihazda sırayla; girişte yeşil (1.) ve kırmızı (2.) oyuncunun isimleri yazılır. Kurallar online ile aynıdır; "Oyunu Bitir" ekranda onaylanınca oyun berabere biter.
 - Mod: **Takım × Takım** ya da **Takım × Ülke** (satırlar takım, sütunlar uyruk).
 - Sırası gelen bir kare seçer ve iki tarafa da uyan bir futbolcu yazar. Doğruysa kare onun olur
   (1. oyuncu yeşil/X, 2. oyuncu kırmızı/O). Yanlış cevapta sıra geçmez; oyuncu 30 sn'lik süresi bitene
