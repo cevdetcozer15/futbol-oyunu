@@ -76,33 +76,21 @@ const filePath = (file, width = 120) =>
     const todo = T.rows.filter(r => /^Q\d+$/.test(r.wikidata) && (ALL || !r.logo.trim()));
     console.log(`Logosu eksik takım: ${todo.length} / ${T.rows.length}`);
 
-    // 1) Wikidata: logo (P154) ve İngilizce Wikipedia başlığı
+    // 1) Wikidata API: logo (P154) ve Wikipedia sayfa adları
     const info = new Map();
-    for (let i = 0; i < todo.length; i += 20) {
-        const chunk = todo.slice(i, i + 20);
-        const query = `SELECT ?item ?logo ?wiki ?title WHERE {
-          VALUES ?item { ${chunk.map(r => 'wd:' + r.wikidata).join(' ')} }
-          { ?item wdt:P154 ?logo }
-          UNION
-          { VALUES ?wiki { <https://en.wikipedia.org/> <https://tr.wikipedia.org/> <https://es.wikipedia.org/> <https://pt.wikipedia.org/> }
-            ?a schema:about ?item; schema:isPartOf ?wiki; schema:name ?title }
-        }`;
-        const data = await getJSON('https://query.wikidata.org/sparql', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/x-www-form-urlencoded', Accept: 'application/sparql-results+json' },
-            body: 'query=' + encodeURIComponent(query),
-        });
-        for (const b of data.results.bindings) {
-            const q = b.item.value.split('/').pop();
-            const cur = info.get(q) || { logos: [], titles: {} };
-            if (b.logo) {
-                const file = decodeURIComponent(b.logo.value.split('/Special:FilePath/').pop()).replace(/_/g, ' ');
-                if (!cur.logos.includes(file)) cur.logos.push(file);
-            }
-            if (b.title) cur.titles[b.wiki.value.split('//')[1].split('.')[0]] = b.title.value;
-            info.set(q, cur);
+    for (let i = 0; i < todo.length; i += 50) {
+        const ids = [...new Set(todo.slice(i, i + 50).map(r => r.wikidata))];
+        const data = await getJSON('https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims|sitelinks&sitefilter=enwiki|trwiki|eswiki|ptwiki&ids=' + ids.join('|'));
+        for (const [q, ent] of Object.entries(data.entities || {})) {
+            const claims = (ent.claims && ent.claims.P154) || [];
+            // Tercihli (preferred) değer varsa önce o; bitiş tarihi (P582) olanlar eski logodur
+            const ranked = claims.filter(c => c.rank !== 'deprecated' && c.mainsnak.datavalue && !(c.qualifiers && c.qualifiers.P582))
+                .sort((x, y) => (y.rank === 'preferred') - (x.rank === 'preferred'));
+            const titles = {};
+            for (const [site, sl] of Object.entries(ent.sitelinks || {})) titles[site.replace('wiki', '')] = sl.title;
+            info.set(q, { logos: ranked.map(c => c.mainsnak.datavalue.value), titles });
         }
-        await sleep(1500);
+        await sleep(800);
     }
 
     // 2) Wikipedia sayfa görselleri (her dil için toplu sorgu)
