@@ -1,7 +1,8 @@
 // =====================================================================
 //  Eksik takım logolarını ve eski ülke bayraklarını tamamlar.
-//  1) teams.csv'de logosu boş olan takımlar için Wikidata "logo" (P154)
-//  2) Yoksa İngilizce Wikipedia sayfasının ana görseli (genelde arma)
+//  1) Wikipedia sayfasının ana görseli (bilgi kutusundaki güncel arma)
+//     önce İngilizce, yoksa Türkçe / İspanyolca / Portekizce sayfa
+//  2) Yoksa Wikidata "logo" (P154) — fotoğraflar ve eski logolar elenir
 //  Her yeni adres indirilip resim olduğu doğrulanır; çalışmayan yazılmaz.
 //  Kullanım: node fetch-logos.js [--dry] [--all]  (--all: mevcut logoları da yeniler)
 // =====================================================================
@@ -78,10 +79,12 @@ const filePath = (file, width = 120) =>
     const info = new Map();
     for (let i = 0; i < todo.length; i += 80) {
         const chunk = todo.slice(i, i + 80);
-        const query = `SELECT ?item ?logo ?title WHERE {
+        const query = `SELECT ?item ?logo ?wiki ?title WHERE {
           VALUES ?item { ${chunk.map(r => 'wd:' + r.wikidata).join(' ')} }
-          OPTIONAL { ?item wdt:P154 ?logo }
-          OPTIONAL { ?a schema:about ?item; schema:isPartOf <https://en.wikipedia.org/>; schema:name ?title }
+          { ?item wdt:P154 ?logo }
+          UNION
+          { VALUES ?wiki { <https://en.wikipedia.org/> <https://tr.wikipedia.org/> <https://es.wikipedia.org/> <https://pt.wikipedia.org/> }
+            ?a schema:about ?item; schema:isPartOf ?wiki; schema:name ?title }
         }`;
         const data = await getJSON('https://query.wikidata.org/sparql', {
             method: 'POST',
@@ -90,54 +93,62 @@ const filePath = (file, width = 120) =>
         });
         for (const b of data.results.bindings) {
             const q = b.item.value.split('/').pop();
-            const cur = info.get(q) || { logos: [], title: null };
+            const cur = info.get(q) || { logos: [], titles: {} };
             if (b.logo) {
                 const file = decodeURIComponent(b.logo.value.split('/Special:FilePath/').pop()).replace(/_/g, ' ');
                 if (!cur.logos.includes(file)) cur.logos.push(file);
             }
-            if (b.title) cur.title = b.title.value;
+            if (b.title) cur.titles[b.wiki.value.split('//')[1].split('.')[0]] = b.title.value;
             info.set(q, cur);
         }
         await sleep(1000);
     }
 
-    // 2) Wikidata'da logosu olmayanlar için Wikipedia sayfa görseli
-    const needWiki = todo.filter(r => !(info.get(r.wikidata) || {}).logos?.length && (info.get(r.wikidata) || {}).title);
-    const wikiImg = new Map();
-    for (let i = 0; i < needWiki.length; i += 40) {
-        const chunk = needWiki.slice(i, i + 40);
-        const titles = chunk.map(r => info.get(r.wikidata).title);
-        const url = 'https://en.wikipedia.org/w/api.php?action=query&format=json&redirects=1&prop=pageimages&piprop=thumbnail|name&pithumbsize=120&pilicense=any&titles='
-            + encodeURIComponent(titles.join('|'));
-        const data = await getJSON(url);
-        const norm = new Map();
-        for (const n of [...(data.query.normalized || []), ...(data.query.redirects || [])]) norm.set(n.to, n.from);
-        for (const p of Object.values(data.query.pages || {})) {
-            if (!p.thumbnail) continue;
-            let t = p.title; while (norm.has(t)) t = norm.get(t);
-            wikiImg.set(t, { src: p.thumbnail.source, name: p.pageimage || '' });
+    // 2) Wikipedia sayfa görselleri (her dil için toplu sorgu)
+    const LANGS = ['en', 'tr', 'es', 'pt'];
+    const wikiImg = new Map(); // "lang:title" -> { src, name }
+    for (const lang of LANGS) {
+        const titles = [...new Set(todo.map(r => (info.get(r.wikidata) || { titles: {} }).titles[lang]).filter(Boolean))];
+        for (let i = 0; i < titles.length; i += 40) {
+            const chunk = titles.slice(i, i + 40);
+            const url = `https://${lang}.wikipedia.org/w/api.php?action=query&format=json&redirects=1&prop=pageimages&piprop=thumbnail|name&pithumbsize=120&pilicense=any&titles=`
+                + encodeURIComponent(chunk.join('|'));
+            const data = await getJSON(url);
+            const norm = new Map();
+            for (const n of [...(data.query.normalized || []), ...(data.query.redirects || [])]) norm.set(n.to, n.from);
+            for (const p of Object.values(data.query.pages || {})) {
+                if (!p.thumbnail) continue;
+                let t = p.title; while (norm.has(t)) t = norm.get(t);
+                wikiImg.set(lang + ':' + t, { src: p.thumbnail.source, name: p.pageimage || '' });
+            }
+            await sleep(800);
         }
-        await sleep(800);
     }
+    // Fotoğraflar jpg olur; armalar svg/png/gif. Eski logo, bayrak ve yazı logoları istenmez.
+    const BAD = /former|old[ _]|eski|antiguo|vecchio|ehemalig|\(\d{4}\)|logo[ _]19\d\d|19\d\d[ _-]+(19|20)\d\d|flag|bandera|bandeira|wordmark|stadium|stadion|estadio|est[aá]dio|walk|contre|\bvs\b/i;
+    const looksLikeLogo = name => /\.(svg|png|gif)$/i.test(name) && !BAD.test(name);
 
     // 3) Adresleri seç ve doğrula
     const report = [];
     let added = 0;
     for (const r of todo) {
-        const inf = info.get(r.wikidata) || { logos: [] };
+        const inf = info.get(r.wikidata) || { logos: [], titles: {} };
         const candidates = [];
-        // Birden çok logo varsa yıl/eski ifadesi geçmeyeni öne al
-        const sorted = [...inf.logos].sort((a, b) => (/\b(19|20)\d\d\b|old|former|eski/i.test(a) ? 1 : 0) - (/\b(19|20)\d\d\b|old|former|eski/i.test(b) ? 1 : 0));
-        for (const f of sorted) candidates.push({ url: filePath(f), how: 'wikidata', file: f });
-        const w = inf.title && wikiImg.get(inf.title);
-        // Sayfa görseli stadyum fotoğrafı da olabilir: sadece arma/logo gibi görünenleri al
-        if (w && (/\.svg$/i.test(w.name) || /logo|crest|badge|emblem|escudo|wappen|shield|coat/i.test(w.name)))
-            candidates.push({ url: w.src, how: 'wikipedia', file: w.name });
-
+        const skipped = [];
+        for (const lang of LANGS) {
+            const w = inf.titles[lang] && wikiImg.get(lang + ':' + inf.titles[lang]);
+            if (!w) continue;
+            if (looksLikeLogo(w.name)) candidates.push({ url: w.src, how: lang + '.wikipedia', file: w.name });
+            else skipped.push(w.name);
+        }
+        for (const f of inf.logos) {
+            if (looksLikeLogo(f)) candidates.push({ url: filePath(f), how: 'wikidata', file: f });
+            else skipped.push(f);
+        }
         let chosen = null;
         for (const c of candidates) { if (await isImage(c.url)) { chosen = c; break; } await sleep(200); }
         if (chosen) { r.logo = chosen.url; added++; report.push(`+ ${r.name}: ${chosen.how} (${chosen.file})`); }
-        else report.push(`- ${r.name}: bulunamadı${w ? ` (sayfa görseli logo gibi değil: ${w.name})` : ''}`);
+        else report.push(`- ${r.name}: bulunamadı${skipped.length ? ` (elenenler: ${[...new Set(skipped)].join(', ')})` : ''}`);
         await sleep(250);
     }
 
