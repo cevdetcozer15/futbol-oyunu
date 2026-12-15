@@ -48,7 +48,9 @@ async function api(params) {
             const res = await fetch(url, { headers: { 'User-Agent': UA } });
             if (res.status === 429 || res.status >= 500) { await sleep(3000 * (i + 1)); continue; }
             if (!res.ok) throw new Error(res.status + ' ' + url.slice(0, 120));
-            return await res.json();
+            const j = await res.json();
+            if (j.warnings) console.warn('API uyarısı:', JSON.stringify(j.warnings).slice(0, 300));
+            return j;
         } catch (e) { if (i === 4) throw e; await sleep(2000 * (i + 1)); }
     }
     throw new Error('Wikidata yanıt vermedi');
@@ -67,6 +69,14 @@ async function getEntities(ids, props) {
         Object.assign(out, d.entities || {});
     };
     for (let i = 0; i < uniq.length; i += 50) { await fetchChunk(uniq.slice(i, i + 50)); await sleep(300); }
+    // Eksik ya da etiketsiz gelenleri tek tek yeniden iste
+    const missing = uniq.filter(q => !out[q] || out[q].missing !== undefined || !out[q].labels || !Object.keys(out[q].labels).length);
+    if (missing.length) console.log(`Yeniden istenen kayıt: ${missing.length}`);
+    for (const q of missing) {
+        const d = await api({ action: 'wbgetentities', ids: q, props, languages: 'tr|en' });
+        if (d.entities && d.entities[q]) out[q] = d.entities[q];
+        await sleep(150);
+    }
     return out;
 }
 
@@ -107,9 +117,16 @@ const trTitle = t => t.replace(/\s*\((\d{4}\s+)?(filmi?|film|animasyon filmi|\d{
         const ents = await getEntities([...cands], 'claims|sitelinks|labels');
         // Film olmalı: IMDb film kodu + yönetmen + yayın yılı listedeki yıla ±1 uymalı
         const ok = Object.entries(ents).filter(([, e]) => imdbOf(e) && claimIds(e, 'P57').length && years(e).some(y => Math.abs(y - year) <= 1));
-        ok.sort((a, b) => sitelinkCount(b[1]) - sitelinkCount(a[1]));
+        // Puan: İngilizce adı birebir uyan + yılı tam tutan önce, sonra tanınırlık
+        const fold = t => (t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+        const score = e => (fold(label(e, 'en')) === fold(f.title) ? 1000 : 0)
+            + (e.sitelinks && e.sitelinks.enwiki && fold(e.sitelinks.enwiki.title).startsWith(fold(f.title)) ? 300 : 0)
+            + (years(e).includes(year) ? 200 : 0) + sitelinkCount(e);
+        ok.sort((a, b) => score(b[1]) - score(a[1]));
         if (!ok.length) { report.push(`- ${f.title} (${year}): Wikidata'da bulunamadı`); continue; }
-        const [qid, e] = ok[0];
+        const qid = ok[0][0];
+        // Seçilen filmi tek başına yeniden iste (toplu yanıtta etiketler eksik gelebiliyor)
+        const e = (await getEntities([qid], 'claims|sitelinks|labels'))[qid] || ok[0][1];
         const ys = years(e).filter(y => Math.abs(y - year) <= 1);
         // Listedeki (IMDb) yıl Wikidata'daki tarihlerden biriyse onu, değilse en erken uyanı kullan
         chosen.push({ list: f, qid, ent: e, year: ys.includes(year) ? year : Math.min(...ys) });
