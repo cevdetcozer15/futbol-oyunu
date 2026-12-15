@@ -60,7 +60,7 @@ async function getEntities(ids, props) {
     const out = {};
     const uniq = [...new Set(ids)].filter(q => /^Q\d+$/.test(q));
     const fetchChunk = async chunk => {
-        const d = await api({ action: 'wbgetentities', ids: chunk.join('|'), props, languages: 'tr|en' });
+        const d = await api({ action: 'wbgetentities', ids: chunk.join('|'), props, languages: 'tr|en|mul' });
         if (d.error) {
             console.warn('wbgetentities hatası:', d.error.code, chunk.length);
             if (chunk.length > 1) { const h = Math.ceil(chunk.length / 2); await fetchChunk(chunk.slice(0, h)); await fetchChunk(chunk.slice(h)); }
@@ -73,7 +73,7 @@ async function getEntities(ids, props) {
     const missing = uniq.filter(q => !out[q] || out[q].missing !== undefined || !out[q].labels || !Object.keys(out[q].labels).length);
     if (missing.length) console.log(`Yeniden istenen kayıt: ${missing.length}`);
     for (const q of missing) {
-        const d = await api({ action: 'wbgetentities', ids: q, props, languages: 'tr|en' });
+        const d = await api({ action: 'wbgetentities', ids: q, props, languages: 'tr|en|mul' });
         if (d.entities && d.entities[q]) out[q] = d.entities[q];
         await sleep(150);
     }
@@ -120,7 +120,7 @@ const trTitle = t => t.replace(/\s*\([^)]*\bfilm[^)]*\)\s*$/i, '').trim();
         const ok = Object.entries(ents).filter(([, e]) => imdbOf(e) && claimIds(e, 'P57').length && years(e).some(y => Math.abs(y - year) <= 1));
         // Puan: İngilizce adı birebir uyan + yılı tam tutan önce, sonra tanınırlık
         const fold = t => (t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
-        const score = e => (fold(label(e, 'en')) === fold(f.title) ? 1000 : 0)
+        const score = e => (fold(label(e, 'en', 'mul')) === fold(f.title) ? 1000 : 0)
             + (e.sitelinks && e.sitelinks.enwiki && fold(e.sitelinks.enwiki.title).startsWith(fold(f.title)) ? 300 : 0)
             + (years(e).includes(year) ? 200 : 0) + sitelinkCount(e);
         ok.sort((a, b) => score(b[1]) - score(a[1]));
@@ -129,15 +129,15 @@ const trTitle = t => t.replace(/\s*\([^)]*\bfilm[^)]*\)\s*$/i, '').trim();
         // Seçilen filmi tek başına yeniden iste (toplu yanıtta etiketler eksik gelebiliyor)
         const e = (await getEntities([qid], 'claims|sitelinks|labels'))[qid] || ok[0][1];
         const ys = years(e).filter(y => Math.abs(y - year) <= 1);
-        // Listedeki (IMDb) yıl Wikidata'daki tarihlerden biriyse onu, değilse en erken uyanı kullan
-        chosen.push({ list: f, qid, ent: e, year: ys.includes(year) ? year : Math.min(...ys) });
+        // Wikidata listedeki yılı ±1 doğruladı: IMDb'nin yılı (listedeki) kullanılır
+        chosen.push({ list: f, qid, ent: e, year, wdYear: Math.min(...ys) });
         await sleep(200);
     }
 
     // 2) Kişiler (yönetmen + oyuncu): ad ve tanınırlık (kaç dilde Wikipedia sayfası var)
     const personIds = chosen.flatMap(c => [...claimIds(c.ent, 'P57'), ...claimIds(c.ent, 'P161')]);
     const people = await getEntities(personIds, 'labels|sitelinks');
-    const nameOf = q => (people[q] && (label(people[q], 'tr', 'en'))) || '';
+    const nameOf = q => (people[q] && (label(people[q], 'tr', 'en', 'mul'))) || '';
     const fame = q => (people[q] ? sitelinkCount(people[q]) : 0);
 
     // 3) Satırlar
@@ -147,7 +147,7 @@ const trTitle = t => t.replace(/\s*\([^)]*\bfilm[^)]*\)\s*$/i, '').trim();
         if (seenQ.has(c.qid)) { report.push(`- ${c.list.title}: başka bir satırla aynı filme eşleşti (${c.qid}), atlandı`); continue; }
         seenQ.add(c.qid);
         const e = c.ent;
-        const en = label(e, 'en') || c.list.title;
+        const en = label(e, 'en', 'mul') || c.list.title;
         const trWiki = e.sitelinks && e.sitelinks.trwiki ? trTitle(e.sitelinks.trwiki.title) : '';
         const tr = trWiki || label(e, 'tr') || en;
         const directors = claimIds(e, 'P57').map(nameOf).filter(Boolean);
@@ -161,7 +161,7 @@ const trTitle = t => t.replace(/\s*\([^)]*\bfilm[^)]*\)\s*$/i, '').trim();
             cast: castFamous.map(nameOf).join('|'),
             cast_all: [...new Set(castAll.map(nameOf))].join('|'),
         });
-        if (c.year !== parseInt(c.list.year, 10)) report.push(`~ ${en}: yıl listede ${c.list.year}, Wikidata ${c.year}`);
+        if (!years(e).includes(c.year)) report.push(`~ ${en}: yıl ${c.year} (Wikidata'da ${c.wdYear})`);
         if (!directors.length) report.push(`~ ${en}: yönetmen adı bulunamadı (${claimIds(e, 'P57').join(', ')})`);
         if (!castFamous.length) report.push(`~ ${en}: tanınmış oyuncu yok (oyuncu sorusu sorulmaz)`);
     }

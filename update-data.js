@@ -241,7 +241,7 @@ async function main() {
             FILTER(?links >= ${CFG.COLLECT_MIN_LINKS})
             FILTER NOT EXISTS { ?p wdt:P21 wd:Q6581072 }
             OPTIONAL { ?p wdt:P569 ?birth }
-            SERVICE wikibase:label { bd:serviceParam wikibase:language "en,tr,es,pt,de,fr,it,nl". }
+            SERVICE wikibase:label { bd:serviceParam wikibase:language "en,mul,tr,es,pt,de,fr,it,nl". }
         }`);
         let n = 0;
         for (const r of rows) {
@@ -335,7 +335,7 @@ async function main() {
             VALUES ?p { ${chunk.map(c => 'wd:' + c.qid).join(' ')} }
             { ?p wdt:P1532 ?c . BIND(1 AS ?kind) } UNION { ?p wdt:P27 ?c . BIND(2 AS ?kind) }
             OPTIONAL { ?c wdt:P297 ?iso }
-            SERVICE wikibase:label { bd:serviceParam wikibase:language "tr,en". }
+            SERVICE wikibase:label { bd:serviceParam wikibase:language "tr,en,mul". }
         }`);
         for (const r of rows) {
             const pq = qidOf(val(r, 'p')), kind = Number(val(r, 'kind'));
