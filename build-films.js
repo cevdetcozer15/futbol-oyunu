@@ -96,7 +96,7 @@ const sitelinkCount = ent => Object.keys(ent.sitelinks || {}).length;
 const slug = s => s.toLocaleLowerCase('tr').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ı/g, 'i').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
 // Türkçe Wikipedia başlığından film adı: "Baba (film)", "Joker (2019 filmi)" → "Baba", "Joker"
 // "Hizmetçi (film, 2016)", "1917 (film, 2019)", "Joker (2019 filmi)", "Coco (film)" → parantez atılır
-const trTitle = t => t.replace(/\s*\([^)]*\bfilm[^)]*\)\s*$/i, '').trim();
+const trTitle = t => t.replace(/\s*\(([^)]*\bfilm[^)]*|\d{4})\)\s*$/i, '').trim();
 
 (async () => {
     const list = parseCSV(fs.readFileSync(path.join(DIR, 'films-list.csv'), 'utf8')).rows;
@@ -137,7 +137,8 @@ const trTitle = t => t.replace(/\s*\([^)]*\bfilm[^)]*\)\s*$/i, '').trim();
     // 2) Kişiler (yönetmen + oyuncu): ad ve tanınırlık (kaç dilde Wikipedia sayfası var)
     const personIds = chosen.flatMap(c => [...claimIds(c.ent, 'P57'), ...claimIds(c.ent, 'P161')]);
     const people = await getEntities(personIds, 'labels|sitelinks');
-    const nameOf = q => (people[q] && (label(people[q], 'tr', 'en', 'mul'))) || '';
+    // Kişi adları uluslararası yazımla (Kurosawa, Wachowski); "Bob Peterson (yönetmen)" gibi açıklamalar atılır
+    const nameOf = q => ((people[q] && label(people[q], 'en', 'mul', 'tr')) || '').replace(/\s*\([^)]*\)\s*$/, '').trim();
     const fame = q => (people[q] ? sitelinkCount(people[q]) : 0);
 
     // 3) Satırlar
