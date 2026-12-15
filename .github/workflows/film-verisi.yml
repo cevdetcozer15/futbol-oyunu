@@ -1,0 +1,34 @@
+name: Film verisini oluştur
+
+on:
+  workflow_dispatch:          # films-list.csv değişince Actions sekmesinden elle çalıştır
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  filmler:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Wikidata'dan film bilgilerini doğrula
+        run: node build-films.js
+
+      - name: Değişiklikleri pull request olarak aç
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: otomatik-film-verisi
+          delete-branch: true
+          commit-message: "Film verisi (Wikidata)"
+          title: "Film verisi"
+          body-path: FILM_RAPORU.md
+          add-paths: |
+            films.csv
+            FILM_RAPORU.md
