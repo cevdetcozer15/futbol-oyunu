@@ -53,14 +53,20 @@ async function api(params) {
     }
     throw new Error('Wikidata yanıt vermedi');
 }
+// Not: sitelinks süzülmez; kaç dilde Wikipedia sayfası olduğu tanınırlık ölçüsü olarak kullanılır
 async function getEntities(ids, props) {
     const out = {};
-    const uniq = [...new Set(ids)];
-    for (let i = 0; i < uniq.length; i += 50) {
-        const d = await api({ action: 'wbgetentities', ids: uniq.slice(i, i + 50).join('|'), props, languages: 'tr|en', sitefilter: 'trwiki|enwiki' });
+    const uniq = [...new Set(ids)].filter(q => /^Q\d+$/.test(q));
+    const fetchChunk = async chunk => {
+        const d = await api({ action: 'wbgetentities', ids: chunk.join('|'), props, languages: 'tr|en' });
+        if (d.error) {
+            console.warn('wbgetentities hatası:', d.error.code, chunk.length);
+            if (chunk.length > 1) { const h = Math.ceil(chunk.length / 2); await fetchChunk(chunk.slice(0, h)); await fetchChunk(chunk.slice(h)); }
+            return;
+        }
         Object.assign(out, d.entities || {});
-        await sleep(300);
-    }
+    };
+    for (let i = 0; i < uniq.length; i += 50) { await fetchChunk(uniq.slice(i, i + 50)); await sleep(300); }
     return out;
 }
 
@@ -71,7 +77,11 @@ const claimIds = (ent, p) => ((ent.claims && ent.claims[p]) || [])
 const years = ent => ((ent.claims && ent.claims.P577) || [])
     .filter(c => c.mainsnak.datavalue).map(c => parseInt(c.mainsnak.datavalue.value.time.slice(1, 5), 10)).filter(Boolean);
 const imdbOf = ent => ((ent.claims && ent.claims.P345) || []).map(c => c.mainsnak.datavalue && c.mainsnak.datavalue.value).find(v => /^tt\d+$/.test(v || ''));
-const label = (ent, ...langs) => { for (const l of langs) if (ent.labels && ent.labels[l]) return ent.labels[l].value; return ''; };
+const label = (ent, ...langs) => {
+    for (const l of langs) if (ent.labels && ent.labels[l]) return ent.labels[l].value;
+    const any = ent.labels && Object.values(ent.labels)[0];
+    return any ? any.value : '';
+};
 const sitelinkCount = ent => Object.keys(ent.sitelinks || {}).length;
 const slug = s => s.toLocaleLowerCase('tr').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ı/g, 'i').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
 // Türkçe Wikipedia başlığından film adı: "Baba (film)", "Joker (2019 filmi)" → "Baba", "Joker"
@@ -101,7 +111,8 @@ const trTitle = t => t.replace(/\s*\((\d{4}\s+)?(filmi?|film|animasyon filmi|\d{
         if (!ok.length) { report.push(`- ${f.title} (${year}): Wikidata'da bulunamadı`); continue; }
         const [qid, e] = ok[0];
         const ys = years(e).filter(y => Math.abs(y - year) <= 1);
-        chosen.push({ list: f, qid, ent: e, year: Math.min(...ys) });
+        // Listedeki (IMDb) yıl Wikidata'daki tarihlerden biriyse onu, değilse en erken uyanı kullan
+        chosen.push({ list: f, qid, ent: e, year: ys.includes(year) ? year : Math.min(...ys) });
         await sleep(200);
     }
 
@@ -133,6 +144,7 @@ const trTitle = t => t.replace(/\s*\((\d{4}\s+)?(filmi?|film|animasyon filmi|\d{
             cast_all: [...new Set(castAll.map(nameOf))].join('|'),
         });
         if (c.year !== parseInt(c.list.year, 10)) report.push(`~ ${en}: yıl listede ${c.list.year}, Wikidata ${c.year}`);
+        if (!directors.length) report.push(`~ ${en}: yönetmen adı bulunamadı (${claimIds(e, 'P57').join(', ')})`);
         if (!castFamous.length) report.push(`~ ${en}: tanınmış oyuncu yok (oyuncu sorusu sorulmaz)`);
     }
     // aynı id çakışırsa yıl ekle
