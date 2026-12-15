@@ -137,9 +137,28 @@ function hidePlayStyleSelection() {
 }
 function showModeSelection() { playStyleSelection.style.display = 'none'; modeSelection.style.display = 'flex'; }
 
+// --- ANA MENÜ (konular) ---
+function showFutbolMenu() {
+    $('category-picker').style.display = 'none';
+    $('futbol-menu').style.display = 'flex';
+    $('lobbyTitle').textContent = 'Ortak Futbolcuyu Bul!';
+}
+$('catFutbol').addEventListener('click', showFutbolMenu);
+$('catFilm').addEventListener('click', () => {
+    try { sessionStorage.setItem('kesisimName', $('playerName').value.trim()); } catch (e) {}
+    window.location.href = 'film.html';
+});
+$('backToCategories').addEventListener('click', () => {
+    $('futbol-menu').style.display = 'none';
+    $('category-picker').style.display = 'flex';
+    $('lobbyTitle').textContent = 'Kesişim';
+});
+// XOX'tan dönüşte doğrudan futbol menüsü açılsın
+if (location.hash === '#futbol') showFutbolMenu();
+
 // --- OYUN SEÇİMİ (321 / XOX) ---
 $('pick321').addEventListener('click', () => {
-    $('game-picker').style.display = 'none';
+    $('futbol-menu').style.display = 'none';
     document.querySelector('.lobby-actions').style.display = 'flex';
 });
 $('pickXox').addEventListener('click', () => {
@@ -148,7 +167,7 @@ $('pickXox').addEventListener('click', () => {
 });
 $('backToPicker').addEventListener('click', () => {
     document.querySelector('.lobby-actions').style.display = 'none';
-    $('game-picker').style.display = 'flex';
+    $('futbol-menu').style.display = 'flex';
 });
 
 $('singlePlayerBtn').addEventListener('click', () => showPlayStyleSelection('single'));

@@ -19,6 +19,7 @@ if (DATA.errors.length) console.warn('Veri uyarıları:\n' + DATA.errors.join('\
 
 // XOX oyunu (3x3 tablo) kendi socket olaylarıyla aynı sunucuda çalışır
 require('./xox')(io, DATA);
+require('./film')(app, __dirname);
 
 // ---------- ayarlar ----------
 const WIN_SCORE = 5;

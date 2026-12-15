@@ -102,7 +102,7 @@ document.addEventListener('visibilitychange', () => {
 
 function leave() {
     if (roomCode) socket.emit('xox:leave', { code: roomCode });
-    setTimeout(() => { window.location.href = '/'; }, 150);
+    setTimeout(() => { window.location.href = '/#futbol'; }, 150);
 }
 $('xox-wait-exit').addEventListener('click', leave);
 $('xox-exit').addEventListener('click', leave);

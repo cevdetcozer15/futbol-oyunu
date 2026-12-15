@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FİLM: Kesişim</title>
+    <link rel="stylesheet" href="style.css?v=9">
+    <link rel="stylesheet" href="film.css?v=1">
+</head>
+<body class="film-body">
+    <!-- Başlangıç -->
+    <div id="film-start" class="screen active">
+        <div class="film-logo">🎬</div>
+        <h1>FİLM</h1>
+        <p class="film-sub">IMDb ilk 250 filmden 10 soru. Her soru için 20 saniyen var; ne kadar hızlı bilirsen o kadar çok puan.</p>
+        <button id="film-play" class="film-big-btn">▶️ Başla</button>
+        <div id="film-best" class="film-best"></div>
+        <div id="film-start-msg" class="film-msg"></div>
+        <button id="film-home" class="cancel-btn film-home-btn">⬅️ Ana Menü</button>
+    </div>
+
+    <!-- Soru -->
+    <div id="film-game" class="screen">
+        <div class="film-top">
+            <div class="film-progress">Soru <b id="film-qno">1</b>/<span id="film-qtotal">10</span></div>
+            <div id="film-timer" class="film-timer">20</div>
+            <div class="film-score"><b id="film-score">0</b> puan</div>
+        </div>
+        <div class="film-bar"><div id="film-bar-fill"></div></div>
+        <div id="film-question" class="film-question"></div>
+        <div id="film-options" class="film-options"></div>
+        <div id="film-info" class="film-info"></div>
+        <button id="film-next" class="film-big-btn film-next" style="display:none;">Sonraki ➡️</button>
+        <button id="film-quit" class="cancel-btn film-quit">🚪 Çıkış</button>
+    </div>
+
+    <!-- Sonuç -->
+    <div id="film-result" class="screen">
+        <div class="film-logo">🏆</div>
+        <h1 id="film-result-title">Bitti!</h1>
+        <div class="film-result-box">
+            <div><span id="film-correct">0</span>/<span id="film-total">10</span> doğru</div>
+            <div class="film-result-points"><span id="film-points">0</span> puan</div>
+            <div id="film-newbest" class="film-newbest" style="display:none;">🎉 Yeni rekor!</div>
+        </div>
+        <button id="film-again" class="film-big-btn">🔁 Tekrar Oyna</button>
+        <button id="film-home2" class="cancel-btn film-home-btn">⬅️ Ana Menü</button>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="film-app.js?v=1"></script>
+</body>
+</html>

@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kesişim: Futbol Online</title>
-    <link rel="stylesheet" href="style.css?v=8">
+    <title>Kesişim</title>
+    <link rel="stylesheet" href="style.css?v=9">
     <style>
         .custom-team-box { background: #34495e; padding: 15px; border-radius: 8px; margin: 15px 0; text-align: center; }
         .input-group { display: flex; justify-content: center; gap: 5px; margin-bottom: 10px; }
@@ -18,10 +18,25 @@
 <body>
     <!-- Lobi Ekranı -->
     <div id="lobby" class="screen active">
-        <h1>Ortak Futbolcuyu Bul!</h1>
+        <h1 id="lobbyTitle">Kesişim</h1>
         <input type="text" id="playerName" placeholder="Adını Yaz (Max 12 Harf)" maxlength="12">
 
-        <!-- Oyun seçimi -->
+        <!-- Ana menü: konular -->
+        <div id="category-picker" class="game-picker category-picker">
+            <button id="catFutbol" class="game-card cat-card">
+                <span class="cat-icon">⚽</span>
+                <span class="game-card-title">FUTBOL</span>
+                <span class="game-card-desc">321 ve XOX</span>
+            </button>
+            <button id="catFilm" class="game-card cat-card cat-film">
+                <span class="cat-icon">🎬</span>
+                <span class="game-card-title">FİLM</span>
+                <span class="game-card-desc">IMDb ilk 250 film bilgi yarışması</span>
+            </button>
+        </div>
+
+        <!-- FUTBOL: oyun seçimi -->
+        <div id="futbol-menu" class="futbol-menu" style="display: none;">
         <div id="game-picker" class="game-picker">
             <button id="pick321" class="game-card">
                 <span class="game-card-title">321</span>
@@ -31,6 +46,8 @@
                 <span class="game-card-title">XOX</span>
                 <span class="game-card-desc">3×3 tabloda kareleri kap, üçünü diz</span>
             </button>
+        </div>
+        <button id="backToCategories" class="cancel-btn back-cat-btn">⬅️ Ana Menü</button>
         </div>
 
         <div class="lobby-actions" style="display: none;">
@@ -135,6 +152,6 @@
 
     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
     <script src="/socket.io/socket.io.js"></script>
-    <script src="app.js?v=23"></script>
+    <script src="app.js?v=24"></script>
 </body>
 </html>

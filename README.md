@@ -1,6 +1,11 @@
-# Kesişim: Futbol Online
+# Kesişim
 
-İki takımın ortak futbolcusunu bulma oyunu. Tüm dosyalar repo kök dizininde durur.
+Konu konu bilgi oyunları. Giriş ekranındaki ana menüden konu seçilir:
+
+- **⚽ FUTBOL** — 321 (iki takımın ortak futbolcusu) ve XOX (3×3 tablo)
+- **🎬 FİLM** — IMDb ilk 250 filmden 4 şıklı sorular
+
+Tüm dosyalar repo kök dizininde durur.
 
 | Dosya | Görevi |
 |---|---|
@@ -41,3 +46,20 @@ Giriş ekranında **XOX** kutusu `xox.html` sayfasını açar. İki kişiliktir 
 - Tablolar elit/büyük takımlardan, her karede en az 2 doğru cevap olacak şekilde üretilir (`xox.js`).
 
 Dosyalar: `xox.js` (sunucu), `xox.html`, `xox-app.js`, `xox.css` (tarayıcı).
+
+## FİLM (IMDb ilk 250)
+
+Ana menüdeki **FİLM** kutusu `film.html` sayfasını açar: 10 soru, her soru 20 saniye, doğru cevap 100 puan + hız bonusu (en çok 100). En iyi skor tarayıcıda saklanır.
+
+| Dosya | Görevi |
+|---|---|
+| `films-list.csv` | IMDb ilk 250 listesi (film adı + yıl). Liste değişince burayı düzenle. |
+| `build-films.js` | listedeki her filmi Wikidata'da doğrular; IMDb kodu, Türkçe adı, yönetmen(ler), oyuncular → `films.csv` |
+| `films.csv` | soruların üretildiği doğrulanmış veri |
+| `film.js` | soru üretici (`GET /api/film/quiz`) |
+| `film.html`, `film-app.js`, `film.css` | film ekranı |
+| `.github/workflows/film-verisi.yml` | `build-films.js`'i GitHub'da çalıştırıp pull request açar (Actions → "Film verisini oluştur" → Run workflow) |
+
+Soru tipleri: filmin yönetmeni, yönetmenin filmi, vizyon yılı, oyuncunun oynadığı film, hangisi daha eski. Yanlış şıklar da veriden seçilir ve doğru olmadıkları kontrol edilir (örneğin oyuncu sorusunda yanlış şık olan filmlerin oyuncu listesinde o oyuncu yoktur).
+
+Yeni bir konu eklemek için: `index.html`'deki `category-picker` kutusuna bir kart, `app.js`'e tıklama olayı ve konunun kendi sayfası/modülü eklenir.
