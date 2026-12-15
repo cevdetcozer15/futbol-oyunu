@@ -95,7 +95,8 @@ const label = (ent, ...langs) => {
 const sitelinkCount = ent => Object.keys(ent.sitelinks || {}).length;
 const slug = s => s.toLocaleLowerCase('tr').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ı/g, 'i').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
 // Türkçe Wikipedia başlığından film adı: "Baba (film)", "Joker (2019 filmi)" → "Baba", "Joker"
-const trTitle = t => t.replace(/\s*\((\d{4}\s+)?(filmi?|film|animasyon filmi|\d{4} filmi)\)\s*$/i, '').trim();
+// "Hizmetçi (film, 2016)", "1917 (film, 2019)", "Joker (2019 filmi)", "Coco (film)" → parantez atılır
+const trTitle = t => t.replace(/\s*\([^)]*\bfilm[^)]*\)\s*$/i, '').trim();
 
 (async () => {
     const list = parseCSV(fs.readFileSync(path.join(DIR, 'films-list.csv'), 'utf8')).rows;
@@ -151,8 +152,8 @@ const trTitle = t => t.replace(/\s*\((\d{4}\s+)?(filmi?|film|animasyon filmi|\d{
         const tr = trWiki || label(e, 'tr') || en;
         const directors = claimIds(e, 'P57').map(nameOf).filter(Boolean);
         const castAll = claimIds(e, 'P161').filter(q => nameOf(q));
-        // Soru sorulacak oyuncular: oyuncu listesindeki ilk 8 içinden tanınmış olanlar (en çok 5)
-        const castFamous = castAll.slice(0, 8).filter(q => fame(q) >= 15).slice(0, 5);
+        // Soru sorulacak oyuncular: oyuncu listesindeki ilk 6 içinden çok tanınan (40+ dilde Wikipedia sayfası olan), en çok 4 kişi
+        const castFamous = castAll.slice(0, 6).filter(q => fame(q) >= 40).slice(0, 4);
         rows.push({
             id: slug(en) || c.qid.toLowerCase(), title: en, title_tr: tr, year: c.year,
             imdb: imdbOf(e), wikidata: c.qid,
