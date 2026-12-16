@@ -393,6 +393,7 @@ admir-mehmedi,freiburg,wikidata
 admir-mehmedi,leverkusen,wikidata
 admir-mehmedi,wolfsburg,wikidata
 adnan-gungor,adanaspor,wikidata
+adnan-gungor,karsiyaka,wikidata
 adnan-gungor,konyaspor,wikidata
 adnan-gungor,samsunspor,wikidata
 adnan-gungor,trabzonspor,wikidata
@@ -2952,6 +2953,7 @@ aritz-lopez-garai,athletic-bilbao,wikidata
 aritz-lopez-garai,celta-vigo,wikidata
 ariza-makukula,benfica,wikidata
 ariza-makukula,bolton,wikidata
+ariza-makukula,karsiyaka,wikidata
 ariza-makukula,kayserispor,wikidata
 ariza-makukula,leganes,wikidata
 ariza-makukula,manisaspor,wikidata
@@ -3299,6 +3301,7 @@ ayhan-akman,gaziantepspor,manuel
 aykut-akgun,adana-demirspor,wikidata
 aykut-akgun,karabukspor,wikidata
 aykut-akgun,karlsruher,wikidata
+aykut-akgun,karsiyaka,wikidata
 aykut-akgun,rizespor,wikidata
 aykut-akgun,trabzonspor,wikidata
 aykut-akgun,zeytinburnuspor,wikidata
@@ -3408,6 +3411,7 @@ baki-mercimek,ankaragucu,wikidata
 baki-mercimek,ankaraspor,wikidata
 baki-mercimek,besiktas,wikidata
 baki-mercimek,genclerbirligi,wikidata
+baki-mercimek,karsiyaka,wikidata
 baki-mercimek,osmanlispor,wikidata
 baki-mercimek,sunderland,wikidata
 balazs-dzsudzsak,anzhi,wikidata
@@ -3438,6 +3442,7 @@ baris-alper-yilmaz,kecioerengucu,manuel
 baris-atas,adanaspor,wikidata
 baris-atas,mersin-idmanyurdu,wikidata
 baris-atas,trabzonspor,wikidata
+baris-memis,karsiyaka,wikidata
 baris-memis,kayseri-erciyesspor,wikidata
 baris-memis,trabzonspor,wikidata
 baris-ozbek,galatasaray,manuel
@@ -3747,6 +3752,7 @@ berkant-goktan,gladbach,wikidata
 berkay-can-degirmencioglu,ankaraspor,wikidata
 berkay-can-degirmencioglu,bursaspor,wikidata
 berkay-can-degirmencioglu,fenerbahce,wikidata
+berkay-can-degirmencioglu,karsiyaka,wikidata
 berkay-can-degirmencioglu,kayserispor,wikidata
 berkay-can-degirmencioglu,osmanlispor,wikidata
 berkay-ozcan,karlsruher,wikidata
@@ -3884,6 +3890,7 @@ bilal-kisa,fenerbahce,wikidata
 bilal-kisa,galatasaray,wikidata
 bilal-kisa,izmirspor,wikidata
 bilal-kisa,karabukspor,wikidata
+bilal-kisa,karsiyaka,wikidata
 bilal-kisa,osmanlispor,wikidata
 bilel-mohsni,angers,wikidata
 bilel-mohsni,rangers,wikidata
@@ -4316,6 +4323,9 @@ bruno-gama,braga,wikidata
 bruno-gama,deportivo,wikidata
 bruno-gama,porto,wikidata
 bruno-gama,rio-ave,wikidata
+bruno-gaspar,fiorentina,wikidata
+bruno-gaspar,olympiacos,wikidata
+bruno-gaspar,vitoria-guimaraes,wikidata
 bruno-genesio,lyon,wikidata
 bruno-genesio,nice,wikidata
 bruno-germain,angers,wikidata
@@ -4452,6 +4462,7 @@ bulent-ataman,besiktas,wikidata
 bulent-ataman,erzurumspor,wikidata
 bulent-ataman,goztepe,wikidata
 bulent-ataman,karabukspor,wikidata
+bulent-ataman,karsiyaka,wikidata
 bulent-ataman,manisaspor,wikidata
 bulent-ataman,trabzonspor,wikidata
 bulent-uygun,fenerbahce,wikidata
@@ -4477,6 +4488,7 @@ cacau,stuttgart,wikidata
 cafercan-aksu,basaksehir,wikidata
 cafercan-aksu,galatasaray,wikidata
 cafercan-aksu,gaziantep-fk,wikidata
+cafercan-aksu,karsiyaka,wikidata
 cafercan-aksu,rizespor,wikidata
 cafu,ac-milan,manuel
 cafu,palmeiras,wikidata
@@ -4492,6 +4504,7 @@ cagdas-atan,trabzonspor,wikidata
 caglar-birinci,akhisarspor,wikidata
 caglar-birinci,galatasaray,wikidata
 caglar-birinci,istanbulspor,wikidata
+caglar-birinci,karsiyaka,wikidata
 caglar-birinci,kayserispor,wikidata
 caglar-birinci,trabzonspor,wikidata
 caglar-soyuncu,atletico-madrid,manuel
@@ -4583,9 +4596,11 @@ cameron-stewart,manchester-united,wikidata
 can-arat,antalyaspor,wikidata
 can-arat,basaksehir,wikidata
 can-arat,fenerbahce,wikidata
+can-arat,karsiyaka,wikidata
 can-arat,sivasspor,wikidata
 can-erdem,ankaraspor,wikidata
 can-erdem,besiktas,wikidata
+can-erdem,karsiyaka,wikidata
 can-erdem,kocaelispor,wikidata
 can-erdem,mersin-idmanyurdu,wikidata
 can-erdem,osmanlispor,wikidata
@@ -5560,6 +5575,7 @@ cihat-arslan,basaksehir,wikidata
 cihat-arslan,eskisehirspor,wikidata
 cihat-arslan,galatasaray,wikidata
 cihat-arslan,gaziantepspor,wikidata
+cihat-arslan,karsiyaka,wikidata
 cihat-arslan,kasimpasa,wikidata
 cihat-arslan,kayserispor,wikidata
 cihat-arslan,kocaelispor,wikidata
@@ -7793,6 +7809,9 @@ dieter-eckstein,west-ham,wikidata
 dieter-hecking,gladbach,wikidata
 dieter-hecking,hannover,wikidata
 dieter-hecking,wolfsburg,wikidata
+dietmar-beiersdorfer,hamburg,wikidata
+dietmar-beiersdorfer,koln,wikidata
+dietmar-beiersdorfer,werder-bremen,wikidata
 dietmar-hamann,bayern,wikidata
 dietmar-hamann,bolton,wikidata
 dietmar-hamann,liverpool,wikidata
@@ -7917,6 +7936,12 @@ dj-campbell,brentford,wikidata
 dj-campbell,derby,wikidata
 dj-campbell,leicester,wikidata
 dj-campbell,qpr,wikidata
+djalma-campos,alanyaspor,wikidata
+djalma-campos,genclerbirligi,wikidata
+djalma-campos,kasimpasa,wikidata
+djalma-campos,konyaspor,wikidata
+djalma-campos,paok,wikidata
+djalma-campos,porto,wikidata
 djamel-abdoun,manchester-city,wikidata
 djamel-abdoun,nantes,wikidata
 djamel-abdoun,nottingham-forest,wikidata
@@ -8035,6 +8060,7 @@ domilson-cordeiro-dos-santos,vitoria-guimaraes,wikidata
 domingos-duarte,deportivo,wikidata
 domingos-duarte,sporting,wikidata
 dominic-adiyiah,ac-milan,wikidata
+dominic-adiyiah,karsiyaka,wikidata
 dominic-adiyiah,partizan,wikidata
 dominic-adiyiah,reggina,wikidata
 dominic-ball,rangers,wikidata
@@ -8985,6 +9011,7 @@ emre-toraman,adanaspor,wikidata
 emre-toraman,eskisehirspor,wikidata
 emre-toraman,eyupspor,wikidata
 emre-toraman,genclerbirligi,wikidata
+emre-toraman,karsiyaka,wikidata
 emre-toraman,kasimpasa,wikidata
 emre-toraman,kayseri-erciyesspor,wikidata
 emre-toraman,konyaspor,wikidata
@@ -9176,6 +9203,7 @@ erhan-onal,galatasaray,wikidata
 erhan-onal,standard-liege,wikidata
 erhan-senturk,galatasaray,wikidata
 erhan-senturk,gaziantep-fk,wikidata
+erhan-senturk,karsiyaka,wikidata
 erhan-senturk,rizespor,wikidata
 eric-abidal,barcelona,wikidata
 eric-abidal,lille,wikidata
@@ -9414,6 +9442,7 @@ erwin-vandenbergh,anderlecht,wikidata
 erwin-vandenbergh,lille,wikidata
 eser-yagmur,besiktas,wikidata
 eser-yagmur,bursaspor,wikidata
+eser-yagmur,karsiyaka,wikidata
 eser-yagmur,kayseri-erciyesspor,wikidata
 eser-yagmur,konyaspor,wikidata
 espen-baardsen,everton,wikidata
@@ -10119,6 +10148,7 @@ ferdi-elmas,ankaraspor,wikidata
 ferdi-elmas,galatasaray,wikidata
 ferdi-elmas,gaziantep-fk,wikidata
 ferdi-elmas,karabukspor,wikidata
+ferdi-elmas,karsiyaka,wikidata
 ferdi-elmas,osmanlispor,wikidata
 ferdi-elmas,rizespor,wikidata
 ferdi-kadioglu,brighton,manuel
@@ -11272,6 +11302,8 @@ gedson-fernandes,tottenham,manuel
 geert-de-vlieger,anderlecht,wikidata
 geert-de-vlieger,club-brugge,wikidata
 geert-de-vlieger,manchester-city,wikidata
+gelson-dala,rio-ave,wikidata
+gelson-dala,sporting,wikidata
 gelson-fernandes,frankfurt,wikidata
 gelson-fernandes,freiburg,wikidata
 gelson-fernandes,leicester,wikidata
@@ -11704,6 +11736,7 @@ gino-coutinho,az,wikidata
 gino-coutinho,psv,wikidata
 gino-coutinho,vitesse,wikidata
 gintaras-stauce,galatasaray,wikidata
+gintaras-stauce,karsiyaka,wikidata
 gintaras-stauce,spartak-moscow,wikidata
 gionatha-spinesi,bari,wikidata
 gionatha-spinesi,inter,wikidata
@@ -12015,6 +12048,7 @@ gokhan-unal,basaksehir,wikidata
 gokhan-unal,fenerbahce,wikidata
 gokhan-unal,genclerbirligi,wikidata
 gokhan-unal,karabukspor,wikidata
+gokhan-unal,karsiyaka,wikidata
 gokhan-unal,kayserispor,wikidata
 gokhan-unal,osmanlispor,wikidata
 gokhan-unal,trabzonspor,wikidata
@@ -12443,6 +12477,7 @@ hakan-balta,galatasaray,manuel
 hakan-balta,manisaspor,manuel
 hakan-bayraktar,fenerbahce,wikidata
 hakan-bayraktar,gaziantepspor,wikidata
+hakan-bayraktar,karsiyaka,wikidata
 hakan-bayraktar,mersin-idmanyurdu,wikidata
 hakan-bayraktar,samsunspor,wikidata
 hakan-bayraktar,sivasspor,wikidata
@@ -12463,6 +12498,7 @@ hakan-cinemre,gaziantepspor,wikidata
 hakan-ozmert,antalyaspor,wikidata
 hakan-ozmert,basaksehir,wikidata
 hakan-ozmert,karabukspor,wikidata
+hakan-ozmert,karsiyaka,wikidata
 hakan-ozmert,kasimpasa,wikidata
 hakan-ozmert,sivasspor,wikidata
 hakan-sukur,blackburn,manuel
@@ -12768,6 +12804,11 @@ helder-barbosa,aek,wikidata
 helder-barbosa,akhisarspor,wikidata
 helder-barbosa,braga,wikidata
 helder-barbosa,porto,wikidata
+helder-costa,benfica,wikidata
+helder-costa,deportivo,wikidata
+helder-costa,leeds,wikidata
+helder-costa,monaco,wikidata
+helder-costa,wolves,wikidata
 helder-cristovao,benfica,wikidata
 helder-cristovao,deportivo,wikidata
 helder-cristovao,newcastle,wikidata
@@ -13190,6 +13231,7 @@ ibrahim-kas,besiktas,wikidata
 ibrahim-kas,bursaspor,wikidata
 ibrahim-kas,gaziantep-fk,wikidata
 ibrahim-kas,getafe,wikidata
+ibrahim-kas,karsiyaka,wikidata
 ibrahim-kas,kocaelispor,wikidata
 ibrahim-kas,mersin-idmanyurdu,wikidata
 ibrahim-mbaye,aston-villa,wikidata
@@ -13467,6 +13509,11 @@ ingi-h-jsted,arsenal,wikidata
 ingi-h-jsted,birmingham,wikidata
 ingo-anderbrugge,dortmund,wikidata
 ingo-anderbrugge,schalke,wikidata
+ingo-hertzsch,augsburg,wikidata
+ingo-hertzsch,frankfurt,wikidata
+ingo-hertzsch,hamburg,wikidata
+ingo-hertzsch,leverkusen,wikidata
+ingo-hertzsch,rb-leipzig,wikidata
 inigo-cordoba,alaves,wikidata
 inigo-cordoba,athletic-bilbao,wikidata
 inigo-diaz-de-cerio,athletic-bilbao,wikidata
@@ -15244,6 +15291,9 @@ joao-virginia,arsenal,wikidata
 joao-virginia,benfica,wikidata
 joao-virginia,everton,wikidata
 joao-virginia,reading,wikidata
+joaquim-alberto-silva,porto,wikidata
+joaquim-alberto-silva,rayo-vallecano,wikidata
+joaquim-alberto-silva,rio-ave,wikidata
 joaquin-caparros,leganes,wikidata
 joaquin-caparros,real-madrid,wikidata
 joaquin-correa,inter,wikidata
@@ -17243,6 +17293,7 @@ kenan-ozer,akhisarspor,wikidata
 kenan-ozer,antalyaspor,wikidata
 kenan-ozer,besiktas,wikidata
 kenan-ozer,istanbulspor,wikidata
+kenan-ozer,karsiyaka,wikidata
 kenan-ozer,kayseri-erciyesspor,wikidata
 kenan-ozer,konyaspor,wikidata
 kenan-ozer,rizespor,wikidata
@@ -17325,6 +17376,7 @@ kerem-demirbay,hoffenheim,manuel
 kerem-demirbay,kasimpasa,manuel
 kerem-demirbay,leverkusen,manuel
 kerem-inan,galatasaray,wikidata
+kerem-inan,karsiyaka,wikidata
 kerem-inan,mersin-idmanyurdu,wikidata
 kerem-inan,rizespor,wikidata
 kerem-inan,samsunspor,wikidata
@@ -19531,6 +19583,12 @@ manu-trigueros,granada,wikidata
 manu-trigueros,villarreal,wikidata
 manu,aek,wikidata
 manu,benfica,wikidata
+manucho,bucaspor,wikidata
+manucho,hull-city,wikidata
+manucho,manchester-united,wikidata
+manucho,manisaspor,wikidata
+manucho,panathinaikos,wikidata
+manucho,rayo-vallecano,wikidata
 manuel-akanji,basel,manuel
 manuel-akanji,dortmund,manuel
 manuel-akanji,inter,manuel
@@ -21015,6 +21073,9 @@ mateus-fernandes,southampton,wikidata
 mateus-fernandes,sporting,wikidata
 mateus-fernandes,tottenham,wikidata
 mateus-fernandes,west-ham,wikidata
+mateus-galiano-da-costa,boavista,wikidata
+mateus-galiano-da-costa,gil-vicente,wikidata
+mateus-galiano-da-costa,sporting,wikidata
 mateus-parana,ankaraspor,wikidata
 mateus-parana,bursaspor,wikidata
 mateus-parana,fenerbahce,wikidata
@@ -21701,6 +21762,7 @@ mehdi-zeffane,rennes,wikidata
 mehmet-akgun,besiktas,wikidata
 mehmet-akgun,dortmund,wikidata
 mehmet-akgun,genclerbirligi,wikidata
+mehmet-akgun,karsiyaka,wikidata
 mehmet-akgun,kasimpasa,wikidata
 mehmet-akgun,kayseri-erciyesspor,wikidata
 mehmet-aksu,adanaspor,wikidata
@@ -21709,6 +21771,7 @@ mehmet-aksu,besiktas,wikidata
 mehmet-aksu,eyupspor,wikidata
 mehmet-aksu,galatasaray,wikidata
 mehmet-aksu,istanbulspor,wikidata
+mehmet-aksu,karsiyaka,wikidata
 mehmet-akyuz,akhisarspor,wikidata
 mehmet-akyuz,besiktas,wikidata
 mehmet-akyuz,genclerbirligi,wikidata
@@ -22986,6 +23049,7 @@ murat-akca,sivasspor,wikidata
 murat-akyuz,adana-demirspor,wikidata
 murat-akyuz,ankaraspor,wikidata
 murat-akyuz,galatasaray,wikidata
+murat-akyuz,karsiyaka,wikidata
 murat-akyuz,kayseri-erciyesspor,wikidata
 murat-akyuz,osmanlispor,wikidata
 murat-akyuz,samsunspor,wikidata
@@ -23010,6 +23074,7 @@ murat-hacioglu,osmanlispor,wikidata
 murat-hacioglu,rizespor,wikidata
 murat-ocak,ankaragucu,wikidata
 murat-ocak,basaksehir,wikidata
+murat-ocak,karsiyaka,wikidata
 murat-ocak,rizespor,wikidata
 murat-ocak,trabzonspor,wikidata
 murat-sahin,adanaspor,wikidata
@@ -23021,6 +23086,7 @@ murat-sahin,kasimpasa,wikidata
 murat-sahin,konyaspor,wikidata
 murat-sahin,rizespor,wikidata
 murat-tosun,ankaraspor,wikidata
+murat-tosun,karsiyaka,wikidata
 murat-tosun,konyaspor,wikidata
 murat-tosun,manisaspor,wikidata
 murat-tosun,osmanlispor,wikidata
@@ -23044,6 +23110,7 @@ mustafa-akbas,trabzonspor,wikidata
 mustafa-asan,akhisarspor,wikidata
 mustafa-asan,besiktas,wikidata
 mustafa-asan,eskisehirspor,wikidata
+mustafa-asan,karsiyaka,wikidata
 mustafa-asan,manisaspor,wikidata
 mustafa-dogan,besiktas,wikidata
 mustafa-dogan,fenerbahce,wikidata
@@ -23314,6 +23381,7 @@ necati-ates,antalyaspor,manuel
 necati-ates,basaksehir,wikidata
 necati-ates,eskisehirspor,manuel
 necati-ates,galatasaray,manuel
+necati-ates,karsiyaka,wikidata
 necati-ates,kayseri-erciyesspor,wikidata
 necati-ates,osmanlispor,wikidata
 necati-ates,real-sociedad,manuel
@@ -24149,6 +24217,7 @@ olcan-adin,antalyaspor,wikidata
 olcan-adin,fenerbahce,wikidata
 olcan-adin,galatasaray,manuel
 olcan-adin,gaziantepspor,manuel
+olcan-adin,karsiyaka,wikidata
 olcan-adin,trabzonspor,manuel
 olcay-sahan,besiktas,manuel
 olcay-sahan,gladbach,wikidata
@@ -24580,6 +24649,7 @@ ozgur-bayer,adanaspor,wikidata
 ozgur-bayer,ankaragucu,wikidata
 ozgur-bayer,ankaraspor,wikidata
 ozgur-bayer,gaziantepspor,wikidata
+ozgur-bayer,karsiyaka,wikidata
 ozgur-bayer,kayseri-erciyesspor,wikidata
 ozgur-bayer,kocaelispor,wikidata
 ozgur-bayer,osmanlispor,wikidata
@@ -24607,6 +24677,7 @@ ozgurcan-ozcan,adanaspor,wikidata
 ozgurcan-ozcan,akhisarspor,wikidata
 ozgurcan-ozcan,galatasaray,wikidata
 ozgurcan-ozcan,gaziantepspor,wikidata
+ozgurcan-ozcan,karsiyaka,wikidata
 ozgurcan-ozcan,kayserispor,wikidata
 ozgurcan-ozcan,rizespor,wikidata
 ozkan-kocturk,fenerbahce,wikidata
@@ -26223,6 +26294,7 @@ raman-chibsah,sassuolo,wikidata
 ramazan-kursunlu,adana-demirspor,wikidata
 ramazan-kursunlu,ankaraspor,wikidata
 ramazan-kursunlu,besiktas,wikidata
+ramazan-kursunlu,karsiyaka,wikidata
 ramazan-kursunlu,osmanlispor,wikidata
 ramazan-kursunlu,rizespor,wikidata
 ramazan-ozcan,besiktas,wikidata
@@ -26422,6 +26494,7 @@ razvan-rat,west-ham,wikidata
 recep-biler,balikesirspor,wikidata
 recep-biler,fenerbahce,wikidata
 recep-biler,gaziantepspor,wikidata
+recep-biler,karsiyaka,wikidata
 recep-biler,manisaspor,wikidata
 recep-cetin,besiktas,wikidata
 recep-cetin,istanbulspor,wikidata
@@ -26836,6 +26909,7 @@ ridvan-simsek,antalyaspor,wikidata
 ridvan-simsek,besiktas,wikidata
 ridvan-simsek,gaziantepspor,wikidata
 ridvan-simsek,karabukspor,wikidata
+ridvan-simsek,karsiyaka,wikidata
 ridvan-yilmaz,besiktas,manuel
 ridvan-yilmaz,rangers,manuel
 rigobert-song,galatasaray,manuel
@@ -27558,6 +27632,8 @@ ronael-pierre-gabriel,monaco,wikidata
 ronael-pierre-gabriel,nantes,wikidata
 ronael-pierre-gabriel,saint-etienne,wikidata
 ronael-pierre-gabriel,strasbourg,wikidata
+ronald-araujo-2,barcelona,wikidata
+ronald-araujo-2,liverpool,wikidata
 ronald-araujo,aek,wikidata
 ronald-araujo,barcelona,manuel
 ronald-araujo,boca-juniors,wikidata
@@ -27875,6 +27951,10 @@ rui-fonte,sporting,wikidata
 rui-jorge,porto,wikidata
 rui-jorge,rio-ave,wikidata
 rui-jorge,sporting,wikidata
+rui-marques,hertha,wikidata
+rui-marques,hull-city,wikidata
+rui-marques,leeds,wikidata
+rui-marques,stuttgart,wikidata
 rui-patricio,atalanta,manuel
 rui-patricio,roma,manuel
 rui-patricio,sporting,manuel
@@ -28078,6 +28158,7 @@ saffet-sancakli,kocaelispor,wikidata
 saffet-sancakli,konyaspor,wikidata
 sahin-aygunes,antalyaspor,wikidata
 sahin-aygunes,karlsruher,wikidata
+sahin-aygunes,karsiyaka,wikidata
 sahin-aygunes,kasimpasa,wikidata
 sahin-aygunes,trabzonspor,wikidata
 sahr-senesie,dortmund,wikidata
@@ -28795,6 +28876,7 @@ serdar-dursun,karagumruk,manuel
 serdar-dursun,kocaelispor,manuel
 serdar-eylik,ankaraspor,wikidata
 serdar-eylik,galatasaray,wikidata
+serdar-eylik,karsiyaka,wikidata
 serdar-eylik,kayseri-erciyesspor,wikidata
 serdar-eylik,osmanlispor,wikidata
 serdar-eylik,samsunspor,wikidata
@@ -29123,6 +29205,7 @@ serkan-kurtulus,bursaspor,wikidata
 serkan-kurtulus,galatasaray,wikidata
 serkan-kurtulus,genclerbirligi,wikidata
 serkan-kurtulus,goztepe,wikidata
+serkan-kurtulus,karsiyaka,wikidata
 serkan-kurtulus,kayserispor,wikidata
 serkan-ozsoy,adana-demirspor,wikidata
 serkan-ozsoy,fenerbahce,wikidata
@@ -29166,6 +29249,7 @@ seyit-cem-unsal,kocaelispor,wikidata
 seyit-cem-unsal,trabzonspor,wikidata
 sezer-badur,antalyaspor,wikidata
 sezer-badur,gaziantepspor,wikidata
+sezer-badur,karsiyaka,wikidata
 sezer-badur,manisaspor,wikidata
 sezer-badur,sivasspor,wikidata
 sezer-badur,trabzonspor,wikidata
@@ -30374,6 +30458,7 @@ tabare-viudez,kasimpasa,wikidata
 tabare-viudez,river-plate,wikidata
 taha-yalciner,adana-demirspor,wikidata
 taha-yalciner,fenerbahce,wikidata
+taha-yalciner,karsiyaka,wikidata
 taha-yalciner,samsunspor,wikidata
 tahar-el-khalej,benfica,wikidata
 tahar-el-khalej,southampton,wikidata
@@ -30523,6 +30608,7 @@ taye-taiwo,bursaspor,wikidata
 taye-taiwo,dynamo-kyiv,wikidata
 taye-taiwo,marseille,wikidata
 taye-taiwo,qpr,wikidata
+tayfun-cora,karsiyaka,wikidata
 tayfun-cora,kayserispor,wikidata
 tayfun-cora,manisaspor,wikidata
 tayfun-cora,trabzonspor,wikidata
@@ -30974,6 +31060,9 @@ timo-hildebrand,schalke,wikidata
 timo-hildebrand,sporting,wikidata
 timo-hildebrand,stuttgart,wikidata
 timo-hildebrand,valencia,wikidata
+timo-rost,austria-wien,wikidata
+timo-rost,rb-leipzig,wikidata
+timo-rost,stuttgart,wikidata
 timo-schultz,st-pauli,wikidata
 timo-schultz,werder-bremen,wikidata
 timo-werner,chelsea,wikidata
@@ -32518,6 +32607,7 @@ wilfried-bony,stoke,wikidata
 wilfried-bony,swansea,wikidata
 wilfried-bony,vitesse,wikidata
 wilfried-dalmat,club-brugge,wikidata
+wilfried-dalmat,karsiyaka,wikidata
 wilfried-dalmat,marseille,wikidata
 wilfried-dalmat,nantes,wikidata
 wilfried-dalmat,standard-liege,wikidata
@@ -33044,6 +33134,7 @@ youssef-en-nesyri,malaga,wikidata
 youssef-en-nesyri,sevilla,manuel
 youssouf-falikou-fofana,al-nassr,wikidata
 youssouf-falikou-fofana,bordeaux,wikidata
+youssouf-falikou-fofana,karsiyaka,wikidata
 youssouf-falikou-fofana,monaco,wikidata
 youssouf-fofana,ac-milan,manuel
 youssouf-fofana,monaco,manuel
@@ -33271,6 +33362,7 @@ zeno-debast,sporting,wikidata
 zijad-svrakic,adana-demirspor,wikidata
 zijad-svrakic,ankaragucu,wikidata
 zijad-svrakic,galatasaray,wikidata
+zijad-svrakic,karsiyaka,wikidata
 zinedine-zidane,bordeaux,wikidata
 zinedine-zidane,juventus,manuel
 zinedine-zidane,real-madrid,manuel
