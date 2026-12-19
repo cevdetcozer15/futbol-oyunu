@@ -120,16 +120,30 @@ async function resolveList(list, kind) {
             Object.keys(d.entities || {}).filter(k => /^Q\d+$/.test(k)).forEach(k => cands.add(k));
         }
         const ents = await getEntities([...cands], 'claims|sitelinks|labels');
+        const exact = e => [label(e, 'en'), label(e, 'mul'), label(e, 'tr')].some(l => fold(l) === fold(f.title))
+            || (e.sitelinks && e.sitelinks.trwiki && fold(cleanWikiTitle(e.sitelinks.trwiki.title)) === fold(f.title));
         const ok = Object.entries(ents).filter(([, e]) => {
-            if (!imdbOf(e) || !yearsOf(e, yearProps).some(y => Math.abs(y - year) <= 1)) return false;
-            if (isFilm) return claimIds(e, 'P57').length > 0;
-            // dizi: yayın kanalı, sezon sayısı ya da bölüm sayısı olmalı (film değil)
-            return !!(e.claims && (e.claims.P449 || e.claims.P2437 || e.claims.P1113)) && !claimIds(e, 'P31').includes('Q11424');
+            const ys = yearsOf(e, yearProps);
+            const yearOk = ys.some(y => Math.abs(y - year) <= 1);
+            if (isFilm) return imdbOf(e) && yearOk && claimIds(e, 'P57').length > 0;
+            // dizi: film olmamalı; kanal, sezon/bölüm sayısı ya da "televizyon dizisi" türü olmalı
+            const p31 = claimIds(e, 'P31');
+            if (p31.includes('Q11424')) return false;
+            const seriesish = !!(e.claims && (e.claims.P449 || e.claims.P2437 || e.claims.P1113))
+                || p31.some(q => ['Q5398426', 'Q1259759', 'Q581714', 'Q15416', 'Q21191270'].includes(q));
+            if (!seriesish) return false;
+            // Türk dizilerinde Wikidata'da IMDb kodu ya da yıl eksik olabiliyor: adı birebir uyuyorsa kabul
+            if (f.origin === 'tr') return (yearOk || (!ys.length && exact(e))) && (imdbOf(e) || exact(e));
+            return imdbOf(e) && yearOk;
         });
-        const score = e => ([label(e, 'en'), label(e, 'mul'), label(e, 'tr')].some(l => fold(l) === fold(f.title)) ? 1000 : 0)
+        const score = e => (exact(e) ? 1000 : 0)
             + (yearsOf(e, yearProps).includes(year) ? 200 : 0) + fameOf(e);
         ok.sort((a, b) => score(b[1]) - score(a[1]));
-        if (!ok.length) { report.push(`- ${f.title} (${year}): Wikidata'da bulunamadı`); continue; }
+        if (!ok.length) {
+            const seen = Object.entries(ents).slice(0, 4).map(([q, e]) => `${q} ${label(e, 'tr', 'en', 'mul')} [${yearsOf(e, yearProps).join('/') || 'yıl yok'}${imdbOf(e) ? '' : ', IMDb yok'}]`).join('; ');
+            report.push(`- ${f.title} (${year}): Wikidata'da bulunamadı (adaylar: ${seen || 'yok'})`);
+            continue;
+        }
         const qid = ok[0][0];
         const e = (await getEntities([qid], 'claims|sitelinks|labels'))[qid] || ok[0][1];
         chosen.push({ list: f, qid, ent: e, year });
@@ -144,11 +158,18 @@ async function resolveList(list, kind) {
     console.log(`Liste: ${films.length} film, ${series.length} dizi`);
     const F = await resolveList(films, 'film');
     const S = await resolveList(series, 'dizi');
+    // Türk dizileri: listedeki sırayla ilk 30 (sondakiler yedek)
+    let trCount = 0;
+    S.chosen = S.chosen.filter(c => c.list.origin !== 'tr' || ++trCount <= 30);
     const all = [...F.chosen.map(c => ({ ...c, kind: 'film' })), ...S.chosen.map(c => ({ ...c, kind: 'dizi' }))];
 
     // kişiler, karakterler, kanallar
     const linked = all.flatMap(c => [...claimIds(c.ent, 'P57'), ...claimIds(c.ent, 'P161'), ...claimIds(c.ent, 'P674'), ...claimIds(c.ent, 'P449')]);
     const ref = await getEntities(linked, 'labels|sitelinks');
+    // Karakterler: gerçek kişiler (insan, Q5) soru olmaz; birden çok yapımda geçebilirler (Churchill, Elizabeth II)
+    const charIds = [...new Set(all.flatMap(c => claimIds(c.ent, 'P674')))];
+    const charEnt = await getEntities(charIds, 'claims');
+    const isFictional = q => charEnt[q] && !claimIds(charEnt[q], 'P31').includes('Q5');
     const nameOf = q => stripParen(label(ref[q], 'en', 'mul', 'tr') || label(ref[q], 'tr'));
     const trNameOf = q => stripParen(label(ref[q], 'tr', 'mul', 'en'));
     const fame = q => fameOf(ref[q]);
@@ -157,6 +178,7 @@ async function resolveList(list, kind) {
     const report = [...F.report, ...S.report];
     const seen = new Set();
     const famousActors = new Map(); // ad -> qid
+    const famousChars = new Map();  // karakter adı -> qid
     for (const c of all) {
         if (seen.has(c.qid)) { report.push(`- ${c.list.title}: başka satırla aynı kayda eşleşti (${c.qid}), atlandı`); continue; }
         seen.add(c.qid);
@@ -171,7 +193,9 @@ async function resolveList(list, kind) {
         const minFame = tr ? 8 : 40;
         const castFamous = castIds.slice(0, tr ? 8 : 6).filter(q => fame(q) >= minFame).slice(0, 5);
         castFamous.forEach(q => famousActors.set(tr ? trNameOf(q) : nameOf(q), q));
-        const characters = claimIds(e, 'P674').filter(q => fame(q) >= (tr ? 2 : 8)).map(q => tr ? trNameOf(q) : nameOf(q)).filter(Boolean).slice(0, 6);
+        const charQs = claimIds(e, 'P674').filter(q => isFictional(q) && fame(q) >= (tr ? 2 : 8)).slice(0, 6);
+        charQs.forEach(q => famousChars.set(tr ? trNameOf(q) : nameOf(q), q));
+        const characters = charQs.map(q => tr ? trNameOf(q) : nameOf(q)).filter(Boolean);
         const directorIds = claimIds(e, 'P57');
         const row = {
             id: slug(title) || c.qid.toLowerCase(), kind: c.kind, origin: c.list.origin || '',
@@ -202,7 +226,16 @@ async function resolveList(list, kind) {
             if (!d.continue) break;
             offset = d.continue.sroffset;
         }
-        castWorks.push({ name, wikidata: q, works: [...works].join('|') });
+        castWorks.push({ type: 'actor', name, wikidata: q, works: [...works].join('|') });
+        await sleep(120);
+    }
+    // Karakterler: hangi yapımlarda geçtiği (yapımın karakter listesi P674 + karakterin kendi "yer aldığı eser" P1441)
+    for (const [name, q] of famousChars) {
+        const works = new Set(all.filter(c => claimIds(c.ent, 'P674').includes(q)).map(c => c.qid));
+        claimIds(charEnt[q] || {}, 'P1441').forEach(w => { if (allQ.has(w)) works.add(w); });
+        const d = await api({ action: 'query', list: 'search', srsearch: `haswbstatement:P674=${q}`, srlimit: '500', srnamespace: '0' });
+        (d.query && d.query.search || []).forEach(x => { if (allQ.has(x.title)) works.add(x.title); });
+        castWorks.push({ type: 'character', name, wikidata: q, works: [...works].join('|') });
         await sleep(120);
     }
 
@@ -212,7 +245,8 @@ async function resolveList(list, kind) {
         '# Film ve dizi verisi raporu', '',
         `- Film: **${rows.film.length}** / ${films.length} (tanınmış oyuncusu olan ${count('film', 'cast')}, karakteri olan ${count('film', 'characters')}, ünlü yönetmenli ${count('film', 'directors_famous')})`,
         `- Dizi: **${rows.dizi.length}** / ${series.length} (Türk ${rows.dizi.filter(r => r.origin === 'tr').length}, yabancı ${rows.dizi.filter(r => r.origin !== 'tr').length}; oyuncusu olan ${count('dizi', 'cast')}, karakteri olan ${count('dizi', 'characters')}, kanalı olan ${count('dizi', 'network')})`,
-        `- Tanınmış oyuncu: **${castWorks.length}**`, '',
+        `- Tanınmış oyuncu: **${castWorks.filter(c => c.type === 'actor').length}**, karakter: **${castWorks.filter(c => c.type === 'character').length}**`, '',
+        '## Birden çok yapımda geçen karakterler', '', ...castWorks.filter(c => c.type === 'character' && c.works.includes('|')).map(c => `- ${c.name}: ${c.works.split('|').map(q => (all.find(x => x.qid === q) || {}).list?.title || q).join(', ')}`), '',
         '## Diziler', '', ...rows.dizi.map(r => `- ${r.title}${r.title !== r.title_tr ? ` / ${r.title_tr}` : ''} (${r.year}) — ${r.network || '?'} — ${r.cast || '-'} — ${r.characters || '-'}`), '',
         '## Notlar', '', report.length ? report.join('\n') : '(yok)', '',
     ].join('\n');
@@ -221,6 +255,6 @@ async function resolveList(list, kind) {
     if (rows.film.length < 150 || rows.dizi.length < 40) { console.error('Çok az kayıt doğrulandı, dosyalar yazılmadı.'); process.exit(1); }
     fs.writeFileSync(path.join(DIR, 'films.csv'), toCSV(head, rows.film));
     fs.writeFileSync(path.join(DIR, 'series.csv'), toCSV(head, rows.dizi));
-    fs.writeFileSync(path.join(DIR, 'cast-works.csv'), toCSV(['name', 'wikidata', 'works'], castWorks));
+    fs.writeFileSync(path.join(DIR, 'cast-works.csv'), toCSV(['type', 'name', 'wikidata', 'works'], castWorks));
     fs.writeFileSync(path.join(DIR, 'QUIZ_RAPORU.md'), summary);
 })().catch(e => { console.error(e); process.exit(1); });
