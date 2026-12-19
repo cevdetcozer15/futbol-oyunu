@@ -1,0 +1,117 @@
+/* FİLM / DİZİ bilgi yarışması */
+.qz-logo { font-size: 3.2rem; line-height: 1; margin-bottom: 4px; }
+.quiz-body h1 { color: #e67e22; text-shadow: 0 0 14px rgba(230,126,34,0.5), 0 2px 4px #000; margin-bottom: 8px; }
+.qz-sub { max-width: 420px; color: #fff; text-shadow: 0 1px 3px #000; line-height: 1.4; margin: 0 0 18px; }
+.qz-big-btn { background-color: #e67e22; font-size: 1.15rem; padding: 14px 30px; max-width: 300px; width: 100%; }
+.qz-big-btn:hover { background-color: #d35400; }
+.qz-home-btn { max-width: 300px; margin-top: 14px; }
+.qz-best { margin-top: 12px; color: #f1c40f; font-weight: bold; text-shadow: 0 1px 3px #000; min-height: 1.2em; }
+.qz-msg { margin-top: 8px; color: #fff; min-height: 1.2em; text-shadow: 0 1px 3px #000; }
+
+.qz-top { display: flex; align-items: center; justify-content: space-between; width: 100%; max-width: 560px;
+    background: rgba(0,0,0,0.7); border: 1px solid rgba(255,255,255,0.15); border-radius: 12px; padding: 10px 16px; box-sizing: border-box; }
+.qz-progress, .qz-score { color: #fff; font-size: 1rem; min-width: 90px; }
+.qz-score { text-align: right; } .qz-score b { color: #f1c40f; }
+.qz-timer { width: 46px; height: 46px; border-radius: 50%; border: 3px solid #e67e22; display: flex; align-items: center; justify-content: center;
+    font-size: 1.3rem; font-weight: 900; color: #fff; }
+.qz-timer.low { border-color: #e74c3c; color: #e74c3c; animation: qz-pulse 0.6s infinite alternate; }
+@keyframes qz-pulse { to { transform: scale(1.08); } }
+.qz-bar { width: 100%; max-width: 560px; height: 6px; background: rgba(255,255,255,0.15); border-radius: 3px; margin: 10px 0 4px; overflow: hidden; }
+#qz-bar-fill { height: 100%; width: 100%; background: linear-gradient(90deg, #e74c3c, #e67e22, #f1c40f); transition: width 0.2s linear; }
+
+.qz-question { width: 100%; max-width: 560px; box-sizing: border-box; background: rgba(0,0,0,0.75); border-radius: 14px; padding: 20px 18px;
+    margin: 12px 0; font-size: 1.25rem; font-weight: bold; color: #fff; line-height: 1.4; border-left: 5px solid #e67e22; text-align: left; }
+.qz-options { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; width: 100%; max-width: 560px; }
+.qz-option { display: flex; align-items: center; gap: 10px; margin: 0; padding: 14px 12px; text-align: left; font-size: 1rem; font-weight: 600;
+    background: rgba(0,0,0,0.72); border: 2px solid rgba(255,255,255,0.25); border-radius: 12px; color: #fff; min-height: 62px; }
+.qz-option:hover:not(:disabled) { border-color: #e67e22; background: rgba(230,126,34,0.18); transform: translateY(-2px); }
+.qz-option:disabled { cursor: default; opacity: 0.75; }
+.qz-option.right { background: #27ae60; border-color: #2ecc71; opacity: 1; }
+.qz-option.wrong { background: #c0392b; border-color: #e74c3c; opacity: 1; animation: qz-shake 0.35s; }
+@keyframes qz-shake { 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
+.qz-letter { flex-shrink: 0; width: 28px; height: 28px; border-radius: 50%; background: rgba(255,255,255,0.15); display: flex; align-items: center; justify-content: center; font-weight: 900; color: #f1c40f; }
+.qz-opt-text { overflow-wrap: anywhere; line-height: 1.25; }
+.qz-info { min-height: 2.6em; margin-top: 12px; max-width: 560px; color: #ddd; font-size: 0.92rem; line-height: 1.45; text-shadow: 0 1px 3px #000; }
+.qz-info .ok { color: #2ecc71; font-size: 1.05rem; } .qz-info .no { color: #e74c3c; font-size: 1.05rem; }
+.qz-next { margin-top: 10px; }
+.qz-quit { max-width: 160px; margin-top: 16px; padding: 8px 14px; font-size: 0.9rem; }
+
+.qz-result-box { background: rgba(0,0,0,0.75); border-radius: 14px; padding: 18px 30px; margin: 6px 0 18px; color: #fff; font-size: 1.2rem; }
+.qz-result-points { font-size: 2.4rem; font-weight: 900; color: #f1c40f; margin-top: 6px; }
+.qz-newbest { color: #2ecc71; font-weight: bold; margin-top: 6px; }
+
+@media (max-width: 520px) {
+    .qz-options { grid-template-columns: 1fr; }
+    .qz-question { font-size: 1.1rem; padding: 16px 14px; }
+    .qz-option { min-height: 52px; }
+}
+
+/* sinema arka planı: kırmızı perde ışığı + karanlık salon */
+body.quiz-body {
+    background:
+        radial-gradient(ellipse at 50% -10%, rgba(230,126,34,0.35), transparent 55%),
+        repeating-linear-gradient(90deg, rgba(120,10,20,0.55) 0 22px, rgba(70,5,12,0.55) 22px 44px),
+        #0b0507;
+    background-attachment: fixed;
+}
+body.quiz-body::after { content: ''; position: fixed; inset: 0; pointer-events: none;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.15), rgba(0,0,0,0.75) 70%); z-index: -1; }
+.qz-option { transition: transform 0.15s, background-color 0.15s, border-color 0.15s; }
+
+/* --- kategori renkleri: film turuncu, dizi mor --- */
+body.quiz-body { --qz: #e67e22; --qz-dark: #d35400; --qz-glow: rgba(230,126,34,0.45); }
+body.cat-dizi { --qz: #9b59b6; --qz-dark: #8e44ad; --qz-glow: rgba(155,89,182,0.5);
+    background:
+        radial-gradient(ellipse at 50% -10%, rgba(155,89,182,0.4), transparent 55%),
+        radial-gradient(circle at 80% 110%, rgba(52,152,219,0.25), transparent 50%),
+        #07060d;
+    background-attachment: fixed; }
+.quiz-body h1 { color: var(--qz); text-shadow: 0 0 14px var(--qz-glow), 0 2px 4px #000; }
+.qz-big-btn { background-color: var(--qz); }
+.qz-big-btn:hover { background-color: var(--qz-dark); }
+.qz-question { border-left-color: var(--qz); }
+.qz-timer { border-color: var(--qz); }
+.qz-option:hover:not(:disabled) { border-color: var(--qz); background: rgba(255,255,255,0.08); }
+.qz-option.chosen:not(.right):not(.wrong) { border-color: #f1c40f; background: rgba(241,196,15,0.18); opacity: 1; }
+#qz-bar-fill { background: linear-gradient(90deg, #e74c3c, var(--qz), #f1c40f); }
+
+/* online kutusu */
+.qz-online-box { margin-top: 22px; width: 100%; max-width: 340px; background: rgba(0,0,0,0.6); border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 14px; padding: 14px 16px 16px; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; }
+.qz-online-box h3 { margin: 0 0 10px; color: #fff; }
+.qz-online-box input { width: 100%; max-width: none; margin: 0 0 8px; box-sizing: border-box; }
+.qz-alt { background-color: rgba(255,255,255,0.15) !important; border: 2px solid var(--qz); margin: 0 0 8px; padding: 10px; }
+.qz-alt:hover { background-color: var(--qz) !important; }
+.qz-join-row { display: flex; gap: 8px; width: 100%; }
+.qz-join-row input { flex: 1; margin: 0; text-align: center; letter-spacing: 4px; font-weight: bold; }
+.qz-join-row button { margin: 0; padding: 10px 18px; background-color: #27ae60; }
+
+/* bekleme odası */
+.qz-lobby-players { display: flex; flex-direction: column; gap: 6px; width: 100%; max-width: 320px; margin: 6px 0 16px; }
+.qz-lp { background: rgba(0,0,0,0.65); border-radius: 10px; padding: 10px 14px; color: #fff; text-align: left; font-weight: 600; }
+.qz-lp.you { border: 2px solid var(--qz); }
+#qz-lobby-code { color: #f1c40f; letter-spacing: 6px; }
+
+/* geç / sonraki */
+.qz-actions { display: flex; gap: 10px; justify-content: center; align-items: center; margin-top: 6px; min-height: 52px; }
+.qz-skip { background-color: rgba(255,255,255,0.14); border: 2px solid rgba(255,255,255,0.35); padding: 10px 22px; margin: 0; }
+.qz-skip:hover { background-color: rgba(255,255,255,0.25); }
+.qz-next { margin: 0; width: auto; }
+.qz-info .skip { color: #f1c40f; font-size: 1.05rem; }
+
+/* skor tablosu */
+.qz-board { width: 100%; max-width: 560px; margin-top: 14px; border-collapse: collapse; background: rgba(0,0,0,0.7); border-radius: 12px; overflow: hidden; color: #fff; font-size: 0.95rem; }
+.qz-board th { background: rgba(255,255,255,0.1); padding: 7px 6px; font-size: 0.85rem; color: #ddd; }
+.qz-board td { padding: 8px 6px; border-top: 1px solid rgba(255,255,255,0.08); text-align: center; }
+.qz-board .qz-pname { text-align: left; font-weight: 700; max-width: 140px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.qz-board tr.you td { background: rgba(255,255,255,0.08); }
+.qz-board tr.you .qz-pname { color: var(--qz); }
+.qz-board tr.off { opacity: 0.5; }
+.qz-board .qz-pts { font-weight: 900; color: #f1c40f; }
+.qz-board .gain { color: #2ecc71; font-weight: 700; }
+.qz-final { font-size: 1.05rem; margin: 4px 0 16px; }
+.qz-final td { padding: 11px 8px; }
+
+.qz-toast { position: fixed; left: 50%; bottom: 26px; transform: translateX(-50%) translateY(40px); opacity: 0; background: rgba(0,0,0,0.88);
+    color: #fff; padding: 10px 18px; border-radius: 10px; transition: all 0.25s; pointer-events: none; z-index: 50; max-width: 90%; }
+.qz-toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }

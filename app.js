@@ -144,10 +144,12 @@ function showFutbolMenu() {
     $('lobbyTitle').textContent = 'Ortak Futbolcuyu Bul!';
 }
 $('catFutbol').addEventListener('click', showFutbolMenu);
-$('catFilm').addEventListener('click', () => {
-    try { sessionStorage.setItem('kesisimName', $('playerName').value.trim()); } catch (e) {}
-    window.location.href = 'film.html';
-});
+function openQuiz(cat) {
+    try { const n = $('playerName').value.trim(); if (n) sessionStorage.setItem('kesisimName', n); } catch (e) {}
+    window.location.href = 'quiz.html?cat=' + cat;
+}
+$('catFilm').addEventListener('click', () => openQuiz('film'));
+$('catDizi').addEventListener('click', () => openQuiz('dizi'));
 $('backToCategories').addEventListener('click', () => {
     $('futbol-menu').style.display = 'none';
     $('category-picker').style.display = 'flex';

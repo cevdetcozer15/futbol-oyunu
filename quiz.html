@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kesişim</title>
+    <link rel="stylesheet" href="style.css?v=10">
+    <link rel="stylesheet" href="quiz.css?v=1">
+</head>
+<body class="quiz-body">
+    <!-- Başlangıç: tek kişi / online -->
+    <div id="qz-start" class="screen active">
+        <div id="qz-logo" class="qz-logo">🎬</div>
+        <h1 id="qz-title">FİLM</h1>
+        <p id="qz-sub" class="qz-sub"></p>
+        <button id="qz-solo" class="qz-big-btn">▶️ Tek Kişi Oyna</button>
+        <div id="qz-best" class="qz-best"></div>
+
+        <div class="qz-online-box">
+            <h3>🌐 Arkadaşlarınla Oyna</h3>
+            <input type="text" id="qz-name" placeholder="Adını Yaz (Max 12 Harf)" maxlength="12">
+            <button id="qz-create" class="qz-big-btn qz-alt">Oda Kur</button>
+            <div class="qz-join-row">
+                <input type="text" id="qz-code" placeholder="Oda Kodu" inputmode="numeric" maxlength="4">
+                <button id="qz-join">Katıl</button>
+            </div>
+        </div>
+        <div id="qz-msg" class="qz-msg"></div>
+        <button id="qz-home" class="cancel-btn qz-home-btn">⬅️ Ana Menü</button>
+    </div>
+
+    <!-- Online bekleme odası -->
+    <div id="qz-lobby" class="screen">
+        <div class="qz-logo">🌐</div>
+        <h1>Oda <span id="qz-lobby-code">----</span></h1>
+        <p class="qz-sub">Arkadaşların ana menüden aynı kategoriyi seçip bu kodla katılabilir.</p>
+        <div id="qz-lobby-players" class="qz-lobby-players"></div>
+        <button id="qz-startgame" class="qz-big-btn">▶️ Oyunu Başlat</button>
+        <div id="qz-lobby-wait" class="qz-msg"></div>
+        <button id="qz-lobby-leave" class="cancel-btn qz-home-btn">🚪 Odadan Çık</button>
+    </div>
+
+    <!-- Soru -->
+    <div id="qz-game" class="screen">
+        <div class="qz-top">
+            <div class="qz-progress">Soru <b id="qz-qno">1</b>/<span id="qz-qtotal">10</span></div>
+            <div id="qz-timer" class="qz-timer">20</div>
+            <div class="qz-score"><b id="qz-score">0</b> puan</div>
+        </div>
+        <div class="qz-bar"><div id="qz-bar-fill"></div></div>
+        <div id="qz-question" class="qz-question"></div>
+        <div id="qz-options" class="qz-options"></div>
+        <div id="qz-info" class="qz-info"></div>
+        <div class="qz-actions">
+            <button id="qz-skip" class="qz-skip">Geç ⏭️</button>
+            <button id="qz-next" class="qz-big-btn qz-next" style="display:none;">Sonraki ➡️</button>
+        </div>
+        <table id="qz-board" class="qz-board"></table>
+        <button id="qz-quit" class="cancel-btn qz-quit">🚪 Çıkış</button>
+    </div>
+
+    <!-- Sonuç -->
+    <div id="qz-result" class="screen">
+        <div class="qz-logo">🏆</div>
+        <h1 id="qz-result-title">Bitti!</h1>
+        <table id="qz-final" class="qz-board qz-final"></table>
+        <div id="qz-newbest" class="qz-newbest" style="display:none;">🎉 Yeni rekor!</div>
+        <button id="qz-again" class="qz-big-btn">🔁 Tekrar Oyna</button>
+        <div id="qz-again-wait" class="qz-msg"></div>
+        <button id="qz-home2" class="cancel-btn qz-home-btn">⬅️ Ana Menü</button>
+    </div>
+
+    <div id="qz-toast" class="qz-toast"></div>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="quiz-app.js?v=1"></script>
+</body>
+</html>

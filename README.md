@@ -4,6 +4,7 @@ Konu konu bilgi oyunları. Giriş ekranındaki ana menüden konu seçilir:
 
 - **⚽ FUTBOL** — 321 (iki takımın ortak futbolcusu) ve XOX (3×3 tablo)
 - **🎬 FİLM** — IMDb ilk 250 filmden 4 şıklı sorular
+- **📺 DİZİ** — en sevilen 30 Türk ve 50 yabancı diziden 4 şıklı sorular
 
 Tüm dosyalar repo kök dizininde durur.
 
@@ -47,19 +48,21 @@ Giriş ekranında **XOX** kutusu `xox.html` sayfasını açar. İki kişiliktir 
 
 Dosyalar: `xox.js` (sunucu), `xox.html`, `xox-app.js`, `xox.css` (tarayıcı).
 
-## FİLM (IMDb ilk 250)
+## FİLM ve DİZİ
 
-Ana menüdeki **FİLM** kutusu `film.html` sayfasını açar: 10 soru, her soru 20 saniye, doğru cevap 100 puan + hız bonusu (en çok 100). En iyi skor tarayıcıda saklanır.
+Ana menüdeki **FİLM** / **DİZİ** kutuları `quiz.html?cat=film` / `quiz.html?cat=dizi` sayfasını açar.
+
+- **Tek kişi:** 10 soru, her soru 20 saniye. Doğru cevap 100 puan + hız bonusu (en çok 100). **Geç ⏭️** ile soru atlanır. Altta skor tablosu (puan, doğru, yanlış, geçilen). En iyi skor tarayıcıda saklanır.
+- **Online:** "Oda Kur" 4 haneli kod verir, arkadaşlar aynı kategoriden kodla katılır (2-8 kişi). Oda sahibi başlatır; herkes aynı soruyu aynı anda görür. Herkes cevaplayınca ya da süre dolunca doğru cevap ve kimin ne kazandığı gösterilir, 4,5 sn sonra sıradaki soruya geçilir. Puanlar cevap açılınca işlenir (rakibin doğru bildiği soru sırasında görünmez). Sonunda sıralama tablosu; oda sahibi yeni oyun başlatabilir.
+
+Soru tipleri (yıl sorulmaz): oyuncu hangi yapımda oynadı, iki oyuncu hangi yapımda birlikte oynadı, karakter hangi yapımın, Türkiye'deki adından orijinal ad, ünlü yönetmenin filmi / filmin yönetmeni, Türk dizisinin kanalı. Yanlış şıklar da veriden seçilir ve gerçekten yanlış oldukları kontrol edilir: oyuncuların ve karakterlerin Wikidata'da geçtiği bütün yapımlar tersine aranır (`cast-works.csv`), böylece "Saul Goodman" sorusunda Breaking Bad yanlış şık olarak çıkmaz.
 
 | Dosya | Görevi |
 |---|---|
-| `films-list.csv` | IMDb ilk 250 listesi (film adı + yıl). Liste değişince burayı düzenle. |
-| `build-films.js` | listedeki her filmi Wikidata'da doğrular; IMDb kodu, Türkçe adı, yönetmen(ler), oyuncular → `films.csv` |
-| `films.csv` | soruların üretildiği doğrulanmış veri |
-| `film.js` | soru üretici (`GET /api/film/quiz`) |
-| `film.html`, `film-app.js`, `film.css` | film ekranı |
-| `.github/workflows/film-verisi.yml` | `build-films.js`'i GitHub'da çalıştırıp pull request açar (Actions → "Film verisini oluştur" → Run workflow) |
-
-Soru tipleri: filmin yönetmeni, yönetmenin filmi, vizyon yılı, oyuncunun oynadığı film, hangisi daha eski. Yanlış şıklar da veriden seçilir ve doğru olmadıkları kontrol edilir (örneğin oyuncu sorusunda yanlış şık olan filmlerin oyuncu listesinde o oyuncu yoktur).
+| `films-list.csv`, `series-list.csv` | film ve dizi listeleri (ad, yıl; dizide köken `tr` / `yabanci`). Liste değişince burayı düzenle. |
+| `build-quiz-data.js` | listeleri Wikidata'da doğrular → `films.csv`, `series.csv`, `cast-works.csv` |
+| `quiz.js` | soru üretici, `GET /api/quiz/film`, `/api/quiz/dizi`, online odalar (`quiz:*` olayları) |
+| `quiz.html`, `quiz-app.js`, `quiz.css` | film / dizi ekranı |
+| `.github/workflows/quiz-verisi.yml` | veriyi GitHub'da üretip pull request açar (Actions → "Film ve dizi verisini oluştur" → Run workflow) |
 
 Yeni bir konu eklemek için: `index.html`'deki `category-picker` kutusuna bir kart, `app.js`'e tıklama olayı ve konunun kendi sayfası/modülü eklenir.
