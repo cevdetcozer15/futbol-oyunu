@@ -55,7 +55,7 @@ Ana menüdeki **FİLM** / **DİZİ** kutuları `quiz.html?cat=film` / `quiz.html
 - **Tek kişi:** 10 soru, her soru 20 saniye. Doğru cevap 100 puan + hız bonusu (en çok 100). **Geç ⏭️** ile soru atlanır. Altta skor tablosu (puan, doğru, yanlış, geçilen). En iyi skor tarayıcıda saklanır.
 - **Online:** "Oda Kur" 4 haneli kod verir, arkadaşlar aynı kategoriden kodla katılır (2-8 kişi). Oda sahibi başlatır; herkes aynı soruyu aynı anda görür. Herkes cevaplayınca ya da süre dolunca doğru cevap ve kimin ne kazandığı gösterilir, 4,5 sn sonra sıradaki soruya geçilir. Puanlar cevap açılınca işlenir (rakibin doğru bildiği soru sırasında görünmez). Sonunda sıralama tablosu; oda sahibi yeni oyun başlatabilir.
 
-Soru tipleri (yıl sorulmaz): oyuncu hangi yapımda oynadı, iki oyuncu hangi yapımda birlikte oynadı, karakter hangi yapımın, Türkiye'deki adından orijinal ad, ünlü yönetmenin filmi / filmin yönetmeni, Türk dizisinin kanalı. Yanlış şıklar da veriden seçilir ve gerçekten yanlış oldukları kontrol edilir: oyuncuların ve karakterlerin Wikidata'da geçtiği bütün yapımlar tersine aranır (`cast-works.csv`), böylece "Saul Goodman" sorusunda Breaking Bad yanlış şık olarak çıkmaz.
+Soru tipleri (yıl sorulmaz): oyuncu hangi yapımda oynadı, iki oyuncu hangi yapımda birlikte oynadı, karakter hangi yapımın, Türkiye'deki adından İngilizce ad, ünlü yönetmenin filmi / filmin yönetmeni, Türk dizisinin kanalı. Yanlış şıklar da veriden seçilir ve gerçekten yanlış oldukları kontrol edilir: oyuncuların ve karakterlerin Wikidata'da geçtiği bütün yapımlar tersine aranır (`cast-works.csv`), böylece "Saul Goodman" sorusunda Breaking Bad yanlış şık olarak çıkmaz.
 
 | Dosya | Görevi |
 |---|---|

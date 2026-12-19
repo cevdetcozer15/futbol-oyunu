@@ -182,7 +182,7 @@ function makeGenerators(DATA, cat) {
             const wrongs = distinct(sameGroup(it), 3, x => x !== it && x.origin !== 'tr' && fold(x.titleTr) !== fold(it.titleTr), x => x.title).map(x => x.title);
             if (wrongs.length < 3) return null;
             used.add(it.id);
-            return makeQuestion(`🇹🇷 Türkiye'de "${it.titleTr}" adıyla bilinen ${wordGen} orijinal adı nedir?`, it.title, wrongs, info(it), it);
+            return makeQuestion(`🇹🇷 Türkiye'de "${it.titleTr}" adıyla bilinen ${wordGen} İngilizce adı nedir?`, it.title, wrongs, info(it), it);
         },
         // "X filminin yönetmeni kim?" (yalnızca çok tanınan yönetmenler)
         director(used) {
