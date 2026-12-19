@@ -226,7 +226,7 @@ async function resolveList(list, kind) {
             if (!d.continue) break;
             offset = d.continue.sroffset;
         }
-        castWorks.push({ type: 'actor', name, wikidata: q, works: [...works].join('|') });
+        castWorks.push({ type: 'actor', name, wikidata: q, fame: fame(q), works: [...works].join('|') });
         await sleep(120);
     }
     // Karakterler: hangi yapımlarda geçtiği (yapımın karakter listesi P674 + karakterin kendi "yer aldığı eser" P1441)
@@ -235,7 +235,7 @@ async function resolveList(list, kind) {
         claimIds(charEnt[q] || {}, 'P1441').forEach(w => { if (allQ.has(w)) works.add(w); });
         const d = await api({ action: 'query', list: 'search', srsearch: `haswbstatement:P674=${q}`, srlimit: '500', srnamespace: '0' });
         (d.query && d.query.search || []).forEach(x => { if (allQ.has(x.title)) works.add(x.title); });
-        castWorks.push({ type: 'character', name, wikidata: q, works: [...works].join('|') });
+        castWorks.push({ type: 'character', name, wikidata: q, fame: fame(q), works: [...works].join('|') });
         await sleep(120);
     }
 
@@ -255,6 +255,6 @@ async function resolveList(list, kind) {
     if (rows.film.length < 150 || rows.dizi.length < 40) { console.error('Çok az kayıt doğrulandı, dosyalar yazılmadı.'); process.exit(1); }
     fs.writeFileSync(path.join(DIR, 'films.csv'), toCSV(head, rows.film));
     fs.writeFileSync(path.join(DIR, 'series.csv'), toCSV(head, rows.dizi));
-    fs.writeFileSync(path.join(DIR, 'cast-works.csv'), toCSV(['type', 'name', 'wikidata', 'works'], castWorks));
+    fs.writeFileSync(path.join(DIR, 'cast-works.csv'), toCSV(['type', 'name', 'wikidata', 'fame', 'works'], castWorks));
     fs.writeFileSync(path.join(DIR, 'QUIZ_RAPORU.md'), summary);
 })().catch(e => { console.error(e); process.exit(1); });
