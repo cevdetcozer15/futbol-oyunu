@@ -131,7 +131,18 @@ function makeMemeGenerators(DATA) {
             if (wrongs.length < 3) return null;
             items.filter(x => fold(x.name) === fold(m.name)).forEach(x => used.add(x.id));
             const q = makeQuestion('😂 Bu sahne nereden?', memeName(m), wrongs, m.nameTr ? `${m.name}: "${m.nameTr}"` : m.name, null);
-            q.media = { youtube: m.youtube, start: m.start, clip: MEME_CLIP };
+            q.media = { youtube: m.youtube, start: m.start };
+            return q;
+        },
+        // Kesme ekranında işaretlenmiş sahneler: video replikte durur, devamı sorulur
+        replik(used) {
+            const cuts = DATA.cuts || new Map();
+            const m = pick(items.filter(x => !used.has(x.id) && cuts.has(x.id)));
+            if (!m) return null;
+            const c = cuts.get(m.id);
+            items.filter(x => fold(x.name) === fold(m.name)).forEach(x => used.add(x.id));
+            const q = makeQuestion('🎬 Devamı ne?', c.answer, c.wrongs, `${m.name}${m.nameTr ? ': "' + m.nameTr + '"' : ''}`, null);
+            q.media = { youtube: m.youtube, start: m.start, stopAt: c.cut };
             return q;
         },
     };
@@ -250,7 +261,7 @@ function makeGenerators(DATA, cat) {
 const PLANS = {
     film: ['actor', 'duo', 'character', 'trName', 'actor', 'director', 'duo', 'character', 'byDirector', 'actor'],
     dizi: ['actor', 'character', 'network', 'duo', 'actor', 'trName', 'character', 'network', 'duo', 'actor'],
-    meme: Array(10).fill('meme'),
+    meme: [...Array(5).fill('replik'), ...Array(5).fill('meme')],   // kesilmiş sahne yoksa hepsi "nereden"
 };
 function makeQuiz(DATA, cat, n = 10) {
     const gen = makeGenerators(DATA, cat);
@@ -259,7 +270,7 @@ function makeQuiz(DATA, cat, n = 10) {
     const used = new Set();
     const out = [];
     for (let i = 0; out.length < n && i < n * 8; i++) {
-        const type = i < plan.length ? plan[i] : pick(types);
+        const type = i < plan.length ? plan[i] : (cat === 'meme' ? 'meme' : pick(types));
         const q = gen[type](used);
         if (q) out.push({ type, ...q });
     }

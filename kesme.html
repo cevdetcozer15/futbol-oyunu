@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>Kesme Ekranı: Kesişim</title>
+    <link rel="stylesheet" href="kesme.css?v=1">
+</head>
+<body>
+    <!-- Giriş -->
+    <div id="ke-login" class="ke-card ke-login">
+        <h1>✂️ Kesme Ekranı</h1>
+        <p>MEME sahnelerinde "Devamı ne?" sorusu için repliğin kesileceği yeri işaretle.</p>
+        <input type="password" id="ke-pass" placeholder="Şifre" autocomplete="current-password">
+        <button id="ke-login-btn">Giriş</button>
+        <div id="ke-login-msg" class="ke-msg"></div>
+    </div>
+
+    <!-- Ekran -->
+    <div id="ke-main" style="display:none;">
+        <header class="ke-top">
+            <h1>✂️ Kesme Ekranı</h1>
+            <div id="ke-progress" class="ke-progress"></div>
+        </header>
+        <div id="ke-warn" class="ke-warn" style="display:none;"></div>
+
+        <div class="ke-pick">
+            <select id="ke-filter">
+                <option value="todo">Kesilmemişler</option>
+                <option value="done">Kesilmişler</option>
+                <option value="all">Hepsi</option>
+            </select>
+            <select id="ke-select"></select>
+        </div>
+
+        <div class="ke-card">
+            <div class="ke-title"><b id="ke-name"></b> <span id="ke-scene"></span></div>
+            <div id="ke-hint" class="ke-hint"></div>
+            <div class="ke-video"><div id="ke-player"></div></div>
+            <div class="ke-time">Şu an: <b id="ke-now">0.0</b> sn &nbsp;·&nbsp; Kesme: <b id="ke-cut">—</b></div>
+            <div class="ke-controls">
+                <button data-seek="-2">⏪ 2 sn</button>
+                <button data-seek="-0.5">◀ 0,5</button>
+                <button id="ke-play" class="ke-play">▶️</button>
+                <button data-seek="0.5">0,5 ▶</button>
+                <button data-seek="2">2 sn ⏩</button>
+            </div>
+            <div class="ke-controls">
+                <button id="ke-mark" class="ke-mark">✂️ Burada Kes</button>
+                <button id="ke-preview" class="ke-preview">👁️ Önizle</button>
+            </div>
+            <p class="ke-help">Replik söylenirken, cevabı ele vermeden hemen önce <b>Burada Kes</b>'e bas. <b>Önizle</b> sahneyi baştan oynatır ve kestiğin yerde durdurur.</p>
+        </div>
+
+        <div class="ke-card">
+            <label>✅ Doğru devamı</label>
+            <input type="text" id="ke-answer" maxlength="120" placeholder="Kesmeden sonra söylenen">
+            <label>❌ Yanlış şıklar</label>
+            <input type="text" class="ke-wrong" maxlength="120" placeholder="Yanlış şık 1">
+            <input type="text" class="ke-wrong" maxlength="120" placeholder="Yanlış şık 2">
+            <input type="text" class="ke-wrong" maxlength="120" placeholder="Yanlış şık 3">
+            <div class="ke-controls">
+                <button id="ke-save" class="ke-save">💾 Kaydet</button>
+                <button id="ke-next" class="ke-next">Sonraki ➡️</button>
+            </div>
+            <button id="ke-remove" class="ke-remove" style="display:none;">🗑️ Bu sahnenin kesmesini sil</button>
+        </div>
+        <a class="ke-back" href="/">⬅️ Ana sayfa</a>
+    </div>
+
+    <div id="ke-toast" class="ke-toast"></div>
+    <script src="https://www.youtube.com/iframe_api"></script>
+    <script src="kesme.js?v=1"></script>
+</body>
+</html>

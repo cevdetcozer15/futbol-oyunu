@@ -1,0 +1,21 @@
+{
+  "_aciklama": "Kesme ekranında hazır gelen öneriler. 'ipucu' = videoda aranacak replik, 'cevap' = kesmeden sonra gelen doğru devam, 'yanlislar' = 3 yanlış şık. Ekranda değiştirilebilir.",
+  "g-o-r-a-tahta-yok-evet-hava": { "ipucu": "Ateş, su, toprak... tahta yok!", "cevap": "Evet, hava!", "yanlislar": ["Evet, demir!", "Evet, elektrik!", "Evet, tahta!"] },
+  "g-o-r-a-uzatma-tanisalim-arif-ben": { "ipucu": "Uzatma, tanışalım. Arif ben.", "cevap": "Ben de Mehmet, Zeytinburnu çocuğuyum.", "yanlislar": ["Ben de Faruk, Kadıköy çocuğuyum.", "Ben de Ahmet, Kasımpaşa çocuğuyum.", "Ben de Hasan, Bakırköy çocuğuyum."] },
+  "yahsi-bati-selam-sana-demir-ayak": { "ipucu": "Selam sana demir ayak...", "cevap": "Merhaba kartal gözü.", "yanlislar": ["Merhaba kara bulut.", "Selam sana da yağız at.", "Hoş geldin uzun kulak."] },
+  "hababam-sinifi-ben-bu-yaz-neredeydim": { "ipucu": "Bilin bakalım, ben bu yaz neredeydim?", "cevap": "Kayseri olabilir mi?", "yanlislar": ["Antalya olabilir mi?", "Köyde miydiniz hocam?", "Almanya olabilir mi?"] },
+  "kolpacino-elbet-bizim-de-ciceklerimiz-acacak": { "ipucu": "Elbet bizim de...", "cevap": "Elbet bizim de çiçeklerimiz açacak.", "yanlislar": ["Elbet bizim de günümüz gelecek.", "Elbet bizim de bahçemiz olacak.", "Elbet bizim de yolumuz açılacak."] },
+  "eyyvah-eyvah-2-ilac-kullaniyorum": { "ipucu": "İlaç kullanıyorum ben.", "cevap": "İçme o zaman!", "yanlislar": ["Ye o zaman!", "Doktora git o zaman!", "Bana da ver o zaman!"] },
+  "recep-ivedik-starbucks-sahnesi": { "ipucu": "Tall, grande, venti...", "cevap": "Bitti gitti, hadi la!", "yanlislar": ["Bir çay ver, hadi la!", "Küçük, orta, büyük, hadi la!", "Duble olsun, hadi la!"] },
+  "buyuk-e-samet-buyuk": { "ipucu": "Samet, bize büyük E yaz!", "cevap": "Büyük E Samet, büyük!", "yanlislar": ["Küçük e Samet, küçük!", "Güzel yaz Samet, güzel!", "Tahtaya yaz Samet, tahtaya!"] },
+  "artiz-ne-arar-la-bazarda": { "ipucu": "Pazarda artış var mı?", "cevap": "Artiz ne arar la bazarda!", "yanlislar": ["Artış yok la, düşüş var!", "Bazarda her şey var la!", "Domatesler pahalı la!"] },
+  "herkesin-hayatina-kimse-karisamaz": { "ipucu": "O şekil giyinir, bu şekil giyinir...", "cevap": "Herkesin hayatına kimse karışamaz.", "yanlislar": ["Herkes kendi bilir kardeşim.", "Moda bu, moda!", "Bize ne, giyinsinler."] },
+  "muslugu-actim-tipasini-taktim": { "ipucu": "Bıktım...", "cevap": "Musluğu açtım, tıpasını taktım.", "yanlislar": ["Suyu kestim, vanayı kapattım.", "Kapıyı açtım, ışığı yaktım.", "Çayı koydum, ocağı yaktım."] },
+  "okuyom-ben-ya": { "ipucu": "Ne yapıyorsun?", "cevap": "Okuyom ben ya!", "yanlislar": ["Uyuyom ben ya!", "Yazıyom ben ya!", "Çalışıyom ben ya!"] },
+  "ama-kafamiz-nasi-guzel": { "ipucu": "Ama...", "cevap": "Ama kafamız nası güzel!", "yanlislar": ["Ama havamız nası güzel!", "Ama sesimiz nası güzel!", "Ama yolumuz nası güzel!"] },
+  "kan-benim-damar-benim": { "ipucu": "Sivrisinekler...", "cevap": "Kan benim, damar benim!", "yanlislar": ["Can benim, canan benim!", "Ev benim, bahçe benim!", "Sivrisinek benim, ilaç senin!"] },
+  "kalk-kiz-sogan-hazirla": { "ipucu": "Ben sana ne dedim?", "cevap": "Kalk kız soğan hazırla!", "yanlislar": ["Kalk kız çay demle!", "Kalk kız sofrayı kur!", "Kalk kız bulaşığı yıka!"] },
+  "ray-malifalitiko": { "ipucu": "Ray malifalitiko...", "cevap": "Ray şalimalitiko!", "yanlislar": ["Ray kalimerotiko!", "Ray marifetiko!", "Ray şimşirotiko!"] },
+  "rapci-coban-bu-cocuga-niye-boyle-yaptin-leyla": { "ipucu": "Leyla...", "cevap": "Bu çocuğa niye böyle yaptın Leyla?", "yanlislar": ["Bu koyunlara niye böyle yaptın Leyla?", "Bu kalbe niye böyle yaptın Leyla?", "Bu dağlara niye küstün Leyla?"] },
+  "jamiryu": { "ipucu": "Jamiroquai diyebilir misiniz?", "cevap": "Jamiryu!", "yanlislar": ["Camiroki!", "Jamirokuay!", "Jamiro kuay!"] }
+}

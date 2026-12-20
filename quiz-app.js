@@ -4,7 +4,7 @@ const CAT = ['dizi', 'meme'].includes(new URLSearchParams(location.search).get('
 const META = {
     film: { logo: '🎬', title: 'FİLM', sub: 'IMDb ilk 250 filmden 10 soru. Bilemediğin soruyu geçebilirsin; ne kadar hızlı bilirsen o kadar çok puan.' },
     dizi: { logo: '📺', title: 'DİZİ', sub: 'En sevilen Türk ve yabancı dizilerden 10 soru. Bilemediğin soruyu geçebilirsin; ne kadar hızlı bilirsen o kadar çok puan.' },
-    meme: { logo: '😂', title: 'MEME', sub: 'Efsane Türk film sahneleri, dizi replikleri ve viral videolar! Sahne oynarken nereden olduğunu bil; ne kadar hızlı bilirsen o kadar çok puan. Sesi açmayı unutma 🔊' },
+    meme: { logo: '😂', title: 'MEME', sub: 'Efsane Türk film sahneleri, dizi replikleri ve viral videolar! Sahne oynarken nereden olduğunu bil, replik yarıda kesilince devamını tahmin et! Ne kadar hızlı bilirsen o kadar çok puan. Sesi açmayı unutma 🔊' },
 }[CAT];
 const QUESTION_TIME = 20;
 document.body.classList.add('cat-' + CAT);
@@ -78,10 +78,12 @@ const Video = (() => {
         tapTimer = setTimeout(() => { if (player.getPlayerState() !== 1 && player.getPlayerState() !== 2) $('qz-tap').style.display = 'block'; }, 2200);
     }
     function stop() { stopAt = null; clearInterval(poll); clearTimeout(tapTimer); $('qz-tap').style.display = 'none'; try { player && player.pauseVideo(); } catch (e) {} }
-    function resume() { try { player.playVideo(); } catch (e) {} $('qz-tap').style.display = 'none'; }
-    return { ensure, play, stop, resume, current: () => current };
+    function resume() { stopAt = null; try { player.playVideo(); } catch (e) {} $('qz-tap').style.display = 'none'; }
+    // Telefon otomatik oynatmayı engellediyse: dokununca oynat (kesme noktası korunur)
+    function kick() { try { player.playVideo(); } catch (e) {} $('qz-tap').style.display = 'none'; }
+    return { ensure, play, stop, resume, kick, current: () => current };
 })();
-$('qz-tap').addEventListener('click', () => Video.resume());
+$('qz-tap').addEventListener('click', () => Video.kick());
 let mediaNow = null;   // şu anki sorunun videosu
 let canReplay = false;
 function showMedia(media, phase) {
@@ -89,15 +91,19 @@ function showMedia(media, phase) {
     mediaNow = media || null;
     $('qz-media').style.display = media ? 'flex' : 'none';
     if (!media) { Video.stop(); return; }
-    // Video durdurulmaz: soru boyunca oynar, cevaptan sonra da kaldığı yerden devam eder
-    const from = media.start || 0;
-    canReplay = false;
-    $('qz-replay').style.display = 'none';
+    // "Nereden?" sorusu: video durmadan oynar. "Devamı ne?" sorusu: replikte (stopAt) durur.
+    // Cevaptan sonra video baştan yüklenmeden kaldığı yerden devam eder.
+    const from = media.start || 0, stopAt = media.stopAt || null;
     const cur = Video.current();
-    if (phase === 'clip') Video.play(media.youtube, from, null);
-    else if (phase === 'reveal' && (!cur || cur.id !== media.youtube)) Video.play(media.youtube, from, null);
+    canReplay = phase === 'clip' && !!stopAt;
+    $('qz-replay').style.display = canReplay ? 'inline-block' : 'none';
+    if (phase === 'clip') Video.play(media.youtube, from, stopAt);
+    else if (phase === 'reveal') {
+        if (!cur || cur.id !== media.youtube) Video.play(media.youtube, stopAt || from, null);
+        else if (stopAt) Video.resume();
+    }
 }
-$('qz-replay').addEventListener('click', () => { if (mediaNow && canReplay) Video.play(mediaNow.youtube, mediaNow.start || 0, (mediaNow.start || 0) + (mediaNow.clip || 3)); });
+$('qz-replay').addEventListener('click', () => { if (mediaNow && canReplay) Video.play(mediaNow.youtube, mediaNow.start || 0, mediaNow.stopAt); });
 // Meme'de oynatıcıyı kullanıcının ilk dokunuşunda hazırla (telefonlarda sesli oynatma için)
 if (CAT === 'meme') ['qz-solo', 'qz-create', 'qz-join', 'qz-startgame'].forEach(id => $(id).addEventListener('click', () => { $('qz-media').style.display = 'flex'; Video.ensure(); }, true));
 
