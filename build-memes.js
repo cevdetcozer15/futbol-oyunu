@@ -57,7 +57,12 @@ async function oembed(id) {
 (async () => {
     const list = parseCSV(fs.readFileSync(path.join(DIR, 'memes-list.csv'), 'utf8'));
     const rows = [], bad = [];
+    const okNames = new Set(), ids = new Set();
     for (const m of list) {
+        // "(yedek)" satırı: aynı adın ana videosu çalışıyorsa gerek yok
+        const backup = /yedek/i.test(m.name_tr);
+        if (backup && okNames.has(fold(m.name))) continue;
+        if (backup) m.name_tr = '';
         if (!/^[\w-]{11}$/.test(m.youtube)) { bad.push(`- ${m.name}: YouTube kimliği yok`); continue; }
         const r = await oembed(m.youtube);
         if (r.status !== 200 || !r.json) {
@@ -68,7 +73,10 @@ async function oembed(id) {
             if (keys.length && !keys.some(k => fold(title).includes(k))) {
                 bad.push(`- ${m.name}: ${m.youtube} başka bir video gibi görünüyor: "${title}" — ${r.json.author_name}`);
             } else {
-                rows.push({ id: slug(m.name), name: m.name, name_tr: m.name_tr || '', youtube: m.youtube, start: m.start || '0',
+                let id = slug(m.name + (m.name_tr ? '-' + m.name_tr : '')), n = 2;
+                while (ids.has(id)) id = slug(m.name) + '-' + (n++);
+                ids.add(id); okNames.add(fold(m.name));
+                rows.push({ id, name: m.name, name_tr: m.name_tr || '', youtube: m.youtube, start: m.start || '0',
                     yt_title: title, yt_author: r.json.author_name || '' });
             }
         }
@@ -79,7 +87,7 @@ async function oembed(id) {
         '# Meme videoları raporu', '',
         `- Listede: **${list.length}**, kullanılabilir: **${rows.length}**`, '',
         '## Kullanılabilir (ad — YouTube başlığı — kanal)', '',
-        ...rows.map((r, i) => `${i + 1}. ${r.name} — "${r.yt_title}" — ${r.yt_author} (https://youtu.be/${r.youtube})`), '',
+        ...rows.map((r, i) => `${i + 1}. ${r.name}${r.name_tr ? ' / ' + r.name_tr : ''} — "${r.yt_title}" — ${r.yt_author} (https://youtu.be/${r.youtube})`), '',
         '## Sorunlu', '', bad.length ? bad.join('\n') : '(yok)', '',
     ].join('\n');
     console.log(summary);
