@@ -82,7 +82,7 @@ async function oembed(id) {
         }
         await sleep(400);
     }
-    rows.splice(50); // en fazla 50 (listenin başındakiler öncelikli)
+    rows.splice(80); // en fazla 80 (listenin başındakiler öncelikli)
     const summary = [
         '# Meme videoları raporu', '',
         `- Listede: **${list.length}**, kullanılabilir: **${rows.length}**`, '',
