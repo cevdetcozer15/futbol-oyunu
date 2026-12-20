@@ -4,7 +4,7 @@ const CAT = ['dizi', 'meme'].includes(new URLSearchParams(location.search).get('
 const META = {
     film: { logo: '🎬', title: 'FİLM', sub: 'IMDb ilk 250 filmden 10 soru. Bilemediğin soruyu geçebilirsin; ne kadar hızlı bilirsen o kadar çok puan.' },
     dizi: { logo: '📺', title: 'DİZİ', sub: 'En sevilen Türk ve yabancı dizilerden 10 soru. Bilemediğin soruyu geçebilirsin; ne kadar hızlı bilirsen o kadar çok puan.' },
-    meme: { logo: '😂', title: 'MEME', sub: 'Efsane Türk film sahneleri, dizi replikleri ve viral videolar! Sahne 3 saniye oynar ve durur: nereden olduğunu bil. Cevaptan sonra devamı gelir. Sesi açmayı unutma 🔊' },
+    meme: { logo: '😂', title: 'MEME', sub: 'Efsane Türk film sahneleri, dizi replikleri ve viral videolar! Sahne oynarken nereden olduğunu bil; ne kadar hızlı bilirsen o kadar çok puan. Sesi açmayı unutma 🔊' },
 }[CAT];
 const QUESTION_TIME = 20;
 document.body.classList.add('cat-' + CAT);
@@ -69,13 +69,13 @@ const Video = (() => {
         player.loadVideoById({ videoId: id, startSeconds: from });
         clearInterval(poll);
         poll = setInterval(() => {
-            if (stopAt === null || !player.getCurrentTime) return;
+            if (stopAt === null || stopAt === undefined || !player.getCurrentTime) return;
             if (player.getCurrentTime() >= stopAt) { player.pauseVideo(); stopAt = null; clearInterval(poll); }
         }, 80);
         // Telefon tarayıcısı otomatik oynatmayı engellerse dokunarak başlat
         $('qz-tap').style.display = 'none';
         clearTimeout(tapTimer);
-        tapTimer = setTimeout(() => { if (stopAt !== null && player.getPlayerState() !== 1) $('qz-tap').style.display = 'block'; }, 2200);
+        tapTimer = setTimeout(() => { if (player.getPlayerState() !== 1 && player.getPlayerState() !== 2) $('qz-tap').style.display = 'block'; }, 2200);
     }
     function stop() { stopAt = null; clearInterval(poll); clearTimeout(tapTimer); $('qz-tap').style.display = 'none'; try { player && player.pauseVideo(); } catch (e) {} }
     function resume() { try { player.playVideo(); } catch (e) {} $('qz-tap').style.display = 'none'; }
@@ -89,11 +89,13 @@ function showMedia(media, phase) {
     mediaNow = media || null;
     $('qz-media').style.display = media ? 'flex' : 'none';
     if (!media) { Video.stop(); return; }
-    const from = media.start || 0, clip = media.clip || 3;
-    canReplay = phase === 'clip';
-    $('qz-replay').style.display = canReplay ? 'inline-block' : 'none';
-    if (phase === 'clip') Video.play(media.youtube, from, from + clip);
-    else if (phase === 'reveal') Video.play(media.youtube, from + clip, from + clip + 12);
+    // Video durdurulmaz: soru boyunca oynar, cevaptan sonra da kaldığı yerden devam eder
+    const from = media.start || 0;
+    canReplay = false;
+    $('qz-replay').style.display = 'none';
+    const cur = Video.current();
+    if (phase === 'clip') Video.play(media.youtube, from, null);
+    else if (phase === 'reveal' && (!cur || cur.id !== media.youtube)) Video.play(media.youtube, from, null);
 }
 $('qz-replay').addEventListener('click', () => { if (mediaNow && canReplay) Video.play(mediaNow.youtube, mediaNow.start || 0, (mediaNow.start || 0) + (mediaNow.clip || 3)); });
 // Meme'de oynatıcıyı kullanıcının ilk dokunuşunda hazırla (telefonlarda sesli oynatma için)

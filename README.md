@@ -70,7 +70,7 @@ Yeni bir konu eklemek için: `index.html`'deki `category-picker` kutusuna bir ka
 
 ## MEME
 
-`quiz.html?cat=meme` — FİLM/DİZİ ile aynı oyun (tek kişi, online oda, Geç, skor tablosu). Soru "Bu sahne nereden?"; şıklar film/dizi/video adlarıdır, aynı kaynağın iki sahnesi aynı soruda şık olmaz. Her soruda YouTube videosu `start` saniyesinden itibaren 3 saniye oynar ve durur; "Tekrar İzle" aynı 3 saniyeyi yeniden oynatır. Cevaptan sonra video kaldığı yerden devam eder (online modda cevap ekranı meme için 8 saniye).
+`quiz.html?cat=meme` — FİLM/DİZİ ile aynı oyun (tek kişi, online oda, Geç, skor tablosu). Soru "Bu sahne nereden?"; şıklar film/dizi/video adlarıdır, aynı kaynağın iki sahnesi aynı soruda şık olmaz. Her soruda YouTube videosu `start` saniyesinden itibaren durmadan oynar; cevaptan sonra da kesilmeden devam eder (online modda cevap ekranı meme için 8 saniye).
 
 Videolar YouTube'un resmi gömme oynatıcısıyla oynatılır (indirilmez). Oynatıcının üst şeridi kapalıdır ki video başlığı cevabı ele vermesin.
 
