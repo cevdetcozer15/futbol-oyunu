@@ -1,6 +1,6 @@
 # Meme videoları raporu
 
-- Listede: **71**, kullanılabilir: **50**
+- Listede: **79**, kullanılabilir: **56**
 
 ## Kullanılabilir (ad — YouTube başlığı — kanal)
 
@@ -54,6 +54,12 @@
 48. Artiz Ne Arar La Bazarda? — "ArtiZ Ne Arar La Bazarda" — Mehmet Eskicumalı (https://youtu.be/_bUV4aDsjZU)
 49. Kalk Kız Soğan Hazırla — "kalk kız soğan hazırla orjinal" — cüneyt demirci (https://youtu.be/-F6kblZv8YQ)
 50. Ray Malifalitiko — "çarkıfelek kasım" — Özgür Öner (https://youtu.be/MaGy3LNtXx4)
+51. Kedimi Çaldılar / Murat Akay klibi — "Murat Akay - Kedimi Çaldılar (Official Video)" — Murat Akay (https://youtu.be/EUDIl2g0vLQ)
+52. Dayılar / Murat Akay klibi — "Murat Akay - Dayılar" — Murat Akay (https://youtu.be/yDloiCtjMh0)
+53. Arkadaşım Eşek / Mahmut Tuncer TRT'de eşekle — "Mahmut Tuncer Sahneye Eşekle Girerse 👀" — TRT Arşiv (https://youtu.be/LETPFc4exNQ)
+54. Kandıralı Ferdi / Şarkıları yanlış söyleyen adam — "Şarkıları Yanlış Söyleyen Adam Kandıralı Ferdi" — ERTAN HABER (https://youtu.be/YfgVABHUvBI)
+55. Keklik Özel Harekat / Yapay zeka keklik komutanı — "🇹🇷 Keklik Özel Harekat Komutanı: Kahraman Keklikler Kenelerle Savaşıyor #kene #keklik #veo3" — 3Dhaber (https://youtu.be/sOwfrteIWYA)
+56. Kafa Sallayan Çocuk / Her soruya kafa sallayarak cevap veren çocuk — "sorulan sorulara evet anlamnda kafa sallayan besiktasl cocuk" — Morgans (https://youtu.be/eGg1OFcnX_c)
 
 ## Sorunlu
 
@@ -75,3 +81,4 @@
 - Ray Malifalitiko: gqgB5GaEbEI kullanılamıyor (video yok)
 - ÖSS Nazif: kx9VSZKTnQ0 kullanılamıyor (video yok)
 - ÖSS Nazif: N-q-2Rs4AoY kullanılamıyor (video yok)
+- Kızına Araba Öğreten Baba: yLYL6US_y_0 kullanılamıyor (video yok)
