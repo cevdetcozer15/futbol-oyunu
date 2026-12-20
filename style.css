@@ -112,3 +112,6 @@ button:hover { background-color: #2ecc71; transform: translateY(-1px); }
 .category-picker { flex-wrap: wrap; max-width: 600px; }
 .category-picker .cat-card { flex: 1 1 160px; max-width: 190px; }
 @media (max-width: 520px) { .category-picker .cat-card { flex: 1 1 40%; max-width: none; padding: 18px 8px 16px; } .cat-card .game-card-title { font-size: 1.5rem; } }
+.cat-meme { border-color: #f39c12; }
+.cat-meme .game-card-title { color: #f5b041; text-shadow: 0 0 12px rgba(243,156,18,0.5); }
+.cat-meme:hover { background: rgba(243, 156, 18, 0.16); }

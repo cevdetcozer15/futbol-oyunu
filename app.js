@@ -150,6 +150,7 @@ function openQuiz(cat) {
 }
 $('catFilm').addEventListener('click', () => openQuiz('film'));
 $('catDizi').addEventListener('click', () => openQuiz('dizi'));
+$('catMeme').addEventListener('click', () => openQuiz('meme'));
 $('backToCategories').addEventListener('click', () => {
     $('futbol-menu').style.display = 'none';
     $('category-picker').style.display = 'flex';

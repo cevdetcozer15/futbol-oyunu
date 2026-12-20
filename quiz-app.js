@@ -1,9 +1,10 @@
 // FİLM / DİZİ bilgi yarışması: tek kişi (sorular /api/quiz'den) ve online oda (socket.io)
 const $ = id => document.getElementById(id);
-const CAT = new URLSearchParams(location.search).get('cat') === 'dizi' ? 'dizi' : 'film';
+const CAT = ['dizi', 'meme'].includes(new URLSearchParams(location.search).get('cat')) ? new URLSearchParams(location.search).get('cat') : 'film';
 const META = {
     film: { logo: '🎬', title: 'FİLM', sub: 'IMDb ilk 250 filmden 10 soru. Bilemediğin soruyu geçebilirsin; ne kadar hızlı bilirsen o kadar çok puan.' },
     dizi: { logo: '📺', title: 'DİZİ', sub: 'En sevilen Türk ve yabancı dizilerden 10 soru. Bilemediğin soruyu geçebilirsin; ne kadar hızlı bilirsen o kadar çok puan.' },
+    meme: { logo: '😂', title: 'MEME', sub: 'Video 3 saniye oynar ve durur: hangi meme olduğunu bil! Cevaptan sonra video devam eder. Sesi açmayı unutma 🔊' },
 }[CAT];
 const QUESTION_TIME = 20;
 document.body.classList.add('cat-' + CAT);
@@ -29,6 +30,74 @@ const bestScore = () => { try { return parseInt(localStorage.getItem(bestKey) ||
 function renderBest() { const b = bestScore(); $('qz-best').textContent = b ? `🏅 En iyi skorun: ${b} puan` : ''; }
 renderBest();
 try { const n = sessionStorage.getItem('kesisimName'); if (n) $('qz-name').value = n; } catch (e) {}
+
+// =====================================================================
+//  MEME videosu: YouTube oynatıcı (iframe API). Belirli aralığı oynatıp durdurur.
+// =====================================================================
+const Video = (() => {
+    let player = null, readyP = null, stopAt = null, poll = null, tapTimer = null, current = null;
+    function loadApi() {
+        if (window.YT && window.YT.Player) return Promise.resolve();
+        return new Promise(res => {
+            const prev = window.onYouTubeIframeAPIReady;
+            window.onYouTubeIframeAPIReady = () => { if (prev) prev(); res(); };
+            if (!document.getElementById('yt-api')) {
+                const sc = document.createElement('script'); sc.id = 'yt-api'; sc.src = 'https://www.youtube.com/iframe_api';
+                document.head.appendChild(sc);
+            }
+        });
+    }
+    function ensure() {
+        if (readyP) return readyP;
+        readyP = loadApi().then(() => new Promise(res => {
+            player = new YT.Player('qz-player', {
+                width: '100%', height: '100%',
+                playerVars: { controls: 0, disablekb: 1, modestbranding: 1, rel: 0, playsinline: 1, fs: 0, iv_load_policy: 3, cc_load_policy: 0 },
+                events: {
+                    onReady: () => res(),
+                    onStateChange: e => { if (e.data === 1) $('qz-tap').style.display = 'none'; },
+                    onError: () => toast('Bu video açılamadı, soruyu geçebilirsin.'),
+                },
+            });
+        }));
+        return readyP;
+    }
+    async function play(id, from, to) {
+        current = { id, from, to };
+        await ensure();
+        stopAt = to;
+        player.loadVideoById({ videoId: id, startSeconds: from });
+        clearInterval(poll);
+        poll = setInterval(() => {
+            if (stopAt === null || !player.getCurrentTime) return;
+            if (player.getCurrentTime() >= stopAt) { player.pauseVideo(); stopAt = null; clearInterval(poll); }
+        }, 80);
+        // Telefon tarayıcısı otomatik oynatmayı engellerse dokunarak başlat
+        $('qz-tap').style.display = 'none';
+        clearTimeout(tapTimer);
+        tapTimer = setTimeout(() => { if (stopAt !== null && player.getPlayerState() !== 1) $('qz-tap').style.display = 'block'; }, 2200);
+    }
+    function stop() { stopAt = null; clearInterval(poll); clearTimeout(tapTimer); $('qz-tap').style.display = 'none'; try { player && player.pauseVideo(); } catch (e) {} }
+    function resume() { try { player.playVideo(); } catch (e) {} $('qz-tap').style.display = 'none'; }
+    return { ensure, play, stop, resume, current: () => current };
+})();
+$('qz-tap').addEventListener('click', () => Video.resume());
+let mediaNow = null;   // şu anki sorunun videosu
+let canReplay = false;
+function showMedia(media, phase) {
+    // phase: 'clip' (soru: ilk 3 sn) | 'reveal' (cevaptan sonra devamı) | null (video yok)
+    mediaNow = media || null;
+    $('qz-media').style.display = media ? 'flex' : 'none';
+    if (!media) { Video.stop(); return; }
+    const from = media.start || 0, clip = media.clip || 3;
+    canReplay = phase === 'clip';
+    $('qz-replay').style.display = canReplay ? 'inline-block' : 'none';
+    if (phase === 'clip') Video.play(media.youtube, from, from + clip);
+    else if (phase === 'reveal') Video.play(media.youtube, from + clip, from + clip + 12);
+}
+$('qz-replay').addEventListener('click', () => { if (mediaNow && canReplay) Video.play(mediaNow.youtube, mediaNow.start || 0, (mediaNow.start || 0) + (mediaNow.clip || 3)); });
+// Meme'de oynatıcıyı kullanıcının ilk dokunuşunda hazırla (telefonlarda sesli oynatma için)
+if (CAT === 'meme') ['qz-solo', 'qz-create', 'qz-join', 'qz-startgame'].forEach(id => $(id).addEventListener('click', () => { $('qz-media').style.display = 'flex'; Video.ensure(); }, true));
 
 let mode = null;           // 'solo' | 'online'
 let timer = null;
@@ -114,6 +183,7 @@ function soloAsk() {
     $('qz-skip').style.display = 'inline-block';
     renderOptions(q.options, soloChoose);
     soloBoard();
+    showMedia(q.media, 'clip');
     endsAt = Date.now() + QUESTION_TIME * 1000;
     runTimer(() => { if (!solo.answered) soloChoose(-1, true); });
 }
@@ -132,12 +202,14 @@ function soloChoose(i, timeout = false) {
     $('qz-info').innerHTML = head + '<br>';
     $('qz-info').insertAdjacentText('beforeend', q.info || '');
     $('qz-score').textContent = solo.score;
+    if (q.media) showMedia(q.media, 'reveal');   // cevaptan sonra video devam eder
     $('qz-skip').style.display = 'none';
     $('qz-next').textContent = solo.idx + 1 < solo.questions.length ? 'Sonraki ➡️' : 'Sonucu Gör 🏁';
     $('qz-next').style.display = 'inline-block';
     soloBoard();
 }
 function soloNext() {
+    Video.stop();
     solo.idx++;
     if (solo.idx < solo.questions.length) return soloAsk();
     const best = bestScore();
@@ -199,7 +271,7 @@ function onlineRows(s) {
 function renderOnline() {
     const s = state;
     if (s.status === 'lobby') {
-        stopTimer();
+        stopTimer(); showMedia(null);
         $('qz-lobby-code').textContent = s.code;
         $('qz-lobby-players').innerHTML = s.players.map((p, i) => `<div class="qz-lp ${i === s.you ? 'you' : ''}">${i === s.host ? '👑' : '🙂'} ${esc(p.name)}${i === s.you ? ' (sen)' : ''}${p.connected ? '' : ' <small>(bağlantı yok)</small>'}</div>`).join('');
         const host = s.you === s.host;
@@ -209,7 +281,7 @@ function renderOnline() {
         return show('qz-lobby');
     }
     if (s.status === 'over') {
-        stopTimer();
+        stopTimer(); showMedia(null);
         const rows = onlineRows(s).map(r => ({ ...r, gain: 0 })).sort((a, b) => b.score - a.score);
         renderBoard($('qz-final'), rows, { rank: true });
         const me = s.players[s.you];
@@ -238,6 +310,7 @@ function renderOnline() {
             $('qz-question').textContent = s.question.q;
             renderOptions(s.question.options, i => onlineAnswer(i));
             $('qz-info').textContent = '';
+            showMedia(s.question.media, 'clip');
             endsAt = s.deadline - clockOffset;
             runTimer(null);
         } else if (s.status === 'reveal') {
@@ -246,6 +319,7 @@ function renderOnline() {
             stopTimer();
             $('qz-timer').textContent = '✓'; $('qz-bar-fill').style.width = '0%';
             markOptions(s.answer, me.choice);
+            if (s.question.media) showMedia(s.question.media, 'reveal');
             const head = me.choice === s.answer ? `<b class="ok">✔ Doğru! +${me.lastGain}</b>` : me.choice === -1 ? `<b class="skip">⏭️ Geçildi.</b> Doğru cevap: <b>${esc(s.question.options[s.answer])}</b>` : `<b class="no">✘ Yanlış!</b> Doğru cevap: <b>${esc(s.question.options[s.answer])}</b>`;
             $('qz-info').innerHTML = head + '<br>';
             $('qz-info').insertAdjacentText('beforeend', (s.info || '') + (s.qIndex + 1 < s.total ? '  —  Sıradaki soru geliyor...' : '  —  Sonuçlar geliyor...'));
@@ -292,7 +366,7 @@ $('qz-again').addEventListener('click', () => { if (mode === 'online') socket.em
 const goHome = () => { leaveRoom(); window.location.href = '/'; };
 $('qz-home').addEventListener('click', goHome);
 $('qz-home2').addEventListener('click', goHome);
-$('qz-quit').addEventListener('click', () => { if (mode === 'online') leaveRoom(); stopTimer(); mode = null; show('qz-start'); renderBest(); });
+$('qz-quit').addEventListener('click', () => { if (mode === 'online') leaveRoom(); stopTimer(); showMedia(null); mode = null; show('qz-start'); renderBest(); });
 document.addEventListener('keydown', e => {
     if (!$('qz-game').classList.contains('active') || e.target.tagName === 'INPUT') return;
     const k = e.key.toUpperCase();

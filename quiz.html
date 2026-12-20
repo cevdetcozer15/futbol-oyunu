@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kesişim</title>
-    <link rel="stylesheet" href="style.css?v=10">
-    <link rel="stylesheet" href="quiz.css?v=1">
+    <link rel="stylesheet" href="style.css?v=11">
+    <link rel="stylesheet" href="quiz.css?v=2">
 </head>
 <body class="quiz-body">
     <!-- Başlangıç: tek kişi / online -->
@@ -48,6 +48,15 @@
             <div class="qz-score"><b id="qz-score">0</b> puan</div>
         </div>
         <div class="qz-bar"><div id="qz-bar-fill"></div></div>
+        <!-- MEME: YouTube oynatıcı (başlık ve tıklama kapalı; oynatmayı oyun yönetir) -->
+        <div id="qz-media" class="qz-media" style="display:none;">
+            <div class="qz-media-box">
+                <div id="qz-player"></div>
+                <div class="qz-media-cover"></div>
+                <button id="qz-tap" class="qz-tap" style="display:none;">▶️ Videoyu Oynat</button>
+            </div>
+            <button id="qz-replay" class="qz-replay">🔁 Tekrar İzle</button>
+        </div>
         <div id="qz-question" class="qz-question"></div>
         <div id="qz-options" class="qz-options"></div>
         <div id="qz-info" class="qz-info"></div>
@@ -73,6 +82,6 @@
     <div id="qz-toast" class="qz-toast"></div>
     <script src="/socket.io/socket.io.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
-    <script src="quiz-app.js?v=1"></script>
+    <script src="quiz-app.js?v=2"></script>
 </body>
 </html>

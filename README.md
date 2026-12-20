@@ -5,6 +5,7 @@ Konu konu bilgi oyunları. Giriş ekranındaki ana menüden konu seçilir:
 - **⚽ FUTBOL** — 321 (iki takımın ortak futbolcusu) ve XOX (3×3 tablo)
 - **🎬 FİLM** — IMDb ilk 250 filmden 4 şıklı sorular
 - **📺 DİZİ** — en sevilen 30 Türk ve 50 yabancı diziden 4 şıklı sorular
+- **😂 MEME** — meme videosu 3 saniye oynar ve durur, hangi meme olduğu sorulur
 
 Tüm dosyalar repo kök dizininde durur.
 
@@ -66,3 +67,17 @@ Soru tipleri (yıl sorulmaz): oyuncu hangi yapımda oynadı, iki oyuncu hangi ya
 | `.github/workflows/quiz-verisi.yml` | veriyi GitHub'da üretip pull request açar (Actions → "Film ve dizi verisini oluştur" → Run workflow) |
 
 Yeni bir konu eklemek için: `index.html`'deki `category-picker` kutusuna bir kart, `app.js`'e tıklama olayı ve konunun kendi sayfası/modülü eklenir.
+
+## MEME
+
+`quiz.html?cat=meme` — FİLM/DİZİ ile aynı oyun (tek kişi, online oda, Geç, skor tablosu). Her soruda YouTube videosu `start` saniyesinden itibaren 3 saniye oynar ve durur; "Tekrar İzle" aynı 3 saniyeyi yeniden oynatır. Cevaptan sonra video kaldığı yerden devam eder (online modda cevap ekranı meme için 8 saniye).
+
+Videolar YouTube'un resmi gömme oynatıcısıyla oynatılır (indirilmez). Oynatıcının üst şeridi kapalıdır ki video başlığı cevabı ele vermesin.
+
+| Dosya | Görevi |
+|---|---|
+| `memes-list.csv` | meme listesi: ad, Türkçe ad (isteğe bağlı), YouTube kimliği, başlıkta aranacak kelimeler, başlangıç saniyesi (`start`) |
+| `build-memes.js` | her videoyu YouTube oEmbed ile kontrol eder (yayında mı, gömülebilir mi, başlık doğru mu) → `memes.csv` (en fazla 50) |
+| `.github/workflows/meme-verisi.yml` | Actions → "Meme videolarını kontrol et" → Run workflow → pull request |
+
+Bir meme videosu girişte boş/siyah başlıyorsa `memes-list.csv`'de o satırın `start` değerini (saniye) artırıp iş akışını çalıştırman yeterli.

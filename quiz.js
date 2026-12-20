@@ -65,6 +65,11 @@ function loadData(dir) {
     const items = {
         film: readCSV(dir, 'films.csv').map(toItem).filter(i => i.title),
         dizi: readCSV(dir, 'series.csv').map(toItem).filter(i => i.title),
+        // MEME: YouTube videosu 3 sn oynar, hangi meme olduğu sorulur
+        meme: readCSV(dir, 'memes.csv').filter(r => /^[\w-]{11}$/.test(r.youtube)).map(r => ({
+            id: r.id, kind: 'meme', name: r.name, nameTr: r.name_tr || '', youtube: r.youtube,
+            start: Math.max(0, parseFloat(r.start) || 0), ytTitle: r.yt_title || '', cast: [], characters: [],
+        })),
     };
     // Eski biçimli films.csv (cast_all sütunu) ile de çalış: oyuncu listesini ters indekse ekle
     for (const r of readCSV(dir, 'films.csv')) {
@@ -112,7 +117,26 @@ function distinct(pool, n, ok, key = x => x) {
     return out;
 }
 
+const MEME_CLIP = 3;  // saniye: soru sırasında oynayan kısım
+const memeName = m => (m.nameTr && fold(m.nameTr) !== fold(m.name) ? `${m.name} (${m.nameTr})` : m.name);
+function makeMemeGenerators(DATA) {
+    const items = DATA.items.meme;
+    return {
+        meme(used) {
+            const m = pick(items.filter(x => !used.has(x.id)));
+            if (!m) return null;
+            const wrongs = distinct(items, 3, x => x !== m, memeName).map(memeName);
+            if (wrongs.length < 3) return null;
+            used.add(m.id);
+            const q = makeQuestion('😂 Bu hangi meme?', memeName(m), wrongs, m.ytTitle ? `YouTube: "${m.ytTitle}"` : '', null);
+            q.media = { youtube: m.youtube, start: m.start, clip: MEME_CLIP };
+            return q;
+        },
+    };
+}
+
 function makeGenerators(DATA, cat) {
+    if (cat === 'meme') return makeMemeGenerators(DATA);
     const items = DATA.items[cat];
     const isFilm = cat === 'film';
     const word = isFilm ? 'film' : 'dizi';
@@ -224,6 +248,7 @@ function makeGenerators(DATA, cat) {
 const PLANS = {
     film: ['actor', 'duo', 'character', 'trName', 'actor', 'director', 'duo', 'character', 'byDirector', 'actor'],
     dizi: ['actor', 'character', 'network', 'duo', 'actor', 'trName', 'character', 'network', 'duo', 'actor'],
+    meme: Array(10).fill('meme'),
 };
 function makeQuiz(DATA, cat, n = 10) {
     const gen = makeGenerators(DATA, cat);
@@ -268,7 +293,7 @@ function attachOnline(io, DATA) {
                 lastGain: showAnswer ? p.lastGain : 0,
                 choice: showAnswer ? p.choice : null,
             })),
-            question: q && room.status !== 'lobby' ? { q: q.q, options: q.options } : null,
+            question: q && room.status !== 'lobby' ? { q: q.q, options: q.options, media: q.media || null } : null,
             answer: showAnswer && q ? q.answer : null,
             info: showAnswer && q ? q.info : '',
         };
@@ -300,7 +325,7 @@ function attachOnline(io, DATA) {
         room.timer = setTimeout(() => {
             if (room.qIndex + 1 < room.questions.length) { room.qIndex++; startQuestion(room); }
             else { room.status = 'over'; clearTimer(room); broadcast(room); }
-        }, REVEAL_MS);
+        }, room.cat === 'meme' ? REVEAL_MS + 3500 : REVEAL_MS);  // meme'de videonun devamı izlensin
     }
     function maybeReveal(room) {
         const active = room.players.filter(p => !p.disconnectedAt);
@@ -413,7 +438,7 @@ function attachOnline(io, DATA) {
 
 module.exports = function attachQuiz(app, io, dir = __dirname) {
     const DATA = loadData(dir);
-    console.log(`🎬 Film: ${DATA.items.film.length}, 📺 Dizi: ${DATA.items.dizi.length}, oyuncu indeksi: ${DATA.works.size}`);
+    console.log(`🎬 Film: ${DATA.items.film.length}, 📺 Dizi: ${DATA.items.dizi.length}, 😂 Meme: ${DATA.items.meme.length}, oyuncu indeksi: ${DATA.works.size}`);
     app.get('/api/quiz/:cat', (req, res) => {
         const cat = req.params.cat;
         if (!DATA.items[cat] || DATA.items[cat].length < 20) return res.status(503).json({ error: 'Bu kategori henüz hazır değil.' });
