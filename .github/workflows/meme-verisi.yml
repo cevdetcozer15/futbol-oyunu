@@ -1,11 +1,7 @@
-name: Meme videolarını bul
+name: Meme videolarını kontrol et
 
 on:
-  workflow_dispatch:
-    inputs:
-      adet:
-        description: "Kaç video seçilsin"
-        default: "70"
+  workflow_dispatch:          # memes-list.csv değişince Actions sekmesinden elle çalıştır
 
 permissions:
   contents: write
@@ -22,8 +18,8 @@ jobs:
         with:
           node-version: 20
 
-      - name: Wikidata'dan meme videolarını bul, YouTube'da kontrol et
-        run: node build-memes.js --n=${{ github.event.inputs.adet || '70' }}
+      - name: Meme listesini YouTube.da kontrol et
+        run: node build-memes.js
 
       - name: Değişiklikleri pull request olarak aç
         uses: peter-evans/create-pull-request@v7
