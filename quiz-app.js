@@ -4,7 +4,7 @@ const CAT = ['dizi', 'meme'].includes(new URLSearchParams(location.search).get('
 const META = {
     film: { logo: '🎬', title: 'FİLM', sub: 'IMDb ilk 250 filmden 10 soru. Bilemediğin soruyu geçebilirsin; ne kadar hızlı bilirsen o kadar çok puan.' },
     dizi: { logo: '📺', title: 'DİZİ', sub: 'En sevilen Türk ve yabancı dizilerden 10 soru. Bilemediğin soruyu geçebilirsin; ne kadar hızlı bilirsen o kadar çok puan.' },
-    meme: { logo: '😂', title: 'MEME', sub: 'Video 3 saniye oynar ve durur: hangi meme olduğunu bil! Cevaptan sonra video devam eder. Sesi açmayı unutma 🔊' },
+    meme: { logo: '😂', title: 'MEME', sub: 'Efsane Türk film sahneleri, dizi replikleri ve viral videolar! Sahne 3 saniye oynar ve durur: nereden olduğunu bil. Cevaptan sonra devamı gelir. Sesi açmayı unutma 🔊' },
 }[CAT];
 const QUESTION_TIME = 20;
 document.body.classList.add('cat-' + CAT);

@@ -5,7 +5,7 @@ Konu konu bilgi oyunları. Giriş ekranındaki ana menüden konu seçilir:
 - **⚽ FUTBOL** — 321 (iki takımın ortak futbolcusu) ve XOX (3×3 tablo)
 - **🎬 FİLM** — IMDb ilk 250 filmden 4 şıklı sorular
 - **📺 DİZİ** — en sevilen 30 Türk ve 50 yabancı diziden 4 şıklı sorular
-- **😂 MEME** — meme videosu 3 saniye oynar ve durur, hangi meme olduğu sorulur
+- **😂 MEME** — Türk film/dizi sahnesi ya da viral Türk videosu 3 saniye oynar ve durur, nereden olduğu sorulur
 
 Tüm dosyalar repo kök dizininde durur.
 
@@ -70,13 +70,13 @@ Yeni bir konu eklemek için: `index.html`'deki `category-picker` kutusuna bir ka
 
 ## MEME
 
-`quiz.html?cat=meme` — FİLM/DİZİ ile aynı oyun (tek kişi, online oda, Geç, skor tablosu). Her soruda YouTube videosu `start` saniyesinden itibaren 3 saniye oynar ve durur; "Tekrar İzle" aynı 3 saniyeyi yeniden oynatır. Cevaptan sonra video kaldığı yerden devam eder (online modda cevap ekranı meme için 8 saniye).
+`quiz.html?cat=meme` — FİLM/DİZİ ile aynı oyun (tek kişi, online oda, Geç, skor tablosu). Soru "Bu sahne nereden?"; şıklar film/dizi/video adlarıdır, aynı kaynağın iki sahnesi aynı soruda şık olmaz. Her soruda YouTube videosu `start` saniyesinden itibaren 3 saniye oynar ve durur; "Tekrar İzle" aynı 3 saniyeyi yeniden oynatır. Cevaptan sonra video kaldığı yerden devam eder (online modda cevap ekranı meme için 8 saniye).
 
 Videolar YouTube'un resmi gömme oynatıcısıyla oynatılır (indirilmez). Oynatıcının üst şeridi kapalıdır ki video başlığı cevabı ele vermesin.
 
 | Dosya | Görevi |
 |---|---|
-| `memes-list.csv` | meme listesi: ad, Türkçe ad (isteğe bağlı), YouTube kimliği, başlıkta aranacak kelimeler, başlangıç saniyesi (`start`) |
+| `memes-list.csv` | liste: `name` = şıkta görünen kaynak (film, dizi ya da viral video adı), `name_tr` = sahne açıklaması (`(yedek)` yazan satır yalnızca aynı adın ana videosu çalışmazsa kullanılır), YouTube kimliği, başlıkta aranacak kelimeler (boşsa kontrol yok), başlangıç saniyesi (`start`) |
 | `build-memes.js` | her videoyu YouTube oEmbed ile kontrol eder (yayında mı, gömülebilir mi, başlık doğru mu) → `memes.csv` (en fazla 50) |
 | `.github/workflows/meme-verisi.yml` | Actions → "Meme videolarını kontrol et" → Run workflow → pull request |
 
