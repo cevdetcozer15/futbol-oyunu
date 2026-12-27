@@ -39,45 +39,47 @@ const strip = h => String(h || '').replace(/<[^>]*>/g, '').replace(/&amp;/g, '&'
 async function getJSON(url) {
     for (let i = 0; i < 4; i++) {
         try {
-            const res = await fetch(url, { headers: { 'User-Agent': UA } });
+            const res = await fetch(url, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(20000) });
             if (res.ok) return await res.json();
-            if (res.status === 429 || res.status >= 500) { await sleep(15000 * (i + 1)); continue; }
+            if (res.status === 429 || res.status >= 500) { await sleep(5000 * (i + 1)); continue; }
             return null;
-        } catch (e) { await sleep(5000 * (i + 1)); }
+        } catch (e) { await sleep(2000 * (i + 1)); }
     }
     return null;
 }
 
 // ---------- Open Food Facts ----------
-const FIELDS = 'code,product_name,product_name_tr,brands,image_front_url,unique_scans_n,countries_tags';
+// Arama: search.openfoodfacts.org (hızlı); fotoğraf: ürün API'si (image_front_url)
+const brandsText = b => (Array.isArray(b) ? b : [b || '']).map(x => String(x).replace(/^[a-z]{2}:/, '')).join(' ');
 // ürün adındaki sözcük eşleşmesi: "çilekli" ~ "çilek", "mangolu" ~ "mango"
 const tokMatch = (tok, text) => text.includes(tok) || (tok.length >= 5 && text.includes(tok.slice(0, tok.length - 2)));
 function score(query, p) {
     // "ice tea", "su/suyu", "ve" ürün adlarında farklı yazılabildiği için sayılmaz
     const toks = fold(query).split(' ').filter(t => t.length >= 2 && !['ve', 'ice', 'tea', 'su', 'suyu'].includes(t));
-    const text = ' ' + fold([p.product_name_tr, p.product_name, p.brands].filter(Boolean).join(' ')) + ' ';
-    if (!toks.length) return 0;
-    if (!tokMatch(toks[0], text)) return 0;                 // ilk sözcük (marka) şart
+    const name = fold(p.product_name_tr || p.product_name);
+    const text = ' ' + fold([p.product_name_tr, p.product_name, brandsText(p.brands)].filter(Boolean).join(' ')) + ' ';
+    if (!toks.length || !tokMatch(toks[0], text)) return 0;                 // ilk sözcük (marka) şart
     let s = toks.filter(t => tokMatch(t, text)).length / toks.length;
-    if ((p.countries_tags || []).includes('en:turkey')) s += 0.15;
-    // sorguda olmayan fazladan sözcük (Zero, Light, Şeftali...) varsa biraz geri düşer: "Coca-Cola" için sade kola seçilsin
+    if (/^869/.test(p.code || '')) s += 0.15;                              // Türkiye barkodu
+    // sorguda olmayan fazladan sözcük (Zero, Light, Şeftali...) varsa biraz geri düşer
     const qt = fold(query).split(' ');
-    s -= 0.03 * fold(p.product_name_tr || p.product_name).split(' ').filter(w => w.length >= 3 && !qt.some(q => tokMatch(q, w) || tokMatch(w, q))).length;
+    s -= 0.03 * name.split(' ').filter(w => w.length >= 3 && !qt.some(q => tokMatch(q, w) || tokMatch(w, q))).length;
     return s;
 }
-async function offSearch(query) {
-    const url = 'https://world.openfoodfacts.org/cgi/search.pl?' + new URLSearchParams({ search_terms: query, search_simple: '1', action: 'process', json: '1', page_size: '40', fields: FIELDS });
-    const j = await getJSON(url);
-    return (j && j.products) || [];
-}
 async function fromOFF(query) {
-    let prods = await offSearch(query);
-    await sleep(6500);   // OFF arama sınırı: dakikada ~10 istek
-    const cands = prods.filter(p => p.image_front_url).map(p => ({ p, s: score(query, p) })).filter(x => x.s >= 0.75)
-        .sort((a, b) => b.s - a.s || (b.p.unique_scans_n || 0) - (a.p.unique_scans_n || 0));
-    if (!cands.length) return { error: `Open Food Facts'te uygun ürün fotoğrafı yok (${prods.length} sonuç)` };
-    const p = cands[0].p;
-    return { url: p.image_front_url, credit: 'Foto: Open Food Facts katkıcıları, CC BY-SA 3.0', note: `${p.product_name_tr || p.product_name} — ${p.brands || ''} (https://world.openfoodfacts.org/product/${p.code})` };
+    const j = await getJSON('https://search.openfoodfacts.org/search?' + new URLSearchParams({ q: query, page_size: '40',
+        fields: 'code,product_name,product_name_tr,brands,last_image_t,unique_scans_n' }));
+    const prods = (j && j.hits) || [];
+    const cands = prods.filter(p => p.last_image_t).map(p => ({ p, s: score(query, p) })).filter(x => x.s >= 0.75)
+        .sort((a, b) => b.s - a.s || (b.p.unique_scans_n || 0) - (a.p.unique_scans_n || 0)).slice(0, 6);
+    for (const { p } of cands) {
+        const d = await getJSON(`https://world.openfoodfacts.org/api/v2/product/${p.code}?fields=image_front_url,product_name,brands`);
+        await sleep(700);
+        const url = d && d.product && d.product.image_front_url;
+        if (url) return { url, credit: 'Foto: Open Food Facts katkıcıları, CC BY-SA 3.0',
+            note: `${p.product_name_tr || p.product_name} — ${brandsText(p.brands)} (https://world.openfoodfacts.org/product/${p.code})` };
+    }
+    return { error: `Open Food Facts'te uygun ürün fotoğrafı yok (${prods.length} sonuç, ${cands.length} uygun aday)` };
 }
 
 // ---------- Vikipedi / Commons ----------
