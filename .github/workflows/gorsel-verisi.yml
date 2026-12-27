@@ -1,0 +1,35 @@
+name: Soru görsellerini bul (Wikimedia Commons)
+
+on:
+  workflow_dispatch:          # gorsel-listesi.csv değişince Actions sekmesinden elle çalıştır
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  gorseller:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Vikipedi görsellerini bul
+        run: node build-gorseller.js
+
+      - name: Değişiklikleri pull request olarak aç
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: otomatik-gorsel-verisi
+          delete-branch: true
+          commit-message: "Soru görselleri (Wikimedia Commons)"
+          title: "Soru görselleri"
+          body-path: GORSEL_RAPORU.md
+          add-paths: |
+            film-sorular.csv
+            dizi-sorular.csv
+            GORSEL_RAPORU.md

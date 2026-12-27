@@ -97,6 +97,7 @@ function showVisual(v) {
         img.onerror = emoji;
         img.src = v.image;
         el.classList.add('has-img'); el.appendChild(img);
+        if (v.credit) { const c = document.createElement('small'); c.className = 'qz-credit'; c.textContent = v.credit; el.appendChild(c); }
     } else emoji();
 }
 let mediaNow = null;   // şu anki sorunun videosu

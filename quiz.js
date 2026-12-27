@@ -91,7 +91,8 @@ function loadData(dir) {
         bank[cat] = readCSV(dir, `${cat}-sorular.csv`)
             .map((r, i) => ({ id: `${cat}-${i}`, q: (r.soru || '').trim(), correct: (r.dogru || '').trim(),
                 wrongs: [r.yanlis1, r.yanlis2, r.yanlis3].map(x => (x || '').trim()).filter(Boolean), info: (r.bilgi || '').trim(),
-                emoji: (r.emoji || '').trim(), image: /^https:\/\//.test((r.gorsel || '').trim()) ? r.gorsel.trim() : '' }))
+                emoji: (r.emoji || '').trim(), image: /^https:\/\//.test((r.gorsel || '').trim()) ? r.gorsel.trim() : '',
+                credit: (r.gorsel_kaynak || '').trim() }))
             .filter(b => b.q && b.correct && b.wrongs.length === 3);
     }
     return { items, works, charWorks, charFame, bank, recent: {} };
@@ -281,7 +282,7 @@ function makeBankQuiz(DATA, cat, n) {
     recent.push(...chosen.map(b => b.id));
     recent.splice(0, Math.max(0, recent.length - Math.floor(bank.length * 0.6)));
     return chosen.map(b => ({ type: 'hazir', ...makeQuestion((cat === 'film' ? '🎬 ' : '📺 ') + b.q, b.correct, b.wrongs, b.info),
-        visual: (b.emoji || b.image) ? { emoji: b.emoji, image: b.image } : null }));
+        visual: (b.emoji || b.image) ? { emoji: b.emoji, image: b.image, credit: b.credit } : null }));
 }
 function makeQuiz(DATA, cat, n = 10) {
     if (DATA.bank && DATA.bank[cat] && DATA.bank[cat].length >= n) return makeBankQuiz(DATA, cat, n);
