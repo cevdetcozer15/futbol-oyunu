@@ -129,3 +129,13 @@ body.cat-meme { --qz: #f39c12; --qz-dark: #d68910; --qz-glow: rgba(243,156,18,0.
 .qz-tap { position: absolute; z-index: 3; left: 50%; top: 50%; transform: translate(-50%, -50%); margin: 0; background: var(--qz); font-size: 1.1rem; padding: 12px 22px; }
 .qz-replay { margin: 8px 0 0; padding: 7px 16px; font-size: 0.9rem; background: rgba(255,255,255,0.14); border: 2px solid rgba(255,255,255,0.3); }
 .qz-replay:hover { background: rgba(255,255,255,0.25); }
+
+/* FİLM/DİZİ görsel kartı */
+.qz-visual { width: 100%; max-width: 420px; height: 150px; margin-top: 12px; border-radius: 16px; display: flex; align-items: center; justify-content: center;
+    background: radial-gradient(circle at 30% 25%, rgba(255,255,255,.18), transparent 60%), linear-gradient(135deg, var(--qz), #1b1b2f);
+    border: 2px solid var(--qz); box-shadow: 0 6px 18px rgba(0,0,0,.35); overflow: hidden; animation: qzPop .35s ease-out; }
+.qz-visual span { font-size: 64px; line-height: 1; letter-spacing: 6px; filter: drop-shadow(0 4px 6px rgba(0,0,0,.4)); }
+.qz-visual.has-img { height: 200px; background: #000; }
+.qz-visual img { width: 100%; height: 100%; object-fit: contain; }
+@keyframes qzPop { from { transform: scale(.85); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+@media (max-width: 480px) { .qz-visual { height: 120px; } .qz-visual span { font-size: 52px; } .qz-visual.has-img { height: 170px; } }

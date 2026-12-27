@@ -90,7 +90,8 @@ function loadData(dir) {
     for (const cat of ['film', 'dizi']) {
         bank[cat] = readCSV(dir, `${cat}-sorular.csv`)
             .map((r, i) => ({ id: `${cat}-${i}`, q: (r.soru || '').trim(), correct: (r.dogru || '').trim(),
-                wrongs: [r.yanlis1, r.yanlis2, r.yanlis3].map(x => (x || '').trim()).filter(Boolean), info: (r.bilgi || '').trim() }))
+                wrongs: [r.yanlis1, r.yanlis2, r.yanlis3].map(x => (x || '').trim()).filter(Boolean), info: (r.bilgi || '').trim(),
+                emoji: (r.emoji || '').trim(), image: /^https:\/\//.test((r.gorsel || '').trim()) ? r.gorsel.trim() : '' }))
             .filter(b => b.q && b.correct && b.wrongs.length === 3);
     }
     return { items, works, charWorks, charFame, bank, recent: {} };
@@ -279,7 +280,8 @@ function makeBankQuiz(DATA, cat, n) {
     const chosen = [...fresh, ...shuffle(bank.filter(b => recent.includes(b.id)))].slice(0, n);
     recent.push(...chosen.map(b => b.id));
     recent.splice(0, Math.max(0, recent.length - Math.floor(bank.length * 0.6)));
-    return chosen.map(b => ({ type: 'hazir', ...makeQuestion((cat === 'film' ? '🎬 ' : '📺 ') + b.q, b.correct, b.wrongs, b.info) }));
+    return chosen.map(b => ({ type: 'hazir', ...makeQuestion((cat === 'film' ? '🎬 ' : '📺 ') + b.q, b.correct, b.wrongs, b.info),
+        visual: (b.emoji || b.image) ? { emoji: b.emoji, image: b.image } : null }));
 }
 function makeQuiz(DATA, cat, n = 10) {
     if (DATA.bank && DATA.bank[cat] && DATA.bank[cat].length >= n) return makeBankQuiz(DATA, cat, n);
@@ -325,7 +327,7 @@ function attachOnline(io, DATA) {
                 lastGain: showAnswer ? p.lastGain : 0,
                 choice: showAnswer ? p.choice : null,
             })),
-            question: q && room.status !== 'lobby' ? { q: q.q, options: q.options, media: q.media || null } : null,
+            question: q && room.status !== 'lobby' ? { q: q.q, options: q.options, media: q.media || null, visual: q.visual || null } : null,
             answer: showAnswer && q ? q.answer : null,
             info: showAnswer && q ? q.info : '',
         };

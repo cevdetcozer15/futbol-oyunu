@@ -84,6 +84,21 @@ const Video = (() => {
     return { ensure, play, stop, resume, kick, current: () => current };
 })();
 $('qz-tap').addEventListener('click', () => Video.kick());
+// Sorunun görsel kartı: resim linki varsa resim, yoksa (ya da resim açılmazsa) büyük emoji
+function showVisual(v) {
+    const el = $('qz-visual');
+    el.textContent = '';
+    if (!v || (!v.emoji && !v.image)) { el.style.display = 'none'; return; }
+    el.style.display = 'flex';
+    const emoji = () => { el.textContent = ''; el.classList.remove('has-img'); const s = document.createElement('span'); s.textContent = v.emoji || '🎬'; el.appendChild(s); };
+    if (v.image) {
+        const img = document.createElement('img');
+        img.alt = ''; img.referrerPolicy = 'no-referrer';
+        img.onerror = emoji;
+        img.src = v.image;
+        el.classList.add('has-img'); el.appendChild(img);
+    } else emoji();
+}
 let mediaNow = null;   // şu anki sorunun videosu
 let canReplay = false;
 function showMedia(media, phase) {
@@ -192,6 +207,7 @@ function soloAsk() {
     renderOptions(q.options, soloChoose);
     soloBoard();
     showMedia(q.media, 'clip');
+    showVisual(q.visual);
     endsAt = Date.now() + QUESTION_TIME * 1000;
     runTimer(() => { if (!solo.answered) soloChoose(-1, true); });
 }
@@ -279,7 +295,7 @@ function onlineRows(s) {
 function renderOnline() {
     const s = state;
     if (s.status === 'lobby') {
-        stopTimer(); showMedia(null);
+        stopTimer(); showMedia(null); showVisual(null);
         $('qz-lobby-code').textContent = s.code;
         $('qz-lobby-players').innerHTML = s.players.map((p, i) => `<div class="qz-lp ${i === s.you ? 'you' : ''}">${i === s.host ? '👑' : '🙂'} ${esc(p.name)}${i === s.you ? ' (sen)' : ''}${p.connected ? '' : ' <small>(bağlantı yok)</small>'}</div>`).join('');
         const host = s.you === s.host;
@@ -289,7 +305,7 @@ function renderOnline() {
         return show('qz-lobby');
     }
     if (s.status === 'over') {
-        stopTimer(); showMedia(null);
+        stopTimer(); showMedia(null); showVisual(null);
         const rows = onlineRows(s).map(r => ({ ...r, gain: 0 })).sort((a, b) => b.score - a.score);
         renderBoard($('qz-final'), rows, { rank: true });
         const me = s.players[s.you];
@@ -319,6 +335,7 @@ function renderOnline() {
             renderOptions(s.question.options, i => onlineAnswer(i));
             $('qz-info').textContent = '';
             showMedia(s.question.media, 'clip');
+            showVisual(s.question.visual);
             endsAt = s.deadline - clockOffset;
             runTimer(null);
         } else if (s.status === 'reveal') {
@@ -374,7 +391,7 @@ $('qz-again').addEventListener('click', () => { if (mode === 'online') socket.em
 const goHome = () => { leaveRoom(); window.location.href = '/'; };
 $('qz-home').addEventListener('click', goHome);
 $('qz-home2').addEventListener('click', goHome);
-$('qz-quit').addEventListener('click', () => { if (mode === 'online') leaveRoom(); stopTimer(); showMedia(null); mode = null; show('qz-start'); renderBest(); });
+$('qz-quit').addEventListener('click', () => { if (mode === 'online') leaveRoom(); stopTimer(); showMedia(null); showVisual(null); mode = null; show('qz-start'); renderBest(); });
 document.addEventListener('keydown', e => {
     if (!$('qz-game').classList.contains('active') || e.target.tagName === 'INPUT') return;
     const k = e.key.toUpperCase();
