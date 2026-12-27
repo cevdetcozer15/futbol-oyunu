@@ -94,3 +94,12 @@ Her sorunun üstünde `emoji` sütunundaki görsel kart çıkar. `gorsel` sütun
 Video 7 saniye **sessiz** oynar, "Bu videonun meşhur sözü hangisi?" diye sorulur; cevaptan sonra video baştan sesli oynar.
 Sözler `meme-sozler-listesi.csv` dosyasında (sütunlar: soz, arama, youtube, start). `youtube` boşsa video YouTube'da `arama` ile bulunur.
 Listeyi değiştirdikten sonra Actions sekmesinden "Meme videolarını kontrol et" işini çalıştırın; oluşan pull request'teki raporda yanlış eşleşen videoları kontrol edin.
+
+## SEÇİM (dünya kupası usulü)
+
+`secim.html`: ikisinden birini seç, kazanan tur atlar, sonunda tek şampiyon kalır. 4/8/16/32... seçenekle oynanır, eşleşmeler her oyunda rastgeledir.
+- Turnuvalar `secim-listesi.csv`'de (slug, baslik, emoji, dosya, aciklama); her turnuvanın seçenekleri kendi dosyasında (ör. `secim-icecek.csv`: id, ad, emoji, vikipedi, gorsel, gorsel_kaynak).
+- `vikipedi` sütunu dolu ve `gorsel` boşsa "Soru görsellerini bul" iş akışı Wikimedia Commons'tan serbest lisanslı fotoğrafı bulur.
+- Genel sıralama: **şampiyonluk oranı** (birinci olduğu oyun / toplam oyun) ve **kazanma oranı** (kazandığı eşleşme / girdiği eşleşme).
+- İstatistik `istatistik` dalında `secim.json`'a 2 dakikada bir yazılır (Render'da `GITHUB_TOKEN` gerekir; yoksa yeniden başlayınca sıfırlanır).
+- Sunucu gönderilen ağacın geçerli olduğunu kontrol eder; aynı IP'den 10 dakikada en fazla 20 sonuç sayılır.

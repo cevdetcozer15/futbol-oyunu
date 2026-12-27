@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seçim — Kesişim</title>
+    <link rel="stylesheet" href="style.css?v=12">
+    <link rel="stylesheet" href="secim.css?v=1">
+</head>
+<body class="secim-body">
+    <!-- 1) Turnuva listesi -->
+    <div id="sc-list" class="screen active">
+        <div class="sc-logo">🏆</div>
+        <h1>SEÇİM</h1>
+        <p class="sc-sub">İkisinden birini seç, kazanan tur atlasın. Sonunda tek bir şampiyon kalır!</p>
+        <div id="sc-tournaments" class="sc-tournaments"></div>
+        <button id="sc-home" class="cancel-btn sc-small-btn">⬅️ Ana Menü</button>
+    </div>
+
+    <!-- 2) Tur seçimi -->
+    <div id="sc-setup" class="screen">
+        <div id="sc-setup-emoji" class="sc-logo"></div>
+        <h1 id="sc-setup-title"></h1>
+        <p id="sc-setup-desc" class="sc-sub"></p>
+        <div class="sc-panel">
+            <h3>Kaç seçenekle oynamak istersin?</h3>
+            <div id="sc-sizes" class="sc-sizes"></div>
+            <button id="sc-start" class="sc-big-btn">▶️ Başla</button>
+        </div>
+        <button id="sc-show-rank" class="sc-ghost-btn">📊 Genel Sıralamayı Göster</button>
+        <p class="sc-note">Seçimlerini etkilemesin diye sıralama gizli.</p>
+        <button id="sc-back-list" class="cancel-btn sc-small-btn">⬅️ Turnuvalar</button>
+    </div>
+
+    <!-- 3) Eşleşme -->
+    <div id="sc-play" class="screen">
+        <div class="sc-top">
+            <div id="sc-round" class="sc-round"></div>
+            <div id="sc-count" class="sc-count"></div>
+        </div>
+        <div class="sc-bar"><div id="sc-bar-fill"></div></div>
+        <div id="sc-match" class="sc-match">
+            <button id="sc-a" class="sc-card"></button>
+            <div class="sc-vs">VS</div>
+            <button id="sc-b" class="sc-card"></button>
+        </div>
+        <div class="sc-actions">
+            <button id="sc-undo" class="sc-ghost-btn">↩️ Geri Al</button>
+            <button id="sc-quit" class="cancel-btn sc-small-btn">🚪 Çık</button>
+        </div>
+    </div>
+
+    <!-- 4) Şampiyon -->
+    <div id="sc-win" class="screen">
+        <div class="sc-crown">👑</div>
+        <h2 class="sc-win-title">Senin Şampiyonun</h2>
+        <div id="sc-champ" class="sc-card sc-champ"></div>
+        <div id="sc-champ-stats" class="sc-champ-stats"></div>
+        <div id="sc-path" class="sc-path"></div>
+        <button id="sc-again" class="sc-big-btn">🔁 Tekrar Oyna</button>
+        <button id="sc-rank-btn" class="sc-ghost-btn">📊 Genel Sıralama</button>
+        <button id="sc-share" class="sc-ghost-btn">📤 Paylaş</button>
+        <button id="sc-to-list" class="cancel-btn sc-small-btn">⬅️ Turnuvalar</button>
+    </div>
+
+    <!-- 5) Genel sıralama -->
+    <div id="sc-rank" class="screen">
+        <h2 id="sc-rank-title" class="sc-win-title"></h2>
+        <p id="sc-rank-sub" class="sc-sub"></p>
+        <div class="sc-rank-wrap"><table id="sc-rank-table" class="sc-rank-table"></table></div>
+        <button id="sc-rank-play" class="sc-big-btn">▶️ Oyna</button>
+        <button id="sc-rank-back" class="cancel-btn sc-small-btn">⬅️ Geri</button>
+    </div>
+
+    <div id="sc-toast" class="sc-toast"></div>
+    <script src="secim-app.js?v=1"></script>
+</body>
+</html>

@@ -44,6 +44,26 @@ async function api(host, params) {
     return null;
 }
 
+
+// İngilizce Vikipedi maddesinin ana görseli; yalnızca Commons'ta serbest lisanslıysa
+async function findImage(title) {
+    const p = await api('en.wikipedia.org', { action: 'query', titles: title, redirects: '1', prop: 'pageimages', piprop: 'name' });
+    const page = p && p.query && p.query.pages && p.query.pages[0];
+    const name = page && page.pageimage;
+    if (!name) return { error: `"${title}" maddesinde görsel yok` };
+    const c = await api('commons.wikimedia.org', { action: 'query', titles: 'File:' + name, prop: 'imageinfo', iiprop: 'url|extmetadata', iiurlwidth: '800' });
+    const cp = c && c.query && c.query.pages && c.query.pages[0];
+    const ii = cp && !cp.missing && cp.imageinfo && cp.imageinfo[0];
+    if (!ii) return { error: `${name} Commons'ta değil (büyük ihtimalle adil kullanım), atlandı` };
+    const md = ii.extmetadata || {};
+    const lic = strip(md.LicenseShortName && md.LicenseShortName.value);
+    const nonfree = /non-?free|fair use/i.test(lic) || (md.NonFree && md.NonFree.value === 'true');
+    if (!lic || nonfree) return { error: `${name} lisansı serbest değil (${lic || '?'})` };
+    const artist = strip(md.Artist && md.Artist.value).slice(0, 60) || 'Bilinmiyor';
+    const credit = /public domain|^pd|cc0/i.test(lic) ? `Wikimedia Commons (${lic})` : `Foto: ${artist}, ${lic}, Wikimedia Commons`;
+    return { ii, name, lic, credit };
+}
+
 (async () => {
     const list = parseCSV(fs.readFileSync(path.join(DIR, 'gorsel-listesi.csv'), 'utf8')).rows;
     const files = {};
@@ -53,27 +73,31 @@ async function api(host, params) {
         const f = files[m.kategori];
         const hits = f.rows.filter(r => r.soru.includes(m.anahtar));
         if (hits.length !== 1) { bad.push(`- ${m.anahtar}: ${hits.length} soruyla eşleşti`); continue; }
-        // 1) maddenin ana görseli
-        const p = await api('en.wikipedia.org', { action: 'query', titles: m.vikipedi, redirects: '1', prop: 'pageimages', piprop: 'name' });
-        const page = p && p.query && p.query.pages && p.query.pages[0];
-        const name = page && page.pageimage;
-        if (!name) { bad.push(`- ${m.anahtar}: "${m.vikipedi}" maddesinde görsel yok`); continue; }
-        // 2) Commons'ta mı, lisansı serbest mi
-        const c = await api('commons.wikimedia.org', { action: 'query', titles: 'File:' + name, prop: 'imageinfo', iiprop: 'url|extmetadata', iiurlwidth: '800' });
-        const cp = c && c.query && c.query.pages && c.query.pages[0];
-        const ii = cp && !cp.missing && cp.imageinfo && cp.imageinfo[0];
-        if (!ii) { bad.push(`- ${m.anahtar}: ${name} Commons'ta değil (büyük ihtimalle adil kullanım), atlandı`); continue; }
-        const md = ii.extmetadata || {};
-        const lic = strip(md.LicenseShortName && md.LicenseShortName.value);
-        const nonfree = /non-?free|fair use/i.test(lic) || (md.NonFree && md.NonFree.value === 'true');
-        if (!lic || nonfree) { bad.push(`- ${m.anahtar}: ${name} lisansı serbest değil (${lic || '?'})`); continue; }
-        const artist = strip(md.Artist && md.Artist.value).slice(0, 60) || 'Bilinmiyor';
-        const credit = /public domain|^pd|cc0/i.test(lic) ? `Wikimedia Commons (${lic})` : `Foto: ${artist}, ${lic}, Wikimedia Commons`;
+        const g = await findImage(m.vikipedi);
+        if (g.error) { bad.push(`- ${m.anahtar}: ${g.error}`); continue; }
+        const { ii, name, lic, credit } = g;
         const row = hits[0];
         row.gorsel = ii.thumburl || ii.url;
         row.gorsel_kaynak = credit;
         ok.push(`- ${m.kategori}: ${row.soru} → ${name} (${lic})`);
         await sleep(300);
+    }
+    // SEÇİM turnuvaları: vikipedi sütunu dolu, gorsel boş satırlar
+    const secimFiles = {};
+    if (fs.existsSync(path.join(DIR, 'secim-listesi.csv'))) {
+        for (const t of parseCSV(fs.readFileSync(path.join(DIR, 'secim-listesi.csv'), 'utf8')).rows) {
+            const file = path.join(DIR, t.dosya || '');
+            if (!t.dosya || !fs.existsSync(file)) continue;
+            const f = secimFiles[t.dosya] = parseCSV(fs.readFileSync(file, 'utf8'));
+            for (const row of f.rows) {
+                if (!row.vikipedi || row.gorsel) continue;
+                const g = await findImage(row.vikipedi);
+                if (g.error) { bad.push(`- SEÇİM ${t.slug}/${row.ad}: ${g.error}`); continue; }
+                row.gorsel = g.ii.thumburl || g.ii.url; row.gorsel_kaynak = g.credit;
+                ok.push(`- SEÇİM ${t.slug}: ${row.ad} → ${g.name} (${g.lic})`);
+                await sleep(300);
+            }
+        }
     }
     const summary = ['# Soru görselleri raporu', '', `- Listede: **${list.length}**, eklenen: **${ok.length}**`, '', '## Eklenenler', '', ...ok, '', '## Eklenemeyenler', '', bad.length ? bad.join('\n') : '(yok)', ''].join('\n');
     console.log(summary);
@@ -83,5 +107,6 @@ async function api(host, params) {
         const head = f.head.includes('gorsel_kaynak') ? f.head : [...f.head, 'gorsel_kaynak'];
         fs.writeFileSync(path.join(DIR, `${cat}-sorular.csv`), toCSV(head, f.rows));
     }
+    for (const [file, f] of Object.entries(secimFiles)) fs.writeFileSync(path.join(DIR, file), toCSV(f.head, f.rows));
     fs.writeFileSync(path.join(DIR, 'GORSEL_RAPORU.md'), summary);
 })().catch(e => { console.error(e); process.exit(1); });

@@ -21,6 +21,7 @@ if (DATA.errors.length) console.warn('Veri uyarıları:\n' + DATA.errors.join('\
 require('./xox')(io, DATA);
 const QUIZ = require('./quiz')(app, io, __dirname);
 require('./editor')(app, QUIZ.DATA, __dirname);
+require('./secim')(app, __dirname);
 
 // ---------- ayarlar ----------
 const WIN_SCORE = 5;
