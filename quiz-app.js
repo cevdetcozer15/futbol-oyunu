@@ -62,10 +62,11 @@ const Video = (() => {
         }));
         return readyP;
     }
-    async function play(id, from, to) {
-        current = { id, from, to };
+    async function play(id, from, to, muted = false) {
+        current = { id, from, to, muted };
         await ensure();
         stopAt = to;
+        try { muted ? player.mute() : player.unMute(); } catch (e) {}
         player.loadVideoById({ videoId: id, startSeconds: from });
         clearInterval(poll);
         poll = setInterval(() => {
@@ -113,13 +114,16 @@ function showMedia(media, phase) {
     const cur = Video.current();
     canReplay = phase === 'clip' && !!stopAt;
     $('qz-replay').style.display = canReplay ? 'inline-block' : 'none';
-    if (phase === 'clip') Video.play(media.youtube, from, stopAt);
+    // "Meşhur söz" sorusu: soru sırasında sessiz, cevaptan sonra baştan ve sesli
+    $('qz-media').classList.toggle('muted', phase === 'clip' && !!media.muted);
+    if (phase === 'clip') Video.play(media.youtube, from, stopAt, !!media.muted);
     else if (phase === 'reveal') {
-        if (!cur || cur.id !== media.youtube) Video.play(media.youtube, stopAt || from, null);
+        if (media.muted) Video.play(media.youtube, from, null, false);
+        else if (!cur || cur.id !== media.youtube) Video.play(media.youtube, stopAt || from, null);
         else if (stopAt) Video.resume();
     }
 }
-$('qz-replay').addEventListener('click', () => { if (mediaNow && canReplay) Video.play(mediaNow.youtube, mediaNow.start || 0, mediaNow.stopAt); });
+$('qz-replay').addEventListener('click', () => { if (mediaNow && canReplay) Video.play(mediaNow.youtube, mediaNow.start || 0, mediaNow.stopAt, !!mediaNow.muted); });
 // Meme'de oynatıcıyı kullanıcının ilk dokunuşunda hazırla (telefonlarda sesli oynatma için)
 if (CAT === 'meme') ['qz-solo', 'qz-create', 'qz-join', 'qz-startgame'].forEach(id => $(id).addEventListener('click', () => { $('qz-media').style.display = 'flex'; Video.ensure(); }, true));
 

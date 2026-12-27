@@ -1,7 +1,7 @@
 name: Meme videolarını kontrol et
 
 on:
-  workflow_dispatch:          # memes-list.csv değişince Actions sekmesinden elle çalıştır
+  workflow_dispatch:          # meme-sozler-listesi.csv değişince Actions sekmesinden elle çalıştır
 
 permissions:
   contents: write
@@ -18,8 +18,8 @@ jobs:
         with:
           node-version: 20
 
-      - name: Meme listesini YouTube.da kontrol et
-        run: node build-memes.js
+      - name: Meşhur söz videolarını YouTube.da bul
+        run: node build-meme-sozler.js
 
       - name: Değişiklikleri pull request olarak aç
         uses: peter-evans/create-pull-request@v7

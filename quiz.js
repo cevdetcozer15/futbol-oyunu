@@ -127,7 +127,7 @@ function distinct(pool, n, ok, key = x => x) {
     return out;
 }
 
-const MEME_CLIP = 3;  // saniye: soru sırasında oynayan kısım
+const MEME_CLIP = 7;  // saniye: soru sırasında sessiz oynayan kısım
 // Şık: film / dizi / viral video adı. Aynı filmden birden çok sahne olabilir (name_tr = sahne)
 const memeName = m => m.name;
 function makeMemeGenerators(DATA) {
@@ -136,12 +136,13 @@ function makeMemeGenerators(DATA) {
         meme(used) {
             const m = pick(items.filter(x => !used.has(x.id)));
             if (!m) return null;
-            // Aynı kaynaktan başka sahne yanlış şık olamaz (iki G.O.R.A. şıkkı çıkmaz)
+            // Aynı söz iki kez şık olamaz
             const wrongs = distinct(items, 3, x => fold(x.name) !== fold(m.name), memeName).map(memeName);
             if (wrongs.length < 3) return null;
             items.filter(x => fold(x.name) === fold(m.name)).forEach(x => used.add(x.id));
-            const q = makeQuestion('😂 Bu sahne nereden?', memeName(m), wrongs, m.nameTr ? `${m.name}: "${m.nameTr}"` : m.name, null);
-            q.media = { youtube: m.youtube, start: m.start };
+            // Video sesi kapalı oynar (söz duyulup cevap ele verilmesin); cevaptan sonra sesli baştan oynar
+            const q = makeQuestion('🤐 Ses kapalı! Bu videonun meşhur sözü hangisi?', memeName(m), wrongs, `"${m.name}"`, null);
+            q.media = { youtube: m.youtube, start: m.start, stopAt: m.start + MEME_CLIP, muted: true };
             return q;
         },
         // Kesme ekranında işaretlenmiş sahneler: video replikte durur, devamı sorulur
