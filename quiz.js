@@ -85,7 +85,15 @@ function loadData(dir) {
         for (const a of it.cast) { const k = fold(a); const set = works.get(k) || new Set(); set.add(it.q); works.set(k, set); }
         for (const c of it.characters) { const k = fold(c); const set = charWorks.get(k) || new Set(); set.add(it.q); charWorks.set(k, set); }
     }
-    return { items, works, charWorks, charFame };
+    // Hazır soru bankası (film-sorular.csv, dizi-sorular.csv): varsa otomatik üretilen soruların yerine geçer
+    const bank = {};
+    for (const cat of ['film', 'dizi']) {
+        bank[cat] = readCSV(dir, `${cat}-sorular.csv`)
+            .map((r, i) => ({ id: `${cat}-${i}`, q: (r.soru || '').trim(), correct: (r.dogru || '').trim(),
+                wrongs: [r.yanlis1, r.yanlis2, r.yanlis3].map(x => (x || '').trim()).filter(Boolean), info: (r.bilgi || '').trim() }))
+            .filter(b => b.q && b.correct && b.wrongs.length === 3);
+    }
+    return { items, works, charWorks, charFame, bank, recent: {} };
 }
 
 // Ekranda gösterilen ad: Türkçe adı farklıysa ikisi birden ("Baba (The Godfather)")
@@ -263,7 +271,18 @@ const PLANS = {
     dizi: ['actor', 'character', 'network', 'duo', 'actor', 'trName', 'character', 'network', 'duo', 'actor'],
     meme: [...Array(5).fill('replik'), ...Array(5).fill('meme')],   // kesilmiş sahne yoksa hepsi "nereden"
 };
+// Hazır sorulardan n tane: son oyunlarda sorulanlar mümkünse tekrar gelmez
+function makeBankQuiz(DATA, cat, n) {
+    const bank = DATA.bank[cat];
+    const recent = DATA.recent[cat] || (DATA.recent[cat] = []);
+    const fresh = shuffle(bank.filter(b => !recent.includes(b.id)));
+    const chosen = [...fresh, ...shuffle(bank.filter(b => recent.includes(b.id)))].slice(0, n);
+    recent.push(...chosen.map(b => b.id));
+    recent.splice(0, Math.max(0, recent.length - Math.floor(bank.length * 0.6)));
+    return chosen.map(b => ({ type: 'hazir', ...makeQuestion((cat === 'film' ? '🎬 ' : '📺 ') + b.q, b.correct, b.wrongs, b.info) }));
+}
 function makeQuiz(DATA, cat, n = 10) {
+    if (DATA.bank && DATA.bank[cat] && DATA.bank[cat].length >= n) return makeBankQuiz(DATA, cat, n);
     const gen = makeGenerators(DATA, cat);
     const plan = shuffle(PLANS[cat]);
     const types = Object.keys(gen);

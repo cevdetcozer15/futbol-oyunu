@@ -81,3 +81,9 @@ Videolar YouTube'un resmi gömme oynatıcısıyla oynatılır (indirilmez). Oyna
 | `.github/workflows/meme-verisi.yml` | Actions → "Meme videolarını kontrol et" → Run workflow → pull request |
 
 Bir meme videosu girişte boş/siyah başlıyorsa `memes-list.csv`'de o satırın `start` değerini (saniye) artırıp iş akışını çalıştırman yeterli.
+
+### Film ve dizi soruları
+
+Sorular `film-sorular.csv` ve `dizi-sorular.csv` dosyalarındadır (sütunlar: soru, dogru, yanlis1, yanlis2, yanlis3, bilgi).
+Yeni soru eklemek için GitHub'da dosyayı açıp satır eklemeniz yeterli; `bilgi` sütunu cevaptan sonra gösterilen kısa nottur (boş kalabilir).
+Bir oyunda 10 soru sorulur, son oyunlarda çıkan sorular bir süre tekrar gelmez.
