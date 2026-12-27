@@ -88,3 +88,9 @@ Sorular `film-sorular.csv` ve `dizi-sorular.csv` dosyalarındadır (sütunlar: s
 Yeni soru eklemek için GitHub'da dosyayı açıp satır eklemeniz yeterli; `bilgi` sütunu cevaptan sonra gösterilen kısa nottur (boş kalabilir).
 Bir oyunda 10 soru sorulur, son oyunlarda çıkan sorular bir süre tekrar gelmez.
 Her sorunun üstünde `emoji` sütunundaki görsel kart çıkar. `gorsel` sütununa `https://` ile başlayan bir resim linki yazılırsa kartın yerine o resim gösterilir (açılmazsa emoji kartı geri gelir). Kullanım hakkı olan resimler koyun (ör. Wikimedia Commons'ta serbest lisanslı olanlar).
+
+### MEME: meşhur sözler
+
+Video 7 saniye **sessiz** oynar, "Bu videonun meşhur sözü hangisi?" diye sorulur; cevaptan sonra video baştan sesli oynar.
+Sözler `meme-sozler-listesi.csv` dosyasında (sütunlar: soz, arama, youtube, start). `youtube` boşsa video YouTube'da `arama` ile bulunur.
+Listeyi değiştirdikten sonra Actions sekmesinden "Meme videolarını kontrol et" işini çalıştırın; oluşan pull request'teki raporda yanlış eşleşen videoları kontrol edin.
