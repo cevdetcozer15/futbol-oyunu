@@ -67,9 +67,17 @@ function score(query, p) {
     return s;
 }
 async function fromOFF(query) {
-    const j = await getJSON('https://search.openfoodfacts.org/search?' + new URLSearchParams({ q: query, page_size: '40',
-        fields: 'code,product_name,product_name_tr,brands,last_image_t,unique_scans_n' }));
-    const prods = (j && j.hits) || [];
+    // tam ad çoğu zaman sonuç vermiyor: tam ad, ilk iki sözcük ve marka ile ayrı ayrı ara, sonuçları birleştir
+    const words = query.split(/\s+/);
+    const queries = [...new Set([query, words.slice(0, 2).join(' '), words[0]])];
+    const seen = new Map();
+    for (const q of queries) {
+        const j = await getJSON('https://search.openfoodfacts.org/search?' + new URLSearchParams({ q, page_size: '100',
+            fields: 'code,product_name,product_name_tr,brands,last_image_t,unique_scans_n' }));
+        for (const p of (j && j.hits) || []) if (!seen.has(p.code)) seen.set(p.code, p);
+        await sleep(400);
+    }
+    const prods = [...seen.values()];
     const cands = prods.filter(p => p.last_image_t).map(p => ({ p, s: score(query, p) })).filter(x => x.s >= 0.75)
         .sort((a, b) => b.s - a.s || (b.p.unique_scans_n || 0) - (a.p.unique_scans_n || 0)).slice(0, 6);
     for (const { p } of cands) {
