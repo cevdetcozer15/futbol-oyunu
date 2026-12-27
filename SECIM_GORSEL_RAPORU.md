@@ -1,40 +1,96 @@
 # SEÇİM görselleri raporu
 
-- Bulunan: **20**, bulunamayan: **80** (fotoğrafsız seçenekler oyunda görünmez)
+- Bulunan: **76**, bulunamayan: **86** (fotoğrafsız seçenekler oyunda görünmez)
 
 ## Bulunanlar
 
-- icecek: **Kakaolu Süt** → Chocolate_milk.JPG (CC0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Chocolate_milk.JPG/960px-Chocolate_milk.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-- icecek: **Vişne Suyu** → Cherry_juice_259A7261.jpg (CC BY-SA 4.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Cherry_juice_259A7261.jpg/960px-Cherry_juice_259A7261.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-- icecek: **Şıra** → Sira,_a_fermented_grape_drink_(not_wine)_(8406169465).jpg (CC BY 2.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Sira%2C_a_fermented_grape_drink_%28not_wine%29_%288406169465%29.jpg/960px-Sira%2C_a_fermented_grape_drink_%28not_wine%29_%288406169465%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-- icecek: **Mango Suyu** → Mangos_-_single_and_halved.jpg (CC BY-SA 4.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Mangos_-_single_and_halved.jpg/960px-Mangos_-_single_and_halved.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-- icecek: **Ayran** → Fresh_ayran.jpg (CC BY-SA 3.0) — https://upload.wikimedia.org/wikipedia/commons/8/8e/Fresh_ayran.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
-- icecek: **Milkshake** → Strawberry_milk_shake_(cropped).jpg (Public domain) — https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Strawberry_milk_shake_%28cropped%29.jpg/960px-Strawberry_milk_shake_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-- icecek: **Latte** → Caffe_Latte_at_Pulse_Cafe.jpg (CC0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Caffe_Latte_at_Pulse_Cafe.jpg/960px-Caffe_Latte_at_Pulse_Cafe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-- icecek: **Espresso** → Tazzina_di_caffè_a_Ventimiglia.jpg (CC BY-SA 4.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Tazzina_di_caff%C3%A8_a_Ventimiglia.jpg/960px-Tazzina_di_caff%C3%A8_a_Ventimiglia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-- icecek: **Frappe** → Cafe-frape-glas-holztisch-unscharf.jpg (CC0) — https://upload.wikimedia.org/wikipedia/commons/7/73/Cafe-frape-glas-holztisch-unscharf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
-- icecek: **Bubble Tea** → Bubble_Tea.png (CC BY-SA 3.0) — https://upload.wikimedia.org/wikipedia/commons/a/a2/Bubble_Tea.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
-- icecek: **Smoothie** → Kiwi_Smoothie.jpg (CC0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Kiwi_Smoothie.jpg/960px-Kiwi_Smoothie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-- icecek: **Soğuk Çay** → Iced_Tea_from_flickr.jpg (CC BY-SA 2.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Iced_Tea_from_flickr.jpg/960px-Iced_Tea_from_flickr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-- icecek: **Yeşil Çay** → Green_tea_3_appearances.jpg (CC0) — https://upload.wikimedia.org/wikipedia/commons/3/36/Green_tea_3_appearances.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
-- icecek: **Kombucha** → Kombucha_Mature.jpg (CC BY-SA 3.0) — https://upload.wikimedia.org/wikipedia/commons/4/48/Kombucha_Mature.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
-- icecek: **Cappuccino** → Cappuccino_in_original.jpg (CC BY 2.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Cappuccino_in_original.jpg/960px-Cappuccino_in_original.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-- icecek: **Nar Suyu** → Pomegranate_Juice_(2019).jpg (CC BY-SA 3.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Pomegranate_Juice_%282019%29.jpg/960px-Pomegranate_Juice_%282019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-- icecek: **Americano** → Espresso_Americano.jpeg (Public domain) — https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Espresso_Americano.jpeg/960px-Espresso_Americano.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-- icecek: **Menengiç Kahvesi** → Qehweya_kurdî_Amed_2012.JPG (CC BY-SA 3.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Qehweya_kurd%C3%AE_Amed_2012.JPG/960px-Qehweya_kurd%C3%AE_Amed_2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-- icecek: **Matcha Latte** → Matcha_Scoop.jpg (CC BY-SA 4.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Matcha_Scoop.jpg/960px-Matcha_Scoop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-- icecek: **Limonlu Soda** → Gin_Rickey.jpg (CC BY 2.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Gin_Rickey.jpg/960px-Gin_Rickey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Lahmacun** → Lahmacun.jpg (CC BY-SA 3.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Lahmacun.jpg/960px-Lahmacun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Döner** → Döner_kebab_slicing.jpg (CC BY-SA 3.0) — https://upload.wikimedia.org/wikipedia/commons/a/ad/D%C3%B6ner_kebab_slicing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+- yemek: **İskender** → İskender_Kebap.jpg (CC BY-SA 4.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/%C4%B0skender_Kebap.jpg/960px-%C4%B0skender_Kebap.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Adana Kebap** → Adana_kebab.jpg (Public domain) — https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Adana_kebab.jpg/960px-Adana_kebab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Mantı** → Kayseride_bir_restoranda_Kayseri_mantısı_(cropped).jpg (CC BY-SA 4.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Kayseride_bir_restoranda_Kayseri_mant%C4%B1s%C4%B1_%28cropped%29.jpg/960px-Kayseride_bir_restoranda_Kayseri_mant%C4%B1s%C4%B1_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Karnıyarık** → Meal_in_Turkey.jpg (CC BY-SA 4.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Meal_in_Turkey.jpg/960px-Meal_in_Turkey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **İmam Bayıldı** → İmam_bayıldı_AvL.JPG (CC BY-SA 4.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/%C4%B0mam_bay%C4%B1ld%C4%B1_AvL.JPG/960px-%C4%B0mam_bay%C4%B1ld%C4%B1_AvL.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Kuru Fasulye** → Kuru_Fasulye...JPG (CC0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Kuru_Fasulye...JPG/960px-Kuru_Fasulye...JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Pilav** → Afghan_Palo.jpg (CC BY-SA 1.0) — https://upload.wikimedia.org/wikipedia/commons/d/dd/Afghan_Palo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+- yemek: **Mercimek Çorbası** → EgFoodLentilSoup.jpg (CC BY-SA 3.0) — https://upload.wikimedia.org/wikipedia/commons/6/61/EgFoodLentilSoup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+- yemek: **Ezogelin Çorbası** → Ezogelin_soup,_bread,_and_water.jpg (CC BY 2.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Ezogelin_soup%2C_bread%2C_and_water.jpg/960px-Ezogelin_soup%2C_bread%2C_and_water.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Menemen** → Menemen_in_a_sahan.jpg (CC BY-SA 4.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Menemen_in_a_sahan.jpg/960px-Menemen_in_a_sahan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Kumpir** → Kumpir_-_Turkish_Cuisine.jpg (CC BY-SA 4.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Kumpir_-_Turkish_Cuisine.jpg/960px-Kumpir_-_Turkish_Cuisine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Kokoreç** → Kokoreç.JPG (CC BY-SA 3.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Kokore%C3%A7.JPG/960px-Kokore%C3%A7.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Midye Dolma** → Midye_dolma_(6).JPG (CC BY-SA 4.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Midye_dolma_%286%29.JPG/960px-Midye_dolma_%286%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Çiğ Köfte** → Turkish_çiğ_köfte.jpg (CC BY-SA 4.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Turkish_%C3%A7i%C4%9F_k%C3%B6fte.jpg/960px-Turkish_%C3%A7i%C4%9F_k%C3%B6fte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **İçli Köfte** → Kibbeh3.jpg (CC BY-SA 3.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Kibbeh3.jpg/960px-Kibbeh3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Köfte** → Koofteh_tabrizi.jpg (CC BY-SA 2.5) — https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Koofteh_tabrizi.jpg/960px-Koofteh_tabrizi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Sarma** → Yaprak_sarma,_Kayseri_style.jpg (CC BY-SA 4.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Yaprak_sarma%2C_Kayseri_style.jpg/960px-Yaprak_sarma%2C_Kayseri_style.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Hünkar Beğendi** → Hünkarbeğendi.jpg (CC BY-SA 4.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/H%C3%BCnkarbe%C4%9Fendi.jpg/960px-H%C3%BCnkarbe%C4%9Fendi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Tantuni** → Tantuni_sokak_yemeği.jpg (CC BY-SA 4.0) — https://upload.wikimedia.org/wikipedia/commons/b/bc/Tantuni_sokak_yeme%C4%9Fi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+- yemek: **Börek** → Burek_trokut_1.png (CC BY-SA 2.5) — https://upload.wikimedia.org/wikipedia/commons/1/13/Burek_trokut_1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+- yemek: **Gözleme** → Gözleme.JPG (CC BY-SA 3.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/G%C3%B6zleme.JPG/960px-G%C3%B6zleme.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Simit** → Simit-2x.JPG (CC BY-SA 3.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Simit-2x.JPG/960px-Simit-2x.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Baklava** → Baklava(1).png (CC BY-SA 4.0) — https://upload.wikimedia.org/wikipedia/commons/c/c7/Baklava%281%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+- yemek: **Künefe** → Künefe.jpg (CC BY 2.0) — https://upload.wikimedia.org/wikipedia/commons/c/c8/K%C3%BCnefe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+- yemek: **Sütlaç** → Kheer_with_condensed_milk..JPG (CC BY-SA 4.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kheer_with_condensed_milk..JPG/960px-Kheer_with_condensed_milk..JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Etli Ekmek** → Etliekmek.jpg (CC BY-SA 3.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Etliekmek.jpg/960px-Etliekmek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Şiş Kebap** → Şiş_kebap_and_pilav.jpg (CC BY-SA 4.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/%C5%9Ei%C5%9F_kebap_and_pilav.jpg/960px-%C5%9Ei%C5%9F_kebap_and_pilav.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Balık Ekmek** → Fish_sandwich,_Istanbul,_Turkey.JPG (CC BY-SA 4.0) — https://upload.wikimedia.org/wikipedia/commons/d/d5/Fish_sandwich%2C_Istanbul%2C_Turkey.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+- yemek: **Kısır** → Kisir.jpg (CC BY-SA 3.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Kisir.jpg/960px-Kisir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Cağ Kebabı** → Cağkebabı5.jpg (CC BY 3.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Ca%C4%9Fkebab%C4%B15.jpg/960px-Ca%C4%9Fkebab%C4%B15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Dürüm** → Rolled_kebab.jpg (CC BY-SA 4.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Rolled_kebab.jpg/960px-Rolled_kebab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Kazandibi** → Kazandibi_Dessert.jpg (CC BY-SA 4.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Kazandibi_Dessert.jpg/960px-Kazandibi_Dessert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Tavuk Döner** → Shawarma_2.jpg (CC BY-SA 4.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Shawarma_2.jpg/960px-Shawarma_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Hamsi Tava** → Ansjovis.jpg (CC BY-SA 3.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Ansjovis.jpg/960px-Ansjovis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Pizza** → Pizza-3007395.jpg (CC0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Pizza-3007395.jpg/960px-Pizza-3007395.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Hamburger** → RedDot_Burger.jpg (CC BY-SA 3.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/RedDot_Burger.jpg/960px-RedDot_Burger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Sushi** → Sushi_platter.jpg (CC BY-SA 2.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Sushi_platter.jpg/960px-Sushi_platter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Lazanya** → Lasagne_-_stonesoup.jpg (CC BY 2.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Lasagne_-_stonesoup.jpg/960px-Lasagne_-_stonesoup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Spagetti Bolonez** → Tagliatelle_al_ragù_(image_modified).jpg (CC BY-SA 3.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Tagliatelle_al_rag%C3%B9_%28image_modified%29.jpg/960px-Tagliatelle_al_rag%C3%B9_%28image_modified%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Karbonara** → Espaguetis_carbonara.jpg (CC BY-SA 4.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Espaguetis_carbonara.jpg/960px-Espaguetis_carbonara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Taco** → 001_Tacos_de_carnitas,_carne_asada_y_al_pastor.jpg (CC BY-SA 2.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/001_Tacos_de_carnitas%2C_carne_asada_y_al_pastor.jpg/960px-001_Tacos_de_carnitas%2C_carne_asada_y_al_pastor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Burrito** → Burrito.JPG (CC0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Burrito.JPG/960px-Burrito.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Paella** → 01_Paella_Valenciana_original.jpg (CC BY-SA 4.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/01_Paella_Valenciana_original.jpg/960px-01_Paella_Valenciana_original.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Ramen** → Shoyu_Ramen（Tokyo_Ramen）_-_01.jpg (CC BY-SA 4.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Shoyu_Ramen%EF%BC%88Tokyo_Ramen%EF%BC%89_-_01.jpg/960px-Shoyu_Ramen%EF%BC%88Tokyo_Ramen%EF%BC%89_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Patates Kızartması** → French_Fries.JPG (CC0) — https://upload.wikimedia.org/wikipedia/commons/8/83/French_Fries.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+- yemek: **Kızarmış Tavuk** → Fried-Chicken-Set.jpg (CC0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Fried-Chicken-Set.jpg/960px-Fried-Chicken-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Tavuk Kanat** → Buffalo_wings-01.jpg (CC BY 2.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Buffalo_wings-01.jpg/960px-Buffalo_wings-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Biftek** → Steak_with_shitaki_mushrooms.jpg (Public domain) — https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Steak_with_shitaki_mushrooms.jpg/960px-Steak_with_shitaki_mushrooms.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Hot Dog** → Hot_dog_with_mustard.png (Public domain) — https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Hot_dog_with_mustard.png/960px-Hot_dog_with_mustard.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Fish and Chips** → Fish_and_chips_blackpool.jpg (CC BY-SA 4.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Fish_and_chips_blackpool.jpg/960px-Fish_and_chips_blackpool.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Falafel** → Falafels_2.jpg (CC BY-SA 3.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Falafels_2.jpg/960px-Falafels_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Humus** → Lebanese_style_hummus.jpg (CC BY 3.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Lebanese_style_hummus.jpg/960px-Lebanese_style_hummus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Pad Thai** → Phat_Thai_kung_Chang_Khien_street_stall.jpg (CC BY-SA 3.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Phat_Thai_kung_Chang_Khien_street_stall.jpg/960px-Phat_Thai_kung_Chang_Khien_street_stall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Pankek** → Foodiesfeed.com_pouring-honey-on-pancakes-with-walnuts.jpg (CC0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Foodiesfeed.com_pouring-honey-on-pancakes-with-walnuts.jpg/960px-Foodiesfeed.com_pouring-honey-on-pancakes-with-walnuts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Kruvasan** → Croissant-Petr_Kratochvil.jpg (CC0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Croissant-Petr_Kratochvil.jpg/960px-Croissant-Petr_Kratochvil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Sezar Salata** → Caesar_salad_(2).jpg (CC BY 2.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Caesar_salad_%282%29.jpg/960px-Caesar_salad_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Nachos** → Nachos-cheese.jpg (CC BY 2.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Nachos-cheese.jpg/960px-Nachos-cheese.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Risotto** → Risotto_with_speck_and_goat_cheese_(6101067436).jpg (CC BY 2.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Risotto_with_speck_and_goat_cheese_%286101067436%29.jpg/960px-Risotto_with_speck_and_goat_cheese_%286101067436%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Omlet** → FoodOmelete.jpg (Public domain) — https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/FoodOmelete.jpg/960px-FoodOmelete.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Tavuk Tikka Masala** → Chicken_tikka_masala_(cropped).jpg (CC BY 2.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Chicken_tikka_masala_%28cropped%29.jpg/960px-Chicken_tikka_masala_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Biryani** → "Hyderabadi_Dum_Biryani".jpg (CC BY-SA 4.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/%22Hyderabadi_Dum_Biryani%22.jpg/960px-%22Hyderabadi_Dum_Biryani%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Pho** → Bowl_of_Meatball_pho.jpg (CC BY 4.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Bowl_of_Meatball_pho.jpg/960px-Bowl_of_Meatball_pho.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Tavuk Nugget** → Chicken_Nuggets.jpg (CC BY-SA 2.0) — https://upload.wikimedia.org/wikipedia/commons/6/64/Chicken_Nuggets.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+- yemek: **Cheesecake** → Baked_cheesecake_with_raspberries_and_blueberries.jpg (CC BY 2.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Baked_cheesecake_with_raspberries_and_blueberries.jpg/960px-Baked_cheesecake_with_raspberries_and_blueberries.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Tiramisu** → Tiramisu_-_Raffaele_Diomede.jpg (CC BY 2.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Tiramisu_-_Raffaele_Diomede.jpg/960px-Tiramisu_-_Raffaele_Diomede.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Brownie** → Chocolatebrownie.JPG (CC BY-SA 3.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Chocolatebrownie.JPG/960px-Chocolatebrownie.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Dondurma** → Vanilla_Ice_Cream_Cone_at_Camp_Manitoulin.jpg (CC BY 2.0) — https://upload.wikimedia.org/wikipedia/commons/f/f3/Vanilla_Ice_Cream_Cone_at_Camp_Manitoulin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+- yemek: **Waffle** → Waffles_with_Strawberries.jpg (CC BY 2.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Waffles_with_Strawberries.jpg/960px-Waffles_with_Strawberries.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Tost** → An_image_of_a_toast_sandwich,_shot_from_the_side.jpg (CC BY-SA 3.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/An_image_of_a_toast_sandwich%2C_shot_from_the_side.jpg/960px-An_image_of_a_toast_sandwich%2C_shot_from_the_side.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Pirzola** → Lamb_meat_(1).jpg (CC BY-SA 3.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Lamb_meat_%281%29.jpg/960px-Lamb_meat_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Mısır** → Zea_mays_-_Köhler–s_Medizinal-Pflanzen-283.jpg (Public domain) — https://upload.wikimedia.org/wikipedia/commons/e/e3/Zea_mays_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-283.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+- yemek: **Kumru** → Kumru_2024_22222.jpg (CC BY-SA 4.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Kumru_2024_22222.jpg/960px-Kumru_2024_22222.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Ayva Tatlısı** → Ayva_tatlısı.jpg (CC BY-SA 4.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Ayva_tatl%C4%B1s%C4%B1.jpg/960px-Ayva_tatl%C4%B1s%C4%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- yemek: **Su Böreği** → Su_Böreği.JPG (CC BY-SA 3.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Su_B%C3%B6re%C4%9Fi.JPG/960px-Su_B%C3%B6re%C4%9Fi.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 
 ## Bulunamayanlar
 
 - icecek/Sütaş Ayran: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Beypazarı Maden Suyu: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Fuse Tea Mango Ananas: arama bilgisi yok (urun ya da vikipedi sütunu boş)
-- icecek/RedBull: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Red Bull: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Avşar Karadutlu Soda: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Capri Sun: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Acılı Şalgam: arama bilgisi yok (urun ya da vikipedi sütunu boş)
-- icecek/RedBull Hindistan Cevizli: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Red Bull Hindistan Cevizli: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Link Çilekli: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Fuse Tea Şeftali: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Fuse Tea Karpuz: arama bilgisi yok (urun ya da vikipedi sütunu boş)
@@ -44,19 +100,19 @@
 - icecek/Starbucks Soğuk Kahve: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Nescafe Express Karamel: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Nescafe Express Vanilya: arama bilgisi yok (urun ya da vikipedi sütunu boş)
-- icecek/Redbull Sugarfree: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Red Bull Sugarfree: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Nescafe Express: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Didi Bergamot: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Pepsi Twist: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Cappy Pulpy: arama bilgisi yok (urun ya da vikipedi sütunu boş)
-- icecek/RedBull Şeftali: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Red Bull Şeftali: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Ramazan Şerbeti: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Schweppes Bitter Limon: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Acısız Şalgam: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Avşar Mango Ananas Soda: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Tedi Meyve Suyu: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Cola Turka: arama bilgisi yok (urun ya da vikipedi sütunu boş)
-- icecek/CocaCola Light: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Coca-Cola Light: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Black Bruin: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Fuse Tea Limon: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Frutti Extra Orman Meyveli: arama bilgisi yok (urun ya da vikipedi sütunu boş)
@@ -65,13 +121,14 @@
 - icecek/Obsesso Latte: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Mountain Dew: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Nescafe Express Siyah: arama bilgisi yok (urun ya da vikipedi sütunu boş)
-- icecek/RedBull Karpuz: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Red Bull Karpuz: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Link Vişneli: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Link Şeftalili: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Obsesso Mocha: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Hell Enerji İçeceği: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Didi Limon: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Uludağ Frutti Limonlu: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Vişne Suyu: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Maltana Armut: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Uludağ Frutti Narlı: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Beyoğlu Gazoz: arama bilgisi yok (urun ya da vikipedi sütunu boş)
@@ -89,7 +146,7 @@
 - icecek/Frutti Extra Mandalinalı: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Fuse Tea Ejder ve Çarkıfelek Meyveli: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Frutti Extra Armutlu: arama bilgisi yok (urun ya da vikipedi sütunu boş)
-- icecek/RedBull Tropikal: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Red Bull Tropikal: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Fruko: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Gagoz: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Frutti Extra Limonlu: arama bilgisi yok (urun ya da vikipedi sütunu boş)
@@ -100,10 +157,15 @@
 - icecek/Alpro Bademli İçecek: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Uludağ Portakal: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Fruko Cool Lime: arama bilgisi yok (urun ya da vikipedi sütunu boş)
-- icecek/RedBull Lime: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Mango Suyu: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Red Bull Lime: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Karışık Meyve Suyu: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Sırma Maden Suyu: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Dimes Smoothie: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Maltana Mocktail: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Fuse Tea Yeşil Çaylı Ice Tea: arama bilgisi yok (urun ya da vikipedi sütunu boş)
 - icecek/Powerade Turuncu: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Matcha Latte: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Limonlu Soda: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- yemek/Pide: "Pide" maddesinde görsel yok
+- yemek/Testi Kebabı: "Testi kebabı" maddesinde görsel yok
