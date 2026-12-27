@@ -38,9 +38,11 @@ function loadTournaments(dir) {
     const out = new Map();
     for (const t of read('secim-listesi.csv')) {
         if (!t.slug || !/^[a-z0-9-]+$/.test(t.slug)) continue;
-        // fotoğrafı olmayan seçenek oyuna girmez
-        const items = read(t.dosya).filter(r => r.id && r.ad && /^https:\/\//.test(r.gorsel || '')).map(r => ({
-            id: r.id, name: r.ad, image: r.gorsel, credit: r.gorsel_kaynak || '',
+        // fotoğrafı olmayan seçenek oyuna girmez; "kart" stilindeki turnuvalarda (film, dizi) afiş tarzı kart çizilir
+        const kart = t.stil === 'kart';
+        const hasImg = r => /^https:\/\//.test(r.gorsel || '');
+        const items = read(t.dosya).filter(r => r.id && r.ad && (kart || hasImg(r))).map(r => ({
+            id: r.id, name: r.ad, sub: r.alt || '', image: hasImg(r) ? r.gorsel : '', credit: r.gorsel_kaynak || '',
             fit: /openfoodfacts/.test(r.gorsel) ? 'contain' : 'cover',   // ürün fotoğrafı: kesmeden, beyaz zeminde
         }));
         if (items.length < 4) continue;

@@ -1,3 +1,5 @@
-slug,baslik,emoji,dosya,aciklama
-icecek,En İyi İçecek,🥤,secim-icecek.csv,Çaydan ayrana: en sevdiğin içecek hangisi?
-yemek,En İyi Yemek,🍽️,secim-yemek.csv,Lahmacundan sushiye: en sevdiğin yemek hangisi?
+slug,baslik,emoji,dosya,aciklama,stil
+icecek,En İyi İçecek,🥤,secim-icecek.csv,Çaydan ayrana: en sevdiğin içecek hangisi?,
+yemek,En İyi Yemek,🍽️,secim-yemek.csv,Lahmacundan sushiye: en sevdiğin yemek hangisi?,
+dizi,En İyi Dizi,📺,secim-dizi.csv,Kurtlar Vadisi mi Breaking Bad mi? Türk ve yabancı diziler bir arada,kart
+film,En İyi Film,🎬,secim-film.csv,Yüzüklerin Efendisi’nden Babam ve Oğlum’a: en iyi film hangisi?,kart

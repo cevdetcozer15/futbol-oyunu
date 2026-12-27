@@ -103,3 +103,5 @@ Listeyi değiştirdikten sonra Actions sekmesinden "Meme videolarını kontrol e
 - Genel sıralama: **şampiyonluk oranı** (birinci olduğu oyun / toplam oyun) ve **kazanma oranı** (kazandığı eşleşme / girdiği eşleşme).
 - İstatistik `istatistik` dalında `secim.json`'a 2 dakikada bir yazılır (Render'da `GITHUB_TOKEN` gerekir; yoksa yeniden başlayınca sıfırlanır).
 - Sunucu gönderilen ağacın geçerli olduğunu kontrol eder; aynı IP'den 10 dakikada en fazla 20 sonuç sayılır.
+
+SEÇİM listesinde `stil` sütunu `kart` olan turnuvalarda (film, dizi) fotoğrafı olmayan seçenekler afiş tarzı bir kartla gösterilir (başlık + alt satır, renk addan türetilir). Bir seçeneğe `gorsel` sütunundan resim linki verilirse kartın yerine o resim çıkar.

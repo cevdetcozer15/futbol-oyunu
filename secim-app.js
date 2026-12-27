@@ -18,18 +18,30 @@ let size = 16;
 let G = null;        // oyun durumu: { alive, next, i, matches, history }
 let rankFrom = 'sc-setup';
 
-// ---------- kart çizimi (görsel ya da emoji + ad) ----------
+// ---------- afiş kartı (film / dizi) ----------
+const PALETTES = [['#7b1e3a', '#1b0b14'], ['#0f4c75', '#08121f'], ['#5b2a86', '#140a22'], ['#8a5a00', '#1d1203'], ['#1f6f50', '#061a12'],
+    ['#9b2226', '#1a0506'], ['#2b4162', '#0b1320'], ['#6a4c93', '#160f22'], ['#b5651d', '#1f1006'], ['#22577a', '#06151f'], ['#7f2a5e', '#1a0713'], ['#3d5a40', '#0c140d']];
+function hashStr(s) { let h = 0; for (const ch of s) h = (h * 31 + ch.codePointAt(0)) >>> 0; return h; }
+function posterInto(el, item) {
+    const [a, b] = PALETTES[hashStr(item.name) % PALETTES.length];
+    el.style.background = `radial-gradient(circle at 30% 20%, rgba(255,255,255,.22), transparent 55%), linear-gradient(160deg, ${a}, ${b})`;
+    const t = document.createElement('div'); t.className = 'sc-ptitle'; t.textContent = item.name;
+    t.style.fontSize = item.name.length > 26 ? '1.15rem' : item.name.length > 16 ? '1.45rem' : '1.9rem';
+    const tag = document.createElement('div'); tag.className = 'sc-ptag'; tag.textContent = item.sub || '';
+    el.append(tag, t);
+}
+// ---------- kart çizimi (fotoğraf ya da afiş kartı + ad) ----------
 function fillCard(el, item, big = false) {
     el.textContent = '';
     const media = document.createElement('div'); media.className = 'sc-media';
-    // fotoğraf açılmazsa: adın baş harfi (emoji yok)
-    const emoji = () => { media.textContent = ''; media.classList.add('noimg'); const s = document.createElement('span'); s.textContent = item.name.slice(0, 1); media.appendChild(s); };
+    // fotoğraf yoksa ya da açılmazsa: afiş tarzı kart (renk addan türetilir)
+    const poster = () => { media.textContent = ''; media.className = 'sc-media sc-poster'; posterInto(media, item); el.classList.add('has-poster'); };
     if (item.fit === 'contain') media.classList.add('contain');
     if (item.image) {
         const img = document.createElement('img'); img.alt = item.name; img.referrerPolicy = 'no-referrer'; img.loading = 'eager';
-        img.onerror = emoji; img.src = item.image; media.appendChild(img);
+        img.onerror = poster; img.src = item.image; media.appendChild(img);
         if (item.credit) { const c = document.createElement('small'); c.className = 'sc-credit'; c.textContent = item.credit; media.appendChild(c); }
-    } else emoji();
+    } else poster();
     const name = document.createElement('div'); name.className = 'sc-name'; name.textContent = item.name;
     el.append(media, name);
     if (big) el.classList.add('big');
@@ -162,6 +174,7 @@ async function showRanking(from) {
             const th = document.createElement('td'); th.className = 'sc-rank-no'; th.textContent = i < 3 && r.plays ? ['🥇', '🥈', '🥉'][i] : i + 1;
             const im = document.createElement('td'); im.className = 'sc-rank-img';
             if (it.image) { const img = document.createElement('img'); img.src = it.image; img.alt = ''; img.referrerPolicy = 'no-referrer'; img.loading = 'lazy'; if (it.fit === 'contain') img.className = 'contain'; img.onerror = () => img.remove(); im.appendChild(img); }
+            else { const d = document.createElement('div'); d.className = 'sc-rank-poster'; const [a, b] = PALETTES[hashStr(it.name) % PALETTES.length]; d.style.background = `linear-gradient(160deg, ${a}, ${b})`; d.textContent = it.name.slice(0, 2); im.appendChild(d); }
             const nm = document.createElement('td'); nm.className = 'sc-rank-name'; nm.textContent = it.name;
             const ch = document.createElement('td'); ch.className = 'sc-rank-champ';
             ch.innerHTML = `<div class="sc-rbar"><span style="width:${x.champ / max * 100}%"></span></div><b>${pct(x.champ)}</b>`;
