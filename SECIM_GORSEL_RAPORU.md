@@ -1,89 +1,109 @@
 # SEÇİM görselleri raporu
 
-- Bulunan: **20**, bulunamayan: **60** (fotoğrafsız seçenekler oyunda görünmez)
+- Bulunan: **20**, bulunamayan: **80** (fotoğrafsız seçenekler oyunda görünmez)
 
 ## Bulunanlar
 
-- icecek: **Kakaolu Süt** → Sütlü Kakaolu Kaplamalı Pirinç Patlağı — Eti Gong (https://world.openfoodfacts.org/product/8690526344102) — https://images.openfoodfacts.org/images/products/869/052/634/4102/front_ru.5.400.jpg
-- icecek: **Lipton Ice Tea Şeftali** → Lipton Ice Tea Şeftali 1 L — Lipton (https://world.openfoodfacts.org/product/8690574000821) — https://images.openfoodfacts.org/images/products/869/057/400/0821/front_en.19.400.jpg
-- icecek: **Lipton Ice Tea Mangolu** → Lipton Mango ve Egzotik Meyve Soğuk Çay 1 L — Lipton (https://world.openfoodfacts.org/product/8690574114887) — https://images.openfoodfacts.org/images/products/869/057/411/4887/front_en.10.400.jpg
-- icecek: **Uludağ Limonata** → Uludağ Limonata 1 L — Uludağ (https://world.openfoodfacts.org/product/8690723383508) — https://images.openfoodfacts.org/images/products/869/072/338/3508/front_fr.17.400.jpg
-- icecek: **Le Cola** → Les imparfaits — Chocolaterie Castelain (https://world.openfoodfacts.org/product/3514280125942) — https://images.openfoodfacts.org/images/products/351/428/012/5942/front_en.4.400.jpg
-- icecek: **Powerade** → Powerade — BODYARMOR (https://world.openfoodfacts.org/product/0858176002317) — https://images.openfoodfacts.org/images/products/085/817/600/2317/front_en.30.400.jpg
-- icecek: **Nescafe Express** → Xpress Cafe Choco — Nescafe (https://world.openfoodfacts.org/product/4005500007524) — https://images.openfoodfacts.org/images/products/400/550/000/7524/front_en.7.400.jpg
-- icecek: **Maltana Ananas** → Maltana Ananas Alkolsüz Malt İçecek 250 Ml — Maltana (https://world.openfoodfacts.org/product/8697520533525) — https://images.openfoodfacts.org/images/products/869/752/053/3525/front_tr.5.400.jpg
-- icecek: **Çamlıca Gazoz** → Çamlıca Gazoz 1,5 L — Çamlıca (https://world.openfoodfacts.org/product/8690504525127) — https://images.openfoodfacts.org/images/products/869/050/452/5127/front_tr.6.400.jpg
-- icecek: **Didi Şeftali** → Didi Şeftalili Buzlu Çay 500 ml — Çaykur (https://world.openfoodfacts.org/product/8691020675617) — https://images.openfoodfacts.org/images/products/869/102/067/5617/front_en.4.400.jpg
-- icecek: **Çamlıca Portakal** → Çamlıca Portakal 1,5 L — Çamlıca (https://world.openfoodfacts.org/product/8690504519119) — https://images.openfoodfacts.org/images/products/869/050/451/9119/front_tr.8.400.jpg
-- icecek: **Ananas Suyu** → Ananas — Skipper Zuegg (https://world.openfoodfacts.org/product/8000340473429) — https://images.openfoodfacts.org/images/products/800/034/047/3429/front_fr.24.400.jpg
-- icecek: **Uludağ Frutti Limonlu** → Uludağ Frutti Extra Yeşil Limon 250 Ml — Frutti (https://world.openfoodfacts.org/product/8690723701890) — https://images.openfoodfacts.org/images/products/869/072/370/1890/front_fr.27.400.jpg
-- icecek: **Le Porta** → LES SAUSAGE — LE PORC FRANÇAIS (https://world.openfoodfacts.org/product/3303820501977) — https://images.openfoodfacts.org/images/products/330/382/050/1977/front_en.6.400.jpg
-- icecek: **Frutti Extra Yeşil Limonlu** → Uludağ Frutti Extra Yeşil Limon 250 Ml — Frutti (https://world.openfoodfacts.org/product/8690723701890) — https://images.openfoodfacts.org/images/products/869/072/370/1890/front_fr.27.400.jpg
-- icecek: **Frutti Extra Limonlu** → Uludağ Frutti Extra Yeşil Limon 250 Ml — Frutti (https://world.openfoodfacts.org/product/8690723701890) — https://images.openfoodfacts.org/images/products/869/072/370/1890/front_fr.27.400.jpg
-- icecek: **Uludağ Gazoz Şekersiz** → Uludag Gazoz —  (https://world.openfoodfacts.org/product/8690723163407) — https://images.openfoodfacts.org/images/products/869/072/316/3407/front_fr.16.400.jpg
-- icecek: **Mango Suyu** → Şeftali Mango Aromalı Maden Suyu — Kızılay (https://world.openfoodfacts.org/product/8692813006823) — https://images.openfoodfacts.org/images/products/869/281/300/6823/front_en.3.400.jpg
-- icecek: **Karışık Meyve Suyu** → Karışık Meyve Nektarı — Migros (https://world.openfoodfacts.org/product/8684862901761) — https://images.openfoodfacts.org/images/products/868/486/290/1761/front_en.3.400.jpg
-- icecek: **Kayısı Suyu** → Kayısı Nektarı — Migros (https://world.openfoodfacts.org/product/8690558026229) — https://images.openfoodfacts.org/images/products/869/055/802/6229/front_tr.11.400.jpg
+- icecek: **Kakaolu Süt** → Chocolate_milk.JPG (CC0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Chocolate_milk.JPG/960px-Chocolate_milk.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- icecek: **Vişne Suyu** → Cherry_juice_259A7261.jpg (CC BY-SA 4.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Cherry_juice_259A7261.jpg/960px-Cherry_juice_259A7261.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- icecek: **Şıra** → Sira,_a_fermented_grape_drink_(not_wine)_(8406169465).jpg (CC BY 2.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Sira%2C_a_fermented_grape_drink_%28not_wine%29_%288406169465%29.jpg/960px-Sira%2C_a_fermented_grape_drink_%28not_wine%29_%288406169465%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- icecek: **Mango Suyu** → Mangos_-_single_and_halved.jpg (CC BY-SA 4.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Mangos_-_single_and_halved.jpg/960px-Mangos_-_single_and_halved.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- icecek: **Ayran** → Fresh_ayran.jpg (CC BY-SA 3.0) — https://upload.wikimedia.org/wikipedia/commons/8/8e/Fresh_ayran.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+- icecek: **Milkshake** → Strawberry_milk_shake_(cropped).jpg (Public domain) — https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Strawberry_milk_shake_%28cropped%29.jpg/960px-Strawberry_milk_shake_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- icecek: **Latte** → Caffe_Latte_at_Pulse_Cafe.jpg (CC0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Caffe_Latte_at_Pulse_Cafe.jpg/960px-Caffe_Latte_at_Pulse_Cafe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- icecek: **Espresso** → Tazzina_di_caffè_a_Ventimiglia.jpg (CC BY-SA 4.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Tazzina_di_caff%C3%A8_a_Ventimiglia.jpg/960px-Tazzina_di_caff%C3%A8_a_Ventimiglia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- icecek: **Frappe** → Cafe-frape-glas-holztisch-unscharf.jpg (CC0) — https://upload.wikimedia.org/wikipedia/commons/7/73/Cafe-frape-glas-holztisch-unscharf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+- icecek: **Bubble Tea** → Bubble_Tea.png (CC BY-SA 3.0) — https://upload.wikimedia.org/wikipedia/commons/a/a2/Bubble_Tea.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+- icecek: **Smoothie** → Kiwi_Smoothie.jpg (CC0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Kiwi_Smoothie.jpg/960px-Kiwi_Smoothie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- icecek: **Soğuk Çay** → Iced_Tea_from_flickr.jpg (CC BY-SA 2.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Iced_Tea_from_flickr.jpg/960px-Iced_Tea_from_flickr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- icecek: **Yeşil Çay** → Green_tea_3_appearances.jpg (CC0) — https://upload.wikimedia.org/wikipedia/commons/3/36/Green_tea_3_appearances.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+- icecek: **Kombucha** → Kombucha_Mature.jpg (CC BY-SA 3.0) — https://upload.wikimedia.org/wikipedia/commons/4/48/Kombucha_Mature.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+- icecek: **Cappuccino** → Cappuccino_in_original.jpg (CC BY 2.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Cappuccino_in_original.jpg/960px-Cappuccino_in_original.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- icecek: **Nar Suyu** → Pomegranate_Juice_(2019).jpg (CC BY-SA 3.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Pomegranate_Juice_%282019%29.jpg/960px-Pomegranate_Juice_%282019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- icecek: **Americano** → Espresso_Americano.jpeg (Public domain) — https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Espresso_Americano.jpeg/960px-Espresso_Americano.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- icecek: **Menengiç Kahvesi** → Qehweya_kurdî_Amed_2012.JPG (CC BY-SA 3.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Qehweya_kurd%C3%AE_Amed_2012.JPG/960px-Qehweya_kurd%C3%AE_Amed_2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- icecek: **Matcha Latte** → Matcha_Scoop.jpg (CC BY-SA 4.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Matcha_Scoop.jpg/960px-Matcha_Scoop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+- icecek: **Limonlu Soda** → Gin_Rickey.jpg (CC BY 2.0) — https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Gin_Rickey.jpg/960px-Gin_Rickey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 
 ## Bulunamayanlar
 
-- icecek/Sütaş Ayran: Open Food Facts'te uygun ürün fotoğrafı yok (14 sonuç, 0 uygun aday)
-- icecek/Beypazarı Maden Suyu: Open Food Facts'te uygun ürün fotoğrafı yok (2 sonuç, 0 uygun aday)
-- icecek/Fuse Tea Mango Ananas: Open Food Facts'te uygun ürün fotoğrafı yok (33 sonuç, 0 uygun aday)
-- icecek/Avşar Karadutlu Soda: Open Food Facts'te uygun ürün fotoğrafı yok (0 sonuç, 0 uygun aday)
-- icecek/RedBull Hindistan Cevizli: Open Food Facts'te uygun ürün fotoğrafı yok (196 sonuç, 0 uygun aday)
-- icecek/Link Çilekli: Open Food Facts'te uygun ürün fotoğrafı yok (100 sonuç, 0 uygun aday)
-- icecek/Fuse Tea Şeftali: Open Food Facts'te uygun ürün fotoğrafı yok (33 sonuç, 0 uygun aday)
-- icecek/Fuse Tea Karpuz: Open Food Facts'te uygun ürün fotoğrafı yok (33 sonuç, 0 uygun aday)
-- icecek/Starbucks Soğuk Kahve: Open Food Facts'te uygun ürün fotoğrafı yok (100 sonuç, 0 uygun aday)
-- icecek/Nescafe Express Karamel: Open Food Facts'te uygun ürün fotoğrafı yok (101 sonuç, 0 uygun aday)
-- icecek/Nescafe Express Vanilya: Open Food Facts'te uygun ürün fotoğrafı yok (101 sonuç, 0 uygun aday)
-- icecek/Didi Bergamot: Open Food Facts'te uygun ürün fotoğrafı yok (14 sonuç, 0 uygun aday)
-- icecek/RedBull Şeftali: Open Food Facts'te uygun ürün fotoğrafı yok (196 sonuç, 0 uygun aday)
-- icecek/Schweppes Bitter Limon: Open Food Facts'te uygun ürün fotoğrafı yok (107 sonuç, 0 uygun aday)
-- icecek/Acısız Şalgam: Open Food Facts'te uygun ürün fotoğrafı yok (1 sonuç, 0 uygun aday)
-- icecek/Avşar Mango Ananas Soda: Open Food Facts'te uygun ürün fotoğrafı yok (0 sonuç, 0 uygun aday)
-- icecek/Tedi Meyve Suyu: Open Food Facts'te uygun ürün fotoğrafı yok (24 sonuç, 0 uygun aday)
-- icecek/Cola Turka: Open Food Facts'te uygun ürün fotoğrafı yok (100 sonuç, 0 uygun aday)
-- icecek/Fuse Tea Limon: Open Food Facts'te uygun ürün fotoğrafı yok (33 sonuç, 0 uygun aday)
-- icecek/Frutti Extra Orman Meyveli: Open Food Facts'te uygun ürün fotoğrafı yok (107 sonuç, 0 uygun aday)
-- icecek/Fuse Tea Kavun Çilekli Ice Tea: Open Food Facts'te uygun ürün fotoğrafı yok (33 sonuç, 0 uygun aday)
-- icecek/Exotic Portakal Suyu: Open Food Facts'te uygun ürün fotoğrafı yok (101 sonuç, 0 uygun aday)
-- icecek/Obsesso Latte: Open Food Facts'te uygun ürün fotoğrafı yok (2 sonuç, 0 uygun aday)
-- icecek/Nescafe Express Siyah: Open Food Facts'te uygun ürün fotoğrafı yok (101 sonuç, 0 uygun aday)
-- icecek/RedBull Karpuz: Open Food Facts'te uygun ürün fotoğrafı yok (196 sonuç, 0 uygun aday)
-- icecek/Link Vişneli: Open Food Facts'te uygun ürün fotoğrafı yok (100 sonuç, 0 uygun aday)
-- icecek/Link Şeftalili: Open Food Facts'te uygun ürün fotoğrafı yok (100 sonuç, 0 uygun aday)
-- icecek/Obsesso Mocha: Open Food Facts'te uygun ürün fotoğrafı yok (2 sonuç, 0 uygun aday)
-- icecek/Hell Enerji İçeceği: Open Food Facts'te uygun ürün fotoğrafı yok (101 sonuç, 0 uygun aday)
-- icecek/Didi Limon: Open Food Facts'te uygun ürün fotoğrafı yok (14 sonuç, 0 uygun aday)
-- icecek/Maltana Armut: Open Food Facts'te uygun ürün fotoğrafı yok (2 sonuç, 0 uygun aday)
-- icecek/Uludağ Frutti Narlı: Open Food Facts'te uygun ürün fotoğrafı yok (15 sonuç, 0 uygun aday)
-- icecek/Beyoğlu Gazoz: Open Food Facts'te uygun ürün fotoğrafı yok (1 sonuç, 0 uygun aday)
-- icecek/Yedigün Blue: Open Food Facts'te uygun ürün fotoğrafı yok (2 sonuç, 0 uygun aday)
-- icecek/NO ON: Open Food Facts'te uygun ürün fotoğrafı yok (100 sonuç, 0 uygun aday)
-- icecek/Şıra: Open Food Facts'te uygun ürün fotoğrafı yok (0 sonuç, 0 uygun aday)
-- icecek/Obsesso Hindistan Cevizli Latte: Open Food Facts'te uygun ürün fotoğrafı yok (2 sonuç, 0 uygun aday)
-- icecek/Lipton Ice Tea Yeşil Çaylı: Open Food Facts'te uygun ürün fotoğrafı yok (199 sonuç, 0 uygun aday)
-- icecek/man kafa: Open Food Facts'te uygun ürün fotoğrafı yok (100 sonuç, 0 uygun aday)
-- icecek/Exotic Nar Suyu: Open Food Facts'te uygun ürün fotoğrafı yok (101 sonuç, 0 uygun aday)
-- icecek/Uludağ Frutti Elmalı: Open Food Facts'te uygun ürün fotoğrafı yok (15 sonuç, 0 uygun aday)
-- icecek/Ballı Muzlu Kefir: Open Food Facts'te uygun ürün fotoğrafı yok (11 sonuç, 0 uygun aday)
-- icecek/Maltana Şeftali: Open Food Facts'te uygun ürün fotoğrafı yok (2 sonuç, 0 uygun aday)
-- icecek/S.Pelegrino Sade Soda: Open Food Facts'te uygun ürün fotoğrafı yok (150 sonuç, 0 uygun aday)
-- icecek/Frutti Extra Mandalinalı: Open Food Facts'te uygun ürün fotoğrafı yok (107 sonuç, 0 uygun aday)
-- icecek/Fuse Tea Ejder ve Çarkıfelek Meyveli: Open Food Facts'te uygun ürün fotoğrafı yok (33 sonuç, 0 uygun aday)
-- icecek/Frutti Extra Armutlu: Open Food Facts'te uygun ürün fotoğrafı yok (107 sonuç, 0 uygun aday)
-- icecek/RedBull Tropikal: Open Food Facts'te uygun ürün fotoğrafı yok (196 sonuç, 0 uygun aday)
-- icecek/Fruko: Open Food Facts'te uygun ürün fotoğrafı yok (0 sonuç, 0 uygun aday)
-- icecek/Gagoz: Open Food Facts'te uygun ürün fotoğrafı yok (0 sonuç, 0 uygun aday)
-- icecek/Uludağ Premium Sade Soda: Open Food Facts'te uygun ürün fotoğrafı yok (15 sonuç, 0 uygun aday)
-- icecek/Kınık Maden Suyu: Open Food Facts'te uygun ürün fotoğrafı yok (0 sonuç, 0 uygun aday)
-- icecek/Akmina Meyveli İçecek: Open Food Facts'te uygun ürün fotoğrafı yok (3 sonuç, 0 uygun aday)
-- icecek/Alpro Bademli İçecek: Open Food Facts'te uygun ürün fotoğrafı yok (100 sonuç, 0 uygun aday)
-- icecek/Uludağ Portakal: Open Food Facts'te uygun ürün fotoğrafı yok (15 sonuç, 0 uygun aday)
-- icecek/Fruko Cool Lime: Open Food Facts'te uygun ürün fotoğrafı yok (0 sonuç, 0 uygun aday)
-- icecek/Dimes Smoothie: Open Food Facts'te uygun ürün fotoğrafı yok (15 sonuç, 0 uygun aday)
-- icecek/Maltana Mocktail: Open Food Facts'te uygun ürün fotoğrafı yok (2 sonuç, 0 uygun aday)
-- icecek/Fuse Tea Yeşil Çaylı Ice Tea: Open Food Facts'te uygun ürün fotoğrafı yok (33 sonuç, 0 uygun aday)
-- icecek/Powerade Turuncu: Open Food Facts'te uygun ürün fotoğrafı yok (100 sonuç, 0 uygun aday)
+- icecek/Sütaş Ayran: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Beypazarı Maden Suyu: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Fuse Tea Mango Ananas: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/RedBull: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Avşar Karadutlu Soda: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Capri Sun: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Acılı Şalgam: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/RedBull Hindistan Cevizli: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Link Çilekli: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Fuse Tea Şeftali: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Fuse Tea Karpuz: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Le Cola: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Powerade: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Lipton Ice Tea Limon: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Starbucks Soğuk Kahve: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Nescafe Express Karamel: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Nescafe Express Vanilya: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Redbull Sugarfree: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Nescafe Express: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Didi Bergamot: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Pepsi Twist: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Cappy Pulpy: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/RedBull Şeftali: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Ramazan Şerbeti: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Schweppes Bitter Limon: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Acısız Şalgam: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Avşar Mango Ananas Soda: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Tedi Meyve Suyu: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Cola Turka: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/CocaCola Light: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Black Bruin: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Fuse Tea Limon: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Frutti Extra Orman Meyveli: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Fuse Tea Kavun Çilekli Ice Tea: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Exotic Portakal Suyu: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Obsesso Latte: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Mountain Dew: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Nescafe Express Siyah: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/RedBull Karpuz: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Link Vişneli: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Link Şeftalili: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Obsesso Mocha: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Hell Enerji İçeceği: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Didi Limon: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Uludağ Frutti Limonlu: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Maltana Armut: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Uludağ Frutti Narlı: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Beyoğlu Gazoz: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Yedigün Blue: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/NO ON: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Obsesso Hindistan Cevizli Latte: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Le Porta: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Lipton Ice Tea Yeşil Çaylı: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/man kafa: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Exotic Nar Suyu: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Uludağ Frutti Elmalı: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Ballı Muzlu Kefir: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Maltana Şeftali: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/S.Pelegrino Sade Soda: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Frutti Extra Mandalinalı: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Fuse Tea Ejder ve Çarkıfelek Meyveli: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Frutti Extra Armutlu: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/RedBull Tropikal: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Fruko: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Gagoz: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Frutti Extra Limonlu: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Uludağ Gazoz Şekersiz: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Uludağ Premium Sade Soda: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Kınık Maden Suyu: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Akmina Meyveli İçecek: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Alpro Bademli İçecek: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Uludağ Portakal: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Fruko Cool Lime: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/RedBull Lime: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Karışık Meyve Suyu: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Sırma Maden Suyu: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Dimes Smoothie: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Maltana Mocktail: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Fuse Tea Yeşil Çaylı Ice Tea: arama bilgisi yok (urun ya da vikipedi sütunu boş)
+- icecek/Powerade Turuncu: arama bilgisi yok (urun ya da vikipedi sütunu boş)
