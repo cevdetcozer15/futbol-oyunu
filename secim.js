@@ -38,9 +38,10 @@ function loadTournaments(dir) {
     const out = new Map();
     for (const t of read('secim-listesi.csv')) {
         if (!t.slug || !/^[a-z0-9-]+$/.test(t.slug)) continue;
-        const items = read(t.dosya).filter(r => r.id && r.ad).map(r => ({
-            id: r.id, name: r.ad, emoji: r.emoji || '',
-            image: /^https:\/\//.test(r.gorsel || '') ? r.gorsel : '', credit: r.gorsel_kaynak || '',
+        // fotoğrafı olmayan seçenek oyuna girmez
+        const items = read(t.dosya).filter(r => r.id && r.ad && /^https:\/\//.test(r.gorsel || '')).map(r => ({
+            id: r.id, name: r.ad, image: r.gorsel, credit: r.gorsel_kaynak || '',
+            fit: /openfoodfacts/.test(r.gorsel) ? 'contain' : 'cover',   // ürün fotoğrafı: kesmeden, beyaz zeminde
         }));
         if (items.length < 4) continue;
         out.set(t.slug, { slug: t.slug, title: t.baslik || t.slug, emoji: t.emoji || '🏆', desc: t.aciklama || '', items,

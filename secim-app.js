@@ -22,7 +22,9 @@ let rankFrom = 'sc-setup';
 function fillCard(el, item, big = false) {
     el.textContent = '';
     const media = document.createElement('div'); media.className = 'sc-media';
-    const emoji = () => { media.textContent = ''; media.classList.add('emoji'); const s = document.createElement('span'); s.textContent = item.emoji || '⭐'; media.appendChild(s); };
+    // fotoğraf açılmazsa: adın baş harfi (emoji yok)
+    const emoji = () => { media.textContent = ''; media.classList.add('noimg'); const s = document.createElement('span'); s.textContent = item.name.slice(0, 1); media.appendChild(s); };
+    if (item.fit === 'contain') media.classList.add('contain');
     if (item.image) {
         const img = document.createElement('img'); img.alt = item.name; img.referrerPolicy = 'no-referrer'; img.loading = 'eager';
         img.onerror = emoji; img.src = item.image; media.appendChild(img);
@@ -159,7 +161,7 @@ async function showRanking(from) {
             const it = byId.get(x.id); const tr = document.createElement('tr');
             const th = document.createElement('td'); th.className = 'sc-rank-no'; th.textContent = i < 3 && r.plays ? ['🥇', '🥈', '🥉'][i] : i + 1;
             const im = document.createElement('td'); im.className = 'sc-rank-img';
-            if (it.image) { const img = document.createElement('img'); img.src = it.image; img.alt = ''; img.referrerPolicy = 'no-referrer'; img.loading = 'lazy'; img.onerror = () => { im.textContent = it.emoji; }; im.appendChild(img); } else im.textContent = it.emoji;
+            if (it.image) { const img = document.createElement('img'); img.src = it.image; img.alt = ''; img.referrerPolicy = 'no-referrer'; img.loading = 'lazy'; if (it.fit === 'contain') img.className = 'contain'; img.onerror = () => img.remove(); im.appendChild(img); }
             const nm = document.createElement('td'); nm.className = 'sc-rank-name'; nm.textContent = it.name;
             const ch = document.createElement('td'); ch.className = 'sc-rank-champ';
             ch.innerHTML = `<div class="sc-rbar"><span style="width:${x.champ / max * 100}%"></span></div><b>${pct(x.champ)}</b>`;

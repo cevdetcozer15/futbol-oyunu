@@ -32,5 +32,4 @@ jobs:
           add-paths: |
             film-sorular.csv
             dizi-sorular.csv
-            secim-*.csv
             GORSEL_RAPORU.md

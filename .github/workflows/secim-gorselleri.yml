@@ -1,0 +1,36 @@
+name: SEÇİM fotoğraflarını bul
+
+on:
+  workflow_dispatch:          # secim-*.csv'ye seçenek ekleyince Actions sekmesinden elle çalıştır
+    inputs:
+      yeniden:
+        description: "Dolu görselleri de yeniden ara"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  gorseller:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Open Food Facts ve Wikimedia Commons'ta fotoğraf ara
+        run: node build-secim-gorseller.js ${{ inputs.yeniden && '--yeniden' || '' }}
+      - name: Değişiklikleri pull request olarak aç
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: otomatik-secim-gorselleri
+          delete-branch: true
+          commit-message: "SEÇİM fotoğrafları (Open Food Facts + Wikimedia Commons)"
+          title: "SEÇİM fotoğrafları"
+          body-path: SECIM_GORSEL_RAPORU.md
+          add-paths: |
+            secim-*.csv
+            SECIM_GORSEL_RAPORU.md

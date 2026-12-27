@@ -84,7 +84,7 @@ async function findImage(title) {
     }
     // SEÇİM turnuvaları: vikipedi sütunu dolu, gorsel boş satırlar
     const secimFiles = {};
-    if (fs.existsSync(path.join(DIR, 'secim-listesi.csv'))) {
+    if (false) {   // SEÇİM görselleri artık build-secim-gorseller.js ile
         for (const t of parseCSV(fs.readFileSync(path.join(DIR, 'secim-listesi.csv'), 'utf8')).rows) {
             const file = path.join(DIR, t.dosya || '');
             if (!t.dosya || !fs.existsSync(file)) continue;
