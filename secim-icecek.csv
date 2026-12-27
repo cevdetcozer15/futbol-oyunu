@@ -1,33 +1,33 @@
-id,ad,emoji,vikipedi,gorsel,gorsel_kaynak
-cay,Çay,🫖,Turkish tea,,
-turk-kahvesi,Türk Kahvesi,☕,Turkish coffee,,
-ayran,Ayran,🥛,Ayran,,
-salgam,Şalgam Suyu,🟣,Şalgam,,
-boza,Boza,🍯,Boza,,
-salep,Salep,🤍,Salep,,
-limonata,Limonata,🍋,Lemonade,,
-portakal-suyu,Portakal Suyu,🍊,Orange juice,,
-visne-suyu,Vişne Suyu,🍒,Cherry juice,,
-kola,Kola,🥤,Cola,,
-gazoz,Gazoz,🫧,Soft drink,,
-maden-suyu,Maden Suyu,💧,Carbonated water,,
-su,Su,🚰,Drinking water,,
-sicak-cikolata,Sıcak Çikolata,🍫,Hot chocolate,,
-filtre-kahve,Filtre Kahve,☕,Drip coffee,,
-latte,Latte,🥛,Caffè latte,,
-soguk-kahve,Soğuk Kahve,🧊,Iced coffee,,
-milkshake,Milkshake,🍨,Milkshake,,
-smoothie,Smoothie,🍓,Smoothie,,
-ice-tea,Soğuk Çay (Ice Tea),🍑,Iced tea,,
-ihlamur,Ihlamur,🌿,Herbal tea,,
-kefir,Kefir,🥛,Kefir,,
-sut,Süt,🐄,Milk,,
-kombucha,Kombucha,🍶,Kombucha,,
-yesil-cay,Yeşil Çay,🍵,Green tea,,
-hindistan-cevizi-suyu,Hindistan Cevizi Suyu,🥥,Coconut water,,
-bubble-tea,Bubble Tea,🧋,Bubble tea,,
+﻿id,ad,emoji,vikipedi,gorsel,gorsel_kaynak
+cay,Çay,🫖,Turkish tea,https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Turkish_tea2.jpg/960px-Turkish_tea2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail,"Foto: henribergius, CC BY-SA 2.0, Wikimedia Commons"
+turk-kahvesi,Türk Kahvesi,☕,Turkish coffee,https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/T%C3%BCrk_Kahvesi_-_Bakir_Cezve.jpg/960px-T%C3%BCrk_Kahvesi_-_Bakir_Cezve.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail,"Foto: Eaeeae, CC BY-SA 3.0, Wikimedia Commons"
+ayran,Ayran,🥛,Ayran,https://upload.wikimedia.org/wikipedia/commons/8/8e/Fresh_ayran.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled,"Foto: Mavigogun, CC BY-SA 3.0, Wikimedia Commons"
+salgam,Şalgam Suyu,🟣,Şalgam,https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Yeni3.jpg/960px-Yeni3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail,Wikimedia Commons (Public domain)
+boza,Boza,🍯,Boza,https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Boza.jpg/960px-Boza.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail,"Foto: FoPen, CC BY-SA 3.0, Wikimedia Commons"
+salep,Salep,🤍,Salep,https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Salep_drink.jpg/960px-Salep_drink.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail,"Foto: DesignbyNur, CC BY-SA 3.0, Wikimedia Commons"
+limonata,Limonata,🍋,Lemonade,https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Lemonade_-_27682817724.jpg/960px-Lemonade_-_27682817724.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail,"Foto: HarshLight, CC BY 2.0, Wikimedia Commons"
+portakal-suyu,Portakal Suyu,🍊,Orange juice,https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Orangejuice.jpg/960px-Orangejuice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail,Wikimedia Commons (CC0)
+visne-suyu,Vişne Suyu,🍒,Cherry juice,https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Cherry_juice_259A7261.jpg/960px-Cherry_juice_259A7261.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail,"Foto: Betty Wills (Atsme), CC BY-SA 4.0, Wikimedia Commons"
+kola,Kola,🥤,Cola,https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Glass_of_Cola.jpg/960px-Glass_of_Cola.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail,"Foto: Cocktailmarler, CC BY-SA 4.0, Wikimedia Commons"
+gazoz,Gazoz,🫧,Soft drink,https://upload.wikimedia.org/wikipedia/commons/c/cf/Tumbler_of_cola_with_ice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled,"Foto: Simon Cousins from High Wycombe, England, CC BY 2.0, Wikimedia Commons"
+maden-suyu,Maden Suyu,💧,Carbonated water,https://upload.wikimedia.org/wikipedia/commons/5/59/Drinking_glass_00118.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled,"Foto: Nevit Dilmen (talk), CC BY-SA 3.0, Wikimedia Commons"
+su,Su,🚰,Drinking water,https://upload.wikimedia.org/wikipedia/commons/a/ad/Clean_water_for_a_village_in_West_Lombok_%2810686572086%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled,"Foto: Josh Estey/AusAID, CC BY 2.0, Wikimedia Commons"
+sicak-cikolata,Sıcak Çikolata,🍫,Hot chocolate,https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/After_The_St._Patrick%27s_Parade_Late_Lunch_%40_Lemon%2C_Dawson_Street%2C_Dublin%2C_Rep._Of_Ireland_A_Fine_Tradition%21_%286992614913%29.jpg/960px-After_The_St._Patrick%27s_Parade_Late_Lunch_%40_Lemon%2C_Dawson_Street%2C_Dublin%2C_Rep._Of_Ireland_A_Fine_Tradition%21_%286992614913%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail,"Foto: || UggBoy♥UggGirl || PHOTO || WORLD || TRAVEL ||, CC BY 2.0, Wikimedia Commons"
+filtre-kahve,Filtre Kahve,☕,Drip coffee,https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/TEDxAMS2011_044.JPG/960px-TEDxAMS2011_044.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail,"Foto: Vera de Kok, CC BY-SA 3.0, Wikimedia Commons"
+latte,Latte,🥛,Caffè latte,https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Caffe_Latte_at_Pulse_Cafe.jpg/960px-Caffe_Latte_at_Pulse_Cafe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail,Wikimedia Commons (CC0)
+soguk-kahve,Soğuk Kahve,🧊,Iced coffee,https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Affogato_al_Caffe.jpg/960px-Affogato_al_Caffe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail,"Foto: Richard Huber, CC BY-SA 3.0, Wikimedia Commons"
+milkshake,Milkshake,🍨,Milkshake,https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Strawberry_milk_shake_%28cropped%29.jpg/960px-Strawberry_milk_shake_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail,Wikimedia Commons (Public domain)
+smoothie,Smoothie,🍓,Smoothie,https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Kiwi_Smoothie.jpg/960px-Kiwi_Smoothie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail,Wikimedia Commons (CC0)
+ice-tea,Soğuk Çay (Ice Tea),🍑,Iced tea,https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Iced_Tea_from_flickr.jpg/960px-Iced_Tea_from_flickr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail,"Foto: Melissa Doroquez, CC BY-SA 2.0, Wikimedia Commons"
+ihlamur,Ihlamur,🌿,Herbal tea,https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Hibiscus_Delight_tisane.jpg/960px-Hibiscus_Delight_tisane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail,"Foto: Violette79 from Brooklyn, NY, USA, CC BY 2.0, Wikimedia Commons"
+kefir,Kefir,🥛,Kefir,https://upload.wikimedia.org/wikipedia/commons/8/83/Kefir_in_a_glass.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled,"Foto: Quijote at Russian Wikipedia, CC BY-SA 3.0, Wikimedia Commons"
+sut,Süt,🐄,Milk,https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Glass_of_Milk_%2833657535532%29.jpg/960px-Glass_of_Milk_%2833657535532%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail,"Foto: NIAID, CC BY 2.0, Wikimedia Commons"
+kombucha,Kombucha,🍶,Kombucha,https://upload.wikimedia.org/wikipedia/commons/4/48/Kombucha_Mature.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled,"Foto: Mgarten at English Wikipedia, CC BY-SA 3.0, Wikimedia Commons"
+yesil-cay,Yeşil Çay,🍵,Green tea,https://upload.wikimedia.org/wikipedia/commons/3/36/Green_tea_3_appearances.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled,Wikimedia Commons (CC0)
+hindistan-cevizi-suyu,Hindistan Cevizi Suyu,🥥,Coconut water,https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Young_Coconut_Drink.jpg/960px-Young_Coconut_Drink.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail,"Foto: Shameelnurani313, CC BY-SA 4.0, Wikimedia Commons"
+bubble-tea,Bubble Tea,🧋,Bubble tea,https://upload.wikimedia.org/wikipedia/commons/a/a2/Bubble_Tea.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled,"Foto: Howief, CC BY-SA 3.0, Wikimedia Commons"
 serbet,Şerbet,🌹,Sharbat,,
-elma-suyu,Elma Suyu,🍎,Apple juice,,
-nar-suyu,Nar Suyu,❤️,Pomegranate juice,,
-espresso,Espresso,☕,Espresso,,
-frappe,Frappe,🥤,Frappé coffee,,
+elma-suyu,Elma Suyu,🍎,Apple juice,https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Apfelsaft_im_Glas.jpg/960px-Apfelsaft_im_Glas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail,"Foto: Verband der deutschen Fruchtsaftindustrie e.V., CC BY-SA 3.0, Wikimedia Commons"
+nar-suyu,Nar Suyu,❤️,Pomegranate juice,https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Pomegranate_Juice_%282019%29.jpg/960px-Pomegranate_Juice_%282019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail,"Foto: Augustus Binu : flickr, CC BY-SA 3.0, Wikimedia Commons"
+espresso,Espresso,☕,Espresso,https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Tazzina_di_caff%C3%A8_a_Ventimiglia.jpg/960px-Tazzina_di_caff%C3%A8_a_Ventimiglia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail,"Foto: Lemone, CC BY-SA 4.0, Wikimedia Commons"
+frappe,Frappe,🥤,Frappé coffee,https://upload.wikimedia.org/wikipedia/commons/7/73/Cafe-frape-glas-holztisch-unscharf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled,Wikimedia Commons (CC0)

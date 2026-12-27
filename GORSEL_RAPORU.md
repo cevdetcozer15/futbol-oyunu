@@ -1,6 +1,6 @@
 # Soru görselleri raporu
 
-- Listede: **69**, eklenen: **68**
+- Listede: **67**, eklenen: **98**
 
 ## Eklenenler
 
@@ -52,7 +52,6 @@
 - dizi: "Diriliş Ertuğrul"da Ertuğrul'u kim oynadı? → Ertugrul-gazi-1.jpg (Public domain)
 - dizi: "Kuruluş Osman"da Osman Bey'i kim oynuyor? → I_Osman.jpg (Public domain)
 - dizi: "Peaky Blinders" hangi şehirde geçer? → Birmingham_Skyline_from_the_West.jpg (CC BY-SA 2.0)
-- dizi: "Peaky Blinders" çetesi silah olarak nereye jilet saklar? → Jason_at_golf.jpg (Public domain)
 - dizi: "Stranger Things"te Eleven'ın en sevdiği yiyecek ne? → Waffles_with_Strawberries.jpg (CC BY 2.0)
 - dizi: "Squid Game"in ilk oyunu hangisi? → Modern_British_LED_Traffic_Light.jpg (CC BY 3.0)
 - dizi: "Squid Game" hangi ülkenin dizisi? → 중화전의_낮.jpg (CC BY-SA 4.0)
@@ -72,7 +71,38 @@
 - dizi: "Seksenler" dizisi hangi yıllarda geçer? → Compactcassette.jpg (CC BY-SA 3.0)
 - dizi: "Friends"te Ross'un mesleği ne? → Tyrannosaurus_Rex_Holotype.jpg (CC BY-SA 3.0)
 - dizi: "La Casa de Papel"de soyguncular hangi takma adları kullanır? → Fábrica_Nacional_de_Moneda_y_Timbre_-_Real_Casa_de_la_Moneda_-_01.jpg (CC BY-SA 4.0)
+- SEÇİM icecek: Çay → Turkish_tea2.jpg (CC BY-SA 2.0)
+- SEÇİM icecek: Türk Kahvesi → Türk_Kahvesi_-_Bakir_Cezve.jpg (CC BY-SA 3.0)
+- SEÇİM icecek: Ayran → Fresh_ayran.jpg (CC BY-SA 3.0)
+- SEÇİM icecek: Şalgam Suyu → Yeni3.jpg (Public domain)
+- SEÇİM icecek: Boza → Boza.jpg (CC BY-SA 3.0)
+- SEÇİM icecek: Salep → Salep_drink.jpg (CC BY-SA 3.0)
+- SEÇİM icecek: Limonata → Lemonade_-_27682817724.jpg (CC BY 2.0)
+- SEÇİM icecek: Portakal Suyu → Orangejuice.jpg (CC0)
+- SEÇİM icecek: Vişne Suyu → Cherry_juice_259A7261.jpg (CC BY-SA 4.0)
+- SEÇİM icecek: Kola → Glass_of_Cola.jpg (CC BY-SA 4.0)
+- SEÇİM icecek: Gazoz → Tumbler_of_cola_with_ice.jpg (CC BY 2.0)
+- SEÇİM icecek: Maden Suyu → Drinking_glass_00118.gif (CC BY-SA 3.0)
+- SEÇİM icecek: Su → Clean_water_for_a_village_in_West_Lombok_(10686572086).jpg (CC BY 2.0)
+- SEÇİM icecek: Sıcak Çikolata → After_The_St._Patrick's_Parade_Late_Lunch_@_Lemon,_Dawson_Street,_Dublin,_Rep._Of_Ireland_A_Fine_Tradition!_(6992614913).jpg (CC BY 2.0)
+- SEÇİM icecek: Filtre Kahve → TEDxAMS2011_044.JPG (CC BY-SA 3.0)
+- SEÇİM icecek: Latte → Caffe_Latte_at_Pulse_Cafe.jpg (CC0)
+- SEÇİM icecek: Soğuk Kahve → Affogato_al_Caffe.jpg (CC BY-SA 3.0)
+- SEÇİM icecek: Milkshake → Strawberry_milk_shake_(cropped).jpg (Public domain)
+- SEÇİM icecek: Smoothie → Kiwi_Smoothie.jpg (CC0)
+- SEÇİM icecek: Soğuk Çay (Ice Tea) → Iced_Tea_from_flickr.jpg (CC BY-SA 2.0)
+- SEÇİM icecek: Ihlamur → Hibiscus_Delight_tisane.jpg (CC BY 2.0)
+- SEÇİM icecek: Kefir → Kefir_in_a_glass.JPG (CC BY-SA 3.0)
+- SEÇİM icecek: Süt → Glass_of_Milk_(33657535532).jpg (CC BY 2.0)
+- SEÇİM icecek: Kombucha → Kombucha_Mature.jpg (CC BY-SA 3.0)
+- SEÇİM icecek: Yeşil Çay → Green_tea_3_appearances.jpg (CC0)
+- SEÇİM icecek: Hindistan Cevizi Suyu → Young_Coconut_Drink.jpg (CC BY-SA 4.0)
+- SEÇİM icecek: Bubble Tea → Bubble_Tea.png (CC BY-SA 3.0)
+- SEÇİM icecek: Elma Suyu → Apfelsaft_im_Glas.jpg (CC BY-SA 3.0)
+- SEÇİM icecek: Nar Suyu → Pomegranate_Juice_(2019).jpg (CC BY-SA 3.0)
+- SEÇİM icecek: Espresso → Tazzina_di_caffè_a_Ventimiglia.jpg (CC BY-SA 4.0)
+- SEÇİM icecek: Frappe → Cafe-frape-glas-holztisch-unscharf.jpg (CC0)
 
 ## Eklenemeyenler
 
-- Vizontele" hangi şehirde: "Hakkâri" maddesinde görsel yok
+- SEÇİM icecek/Şerbet: "Sharbat" maddesinde görsel yok
