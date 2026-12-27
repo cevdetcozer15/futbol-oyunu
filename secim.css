@@ -125,3 +125,8 @@ body.secim-body {
 @media (max-width: 560px) { .sc-card.has-poster .sc-media { aspect-ratio: 16 / 9; } }
 .sc-rank-poster { width: 40px; height: 40px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: .8rem; color: #fff; }
 @media (max-width: 560px) { .sc-poster { padding: 14px 16px; gap: 6px; } }
+
+/* bayraklı kart (ülkenin en ünlüsü) */
+.sc-sub { display: block; margin-top: 4px; font-size: .8rem; font-weight: 700; color: var(--gold); }
+.sc-card.flag .sc-media { aspect-ratio: 4 / 3; }
+@media (max-width: 560px) { .sc-card.flag .sc-media { aspect-ratio: 16 / 9; } }

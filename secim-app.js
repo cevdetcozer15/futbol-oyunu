@@ -43,7 +43,9 @@ function fillCard(el, item, big = false) {
         if (item.credit) { const c = document.createElement('small'); c.className = 'sc-credit'; c.textContent = item.credit; media.appendChild(c); }
     } else poster();
     const name = document.createElement('div'); name.className = 'sc-name'; name.textContent = item.name;
+    if (item.sub) { const sm = document.createElement('small'); sm.className = 'sc-sub'; sm.textContent = item.sub; name.appendChild(sm); }
     el.append(media, name);
+    el.classList.toggle('flag', /^\/bayraklar\//.test(item.image));
     if (big) el.classList.add('big');
 }
 

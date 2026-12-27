@@ -40,7 +40,7 @@ function loadTournaments(dir) {
         if (!t.slug || !/^[a-z0-9-]+$/.test(t.slug)) continue;
         // fotoğrafı olmayan seçenek oyuna girmez; "kart" stilindeki turnuvalarda (film, dizi) afiş tarzı kart çizilir
         const kart = t.stil === 'kart';
-        const hasImg = r => /^https:\/\//.test(r.gorsel || '');
+        const hasImg = r => /^(https:\/\/|\/bayraklar\/[a-z]+\.svg$)/.test(r.gorsel || '');
         const items = read(t.dosya).filter(r => r.id && r.ad && (kart || hasImg(r))).map(r => ({
             id: r.id, name: r.ad, sub: r.alt || '', image: hasImg(r) ? r.gorsel : '', credit: r.gorsel_kaynak || '',
             fit: /openfoodfacts/.test(r.gorsel) ? 'contain' : 'cover',   // ürün fotoğrafı: kesmeden, beyaz zeminde
