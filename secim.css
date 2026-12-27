@@ -46,10 +46,10 @@ body.secim-body {
 .sc-count { color: #fff; font-weight: 700; }
 .sc-bar { width: 100%; max-width: 760px; height: 6px; background: rgba(255,255,255,0.15); border-radius: 3px; margin: 10px 0 14px; overflow: hidden; }
 #sc-bar-fill { height: 100%; width: 0; background: linear-gradient(90deg, var(--sc), var(--gold)); transition: width .3s; }
-.sc-match { display: flex; align-items: center; gap: 14px; width: 100%; max-width: 760px; }
+.sc-match { display: flex; align-items: stretch; gap: 14px; width: 100%; max-width: 760px; }
 .sc-match.anim .sc-card { animation: scIn .3s ease-out; }
 @keyframes scIn { from { opacity: 0; transform: scale(.92); } to { opacity: 1; transform: none; } }
-.sc-vs { flex-shrink: 0; width: 52px; height: 52px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+.sc-vs { flex-shrink: 0; align-self: center; width: 52px; height: 52px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
     font-weight: 900; font-size: 1.1rem; color: #000; background: var(--gold); box-shadow: 0 0 18px rgba(241,196,15,.6); z-index: 2; }
 .sc-card { flex: 1; min-width: 0; margin: 0; padding: 0; overflow: hidden; display: flex; flex-direction: column; border-radius: 18px;
     background: rgba(0,0,0,0.75); border: 3px solid rgba(255,255,255,0.2); transition: transform .18s, border-color .18s, opacity .25s, box-shadow .18s; }
@@ -59,7 +59,8 @@ body.secim-body {
 .sc-card.picked { border-color: var(--gold); box-shadow: 0 0 30px rgba(241,196,15,.7); transform: scale(1.04); }
 .sc-card.lost { opacity: .25; transform: scale(.94); }
 .sc-media { position: relative; aspect-ratio: 1 / 1; background: #111; display: flex; align-items: center; justify-content: center; }
-.sc-media img { width: 100%; height: 100%; object-fit: cover; }
+.sc-media { width: 100%; overflow: hidden; }
+.sc-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .sc-media.contain { background: #fff; }
 .sc-media.contain img { object-fit: contain; padding: 8px; box-sizing: border-box; }
 .sc-rank-img img.contain { object-fit: contain; background: #fff; }
