@@ -37,6 +37,7 @@ function fillCard(el, item, big = false) {
     // fotoğraf yoksa ya da açılmazsa: afiş tarzı kart (renk addan türetilir)
     const poster = () => { media.textContent = ''; media.className = 'sc-media sc-poster'; posterInto(media, item); el.classList.add('has-poster'); };
     if (item.fit === 'contain') media.classList.add('contain');
+    if (item.wide) media.classList.add('genis');
     if (item.image) {
         const img = document.createElement('img'); img.alt = item.name; img.referrerPolicy = 'no-referrer'; img.loading = 'eager';
         img.onerror = poster; img.src = item.image; media.appendChild(img);
