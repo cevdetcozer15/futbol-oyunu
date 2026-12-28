@@ -112,7 +112,7 @@ body.secim-body {
     .sc-rank-champ { width: 30%; } .sc-rank-win { width: 52px; }
 }
 
-/* afiş tarzı kart (film / dizi): ince film şeridi kenarları + büyük başlık */
+/* yedek kart (fotoğraf açılmazsa): ince film şeridi kenarları + büyük başlık */
 .sc-poster { flex-direction: column; justify-content: center; gap: 10px; padding: 22px 16px; box-sizing: border-box; }
 .sc-poster::before, .sc-poster::after { content: ''; position: absolute; top: 0; bottom: 0; width: 12px;
     background: repeating-linear-gradient(to bottom, rgba(0,0,0,.55) 0 8px, rgba(255,255,255,.18) 8px 14px); opacity: .55; }
@@ -126,7 +126,7 @@ body.secim-body {
 .sc-rank-poster { width: 40px; height: 40px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: .8rem; color: #fff; }
 @media (max-width: 560px) { .sc-poster { padding: 14px 16px; gap: 6px; } }
 
-/* bayraklı kart (ülkenin en ünlüsü) */
+/* kişi kartı (en ünlüler): alt satır = ülke / meslek, telefonda yüz sığsın diye biraz daha yüksek */
 .sc-sub { display: block; margin-top: 4px; font-size: .8rem; font-weight: 700; color: var(--gold); }
 .sc-card.flag .sc-media { aspect-ratio: 4 / 3; }
-@media (max-width: 560px) { .sc-card.flag .sc-media { aspect-ratio: 16 / 9; } }
+@media (max-width: 560px) { .sc-card.flag .sc-media { aspect-ratio: 16 / 9; } .sc-media.kisi { aspect-ratio: 3 / 2; } }

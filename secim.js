@@ -38,12 +38,12 @@ function loadTournaments(dir) {
     const out = new Map();
     for (const t of read('secim-listesi.csv')) {
         if (!t.slug || !/^[a-z0-9-]+$/.test(t.slug)) continue;
-        // fotoğrafı olmayan seçenek oyuna girmez; "kart" stilindeki turnuvalarda (film, dizi) afiş tarzı kart çizilir
-        const kart = t.stil === 'kart';
+        // fotoğrafı olmayan seçenek oyuna girmez
         const hasImg = r => /^(https:\/\/|\/bayraklar\/[a-z]+\.svg$)/.test(r.gorsel || '');
-        const items = read(t.dosya).filter(r => r.id && r.ad && (kart || hasImg(r))).map(r => ({
-            id: r.id, name: r.ad, sub: r.alt || '', image: hasImg(r) ? r.gorsel : '', credit: r.gorsel_kaynak || '',
+        const items = read(t.dosya).filter(r => r.id && r.ad && hasImg(r)).map(r => ({
+            id: r.id, name: r.ad, sub: r.alt || '', image: r.gorsel, credit: r.gorsel_kaynak || '',
             fit: /openfoodfacts/.test(r.gorsel) ? 'contain' : 'cover',   // ürün fotoğrafı: kesmeden, beyaz zeminde
+            pos: /^\d{1,3}$/.test(r.odak || '') ? Math.min(100, +r.odak) : null,   // kişi fotoğrafı: kart kırpınca yüz görünsün (dikey %)
         }));
         if (items.length < 4) continue;
         out.set(t.slug, { slug: t.slug, title: t.baslik || t.slug, emoji: t.emoji || '🏆', desc: t.aciklama || '', items,
