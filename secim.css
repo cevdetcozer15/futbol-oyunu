@@ -130,5 +130,5 @@ body.secim-body {
 .sc-sub { display: block; margin-top: 4px; font-size: .8rem; font-weight: 700; color: var(--gold); }
 .sc-card.flag .sc-media { aspect-ratio: 4 / 3; }
 @media (max-width: 560px) { .sc-card.flag .sc-media { aspect-ratio: 16 / 9; } .sc-media.kisi { aspect-ratio: 3 / 2; } }
-/* yatay fotoğraflı turnuva (araba): kenarlar kesilmesin */
+/* yatay fotoğraflı turnuva (araba, ilçe): kenarlar kesilmesin */
 .sc-media.genis { aspect-ratio: 8 / 5; }

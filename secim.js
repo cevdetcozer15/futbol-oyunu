@@ -43,7 +43,7 @@ function loadTournaments(dir) {
         const items = read(t.dosya).filter(r => r.id && r.ad && hasImg(r)).map(r => ({
             id: r.id, name: r.ad, sub: r.alt || '', image: r.gorsel, credit: r.gorsel_kaynak || '',
             fit: /openfoodfacts/.test(r.gorsel) ? 'contain' : 'cover',   // ürün fotoğrafı: kesmeden, beyaz zeminde
-            wide: t.stil === 'genis',   // yatay fotoğraflar (araba): kart 8:5, kenarlar kesilmesin
+            wide: t.stil === 'genis',   // yatay fotoğraflar (araba, ilçe): kart 8:5, kenarlar kesilmesin
             pos: /^\d{1,3}$/.test(r.odak || '') ? Math.min(100, +r.odak) : null,   // kişi fotoğrafı: kart kırpınca yüz görünsün (dikey %)
         }));
         if (items.length < 4) continue;
