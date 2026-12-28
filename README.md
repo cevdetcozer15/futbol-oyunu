@@ -104,4 +104,4 @@ Listeyi değiştirdikten sonra Actions sekmesinden "Meme videolarını kontrol e
 - İstatistik `istatistik` dalında `secim.json`'a 2 dakikada bir yazılır (Render'da `GITHUB_TOKEN` gerekir; yoksa yeniden başlayınca sıfırlanır).
 - Sunucu gönderilen ağacın geçerli olduğunu kontrol eder; aynı IP'den 10 dakikada en fazla 20 sonuç sayılır.
 
-`secim-listesi.csv`'de `stil` sütunu `genis` olan turnuvada (araba, ilçe, stadyum, yer, tatlı) kartlar 8:5 olur, yatay fotoğraf kesilmez. Kişi turnuvalarında (`secim-unlu.csv`, `secim-unlu-tr.csv`, `secim-futbolcu.csv`) `alt` sütunu adın altındaki satırdır, `odak` sütunu (0-100) fotoğraf kırpılırken dikeyde hangi bölümün görüneceğini belirler (0 = üst). Fotoğraf açılmazsa addan türetilen yedek kart çıkar.
+`secim-listesi.csv`'de `stil` sütunu `genis` olan turnuvada (araba, ilçe, stadyum, yer, tatlı, atıştırmalık) kartlar 8:5 olur, yatay fotoğraf kesilmez. Kişi turnuvalarında (`secim-unlu.csv`, `secim-unlu-tr.csv`, `secim-futbolcu.csv`) `alt` sütunu adın altındaki satırdır, `odak` sütunu (0-100) fotoğraf kırpılırken dikeyde hangi bölümün görüneceğini belirler (0 = üst). Fotoğraf açılmazsa addan türetilen yedek kart çıkar.
