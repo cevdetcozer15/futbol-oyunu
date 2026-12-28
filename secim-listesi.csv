@@ -5,3 +5,7 @@ unlu,Ülkenin En Ünlüsü,🌍,secim-unlu.csv,64 ülke ve her ülkeden bir ünl
 unlu-tr,Türkiye'deki En Ünlü İnsan,🇹🇷,secim-unlu-tr.csv,Tarkan mı Fatih Terim mi? Türkiye'nin 64 ünlüsü: en ünlüsü kim?,
 araba,En İyi Araba,🚗,secim-araba.csv,Şahin mi Ferrari mi? 64 araba: en iyisi hangisi?,genis
 ilce,En İyi İlçe,🏘️,secim-ilce.csv,Kadıköy mü Bodrum mu? Türkiye'nin 64 ilçesi: en iyisi hangisi?,genis
+futbolcu,En İyi Futbolcu,⚽,secim-futbolcu.csv,Messi mi Ronaldo mu? 64 yıldız: gelmiş geçmiş en iyisi kim?,
+stadyum,En İyi Stadyum,🏟️,secim-stadyum.csv,Rams Park mı Camp Nou mu? 64 stadyum: en iyisi hangisi?,genis
+yer,Türkiye'nin En Güzel Yeri,🏖️,secim-yer.csv,Kapadokya mı Ölüdeniz mi? Türkiye'den 64 yer: en güzeli hangisi?,genis
+tatli,En İyi Tatlı,🍮,secim-tatli.csv,Baklava mı tiramisu mu? 64 tatlı: en sevdiğin hangisi?,genis
