@@ -164,3 +164,4 @@ body.secim-body { height: auto; min-height: 100vh; overflow-y: auto; }
 .sc-rank-img img.contain.logo-beyaz { background: none; }
 /* fotoğrafı açılmayan kart yanındakiyle aynı boyda kalsın */
 @media (min-width: 561px) { #sc-play .sc-card.has-poster .sc-media { aspect-ratio: var(--oran); } }
+.sc-rank-zoom { width: 40px; height: 40px; border-radius: 8px; overflow: hidden; }

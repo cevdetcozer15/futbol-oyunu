@@ -31,6 +31,7 @@ function posterInto(el, item) {
     el.append(tag, t);
 }
 // ---------- kart çizimi (fotoğraf ya da afiş kartı + ad) ----------
+function zoomInto(img, [x, y, k]) { img.style.objectPosition = img.style.transformOrigin = `${x}% ${y}%`; img.style.transform = `scale(${k})`; }
 function fillCard(el, item, big = false) {
     el.textContent = ''; el.classList.remove('has-poster');
     const media = document.createElement('div'); media.className = 'sc-media';
@@ -51,6 +52,7 @@ function fillCard(el, item, big = false) {
     } else if (item.image) {
         const img = document.createElement('img'); img.alt = item.name; img.referrerPolicy = 'no-referrer'; img.loading = 'eager';
         img.onerror = poster; img.src = item.image; media.appendChild(img);
+        if (item.zoom && item.zoom.length) { zoomInto(img, item.zoom); media.classList.add('kisi'); }
         if (item.pos !== null) { img.style.objectPosition = `50% ${item.pos}%`; media.classList.add('kisi'); }
     } else poster();
     const name = document.createElement('div'); name.className = 'sc-name'; name.textContent = item.name;
@@ -186,10 +188,11 @@ async function showRanking(from) {
             const it = byId.get(x.id); const tr = document.createElement('tr');
             const th = document.createElement('td'); th.className = 'sc-rank-no'; th.textContent = i < 3 && r.plays ? ['🥇', '🥈', '🥉'][i] : i + 1;
             const im = document.createElement('td'); im.className = 'sc-rank-img';
+            const zoomed = it.zoom && it.zoom.length;   // küçük resimde de yakınlaştır
             if (it.image2) { const d = document.createElement('div'); d.className = 'sc-rank-pair';
                 for (const src of [it.image, it.image2]) { const g = document.createElement('img'); g.src = src; g.alt = ''; g.referrerPolicy = 'no-referrer'; g.loading = 'lazy'; g.onerror = () => g.remove(); d.appendChild(g); }
                 im.appendChild(d); }
-            else if (it.image) { const img = document.createElement('img'); img.src = it.image; img.alt = ''; img.referrerPolicy = 'no-referrer'; img.loading = 'lazy'; if (it.fit !== 'cover') img.className = 'contain' + (/^logo/.test(it.fit) ? ' logo ' + it.fit : ''); if (it.pos !== null) img.style.objectPosition = `50% ${it.pos}%`; img.onerror = () => img.remove(); im.appendChild(img); }
+            else if (it.image) { const img = document.createElement('img'); img.src = it.image; img.alt = ''; img.referrerPolicy = 'no-referrer'; img.loading = 'lazy'; if (it.fit !== 'cover') img.className = 'contain' + (/^logo/.test(it.fit) ? ' logo ' + it.fit : ''); if (it.pos !== null) img.style.objectPosition = `50% ${it.pos}%`; img.onerror = () => img.remove(); if (zoomed) { zoomInto(img, it.zoom); const w = document.createElement('div'); w.className = 'sc-rank-zoom'; w.appendChild(img); im.appendChild(w); } else im.appendChild(img); }
             else { const d = document.createElement('div'); d.className = 'sc-rank-poster'; const [a, b] = PALETTES[hashStr(it.name) % PALETTES.length]; d.style.background = `linear-gradient(160deg, ${a}, ${b})`; d.textContent = it.name.slice(0, 2); im.appendChild(d); }
             const nm = document.createElement('td'); nm.className = 'sc-rank-name'; nm.textContent = it.name;
             const ch = document.createElement('td'); ch.className = 'sc-rank-champ';
