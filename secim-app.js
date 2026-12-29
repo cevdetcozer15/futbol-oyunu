@@ -37,7 +37,9 @@ function fillCard(el, item, big = false) {
     // fotoğraf yoksa ya da açılmazsa: afiş tarzı kart (renk addan türetilir)
     const poster = () => { media.textContent = ''; media.className = 'sc-media sc-poster'; posterInto(media, item); el.classList.add('has-poster'); };
     if (item.fit === 'contain') media.classList.add('contain');
+    if (/^logo/.test(item.fit)) media.classList.add('contain', 'logo', item.fit);   // yalnızca logosu olan oyun: koyu zemin
     if (item.wide) media.classList.add('genis');
+    if (item.cover) media.classList.add('kapak');
     if (item.image && item.image2) {   // ikili: iki fotoğraf yan yana, ortada +
         media.classList.remove('contain'); media.classList.add('ikili');
         for (const [src, fit] of [[item.image, item.fit], [item.image2, item.fit2]]) {
@@ -187,7 +189,7 @@ async function showRanking(from) {
             if (it.image2) { const d = document.createElement('div'); d.className = 'sc-rank-pair';
                 for (const src of [it.image, it.image2]) { const g = document.createElement('img'); g.src = src; g.alt = ''; g.referrerPolicy = 'no-referrer'; g.loading = 'lazy'; g.onerror = () => g.remove(); d.appendChild(g); }
                 im.appendChild(d); }
-            else if (it.image) { const img = document.createElement('img'); img.src = it.image; img.alt = ''; img.referrerPolicy = 'no-referrer'; img.loading = 'lazy'; if (it.fit === 'contain') img.className = 'contain'; if (it.pos !== null) img.style.objectPosition = `50% ${it.pos}%`; img.onerror = () => img.remove(); im.appendChild(img); }
+            else if (it.image) { const img = document.createElement('img'); img.src = it.image; img.alt = ''; img.referrerPolicy = 'no-referrer'; img.loading = 'lazy'; if (it.fit !== 'cover') img.className = 'contain' + (/^logo/.test(it.fit) ? ' logo ' + it.fit : ''); if (it.pos !== null) img.style.objectPosition = `50% ${it.pos}%`; img.onerror = () => img.remove(); im.appendChild(img); }
             else { const d = document.createElement('div'); d.className = 'sc-rank-poster'; const [a, b] = PALETTES[hashStr(it.name) % PALETTES.length]; d.style.background = `linear-gradient(160deg, ${a}, ${b})`; d.textContent = it.name.slice(0, 2); im.appendChild(d); }
             const nm = document.createElement('td'); nm.className = 'sc-rank-name'; nm.textContent = it.name;
             const ch = document.createElement('td'); ch.className = 'sc-rank-champ';

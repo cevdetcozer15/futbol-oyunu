@@ -42,9 +42,10 @@ function loadTournaments(dir) {
         const hasImg = r => /^(https:\/\/|\/bayraklar\/[a-z]+\.svg$)/.test(r.gorsel || '');
         const items = read(t.dosya).filter(r => r.id && r.ad && hasImg(r)).map(r => ({
             id: r.id, name: r.ad, sub: r.alt || '', image: r.gorsel, credit: r.gorsel_kaynak || '',
-            fit: /openfoodfacts/.test(r.gorsel) || r.odak === 'sigdir' ? 'contain' : 'cover',   // ürün fotoğrafı: kesmeden, beyaz zeminde
+            fit: /^logo(-beyaz)?$/.test(r.odak || '') ? r.odak : /openfoodfacts/.test(r.gorsel) || r.odak === 'sigdir' ? 'contain' : 'cover',   // ürün fotoğrafı: kesmeden, beyaz zeminde
             image2: /^https:\/\//.test(r.gorsel2 || '') ? r.gorsel2 : '',   // ikili kart: ikinci fotoğraf (yan yana)
             fit2: /openfoodfacts/.test(r.gorsel2 || '') ? 'contain' : 'cover',
+            cover: t.stil === 'kapak',   // oyun kapağı: kart 7:4
             wide: t.stil === 'genis',   // yatay fotoğraflar (araba, ilçe): kart 8:5, kenarlar kesilmesin
             pos: /^\d{1,3}$/.test(r.odak || '') ? Math.min(100, +r.odak) : null,   // kişi fotoğrafı: kart kırpınca yüz görünsün (dikey %)
         }));

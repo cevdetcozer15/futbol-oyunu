@@ -154,3 +154,13 @@ body.secim-body { height: auto; min-height: 100vh; overflow-y: auto; }
     align-items: center; justify-content: center; font-size: 1.7rem; font-weight: 900; line-height: 1; color: #fff; background: var(--sc-dark); border: 3px solid #061210; }
 .sc-rank-pair { display: flex; width: 40px; height: 40px; border-radius: 8px; overflow: hidden; }
 .sc-rank-pair img { width: 20px; border-radius: 0; }
+/* yalnızca logosu olan seçenek (ör. League of Legends): koyu zemin, geniş pay */
+.sc-media.contain.logo { background: radial-gradient(circle at 50% 40%, #24465a, #0a1a24 75%); }
+.sc-media.contain.logo img { padding: 9% 12%; }
+.sc-rank-img img.contain.logo { background: #0a1a24; padding: 3px; }
+.sc-media.kapak { aspect-ratio: 7 / 4; }
+#sc-play:has(.sc-media.kapak) { --oran: 1.75; }
+.sc-media.logo-beyaz img, .sc-rank-img img.logo-beyaz { filter: brightness(0) invert(1); }
+.sc-rank-img img.contain.logo-beyaz { background: none; }
+/* fotoğrafı açılmayan kart yanındakiyle aynı boyda kalsın */
+@media (min-width: 561px) { #sc-play .sc-card.has-poster .sc-media { aspect-ratio: var(--oran); } }
