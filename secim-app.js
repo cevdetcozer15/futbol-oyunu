@@ -42,7 +42,6 @@ function fillCard(el, item, big = false) {
         const img = document.createElement('img'); img.alt = item.name; img.referrerPolicy = 'no-referrer'; img.loading = 'eager';
         img.onerror = poster; img.src = item.image; media.appendChild(img);
         if (item.pos !== null) { img.style.objectPosition = `50% ${item.pos}%`; media.classList.add('kisi'); }
-        if (item.credit) { const c = document.createElement('small'); c.className = 'sc-credit'; c.textContent = item.credit; media.appendChild(c); }
     } else poster();
     const name = document.createElement('div'); name.className = 'sc-name'; name.textContent = item.name;
     if (item.sub) { const sm = document.createElement('small'); sm.className = 'sc-sub'; sm.textContent = item.sub; name.appendChild(sm); }

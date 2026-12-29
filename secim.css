@@ -66,8 +66,6 @@ body.secim-body {
 .sc-rank-img img.contain { object-fit: contain; background: #fff; }
 .sc-media.noimg { background: radial-gradient(circle at 30% 25%, rgba(255,255,255,.18), transparent 60%), linear-gradient(135deg, var(--sc-dark), #0b2b25); }
 .sc-media.noimg span { font-size: 5rem; font-weight: 900; color: rgba(255,255,255,.85); }
-.sc-credit { position: absolute; right: 0; bottom: 0; max-width: 100%; padding: 2px 6px; font-size: 9px; color: #ddd; background: rgba(0,0,0,.6);
-    border-top-left-radius: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .sc-name { padding: 12px 8px; font-size: 1.3rem; font-weight: 800; color: #fff; text-align: center; overflow-wrap: anywhere; }
 .sc-actions { display: flex; gap: 10px; width: 100%; max-width: 420px; align-items: center; }
 .sc-actions .sc-ghost-btn, .sc-actions .sc-small-btn { flex: 1; margin-top: 16px; }
@@ -132,3 +130,17 @@ body.secim-body {
 @media (max-width: 560px) { .sc-card.flag .sc-media { aspect-ratio: 16 / 9; } .sc-media.kisi { aspect-ratio: 3 / 2; } }
 /* yatay fotoğraflı turnuva (araba, ilçe): kenarlar kesilmesin */
 .sc-media.genis { aspect-ratio: 8 / 5; }
+
+/* büyük kartlar: genişlik ekran yüksekliğine göre sınırlanır ki düğmeler ekrandan taşmasın
+   --oran = kart fotoğrafının en/boy oranı; 310px = üst çubuk + ad + düğmeler */
+#sc-play { --oran: 1; --en: clamp(560px, calc((100vh - 310px) * 2 * var(--oran) + 90px), 1240px); max-width: 1280px; }
+#sc-play:has(.sc-media.genis) { --oran: 1.6; }
+#sc-play:has(.sc-card.flag) { --oran: 1.333; }
+#sc-play .sc-top, #sc-play .sc-bar, #sc-play .sc-match { max-width: var(--en); }
+@media (min-width: 900px) { #sc-play .sc-name { font-size: 1.6rem; } #sc-play .sc-sub { font-size: .95rem; } }
+#sc-win .sc-champ { max-width: clamp(320px, calc((100vh - 560px) * 1.6), 520px); }
+@media (max-width: 560px) { #sc-play { padding: 8px 10px; } #sc-win .sc-champ { max-width: 100%; } }
+/* kısa ekranda (küçük dizüstü) sayfa kesilmesin, kaydırılabilsin */
+body.secim-body { height: auto; min-height: 100vh; overflow-y: auto; }
+@media (max-width: 560px) { body.secim-body { padding: 10px 0; } #sc-play { margin-top: 0; } }
+.sc-name .sc-sub { max-width: none; margin: 4px 0 0; }   /* geniş kartta alt satır ortada kalsın */
