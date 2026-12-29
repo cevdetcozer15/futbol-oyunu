@@ -38,7 +38,15 @@ function fillCard(el, item, big = false) {
     const poster = () => { media.textContent = ''; media.className = 'sc-media sc-poster'; posterInto(media, item); el.classList.add('has-poster'); };
     if (item.fit === 'contain') media.classList.add('contain');
     if (item.wide) media.classList.add('genis');
-    if (item.image) {
+    if (item.image && item.image2) {   // ikili: iki fotoğraf yan yana, ortada +
+        media.classList.remove('contain'); media.classList.add('ikili');
+        for (const [src, fit] of [[item.image, item.fit], [item.image2, item.fit2]]) {
+            const half = document.createElement('div'); half.className = 'sc-half' + (fit === 'contain' ? ' contain' : '');
+            const img = document.createElement('img'); img.alt = ''; img.referrerPolicy = 'no-referrer'; img.onerror = poster; img.src = src;
+            half.appendChild(img); media.appendChild(half);
+        }
+        const plus = document.createElement('span'); plus.className = 'sc-plus'; plus.textContent = '+'; media.appendChild(plus);
+    } else if (item.image) {
         const img = document.createElement('img'); img.alt = item.name; img.referrerPolicy = 'no-referrer'; img.loading = 'eager';
         img.onerror = poster; img.src = item.image; media.appendChild(img);
         if (item.pos !== null) { img.style.objectPosition = `50% ${item.pos}%`; media.classList.add('kisi'); }
@@ -106,7 +114,7 @@ function renderMatch() {
     for (const [el, it] of [[$('sc-a'), a], [$('sc-b'), b]]) { el.className = 'sc-card'; el.disabled = false; fillCard(el, it); }
     $('sc-match').classList.remove('anim'); void $('sc-match').offsetWidth; $('sc-match').classList.add('anim');
     // bir sonraki eşleşmenin görsellerini önceden yükle
-    [G.alive[G.i + 2], G.alive[G.i + 3]].forEach(id => { const it = byId.get(id); if (it && it.image) { const im = new Image(); im.referrerPolicy = 'no-referrer'; im.src = it.image; } });
+    [G.alive[G.i + 2], G.alive[G.i + 3]].forEach(id => { const it = byId.get(id); if (it) [it.image, it.image2].forEach(src => { if (src) { const im = new Image(); im.referrerPolicy = 'no-referrer'; im.src = src; } }); });
 }
 function choose(side) {
     if (!G || $('sc-a').disabled) return;
@@ -176,7 +184,10 @@ async function showRanking(from) {
             const it = byId.get(x.id); const tr = document.createElement('tr');
             const th = document.createElement('td'); th.className = 'sc-rank-no'; th.textContent = i < 3 && r.plays ? ['🥇', '🥈', '🥉'][i] : i + 1;
             const im = document.createElement('td'); im.className = 'sc-rank-img';
-            if (it.image) { const img = document.createElement('img'); img.src = it.image; img.alt = ''; img.referrerPolicy = 'no-referrer'; img.loading = 'lazy'; if (it.fit === 'contain') img.className = 'contain'; if (it.pos !== null) img.style.objectPosition = `50% ${it.pos}%`; img.onerror = () => img.remove(); im.appendChild(img); }
+            if (it.image2) { const d = document.createElement('div'); d.className = 'sc-rank-pair';
+                for (const src of [it.image, it.image2]) { const g = document.createElement('img'); g.src = src; g.alt = ''; g.referrerPolicy = 'no-referrer'; g.loading = 'lazy'; g.onerror = () => g.remove(); d.appendChild(g); }
+                im.appendChild(d); }
+            else if (it.image) { const img = document.createElement('img'); img.src = it.image; img.alt = ''; img.referrerPolicy = 'no-referrer'; img.loading = 'lazy'; if (it.fit === 'contain') img.className = 'contain'; if (it.pos !== null) img.style.objectPosition = `50% ${it.pos}%`; img.onerror = () => img.remove(); im.appendChild(img); }
             else { const d = document.createElement('div'); d.className = 'sc-rank-poster'; const [a, b] = PALETTES[hashStr(it.name) % PALETTES.length]; d.style.background = `linear-gradient(160deg, ${a}, ${b})`; d.textContent = it.name.slice(0, 2); im.appendChild(d); }
             const nm = document.createElement('td'); nm.className = 'sc-rank-name'; nm.textContent = it.name;
             const ch = document.createElement('td'); ch.className = 'sc-rank-champ';

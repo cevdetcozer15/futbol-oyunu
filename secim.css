@@ -144,3 +144,13 @@ body.secim-body {
 body.secim-body { height: auto; min-height: 100vh; overflow-y: auto; }
 @media (max-width: 560px) { body.secim-body { padding: 10px 0; } #sc-play { margin-top: 0; } }
 .sc-name .sc-sub { max-width: none; margin: 4px 0 0; }   /* geniş kartta alt satır ortada kalsın */
+
+/* ikili kart (cips + kola): iki fotoğraf yan yana */
+.sc-half { position: relative; flex: 1; align-self: stretch; overflow: hidden; background: #111; }
+.sc-half + .sc-half { border-left: 3px solid #061210; }
+.sc-half.contain { background: #fff; }
+.sc-half.contain img { object-fit: contain; padding: 10px; }
+.sc-plus { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 40px; height: 40px; border-radius: 50%; display: flex;
+    align-items: center; justify-content: center; font-size: 1.7rem; font-weight: 900; line-height: 1; color: #fff; background: var(--sc-dark); border: 3px solid #061210; }
+.sc-rank-pair { display: flex; width: 40px; height: 40px; border-radius: 8px; overflow: hidden; }
+.sc-rank-pair img { width: 20px; border-radius: 0; }
