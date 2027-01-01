@@ -43,12 +43,13 @@ function fillCard(el, item, big = false) {
     if (item.cover) media.classList.add('kapak');
     if (item.image && item.image2) {   // ikili: iki fotoğraf yan yana, ortada +
         media.classList.remove('contain'); media.classList.add('ikili');
-        for (const [src, fit] of [[item.image, item.fit], [item.image2, item.fit2]]) {
+        for (const [src, fit, zoom] of [[item.image, item.fit, item.focus2 && item.focus2[0]], [item.image2, item.fit2, item.focus2 && item.focus2[1]]]) {
             const half = document.createElement('div'); half.className = 'sc-half' + (fit === 'contain' ? ' contain' : '');
             const img = document.createElement('img'); img.alt = ''; img.referrerPolicy = 'no-referrer'; img.onerror = poster; img.src = src;
+            if (zoom && zoom.length) zoomInto(img, zoom);
             half.appendChild(img); media.appendChild(half);
         }
-        const plus = document.createElement('span'); plus.className = 'sc-plus'; plus.textContent = '+'; media.appendChild(plus);
+        if (!item.focus2) { const plus = document.createElement('span'); plus.className = 'sc-plus'; plus.textContent = '+'; media.appendChild(plus); }
     } else if (item.image) {
         const img = document.createElement('img'); img.alt = item.name; img.referrerPolicy = 'no-referrer'; img.loading = 'eager';
         img.onerror = poster; img.src = item.image; media.appendChild(img);

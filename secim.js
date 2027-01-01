@@ -45,6 +45,7 @@ function loadTournaments(dir) {
             fit: /^logo(-beyaz)?$/.test(r.odak || '') ? r.odak : /openfoodfacts/.test(r.gorsel) || r.odak === 'sigdir' ? 'contain' : 'cover',   // ürün fotoğrafı: kesmeden, beyaz zeminde
             image2: /^https:\/\//.test(r.gorsel2 || '') ? r.gorsel2 : '',   // ikili kart: ikinci fotoğraf (yan yana)
             fit2: /openfoodfacts/.test(r.gorsel2 || '') ? 'contain' : 'cover',
+            focus2: r.gorsel2 && /\|/.test(r.odak || '') ? r.odak.split('|').map(o => (/^\s*(\d{1,3}) (\d{1,3}) ([1-4](?:\.\d+)?)\s*$/.exec(o) || []).slice(1).map(Number)) : null,   // "x y kat|x y kat": yan yana iki fotoğrafın ayrı kadrajı
             cover: t.stil === 'kapak',   // oyun kapağı: kart 7:4
             wide: t.stil === 'genis',   // yatay fotoğraflar (araba, ilçe): kart 8:5, kenarlar kesilmesin
             zoom: (/^(\d{1,3}) (\d{1,3}) ([1-4](?:\.\d+)?)$/.exec(r.odak || '') || []).slice(1).map(Number),   // "x y kat": uzaktan çekilmiş kişiye yakınlaştır
