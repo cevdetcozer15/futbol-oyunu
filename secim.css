@@ -165,7 +165,3 @@ body.secim-body { height: auto; min-height: 100vh; overflow-y: auto; }
 /* fotoğrafı açılmayan kart yanındakiyle aynı boyda kalsın */
 @media (min-width: 561px) { #sc-play .sc-card.has-poster .sc-media { aspect-ratio: var(--oran); } }
 .sc-rank-zoom { width: 40px; height: 40px; border-radius: 8px; overflow: hidden; }
-
-/* Turnuva listesi girişi: emoji yerine fotoğraf, başlık fotoğrafın üstüne biner */
-#sc-list > .sc-logo { width: 100%; max-width: 760px; height: 190px; margin: 0; font-size: 0; border-radius: 18px; background: url('kapak/secim.webp') center / cover; box-shadow: 0 8px 22px rgba(0,0,0,0.5); }
-#sc-list > h1 { position: relative; margin-top: -30px; font-size: 3.2rem; line-height: 1; color: #fff; text-shadow: 0 0 2px #000, 0 3px 0 var(--sc-dark), 0 6px 14px rgba(0,0,0,0.9); }

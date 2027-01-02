@@ -110,6 +110,6 @@ Listeyi değiştirdikten sonra Actions sekmesinden "Meme videolarını kontrol e
 
 ## Görünüm
 
-- Ana sayfa `body.ana-body` sınıfıyla kendi zeminini kullanır; saha fotoğrafı (`stadyum-gece_2.webp`) yalnızca FUTBOL'da (321 ve XOX) görünür.
-- Konu kartlarının ve bölüm girişlerinin fotoğrafları `kapak/` klasöründedir (900×600 webp). Film, dizi, meme ve seçim fotoğrafları Wikimedia Commons'tandır: Hoyts Carousel Movie Theatre (gobeirne), Depot Heusenstamm (KlausNahr), Yawning Calico (DFdB), Lahmacun ve Pizza (`secim-yemek.csv`).
-- Başlık yazı tipi Rubik (`yazi/`, SIL Open Font License).
+- Karşılama ekranı `body.ana-body` sınıfıyla kendi zeminini kullanır; saha fotoğrafı (`stadyum-gece_2.webp`) yalnızca FUTBOL'da (321 ve XOX) görünür.
+- Karşılama ekranındaki konu kartlarının fotoğrafları `kapak/` klasöründedir (900×600 webp). Film, dizi, meme ve seçim fotoğrafları Wikimedia Commons'tandır: Hoyts Carousel Movie Theatre (gobeirne), Depot Heusenstamm (KlausNahr), Yawning Calico (DFdB), Lahmacun ve Pizza (`secim-yemek.csv`).
+- Karşılama ekranının başlık yazı tipi Rubik (`yazi/`, SIL Open Font License).

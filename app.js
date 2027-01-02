@@ -139,7 +139,7 @@ function hidePlayStyleSelection() {
 function showModeSelection() { playStyleSelection.style.display = 'none'; modeSelection.style.display = 'flex'; }
 
 // --- ANA MENÜ (konular) ---
-// Saha fotoğrafı yalnızca FUTBOL'da görünür; ana sayfanın kendi zemini var (body.ana-body)
+// Karşılama ekranının kendi zemini var (body.ana-body); futbolda saha fotoğrafı görünür
 function setLobbyTitle(text) {
     const home = !text;
     document.body.classList.toggle('ana-body', home);
@@ -151,7 +151,7 @@ function setLobbyTitle(text) {
 function showFutbolMenu() {
     $('category-picker').style.display = 'none';
     $('futbol-menu').style.display = 'flex';
-    setLobbyTitle('FUTBOL');
+    setLobbyTitle('Ortak Futbolcuyu Bul!');
 }
 $('catFutbol').addEventListener('click', showFutbolMenu);
 function openQuiz(cat) {
@@ -174,7 +174,6 @@ if (location.hash === '#futbol') showFutbolMenu();
 $('pick321').addEventListener('click', () => {
     $('futbol-menu').style.display = 'none';
     document.querySelector('.lobby-actions').style.display = 'flex';
-    setLobbyTitle('Ortak Futbolcuyu Bul!');
 });
 $('pickXox').addEventListener('click', () => {
     try { sessionStorage.setItem('kesisimName', $('playerName').value.trim()); } catch (e) {}
@@ -183,7 +182,6 @@ $('pickXox').addEventListener('click', () => {
 $('backToPicker').addEventListener('click', () => {
     document.querySelector('.lobby-actions').style.display = 'none';
     $('futbol-menu').style.display = 'flex';
-    setLobbyTitle('FUTBOL');
 });
 
 $('singlePlayerBtn').addEventListener('click', () => showPlayStyleSelection('single'));

@@ -145,9 +145,3 @@ body.cat-meme { --qz: #f39c12; --qz-dark: #d68910; --qz-glow: rgba(243,156,18,0.
 
 /* MEME: sessiz oynatılan soru videosu */
 .qz-media.muted .qz-media-box::after { content: '🔇 Ses kapalı'; position: absolute; top: 8px; left: 8px; z-index: 3; padding: 3px 8px; border-radius: 8px; font-size: 12px; font-weight: 700; color: #fff; background: rgba(0,0,0,.65); pointer-events: none; }
-
-/* Giriş ekranı: emoji yerine bölümün fotoğrafı, başlık fotoğrafın üstüne biner */
-.qz-logo { width: 100%; max-width: 420px; height: 190px; margin: 0; font-size: 0; border-radius: 18px; background: url('kapak/film.webp') center / cover; box-shadow: 0 8px 22px rgba(0,0,0,0.5); }
-.cat-dizi .qz-logo { background-image: url('kapak/dizi.webp'); }
-.cat-meme .qz-logo { background-image: url('kapak/meme.webp'); background-position: 30% 30%; }
-#qz-title { position: relative; margin-top: -30px; font-size: 3.2rem; line-height: 1; color: #fff; text-shadow: 0 0 2px #000, 0 3px 0 var(--qz-dark), 0 6px 14px rgba(0,0,0,0.9); }

@@ -120,14 +120,14 @@ button:hover { background-color: #2ecc71; transform: translateY(-1px); }
 .cat-secim:hover { background: rgba(26, 188, 156, 0.16); }
 
 /* =====================================================================
-   Kapışalım görünümü: başlık yazısı, ana sayfa zemini, fotoğraflı konu kartları.
-   Saha fotoğrafı (yukarıdaki body) yalnızca FUTBOL'da kalır; ana sayfada body.ana-body vardır.
+   Karşılama ekranı (body.ana-body): kendi zemini, başlık yazısı, fotoğraflı konu kartları.
+   Buradaki kurallar yalnızca karşılama ekranını etkiler; diğer ekranlar yukarıdaki stilleri kullanır.
    ===================================================================== */
 @font-face { font-family: 'Rubik Baslik'; font-weight: 900; font-display: swap; src: url('yazi/rubik-latin-ext-900-normal.woff2') format('woff2');
     unicode-range: U+0100-0130, U+0132-02BA, U+1E00-1E9F, U+20A0-20C0; }
 @font-face { font-family: 'Rubik Baslik'; font-weight: 900; font-display: swap; src: url('yazi/rubik-latin-900-normal.woff2') format('woff2');
     unicode-range: U+0000-00FF, U+0131, U+2000-206F; }
-h1, .game-card-title, .sc-ttitle { font-family: 'Rubik Baslik', 'Segoe UI', Tahoma, sans-serif; font-weight: 900; }
+#lobbyTitle.marka, .category-picker .game-card-title { font-family: 'Rubik Baslik', 'Segoe UI', Tahoma, sans-serif; font-weight: 900; }
 
 /* ana sayfa: iki köşe karşı karşıya */
 body.ana-body { height: auto; min-height: 100vh; overflow-y: auto; padding: 24px 0;
@@ -158,12 +158,6 @@ body.ana-body { height: auto; min-height: 100vh; overflow-y: auto; padding: 24px
     .category-picker .game-card-title { font-size: 1.55rem; }
     .category-picker .game-card-desc { font-size: 0.82rem; }
 }
-
-/* ortak: yumuşak köşeli girdi ve düğmeler, geri düğmeleri arka planda kalsın */
-input { border-radius: 12px; background: #f4f4f4; }
-#lobbyTitle:not(.marka) { font-size: clamp(1.45rem, 6.4vw, 2.1rem); }
-button { border-radius: 12px; }
-.cancel-btn, .cancel-btn:hover { background-color: rgba(0,0,0,0.45); border: 1px solid rgba(255,255,255,0.4); box-shadow: none; }
-.cancel-btn:hover { background-color: rgba(255,255,255,0.16); }
-button:focus-visible, input:focus-visible { outline: 3px solid #f1c40f; outline-offset: 2px; }
-@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+.ana-body #playerName { border-radius: 12px; background: #f4f4f4; }
+.ana-body button:focus-visible, .ana-body input:focus-visible { outline: 3px solid #f1c40f; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { .cat-foto, .category-picker .cat-card { transition: none; } }
