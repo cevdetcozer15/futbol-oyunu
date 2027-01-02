@@ -107,3 +107,9 @@ Listeyi değiştirdikten sonra Actions sekmesinden "Meme videolarını kontrol e
 `secim-listesi.csv`'de `stil` sütunu `genis` olan turnuvada (araba, ilçe, stadyum, yer, tatlı, atıştırmalık, ikili, pastane, spor-olay) kartlar 8:5 olur, yatay fotoğraf kesilmez; `kapak` olanda (oyun) kart Steam kapağının oranında, 7:4 olur. Kişi turnuvalarında (`secim-unlu.csv`, `secim-unlu-tr.csv`, `secim-futbolcu.csv`, `secim-futbolcu-tr.csv`) `alt` sütunu adın altındaki satırdır, `odak` sütunu (0-100) fotoğraf kırpılırken dikeyde hangi bölümün görüneceğini belirler (0 = üst). Uzaktan çekilmiş kişide `odak` = `x y kat` (ör. `50 10 2`) o noktaya yakınlaştırır. Fotoğraf açılmazsa addan türetilen yedek kart çıkar.
 
 `secim-ikili.csv` ikili kartlar içindir (cips + kola): `gorsel2` doluysa kartta iki fotoğraf yan yana görünür (`secim-spor-olay.csv`'de de var; orada `odak` = `x y kat|x y kat` iki fotoğrafın kadrajını ayrı ayrı verir ve ortadaki + çıkmaz). `odak` = `sigdir` yazılırsa ilk fotoğraf kesilmeden, beyaz zeminde sığdırılır; `logo` yazılırsa koyu zeminde gösterilir, `logo-beyaz` siyah logoyu beyaza çevirir (`secim-oyun.csv`).
+
+## Görünüm
+
+- Ana sayfa `body.ana-body` sınıfıyla kendi zeminini kullanır; saha fotoğrafı (`stadyum-gece_2.webp`) yalnızca FUTBOL'da (321 ve XOX) görünür.
+- Konu kartlarının ve bölüm girişlerinin fotoğrafları `kapak/` klasöründedir (900×600 webp). Film, dizi, meme ve seçim fotoğrafları Wikimedia Commons'tandır: Hoyts Carousel Movie Theatre (gobeirne), Depot Heusenstamm (KlausNahr), Yawning Calico (DFdB), Lahmacun ve Pizza (`secim-yemek.csv`).
+- Başlık yazı tipi Rubik (`yazi/`, SIL Open Font License).

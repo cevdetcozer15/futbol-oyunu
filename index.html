@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kapışalım</title>
-    <link rel="stylesheet" href="style.css?v=12">
+    <link rel="stylesheet" href="style.css?v=13">
     <style>
         .custom-team-box { background: #34495e; padding: 15px; border-radius: 8px; margin: 15px 0; text-align: center; }
         .input-group { display: flex; justify-content: center; gap: 5px; margin-bottom: 10px; }
@@ -15,36 +15,37 @@
         @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(46, 204, 113, 0.7); } 70% { box-shadow: 0 0 0 10px rgba(46, 204, 113, 0); } 100% { box-shadow: 0 0 0 0 rgba(46, 204, 113, 0); } }
     </style>
 </head>
-<body>
+<body class="ana-body">
     <!-- Lobi Ekranı -->
     <div id="lobby" class="screen active">
-        <h1 id="lobbyTitle">Kapışalım</h1>
+        <h1 id="lobbyTitle" class="marka">Kapış<span>alım</span></h1>
+        <p id="lobbySlogan" class="slogan">Konunu seç, arkadaşını çağır, kozları paylaşın.</p>
         <input type="text" id="playerName" placeholder="Adını Yaz (Max 12 Harf)" maxlength="12">
 
         <!-- Ana menü: konular -->
         <div id="category-picker" class="game-picker category-picker">
-            <button id="catFutbol" class="game-card cat-card">
-                <span class="cat-icon">⚽</span>
+            <button id="catFutbol" class="game-card cat-card cat-futbol">
+                <img class="cat-foto" src="kapak/futbol.webp" alt="">
                 <span class="game-card-title">FUTBOL</span>
                 <span class="game-card-desc">321 ve XOX</span>
             </button>
             <button id="catFilm" class="game-card cat-card cat-film">
-                <span class="cat-icon">🎬</span>
+                <img class="cat-foto" src="kapak/film.webp" alt="">
                 <span class="game-card-title">FİLM</span>
                 <span class="game-card-desc">IMDb ilk 250 film bilgi yarışması</span>
             </button>
             <button id="catDizi" class="game-card cat-card cat-dizi">
-                <span class="cat-icon">📺</span>
+                <img class="cat-foto" src="kapak/dizi.webp" alt="">
                 <span class="game-card-title">DİZİ</span>
                 <span class="game-card-desc">En sevilen Türk ve yabancı diziler</span>
             </button>
             <button id="catMeme" class="game-card cat-card cat-meme">
-                <span class="cat-icon">😂</span>
+                <img class="cat-foto" src="kapak/meme.webp" alt="">
                 <span class="game-card-title">MEME</span>
                 <span class="game-card-desc">Viral videoların meşhur sözleri</span>
             </button>
             <button id="catSecim" class="game-card cat-card cat-secim">
-                <span class="cat-icon">🏆</span>
+                <img class="cat-foto" src="kapak/secim.webp" alt="">
                 <span class="game-card-title">SEÇİM</span>
                 <span class="game-card-desc">İkisinden birini seç, şampiyonu belirle</span>
             </button>
@@ -167,6 +168,6 @@
 
     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
     <script src="/socket.io/socket.io.js"></script>
-    <script src="app.js?v=28"></script>
+    <script src="app.js?v=29"></script>
 </body>
 </html>

@@ -79,6 +79,7 @@ let roundStartInterval;
 function showScreen(name) {
     Object.values(screens).forEach(s => s.classList.remove('active'));
     screens[name].classList.add('active');
+    if (name !== 'lobby') document.body.classList.remove('ana-body');
 }
 
 // Sunucudan gelen takım/ülke bilgisini kutuya güvenli şekilde yaz
@@ -138,10 +139,19 @@ function hidePlayStyleSelection() {
 function showModeSelection() { playStyleSelection.style.display = 'none'; modeSelection.style.display = 'flex'; }
 
 // --- ANA MENÜ (konular) ---
+// Saha fotoğrafı yalnızca FUTBOL'da görünür; ana sayfanın kendi zemini var (body.ana-body)
+function setLobbyTitle(text) {
+    const home = !text;
+    document.body.classList.toggle('ana-body', home);
+    $('lobbyTitle').classList.toggle('marka', home);
+    $('lobbySlogan').style.display = home ? '' : 'none';
+    if (home) $('lobbyTitle').innerHTML = 'Kapış<span>alım</span>';
+    else $('lobbyTitle').textContent = text;
+}
 function showFutbolMenu() {
     $('category-picker').style.display = 'none';
     $('futbol-menu').style.display = 'flex';
-    $('lobbyTitle').textContent = 'Ortak Futbolcuyu Bul!';
+    setLobbyTitle('FUTBOL');
 }
 $('catFutbol').addEventListener('click', showFutbolMenu);
 function openQuiz(cat) {
@@ -155,7 +165,7 @@ $('catSecim').addEventListener('click', () => { window.location.href = 'secim.ht
 $('backToCategories').addEventListener('click', () => {
     $('futbol-menu').style.display = 'none';
     $('category-picker').style.display = 'flex';
-    $('lobbyTitle').textContent = 'Kapışalım';
+    setLobbyTitle('');
 });
 // XOX'tan dönüşte doğrudan futbol menüsü açılsın
 if (location.hash === '#futbol') showFutbolMenu();
@@ -164,6 +174,7 @@ if (location.hash === '#futbol') showFutbolMenu();
 $('pick321').addEventListener('click', () => {
     $('futbol-menu').style.display = 'none';
     document.querySelector('.lobby-actions').style.display = 'flex';
+    setLobbyTitle('Ortak Futbolcuyu Bul!');
 });
 $('pickXox').addEventListener('click', () => {
     try { sessionStorage.setItem('kesisimName', $('playerName').value.trim()); } catch (e) {}
@@ -172,6 +183,7 @@ $('pickXox').addEventListener('click', () => {
 $('backToPicker').addEventListener('click', () => {
     document.querySelector('.lobby-actions').style.display = 'none';
     $('futbol-menu').style.display = 'flex';
+    setLobbyTitle('FUTBOL');
 });
 
 $('singlePlayerBtn').addEventListener('click', () => showPlayStyleSelection('single'));
