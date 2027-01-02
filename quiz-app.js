@@ -47,15 +47,24 @@ const Video = (() => {
             }
         });
     }
+    // Altyazıyı kapat. YouTube sessiz oynayan videoda (ya da izleyicinin kendi ayarıyla) altyazıyı
+    // kendiliğinden açabiliyor ve her yeni videoda yeniden yüklüyor; o yüzden her oynatmada çağrılır.
+    function noCaptions() {
+        for (const m of ['captions', 'cc']) {
+            try { player.setOption(m, 'track', {}); } catch (e) {}
+            try { player.unloadModule(m); } catch (e) {}
+        }
+    }
     function ensure() {
         if (readyP) return readyP;
         readyP = loadApi().then(() => new Promise(res => {
             player = new YT.Player('qz-player', {
                 width: '100%', height: '100%',
-                playerVars: { controls: 0, disablekb: 1, modestbranding: 1, rel: 0, playsinline: 1, fs: 0, iv_load_policy: 3, cc_load_policy: 0 },
+                playerVars: { controls: 0, disablekb: 1, modestbranding: 1, rel: 0, playsinline: 1, fs: 0, iv_load_policy: 3 },
                 events: {
                     onReady: () => res(),
-                    onStateChange: e => { if (e.data === 1) $('qz-tap').style.display = 'none'; },
+                    onStateChange: e => { if (e.data === 1) $('qz-tap').style.display = 'none'; if (e.data === 1 || e.data === 3) noCaptions(); },
+                    onApiChange: noCaptions,   // altyazı modülü yüklendiği an
                     onError: () => toast('Bu video açılamadı, soruyu geçebilirsin.'),
                 },
             });
