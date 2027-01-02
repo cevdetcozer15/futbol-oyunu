@@ -3,7 +3,7 @@
 //  Vikipedi maddesinin ana görselini bulur. YALNIZCA Wikimedia Commons'ta
 //  serbest lisanslı (CC / kamu malı) görseller alınır; "adil kullanım"
 //  görselleri (afiş, karakter) atlanır. Fotoğrafçı ve lisans
-//  gorsel_kaynak sütununa yazılır (oyunda resmin altında görünür).
+//  gorsel_kaynak sütununa yazılır (ekranda gösterilmez).
 //  Kullanım: node build-gorseller.js [--dry]
 // =====================================================================
 const fs = require('fs');

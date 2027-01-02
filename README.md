@@ -84,10 +84,10 @@ Bir meme videosu girişte boş/siyah başlıyorsa `memes-list.csv`'de o satırı
 
 ### Film ve dizi soruları
 
-Sorular `film-sorular.csv` ve `dizi-sorular.csv` dosyalarındadır (sütunlar: soru, dogru, yanlis1, yanlis2, yanlis3, bilgi, emoji, gorsel).
+Sorular `film-sorular.csv` ve `dizi-sorular.csv` dosyalarındadır (sütunlar: soru, dogru, yanlis1, yanlis2, yanlis3, bilgi, emoji, gorsel, gorsel_kaynak, gorsel_cevap, gorsel_cevap_kaynak).
 Yeni soru eklemek için GitHub'da dosyayı açıp satır eklemeniz yeterli; `bilgi` sütunu cevaptan sonra gösterilen kısa nottur (boş kalabilir).
 Bir oyunda 10 soru sorulur, son oyunlarda çıkan sorular bir süre tekrar gelmez.
-Her sorunun üstünde `emoji` sütunundaki görsel kart çıkar. `gorsel` sütununa `https://` ile başlayan bir resim linki yazılırsa kartın yerine o resim gösterilir (açılmazsa emoji kartı geri gelir). Kullanım hakkı olan resimler koyun (ör. Wikimedia Commons'ta serbest lisanslı olanlar).
+Her sorunun üstünde `emoji` sütunundaki görsel kart çıkar. `gorsel` sütununa `https://` ile başlayan bir resim linki yazılırsa kartın yerine o resim gösterilir (açılmazsa emoji kartı geri gelir). Kullanım hakkı olan resimler koyun (ör. Wikimedia Commons'ta serbest lisanslı olanlar). `gorsel` cevabı ele vermemeli; cevabı gösteren fotoğraf (ör. oyuncu) `gorsel_cevap` sütununa yazılır ve ancak cevap açılınca görünür. Kaynaklar `_kaynak` sütunlarında durur, ekranda yazmaz.
 
 ### MEME: meşhur sözler
 
