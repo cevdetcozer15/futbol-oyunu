@@ -155,7 +155,7 @@ $('catSecim').addEventListener('click', () => { window.location.href = 'secim.ht
 $('backToCategories').addEventListener('click', () => {
     $('futbol-menu').style.display = 'none';
     $('category-picker').style.display = 'flex';
-    $('lobbyTitle').textContent = 'Kesişim';
+    $('lobbyTitle').textContent = 'Kapışalım';
 });
 // XOX'tan dönüşte doğrudan futbol menüsü açılsın
 if (location.hash === '#futbol') showFutbolMenu();

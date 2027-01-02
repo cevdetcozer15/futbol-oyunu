@@ -1,4 +1,4 @@
-# Kesişim
+# Kapışalım
 
 Konu konu bilgi oyunları. Giriş ekranındaki ana menüden konu seçilir:
 

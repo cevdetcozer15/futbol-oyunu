@@ -8,7 +8,7 @@ const META = {
 }[CAT];
 const QUESTION_TIME = 20;
 document.body.classList.add('cat-' + CAT);
-document.title = META.title + ': Kesişim';
+document.title = META.title + ': Kapışalım';
 $('qz-logo').textContent = META.logo;
 $('qz-title').textContent = META.title;
 $('qz-sub').textContent = META.sub;
