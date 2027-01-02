@@ -135,12 +135,13 @@ body.cat-meme { --qz: #f39c12; --qz-dark: #d68910; --qz-glow: rgba(243,156,18,0.
     background: radial-gradient(circle at 30% 25%, rgba(255,255,255,.18), transparent 60%), linear-gradient(135deg, var(--qz), #1b1b2f);
     border: 2px solid var(--qz); box-shadow: 0 6px 18px rgba(0,0,0,.35); overflow: hidden; animation: qzPop .35s ease-out; }
 .qz-visual span { font-size: 64px; line-height: 1; letter-spacing: 6px; filter: drop-shadow(0 4px 6px rgba(0,0,0,.4)); }
-.qz-visual.has-img { height: 200px; background: #000; }
+.qz-visual.has-img { height: 250px; background: #000; }
 .qz-visual { position: relative; }
 .qz-visual img { width: 100%; height: 100%; object-fit: cover; }
-.qz-credit { position: absolute; right: 0; bottom: 0; max-width: 100%; padding: 2px 6px; font-size: 9px; color: #ddd; background: rgba(0,0,0,.6); border-top-left-radius: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.qz-visual img.fit { position: relative; object-fit: contain; }
+.qz-visual img.qz-visual-bg { position: absolute; inset: 0; filter: blur(18px) brightness(.5); transform: scale(1.15); }
 @keyframes qzPop { from { transform: scale(.85); opacity: 0; } to { transform: scale(1); opacity: 1; } }
-@media (max-width: 480px) { .qz-visual { height: 120px; } .qz-visual span { font-size: 52px; } .qz-visual.has-img { height: 170px; } }
+@media (max-width: 480px) { .qz-visual { height: 120px; } .qz-visual span { font-size: 52px; } .qz-visual.has-img { height: 200px; } }
 
 /* MEME: sessiz oynatılan soru videosu */
 .qz-media.muted .qz-media-box::after { content: '🔇 Ses kapalı'; position: absolute; top: 8px; left: 8px; z-index: 3; padding: 3px 8px; border-radius: 8px; font-size: 12px; font-weight: 700; color: #fff; background: rgba(0,0,0,.65); pointer-events: none; }

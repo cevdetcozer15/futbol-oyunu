@@ -85,7 +85,8 @@ const Video = (() => {
     return { ensure, play, stop, resume, kick, current: () => current };
 })();
 $('qz-tap').addEventListener('click', () => Video.kick());
-// Sorunun görsel kartı: resim linki varsa resim, yoksa (ya da resim açılmazsa) büyük emoji
+// Sorunun görsel kartı: resim linki varsa resim, yoksa (ya da resim açılmazsa) büyük emoji.
+// Dikey fotoğraflar (oyuncular) kesilmesin diye bulanık zemin üstünde tam gösterilir.
 function showVisual(v) {
     const el = $('qz-visual');
     el.textContent = '';
@@ -95,12 +96,18 @@ function showVisual(v) {
     if (v.image) {
         const img = document.createElement('img');
         img.alt = ''; img.referrerPolicy = 'no-referrer';
-        img.onerror = emoji;
+        img.onerror = () => { if (img.isConnected) emoji(); };
+        img.onload = () => {
+            if (!img.isConnected || img.naturalWidth > img.naturalHeight * 1.2) return;
+            const bg = img.cloneNode(); bg.className = 'qz-visual-bg'; bg.onload = bg.onerror = null;
+            img.classList.add('fit'); el.insertBefore(bg, img);
+        };
         img.src = v.image;
         el.classList.add('has-img'); el.appendChild(img);
-        if (v.credit) { const c = document.createElement('small'); c.className = 'qz-credit'; c.textContent = v.credit; el.appendChild(c); }
     } else emoji();
 }
+// Cevap fotoğrafını önceden indir (tek kişilikte), cevaptan sonra beklemeden çıksın
+function preload(v) { if (v && v.image) { const i = new Image(); i.referrerPolicy = 'no-referrer'; i.src = v.image; } }
 let mediaNow = null;   // şu anki sorunun videosu
 let canReplay = false;
 function showMedia(media, phase) {
@@ -213,6 +220,7 @@ function soloAsk() {
     soloBoard();
     showMedia(q.media, 'clip');
     showVisual(q.visual);
+    preload(q.answerVisual);
     endsAt = Date.now() + QUESTION_TIME * 1000;
     runTimer(() => { if (!solo.answered) soloChoose(-1, true); });
 }
@@ -232,6 +240,7 @@ function soloChoose(i, timeout = false) {
     $('qz-info').insertAdjacentText('beforeend', q.info || '');
     $('qz-score').textContent = solo.score;
     if (q.media) showMedia(q.media, 'reveal');   // cevaptan sonra video devam eder
+    if (q.answerVisual) showVisual(q.answerVisual);
     $('qz-skip').style.display = 'none';
     $('qz-next').textContent = solo.idx + 1 < solo.questions.length ? 'Sonraki ➡️' : 'Sonucu Gör 🏁';
     $('qz-next').style.display = 'inline-block';
@@ -350,6 +359,7 @@ function renderOnline() {
             $('qz-timer').textContent = '✓'; $('qz-bar-fill').style.width = '0%';
             markOptions(s.answer, me.choice);
             if (s.question.media) showMedia(s.question.media, 'reveal');
+            showVisual(s.answerVisual || s.question.visual);
             const head = me.choice === s.answer ? `<b class="ok">✔ Doğru! +${me.lastGain}</b>` : me.choice === -1 ? `<b class="skip">⏭️ Geçildi.</b> Doğru cevap: <b>${esc(s.question.options[s.answer])}</b>` : `<b class="no">✘ Yanlış!</b> Doğru cevap: <b>${esc(s.question.options[s.answer])}</b>`;
             $('qz-info').innerHTML = head + '<br>';
             $('qz-info').insertAdjacentText('beforeend', (s.info || '') + (s.qIndex + 1 < s.total ? '  —  Sıradaki soru geliyor...' : '  —  Sonuçlar geliyor...'));
