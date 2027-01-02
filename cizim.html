@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kapışalım</title>
+    <link rel="stylesheet" href="style.css?v=14">
+    <link rel="stylesheet" href="cizim.css?v=1">
+</head>
+<body class="cizim-body">
+    <!-- 1) Giriş -->
+    <div id="cz-start" class="screen active">
+        <h1 class="cz-title">ÇİZİM</h1>
+        <p class="cz-sub">Sırayla biri çizer, diğerleri ne olduğunu yazar. Ne kadar hızlı bilirsen o kadar çok puan!</p>
+        <div class="cz-panel">
+            <input type="text" id="cz-name" placeholder="Adını Yaz (Max 12 Harf)" maxlength="12" autocomplete="off">
+            <button id="cz-create" class="cz-big">Oda Kur</button>
+            <div class="cz-or">ya da arkadaşının odasına gir</div>
+            <div class="cz-join-row">
+                <input type="text" id="cz-code" placeholder="Oda Kodu" inputmode="numeric" maxlength="4" autocomplete="off">
+                <button id="cz-join">Katıl</button>
+            </div>
+        </div>
+        <button id="cz-home" class="cancel-btn cz-small">⬅️ Ana Menü</button>
+    </div>
+
+    <!-- 2) Oda -->
+    <div id="cz-lobby" class="screen">
+        <h1 class="cz-title">Oda <span id="cz-lobby-code">----</span></h1>
+        <button id="cz-invite" class="cz-ghost">Davet linkini kopyala</button>
+        <div class="cz-panel">
+            <h3><span id="cz-count">1</span>/10 oyuncu</h3>
+            <div id="cz-lobby-players" class="cz-lobby-players"></div>
+            <div class="cz-set"><span>Tur sayısı</span><div id="cz-rounds" class="cz-seg"></div></div>
+            <div class="cz-set"><span>Çizim süresi (sn)</span><div id="cz-seconds" class="cz-seg"></div></div>
+            <button id="cz-begin" class="cz-big">Oyunu Başlat</button>
+            <div id="cz-lobby-wait" class="cz-note"></div>
+        </div>
+        <button id="cz-lobby-leave" class="cancel-btn cz-small">Odadan Çık</button>
+    </div>
+
+    <!-- 3) Oyun -->
+    <div id="cz-game" class="screen">
+        <div class="cz-top">
+            <div id="cz-timer" class="cz-timer">80</div>
+            <div class="cz-word"><small id="cz-word-label"></small><b id="cz-word"></b></div>
+            <div id="cz-round" class="cz-round"></div>
+            <button id="cz-quit" class="cancel-btn">Çık</button>
+        </div>
+        <div id="cz-players" class="cz-players"></div>
+        <div class="cz-center">
+            <div class="cz-board">
+                <canvas id="cz-canvas" width="800" height="600" aria-label="Çizim alanı"></canvas>
+                <div id="cz-over" class="cz-overlay"></div>
+            </div>
+            <div id="cz-tools" class="cz-tools">
+                <div id="cz-colors" class="cz-colors"></div>
+                <div class="cz-row">
+                    <div id="cz-sizes" class="cz-sizes"></div>
+                    <button id="cz-pen" class="cz-tool on">Kalem</button>
+                    <button id="cz-fill" class="cz-tool">Boya dök</button>
+                    <button id="cz-erase" class="cz-tool">Silgi</button>
+                    <button id="cz-undo" class="cz-tool">Geri al</button>
+                    <button id="cz-clear" class="cz-tool">Temizle</button>
+                </div>
+            </div>
+        </div>
+        <div class="cz-chat">
+            <div id="cz-log" class="cz-log" aria-live="polite"></div>
+            <form id="cz-form" class="cz-form">
+                <input type="text" id="cz-guess" placeholder="Tahminini yaz..." maxlength="60" autocomplete="off" autocapitalize="off" enterkeyhint="send">
+                <button type="submit">Gönder</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- 4) Sonuç -->
+    <div id="cz-end" class="screen">
+        <h1 class="cz-title" id="cz-end-title">Oyun Bitti!</h1>
+        <div id="cz-final" class="cz-final"></div>
+        <button id="cz-again" class="cz-big">Tekrar Oyna</button>
+        <div id="cz-again-wait" class="cz-note"></div>
+        <button id="cz-end-leave" class="cancel-btn cz-small">Odadan Çık</button>
+    </div>
+
+    <div id="cz-toast" class="cz-toast" role="status"></div>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="cizim-app.js?v=1"></script>
+</body>
+</html>

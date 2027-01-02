@@ -22,6 +22,7 @@ require('./xox')(io, DATA);
 const QUIZ = require('./quiz')(app, io, __dirname);
 require('./editor')(app, QUIZ.DATA, __dirname);
 require('./secim')(app, __dirname);
+require('./cizim')(io, __dirname);
 
 // ---------- ayarlar ----------
 const WIN_SCORE = 5;

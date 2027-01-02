@@ -5,6 +5,7 @@ Konu konu bilgi oyunları. Giriş ekranındaki ana menüden konu seçilir:
 - **⚽ FUTBOL** — 321 (iki takımın ortak futbolcusu) ve XOX (3×3 tablo)
 - **🎬 FİLM** — IMDb ilk 250 filmden 4 şıklı sorular
 - **📺 DİZİ** — en sevilen 30 Türk ve 50 yabancı diziden 4 şıklı sorular
+- **✏️ ÇİZİM** — online oda (2-10 kişi): sırayla biri çizer, diğerleri tahmin eder
 - **😂 MEME** — Türk film/dizi sahnesi ya da viral Türk videosu 3 saniye oynar ve durur, nereden olduğu sorulur
 
 Tüm dosyalar repo kök dizininde durur.
@@ -67,6 +68,14 @@ Soru tipleri (yıl sorulmaz): oyuncu hangi yapımda oynadı, iki oyuncu hangi ya
 | `.github/workflows/quiz-verisi.yml` | veriyi GitHub'da üretip pull request açar (Actions → "Film ve dizi verisini oluştur" → Run workflow) |
 
 Yeni bir konu eklemek için: `index.html`'deki `category-picker` kutusuna bir kart, `app.js`'e tıklama olayı ve konunun kendi sayfası/modülü eklenir.
+
+## ÇİZİM
+
+`cizim.html`, `cizim-app.js`, `cizim.css` (tarayıcı) ve `cizim.js` (sunucu, socket olayları `ciz:` ile başlar). Her turda herkes bir kez çizer; çizen kolay/orta/zor üç kelimeden birini 15 saniyede seçer. Bilen, kalan süreye göre 100-300 puan alır (ilk bilen +50); çizen, bilenlerin puanının ortalamasını alır. Kelime yalnızca çizene ve bilenlere gönderilir. Davet linki: `cizim.html?oda=KOD`.
+
+Kelimeler `cizim-kelimeler.csv` dosyasında (`kelime,zorluk`; zorluk: kolay, orta, zor). Satır eklemek yeterli.
+
+Kapak fotoğrafı `kapak/cizim.webp`: Buntstifte (Dietmar Rabich, CC BY-SA 4.0, Wikimedia Commons).
 
 ## MEME
 

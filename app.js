@@ -161,10 +161,14 @@ function openQuiz(cat) {
 $('catFilm').addEventListener('click', () => openQuiz('film'));
 $('catDizi').addEventListener('click', () => openQuiz('dizi'));
 $('catMeme').addEventListener('click', () => openQuiz('meme'));
+$('catCizim').addEventListener('click', () => {
+    try { const n = $('playerName').value.trim(); if (n) sessionStorage.setItem('kesisimName', n); } catch (e) {}
+    window.location.href = 'cizim.html';
+});
 $('catSecim').addEventListener('click', () => { window.location.href = 'secim.html'; });
 $('backToCategories').addEventListener('click', () => {
     $('futbol-menu').style.display = 'none';
-    $('category-picker').style.display = 'flex';
+    $('category-picker').style.display = '';
     setLobbyTitle('');
 });
 // XOX'tan dönüşte doğrudan futbol menüsü açılsın
