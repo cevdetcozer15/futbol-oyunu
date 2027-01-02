@@ -39,7 +39,7 @@ function loadTournaments(dir) {
     for (const t of read('secim-listesi.csv')) {
         if (!t.slug || !/^[a-z0-9-]+$/.test(t.slug)) continue;
         // fotoğrafı olmayan seçenek oyuna girmez
-        const hasImg = r => /^(https:\/\/|\/bayraklar\/[a-z]+\.svg$)/.test(r.gorsel || '');
+        const hasImg = r => /^(https:\/\/|\/bayraklar\/[a-z]+\.svg$|\/secim-resim\/[a-z0-9\/-]+\.webp$)/.test(r.gorsel || '');
         const items = read(t.dosya).filter(r => r.id && r.ad && hasImg(r)).map(r => ({
             id: r.id, name: r.ad, sub: r.alt || '', image: r.gorsel, credit: r.gorsel_kaynak || '',
             fit: /^logo(-beyaz)?$/.test(r.odak || '') ? r.odak : /openfoodfacts/.test(r.gorsel) || r.odak === 'sigdir' ? 'contain' : 'cover',   // ürün fotoğrafı: kesmeden, beyaz zeminde
@@ -47,6 +47,8 @@ function loadTournaments(dir) {
             fit2: /openfoodfacts/.test(r.gorsel2 || '') ? 'contain' : 'cover',
             focus2: r.gorsel2 && /\|/.test(r.odak || '') ? r.odak.split('|').map(o => (/^\s*(\d{1,3}) (\d{1,3}) ([1-4](?:\.\d+)?)\s*$/.exec(o) || []).slice(1).map(Number)) : null,   // "x y kat|x y kat": yan yana iki fotoğrafın ayrı kadrajı
             cover: t.stil === 'kapak',   // oyun kapağı: kart 7:4
+            full: t.stil === 'tam',   // meme: telefonda da resmin tamamı görünür (altındaki yazı kesilmesin)
+            text: t.stil === 'yazi',   // yazı kartı: seçenek resmin içinde yazar, altta tekrar yazılmaz
             wide: t.stil === 'genis',   // yatay fotoğraflar (araba, ilçe): kart 8:5, kenarlar kesilmesin
             zoom: (/^(\d{1,3}) (\d{1,3}) ([1-4](?:\.\d+)?)$/.exec(r.odak || '') || []).slice(1).map(Number),   // "x y kat": uzaktan çekilmiş kişiye yakınlaştır
             pos: /^\d{1,3}$/.test(r.odak || '') ? Math.min(100, +r.odak) : null,   // kişi fotoğrafı: kart kırpınca yüz görünsün (dikey %)

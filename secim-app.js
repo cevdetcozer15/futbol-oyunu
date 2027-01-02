@@ -41,6 +41,8 @@ function fillCard(el, item, big = false) {
     if (/^logo/.test(item.fit)) media.classList.add('contain', 'logo', item.fit);   // yalnızca logosu olan oyun: koyu zemin
     if (item.wide) media.classList.add('genis');
     if (item.cover) media.classList.add('kapak');
+    if (item.full) media.classList.add('tam');
+    if (item.text) media.classList.add('yazili');
     if (item.image && item.image2) {   // ikili: iki fotoğraf yan yana, ortada +
         media.classList.remove('contain'); media.classList.add('ikili');
         for (const [src, fit, zoom] of [[item.image, item.fit, item.focus2 && item.focus2[0]], [item.image2, item.fit2, item.focus2 && item.focus2[1]]]) {
@@ -60,6 +62,7 @@ function fillCard(el, item, big = false) {
     if (item.sub) { const sm = document.createElement('small'); sm.className = 'sc-sub'; sm.textContent = item.sub; name.appendChild(sm); }
     el.append(media, name);
     el.classList.toggle('flag', /^\/bayraklar\//.test(item.image));
+    el.classList.toggle('yazi', !!item.text);
     if (big) el.classList.add('big');
 }
 

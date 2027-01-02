@@ -165,3 +165,9 @@ body.secim-body { height: auto; min-height: 100vh; overflow-y: auto; }
 /* fotoğrafı açılmayan kart yanındakiyle aynı boyda kalsın */
 @media (min-width: 561px) { #sc-play .sc-card.has-poster .sc-media { aspect-ratio: var(--oran); } }
 .sc-rank-zoom { width: 40px; height: 40px; border-radius: 8px; overflow: hidden; }
+/* yazı kartı (10/10 Ama...): seçenek resmin içinde yazıyor */
+.sc-card.yazi:not(.has-poster) .sc-name { display: none; }
+.sc-media.yazili { aspect-ratio: 4 / 3; }
+#sc-play:has(.sc-media.yazili) { --oran: 1.333; }
+/* meme: telefonda kart alçalınca resim kesilmesin */
+@media (max-width: 560px) { .sc-media.tam, .sc-media.yazili { aspect-ratio: 4 / 3; } .sc-media.tam img { object-fit: contain; } }
